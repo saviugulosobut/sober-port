@@ -5,7 +5,6 @@ import dusk.cord.LobbyGlass;
 import java.util.ArrayList;
 import java.util.Random;
 import net.minecraft.class_10799;
-import net.minecraft.class_11909;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
@@ -41,7 +40,7 @@ public final class Packs {
       owner = null;
    }
 
-   public static boolean press(Screen s, class_11909 e) {
+   public static boolean press(Screen s, dev.sober.compat.CliqueInput e) {
       if (s != owner || e.method_74245() != 0 || e.comp_4798() < left || e.comp_4798() >= right || e.comp_4799() < top || e.comp_4799() >= bottom) {
          return false;
       } else if (PackLoot.reel.phase != 1 && PackLoot.reel.phase != 2) {

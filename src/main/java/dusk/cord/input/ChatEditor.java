@@ -1,7 +1,6 @@
 package dusk.cord.input;
 
 import dusk.cord.ScHudInput;
-import net.minecraft.class_11909;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.ChatScreen;
 import org.spongepowered.asm.mixin.Mixin;
@@ -25,7 +24,7 @@ public abstract class ChatEditor {
       at = {@At("HEAD")},
       cancellable = true
    )
-   private void sober$grab(class_11909 event, boolean twice, CallbackInfoReturnable<Boolean> ci) {
+   private void sober$grab(dev.sober.compat.CliqueInput event, boolean twice, CallbackInfoReturnable<Boolean> ci) {
       if (event.method_74245() == 0 && ScHudInput.grab((int)event.comp_4798(), (int)event.comp_4799())) {
          ci.setReturnValue(true);
       }

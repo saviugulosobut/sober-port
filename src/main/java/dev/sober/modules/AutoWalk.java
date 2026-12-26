@@ -12,9 +12,6 @@ import dev.sober.module.ModuleCategory;
 import dev.sober.module.ModuleRegistry;
 import dev.sober.setting.lite.BooleanSetting;
 import dev.sober.setting.lite.ModeSetting;
-import net.minecraft.class_11908;
-import net.minecraft.class_11909;
-import net.minecraft.class_11910;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.option.GameOptions;
@@ -76,7 +73,7 @@ public final class AutoWalk extends BusModule {
    private void onKey(KeyInputEvent event) {
       if (event.action == 1 && this.disableOnInput.get() && event.key != -1) {
          GameOptions options = MinecraftClient.getInstance().options;
-         class_11908 key = new class_11908(event.key, event.scancode, event.mods);
+         dev.sober.compat.TeclaInput key = new dev.sober.compat.TeclaInput(event.key, event.scancode, event.mods);
          if (options.forwardKey.method_1417(key)
             || options.backKey.method_1417(key)
             || options.leftKey.method_1417(key)
@@ -91,7 +88,7 @@ public final class AutoWalk extends BusModule {
    private void onMouseButton(MouseInputEvent event) {
       if (event.action == 1 && this.disableOnInput.get()) {
          GameOptions options = MinecraftClient.getInstance().options;
-         class_11909 click = new class_11909(0.0, 0.0, new class_11910(event.button, event.mods));
+         dev.sober.compat.CliqueInput click = new dev.sober.compat.CliqueInput(0.0, 0.0, new dev.sober.compat.BotaoInput(event.button, event.mods));
          if (options.forwardKey.method_1433(click)
             || options.backKey.method_1433(click)
             || options.leftKey.method_1433(click)

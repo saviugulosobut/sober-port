@@ -39,8 +39,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.class_10799;
-import net.minecraft.class_11908;
-import net.minecraft.class_11910;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
@@ -606,7 +604,7 @@ public final class ClientWidgets implements ClientModInitializer {
       }
    }
 
-   public static void mouse(long window, int action, class_11910 event) {
+   public static void mouse(long window, int action, dev.sober.compat.BotaoInput event) {
       ClientWidgets w = active;
       if (w != null && action == 1) {
          MinecraftClient mc = MinecraftClient.getInstance();
@@ -628,7 +626,7 @@ public final class ClientWidgets implements ClientModInitializer {
       }
    }
 
-   public static void keyboard(long window, int action, class_11908 event) {
+   public static void keyboard(long window, int action, dev.sober.compat.TeclaInput event) {
       ClientWidgets w = active;
       if (w != null && action != 2) {
          MinecraftClient mc = MinecraftClient.getInstance();

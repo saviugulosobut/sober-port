@@ -10,9 +10,6 @@ import dusk.gifts.Packs;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Locale;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
-import net.minecraft.class_11909;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.util.InputUtil;
@@ -687,7 +684,12 @@ public final class GlassScreen extends Screen {
       return null;
    }
 
-   public boolean method_25402(class_11909 var1, boolean var2) {
+   @Override
+   public boolean mouseClicked(double x, double y, int b) {
+      return clique_GlassScreen(dev.sober.compat.CliqueInput.de(x, y, b), dev.sober.compat.CliqueDuplo.checar(this, b));
+   }
+
+   public boolean clique_GlassScreen(dev.sober.compat.CliqueInput var1, boolean var2) {
       if (Packs.press(this, var1)) {
          return true;
       } else if (this.closing) {
@@ -796,7 +798,12 @@ public final class GlassScreen extends Screen {
       }
    }
 
-   public boolean method_25403(class_11909 var1, double var2, double var4) {
+   @Override
+   public boolean mouseDragged(double x, double y, int b, double dx, double dy) {
+      return arrasto_GlassScreen(dev.sober.compat.CliqueInput.de(x, y, b), dx, dy);
+   }
+
+   public boolean arrasto_GlassScreen(dev.sober.compat.CliqueInput var1, double var2, double var4) {
       double var6 = var1.comp_4798() / this.z;
       double var8 = var1.comp_4799() / this.z;
       if (this.dragging) {
@@ -806,17 +813,22 @@ public final class GlassScreen extends Screen {
       } else {
          return tab == GlassScreen.Tab.SKINS && this.skins.drag(var6)
             ? true
-            : this.pane.drag(var6 / 0.76F, var8 / 0.76F) || super.method_25403(var1, var2, var4);
+            : this.pane.drag(var6 / 0.76F, var8 / 0.76F) || super.mouseDragged(var1.comp_4798(), var1.comp_4799(), var1.method_74245(), var2, var4);
       }
    }
 
-   public boolean method_25406(class_11909 var1) {
+   @Override
+   public boolean mouseReleased(double x, double y, int b) {
+      return soltar_GlassScreen(dev.sober.compat.CliqueInput.de(x, y, b));
+   }
+
+   public boolean soltar_GlassScreen(dev.sober.compat.CliqueInput var1) {
       if (this.dragging) {
          this.dragging = false;
          return true;
       } else {
          this.skins.release();
-         return this.pane.release() || super.method_25406(var1);
+         return this.pane.release() || super.mouseReleased(var1.comp_4798(), var1.comp_4799(), var1.method_74245());
       }
    }
 
@@ -843,7 +855,12 @@ public final class GlassScreen extends Screen {
       }
    }
 
-   public boolean method_25404(class_11908 var1) {
+   @Override
+   public boolean keyPressed(int k, int s, int m) {
+      return tecla_GlassScreen(new dev.sober.compat.TeclaInput(k, s, m));
+   }
+
+   public boolean tecla_GlassScreen(dev.sober.compat.TeclaInput var1) {
       if (this.closing) {
          return true;
       } else {
@@ -878,7 +895,7 @@ public final class GlassScreen extends Screen {
                   this.close();
                   return true;
                } else {
-                  return super.method_25404(var1);
+                  return super.keyPressed(var1.comp_4795(), var1.comp_4796(), var1.comp_4797());
                }
             }
          } else {
@@ -891,7 +908,12 @@ public final class GlassScreen extends Screen {
       }
    }
 
-   public boolean method_25400(class_11905 var1) {
+   @Override
+   public boolean charTyped(char c, int m) {
+      return caractere_GlassScreen(new dev.sober.compat.CaractereInput(c, m));
+   }
+
+   public boolean caractere_GlassScreen(dev.sober.compat.CaractereInput var1) {
       if (this.closing || !var1.method_74227()) {
          return true;
       } else if (tab == GlassScreen.Tab.SKINS) {

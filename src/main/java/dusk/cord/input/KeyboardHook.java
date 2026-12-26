@@ -1,7 +1,6 @@
 package dusk.cord.input;
 
 import dusk.cord.ClientWidgets;
-import net.minecraft.class_11908;
 import net.minecraft.client.Keyboard;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -14,7 +13,7 @@ public abstract class KeyboardHook {
       method = {"method_1466"},
       at = {@At("HEAD")}
    )
-   private void sober$widgets(long window, int action, class_11908 event, CallbackInfo ci) {
+   private void sober$widgets(long window, int action, dev.sober.compat.TeclaInput event, CallbackInfo ci) {
       ClientWidgets.keyboard(window, action, event);
    }
 }

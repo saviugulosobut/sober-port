@@ -1,7 +1,6 @@
 package dusk.cord.input;
 
 import dusk.cord.ClientWidgets;
-import net.minecraft.class_11910;
 import net.minecraft.client.Mouse;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -14,7 +13,7 @@ public abstract class MouseHook {
       method = {"method_1601"},
       at = {@At("HEAD")}
    )
-   private void sober$widgets(long window, class_11910 event, int action, CallbackInfo ci) {
+   private void sober$widgets(long window, dev.sober.compat.BotaoInput event, int action, CallbackInfo ci) {
       ClientWidgets.mouse(window, action, event);
    }
 }

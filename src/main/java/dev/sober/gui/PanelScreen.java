@@ -13,9 +13,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import net.minecraft.class_10799;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
-import net.minecraft.class_11909;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.util.InputUtil;
@@ -920,7 +917,12 @@ public final class PanelScreen extends Screen {
       return null;
    }
 
-   public boolean method_25402(class_11909 var1, boolean var2) {
+   @Override
+   public boolean mouseClicked(double x, double y, int b) {
+      return clique_PanelScreen(dev.sober.compat.CliqueInput.de(x, y, b), dev.sober.compat.CliqueDuplo.checar(this, b));
+   }
+
+   public boolean clique_PanelScreen(dev.sober.compat.CliqueInput var1, boolean var2) {
       if (Packs.press(this, var1)) {
          return true;
       } else if (this.closing) {
@@ -1020,7 +1022,12 @@ public final class PanelScreen extends Screen {
       }
    }
 
-   public boolean method_25403(class_11909 var1, double var2, double var4) {
+   @Override
+   public boolean mouseDragged(double x, double y, int b, double dx, double dy) {
+      return arrasto_PanelScreen(dev.sober.compat.CliqueInput.de(x, y, b), dx, dy);
+   }
+
+   public boolean arrasto_PanelScreen(dev.sober.compat.CliqueInput var1, double var2, double var4) {
       if (this.resizing) {
          double var6 = var1.comp_4798() / this.z;
          double var8 = var1.comp_4799() / this.z;
@@ -1032,18 +1039,23 @@ public final class PanelScreen extends Screen {
       } else {
          return tab == PanelScreen.Tab.SKINS && this.skins.drag(var1.comp_4798() / this.z)
             ? true
-            : this.pane.drag(var1.comp_4798() / this.z, var1.comp_4799() / this.z) || super.method_25403(var1, var2, var4);
+            : this.pane.drag(var1.comp_4798() / this.z, var1.comp_4799() / this.z) || super.mouseDragged(var1.comp_4798(), var1.comp_4799(), var1.method_74245(), var2, var4);
       }
    }
 
-   public boolean method_25406(class_11909 var1) {
+   @Override
+   public boolean mouseReleased(double x, double y, int b) {
+      return soltar_PanelScreen(dev.sober.compat.CliqueInput.de(x, y, b));
+   }
+
+   public boolean soltar_PanelScreen(dev.sober.compat.CliqueInput var1) {
       if (this.resizing) {
          this.resizing = false;
          SoberClient.CONFIG.save();
          return true;
       } else {
          this.skins.release();
-         return this.pane.release() || super.method_25406(var1);
+         return this.pane.release() || super.mouseReleased(var1.comp_4798(), var1.comp_4799(), var1.method_74245());
       }
    }
 
@@ -1075,7 +1087,12 @@ public final class PanelScreen extends Screen {
       }
    }
 
-   public boolean method_25404(class_11908 var1) {
+   @Override
+   public boolean keyPressed(int k, int s, int m) {
+      return tecla_PanelScreen(new dev.sober.compat.TeclaInput(k, s, m));
+   }
+
+   public boolean tecla_PanelScreen(dev.sober.compat.TeclaInput var1) {
       if (this.closing) {
          return true;
       } else {
@@ -1085,7 +1102,7 @@ public final class PanelScreen extends Screen {
                if (this.skins.key(var2)) {
                   return true;
                } else if (var2 != 256 && var2 != options().getKey()) {
-                  return super.method_25404(var1);
+                  return super.keyPressed(var1.comp_4795(), var1.comp_4796(), var1.comp_4797());
                } else {
                   this.close();
                   return true;
@@ -1111,7 +1128,7 @@ public final class PanelScreen extends Screen {
                this.close();
                return true;
             } else {
-               return super.method_25404(var1);
+               return super.keyPressed(var1.comp_4795(), var1.comp_4796(), var1.comp_4797());
             }
          } else {
             this.binding.setKey(var2 != 256 && var2 != 259 && var2 != 261 ? var2 : -1);
@@ -1124,7 +1141,12 @@ public final class PanelScreen extends Screen {
       }
    }
 
-   public boolean method_25400(class_11905 var1) {
+   @Override
+   public boolean charTyped(char c, int m) {
+      return caractere_PanelScreen(new dev.sober.compat.CaractereInput(c, m));
+   }
+
+   public boolean caractere_PanelScreen(dev.sober.compat.CaractereInput var1) {
       if (!this.closing && var1.method_74227()) {
          if (System.currentTimeMillis() < this.swallowUntil) {
             this.swallowUntil = 0L;

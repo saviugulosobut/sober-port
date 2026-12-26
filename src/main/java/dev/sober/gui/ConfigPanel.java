@@ -10,8 +10,6 @@ import java.util.List;
 import java.util.Set;
 import java.util.TreeSet;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 
@@ -425,7 +423,7 @@ public final class ConfigPanel extends Module {
       }
    }
 
-   public static boolean key(class_11908 var0) {
+   public static boolean key(dev.sober.compat.TeclaInput var0) {
       if (!editing) {
          return false;
       } else {
@@ -457,7 +455,7 @@ public final class ConfigPanel extends Module {
       }
    }
 
-   public static boolean typed(class_11905 var0) {
+   public static boolean typed(dev.sober.compat.CaractereInput var0) {
       if (!editing) {
          return false;
       } else {

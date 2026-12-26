@@ -22,8 +22,6 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Set;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
@@ -1235,7 +1233,7 @@ final class SettingsPane {
       }
    }
 
-   boolean key(class_11908 var1) {
+   boolean key(dev.sober.compat.TeclaInput var1) {
       if (this.module instanceof ConfigPanel) {
          return ConfigPanel.key(var1);
       } else {
@@ -1328,7 +1326,7 @@ final class SettingsPane {
       }
    }
 
-   boolean typed(class_11905 var1) {
+   boolean typed(dev.sober.compat.CaractereInput var1) {
       if (this.module instanceof ConfigPanel) {
          return ConfigPanel.typed(var1);
       } else if (System.currentTimeMillis() < this.swallowUntil) {

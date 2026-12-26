@@ -1,7 +1,6 @@
 package dusk.wearhooks;
 
 import dusk.Wardrobe;
-import net.minecraft.class_11908;
 import net.minecraft.client.Keyboard;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
@@ -14,7 +13,7 @@ abstract class Keys {
       method = {"method_1466"},
       at = {@At("HEAD")}
    )
-   private void sober$press(long var1, int var3, class_11908 var4, CallbackInfo var5) {
+   private void sober$press(long var1, int var3, dev.sober.compat.TeclaInput var4, CallbackInfo var5) {
       var4.comp_4795();
       Wardrobe.key(var1, var3, var4.comp_4795());
    }

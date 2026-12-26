@@ -1,0 +1,11 @@
+	f	I	a	comp_4793	codepoint
+	f	I	b	comp_4794	modifiers
+	m	()Ljava/lang/String;	a	method_74226	asString
+	m	()Z	b	method_74227	isValidChar
+	m	()I	c	comp_4793	codepoint
+	m	()I	d	comp_4794	modifiers
+	m	()Z	o	method_75377	hasCtrlOrCmd
+	f	I	b	comp_4795	key
+	f	I	c	comp_4796	scancode
+	m	()I	t	comp_4795	key
+	m	()I	u	comp_4796	scancode

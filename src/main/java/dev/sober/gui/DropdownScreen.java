@@ -35,9 +35,6 @@ import java.util.Map;
 import java.util.Set;
 import java.util.function.Supplier;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
-import net.minecraft.class_11909;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.ChatScreen;
 import net.minecraft.client.gui.screen.Screen;
@@ -1711,7 +1708,12 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       UiSounds.click();
    }
 
-   public boolean method_25402(class_11909 var1, boolean var2) {
+   @Override
+   public boolean mouseClicked(double x, double y, int b) {
+      return clique_DropdownScreen(dev.sober.compat.CliqueInput.de(x, y, b), dev.sober.compat.CliqueDuplo.checar(this, b));
+   }
+
+   public boolean clique_DropdownScreen(dev.sober.compat.CliqueInput var1, boolean var2) {
       if (Custom.enter(this, var1)) {
          return true;
       } else if (!this.closing && !(this.openProgress < 0.8F)) {
@@ -1741,7 +1743,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
 
          if (var8 == null) {
             this.configOpen = false;
-            return super.method_25402(var1, var2);
+            return super.mouseClicked(var1.comp_4798(), var1.comp_4799(), var1.method_74245());
          } else {
             switch (var8.kind()) {
                case HEADER:
@@ -1949,7 +1951,12 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       }
    }
 
-   public boolean method_25403(class_11909 var1, double var2, double var4) {
+   @Override
+   public boolean mouseDragged(double x, double y, int b, double dx, double dy) {
+      return arrasto_DropdownScreen(dev.sober.compat.CliqueInput.de(x, y, b), dx, dy);
+   }
+
+   public boolean arrasto_DropdownScreen(dev.sober.compat.CliqueInput var1, double var2, double var4) {
       double var6 = this.uiX(var1.comp_4798());
       double var8 = this.uiY(var1.comp_4799());
       if (this.draggingPanel != null) {
@@ -1990,11 +1997,16 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          this.updateDrag(this.dragging, var6, var8);
          return true;
       } else {
-         return super.method_25403(var1, var2, var4);
+         return super.mouseDragged(var1.comp_4798(), var1.comp_4799(), var1.method_74245(), var2, var4);
       }
    }
 
-   public boolean method_25406(class_11909 var1) {
+   @Override
+   public boolean mouseReleased(double x, double y, int b) {
+      return soltar_DropdownScreen(dev.sober.compat.CliqueInput.de(x, y, b));
+   }
+
+   public boolean soltar_DropdownScreen(dev.sober.compat.CliqueInput var1) {
       if (this.draggingPanel != null) {
          if (!this.panelMoved) {
             this.toggleCollapse(this.draggingPanel);
@@ -2008,7 +2020,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          SoberClient.CONFIG.save();
          return true;
       } else {
-         return super.method_25406(var1);
+         return super.mouseReleased(var1.comp_4798(), var1.comp_4799(), var1.method_74245());
       }
    }
 
@@ -2064,7 +2076,12 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       SoberClient.CONFIG.save();
    }
 
-   public boolean method_25404(class_11908 var1) {
+   @Override
+   public boolean keyPressed(int k, int s, int m) {
+      return tecla_DropdownScreen(new dev.sober.compat.TeclaInput(k, s, m));
+   }
+
+   public boolean tecla_DropdownScreen(dev.sober.compat.TeclaInput var1) {
       if (this.closing) {
          return true;
       } else {
@@ -2139,7 +2156,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
                this.close();
                return true;
             } else {
-               return super.method_25404(var1);
+               return super.keyPressed(var1.comp_4795(), var1.comp_4796(), var1.comp_4797());
             }
          } else {
             if (this.searching || !this.search.isEmpty()) {
@@ -2157,7 +2174,12 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       }
    }
 
-   public boolean method_25400(class_11905 var1) {
+   @Override
+   public boolean charTyped(char c, int m) {
+      return caractere_DropdownScreen(new dev.sober.compat.CaractereInput(c, m));
+   }
+
+   public boolean caractere_DropdownScreen(dev.sober.compat.CaractereInput var1) {
       if (!this.closing && var1.method_74227()) {
          if (System.currentTimeMillis() < this.swallowUntil) {
             this.swallowUntil = 0L;

@@ -6,9 +6,6 @@ import java.util.ArrayList;
 import java.util.Comparator;
 import java.util.List;
 import java.util.Locale;
-import net.minecraft.class_11905;
-import net.minecraft.class_11908;
-import net.minecraft.class_11909;
 import net.minecraft.block.Block;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
@@ -309,7 +306,12 @@ public class BlockPickerScreen extends Screen {
       return 0xFF000000 | (int)(var3 + (var6 - var3) * var2) << 16 | (int)(var4 + (var7 - var4) * var2) << 8 | (int)(var5 + (var8 - var5) * var2);
    }
 
-   public boolean method_25402(class_11909 var1, boolean var2) {
+   @Override
+   public boolean mouseClicked(double x, double y, int b) {
+      return clique_BlockPickerScreen(dev.sober.compat.CliqueInput.de(x, y, b), dev.sober.compat.CliqueDuplo.checar(this, b));
+   }
+
+   public boolean clique_BlockPickerScreen(dev.sober.compat.CliqueInput var1, boolean var2) {
       this.layout();
       double var3 = var1.comp_4798();
       double var5 = var1.comp_4799();
@@ -383,7 +385,7 @@ public class BlockPickerScreen extends Screen {
 
                return true;
             } else if (!(var3 < this.px) && !(var3 > this.px + this.pw) && !(var5 < this.py) && !(var5 > this.py + this.ph)) {
-               return super.method_25402(var1, var2);
+               return super.mouseClicked(var1.comp_4798(), var1.comp_4799(), var1.method_74245());
             } else {
                this.close();
                return true;
@@ -398,7 +400,12 @@ public class BlockPickerScreen extends Screen {
       return true;
    }
 
-   public boolean method_25404(class_11908 var1) {
+   @Override
+   public boolean keyPressed(int k, int s, int m) {
+      return tecla_BlockPickerScreen(new dev.sober.compat.TeclaInput(k, s, m));
+   }
+
+   public boolean tecla_BlockPickerScreen(dev.sober.compat.TeclaInput var1) {
       int var2 = var1.comp_4795();
       if (var2 == 256) {
          if (!this.search.isEmpty()) {
@@ -415,11 +422,16 @@ public class BlockPickerScreen extends Screen {
          this.filter();
          return true;
       } else {
-         return super.method_25404(var1);
+         return super.keyPressed(var1.comp_4795(), var1.comp_4796(), var1.comp_4797());
       }
    }
 
-   public boolean method_25400(class_11905 var1) {
+   @Override
+   public boolean charTyped(char c, int m) {
+      return caractere_BlockPickerScreen(new dev.sober.compat.CaractereInput(c, m));
+   }
+
+   public boolean caractere_BlockPickerScreen(dev.sober.compat.CaractereInput var1) {
       if (var1.method_74227() && this.search.length() < 32) {
          this.search = this.search + var1.method_74226();
          this.scroll = 0.0F;
