@@ -339,7 +339,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
             var1.fill(var14 - 1, var29, var14, Math.min(var15, var29 + var10), var16);
          }
 
-         double var30 = this.(int)client.getWindow().getScaleFactor();
+         double var30 = (int)this.client.getWindow().getScaleFactor();
          String var19 = var3 + "%";
          String var20 = Math.round(var5 * var30) + " × " + Math.round(var6 * var30);
          float var21 = 30.0F;
