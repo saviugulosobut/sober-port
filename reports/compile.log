@@ -8505,16 +8505,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                             ^
   symbol:   method getSamplerCache()
   location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
-                .program(POSITION_COLOR_PROGRAM)
-                         ^
-  symbol:   variable POSITION_COLOR_PROGRAM
-  location: class Camadas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
-                .program(POSITION_TEXTURE_COLOR_PROGRAM)
-                         ^
-  symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
-  location: class Camadas
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:23: error: cannot find symbol
          new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
                                                                 ^
@@ -8688,10 +8678,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1,841 errors
+1,839 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798325904473.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798326209689.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -16715,16 +16705,6 @@ Execution failed for task ':compileJava'.
                                                                                                                                        ^
     symbol:   variable FilterMode
     location: class Texture
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
-                  .program(POSITION_COLOR_PROGRAM)
-                           ^
-    symbol:   variable POSITION_COLOR_PROGRAM
-    location: class Camadas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
-                  .program(POSITION_TEXTURE_COLOR_PROGRAM)
-                           ^
-    symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
-    location: class Camadas
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:23: error: cannot find symbol
            new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
                                                                   ^
@@ -17381,11 +17361,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GuiQuads.java:69: error: scissorStack has private access in DrawContext
            ScreenRect var6 = var1.scissorStack.method_70863();
                                  ^
-  1,841 errors
+  1,839 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 34s
+BUILD FAILED in 36s
 1 actionable task: 1 executed

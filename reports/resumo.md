@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 2067 em 216 arquivos
+Erros: 2065 em 215 arquivos
 
 ## Simbolos ausentes
 
@@ -107,7 +107,7 @@ Erros: 2067 em 216 arquivos
 
 ## Mensagens
 
-- 1513: cannot find symbol
+- 1511: cannot find symbol
 - 74: package com.mojang.blaze3d.textures does not exist
 - 54: package com.mojang.blaze3d.pipeline does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
@@ -323,7 +323,6 @@ Erros: 2067 em 216 arquivos
 - 2: src/main/java/dev/sober/combat/AutoInvTotemModule.java
 - 2: src/main/java/dev/sober/util/SeedWorld.java
 - 2: src/main/java/dev/sober/gui/BrandTextures.java
-- 2: src/main/java/dev/sober/compat/Camadas.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java
 - 2: src/main/java/dev/sober/mixin/EntityMixin.java
 - 2: src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java
