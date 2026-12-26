@@ -1,396 +1,378 @@
-# Fase 2: erros de compilacao na 1.21.1
+# Erros de compilacao na 1.21.1
 
-Erros: 4236 em 224 arquivos
+Erros: 2340 em 226 arquivos
 
 ## Simbolos ausentes
 
-- 118: variable RenderPipelines
-- 114: class RenderPipeline
-- 112: class Nullable
-- 84: class GpuTextureView
-- 68: variable UniformType
-- 62: class GpuDevice
-- 58: class GpuBufferSlice
-- 58: method getColorAttachmentView()
-- 56: method popMatrix()
-- 54: class Click
-- 54: variable RenderPipeline
-- 54: variable FilterMode
-- 52: class PlayerInput
-- 48: class CommandEncoder
-- 48: method setColorArgb(int,int,int)
-- 48: method getDevice()
-- 48: method getEntityPos()
-- 46: class PlayerEntityRenderState
-- 46: class KeyInput
-- 46: variable DrawMode
-- 44: class RenderPass
-- 44: class AbstractBoatEntity
-- 44: method pushMatrix()
-- 42: class RenderPipelines
-- 42: class GpuBuffer
-- 42: method isGliding()
-- 40: variable DepthTestFunction
-- 38: method getSamplerCache()
-- 38: method getCameraPos()
-- 36: method getSelectedSlot()
-- 34: class GpuSampler
-- 34: class SkinTextures
-- 32: variable BlendFunction
-- 30: class OrderedRenderCommandQueue
-- 28: class Font
-- 28: variable AddressMode
-- 28: method setSelectedSlot(int)
-- 24: class BlockStateModel
-- 24: class DepthTestFunction
-- 24: class GpuQuery
-- 24: class GpuTexture
-- 24: class CharInput
-- 22: class UniformType
-- 20: class EquippableComponent
-- 20: method getDepthAttachmentView()
-- 18: class EntityRenderState
-- 18: class FrameGraphBuilder
-- 18: variable originX
-- 18: variable originY
-- 18: variable TextureFormat
-- 16: class DefaultFramebufferSet
-- 16: class VertexFormatElement
-- 16: class MouseInput
-- 16: method getColorArgb(int,int)
-- 16: variable EMPTY
-- 16: variable playerInput
-- 14: class Handle
-- 14: variable RenderSetup
-- 14: variable Std140Builder
-- 14: class EndMain
-- 14: method ui(SoundEvent,float,float)
-- 14: variable Type
-- 14: variable Usage
-- 14: variable GLIDER
-- 12: class FramePass
-- 12: method project(Vec3d)
-- 12: method rotate(float)
-- 10: class BlockModelPart
-- 10: class RenderSetup
-- 10: class CameraRenderState
-- 10: class TextureSetup
-- 10: variable EQUIPPABLE
-- 10: method getGlTextureView()
-- 10: variable EnvironmentAttributes
-- 10: method getEnvironmentAttributeInterpolator()
-- 10: method getTickProgress(boolean)
-- 10: method getAlpha(int)
-- 10: method createNewRootLayer()
-- 8: class KeyedItemRenderState
-- 8: class VertexFormat
-- 8: class WeatherRendering
-- 8: class ObjectAllocator
-- 8: class ItemDisplayContext
-- 8: class StyleSpriteSource
-- 8: class DialogScreen
-- 8: variable HudElementRegistry
-- 8: method entityCutoutNoCull(Identifier)
-- 8: method getIndexBuffer(int)
-- 8: method getDynamicUniforms()
-- 8: variable VertexFormatElement
-- 8: method name()
-- 8: variable glTexture
-- 8: variable GizmoDrawing
-- 8: class GizmoDrawerImpl
-- 6: class RenderCommandQueue
-- 6: class Dialog
-- 6: class DialogActionButtonData
-- 6: class ValueGetter
-- 6: class RawProjectionMatrix
-- 6: variable originZ
-- 6: class Builder
-- 6: class Std140Builder
-- 6: method getSkin()
-- 6: method id()
-- 6: method applyTransform(MatrixStack)
-- 6: method getSampler()
-- 6: method getLastTickProgress()
-- 6: class Texture
-- 6: variable gx
-- 6: method fullAlpha(int)
-- 6: variable TextureSetup
-- 4: class NameAndId
-- 4: class ItemModelManager
-- 4: class SkyRendering
-- 4: class TextureTransform
-- 4: class ItemGuiElementRenderState
-- 4: class ParticlesMode
-- 4: class WeatherRenderState
-- 4: class EntityRenderManager
-- 4: class ProjectionMatrix3
+- 138: method method_51448()
+- 59: variable class_10799
+- 58: class RenderPipeline
+- 39: class GpuTextureView
+- 35: class class_10055
+- 34: variable class_10789
+- 31: class GpuDevice
+- 29: method method_71639()
+- 27: class Snippet
+- 27: variable RenderPipeline
+- 26: class class_11909
+- 25: class GpuBufferSlice
+- 24: class CommandEncoder
+- 24: method method_61941(int,int,int)
+- 23: class class_11659
+- 23: class class_10185
+- 23: variable class_5596
+- 23: method getDevice()
+- 22: class class_11908
+- 21: class class_10799
+- 21: class RenderPass
+- 21: class GpuBuffer
+- 21: class class_10255
+- 21: method method_73189()
+- 20: variable DepthTestFunction
+- 20: variable FilterMode
+- 19: method getSamplerCache()
+- 19: method method_71156()
+- 18: method method_67532()
+- 18: method method_15374(float)
+- 17: class class_12137
+- 16: variable BlendFunction
+- 15: method method_15362(float)
+- 14: method method_61496(int)
+- 14: variable class_9848
+- 12: class DepthTestFunction
+- 12: class class_10017
+- 12: class GpuQuery
+- 12: class class_11905
+- 12: method method_15987(Window,int)
+- 12: method method_51433(TextRenderer,String,int,int,int,boolean)
+- 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
+- 11: class class_10789
+- 11: class GpuTexture
+- 11: class class_11721
+- 10: class class_10192
+- 10: method method_71640()
+- 10: method method_30277()
+- 9: class class_9909
+- 9: method method_4873(PositionedSoundInstance)
+- 9: variable TextureFormat
+- 9: method method_70815(Matrix3x2f,float,float)
+- 8: class class_12075
+- 8: class class_11910
+- 8: class class_9960
+- 8: class VertexFormatElement
+- 8: method method_61940(int,int)
+- 8: variable field_60033
+- 8: method method_4495()
+- 8: variable field_54155
+- 7: class class_9922
+- 7: class class_9925
+- 7: class class_11231
+- 7: variable class_12247
+- 7: variable AddressMode
+- 7: method method_73477(RenderLayer)
+- 7: class EndMain
+- 7: variable class_12249
+- 7: variable field_54197
+- 7: variable Std140Builder
+- 7: variable Type
+- 7: variable Usage
+- 6: class class_9916
+- 6: class class_11473
+- 6: method method_19335()
+- 6: variable field_1575
+- 6: method method_70778(Vec3d)
+- 6: variable field_6017
+- 6: method method_73183()
+- 5: class class_12247
+- 5: class class_11419
+- 5: method method_71659()
+- 5: variable field_54196
+- 5: variable class_12206
+- 5: method method_75756()
+- 5: method method_71048()
+- 5: method method_63535(Identifier)
+- 4: class class_10889
+- 4: class class_12077
+- 4: class class_9976
+- 4: class class_11785
+- 4: class class_11245
+- 4: class class_11228
+- 4: class class_11540
+- 4: class VertexFormat
+- 4: class class_11244
+- 4: class class_11519
+- 4: variable HudElementRegistry
+- 4: method method_1234(int,int)
+- 4: method name()
 
 ## Mensagens
 
-- 3200: cannot find symbol
-- 94: method does not override or implement a method from a supertype
+- 1776: cannot find symbol
 - 78: package com.mojang.blaze3d.textures does not exist
-- 72: incompatible types: MatrixStack cannot be converted to Matrix3x2fStack
 - 58: package com.mojang.blaze3d.pipeline does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
-- 38: method scale in class MatrixStack cannot be applied to given types;
-- 36: package net.minecraft.client.render.entity.state does not exist
-- 32: no suitable method found for translate(float,float)
-- 30: incompatible types: Window cannot be converted to long
+- 34: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
 - 28: package com.mojang.blaze3d.vertex.VertexFormat does not exist
-- 24: package org.jspecify.annotations does not exist
-- 22: package net.minecraft.client.render.command does not exist
-- 18: incompatible types: Matrix3x2f cannot be converted to float
 - 16: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
 - 16: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
 - 16: package WorldRenderEvents does not exist
-- 16: no suitable method found for translate(int,int)
 - 16: incompatible types: Object cannot be converted to Module
-- 14: package net.minecraft.world.debug.gizmo does not exist
-- 12: package net.minecraft.client.render.state does not exist
-- 12: package net.minecraft.dialog.type does not exist
-- 10: package net.minecraft.client.gui.render.state does not exist
 - 10: incompatible types: Object cannot be converted to String
+- 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 8: incompatible types: String cannot be converted to int
-- 8: method resize in class Framebuffer cannot be applied to given types;
-- 8: incompatible types: possible lossy conversion from double to float
 - 8: scissorStack has private access in DrawContext
-- 6: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
 - 6: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-- 6: package com.mojang.blaze3d.vertex does not exist
-- 6: package net.minecraft.client.util.memory does not exist
 - 6: type Model does not take parameters
-- 6: package net.minecraft.dialog.body does not exist
-- 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
+- 6: package net.minecraft.class_11719 does not exist
+- 6: package com.mojang.blaze3d.vertex does not exist
 - 6: incompatible types: Object cannot be converted to Tab
-- 4: package net.minecraft.client.gui.render does not exist
-- 4: package net.minecraft.world.attribute does not exist
+- 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
+- 4: package net.minecraft.class_10017 does not exist
+- 4: package net.minecraft.class_11659 does not exist
 - 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
-- 4: package net.minecraft.client.render.fog does not exist
+- 4: package net.minecraft.class_12180 does not exist
+- 4: Wrapping has protected access in DensityFunctionTypes
+- 4: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
+- 4: incompatible types: Object cannot be converted to Card
+- 4: incompatible types: M1692 cannot be converted to Entity
+- 4: incompatible types: Shine cannot be converted to ItemStack
+- 4: incompatible types: Object cannot be converted to Setting
+- 4: incompatible types: Object cannot be converted to String[]
+- 4: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
+- 4: incompatible types: ReachMixin cannot be converted to PlayerEntity
+- 4: incomparable types: PlayerAttackMixin and ClientPlayerEntity
+- 2: wrong number of type arguments; required 1
+- 2: package net.minecraft.class_12247 does not exist
+- 2: package net.minecraft.class_10444 does not exist
+- 2: package net.minecraft.class_11683 does not exist
+- 2: package net.minecraft.class_342 does not exist
+- 2: package net.minecraft.class_304 does not exist
 
 ## Arquivos
 
-- 234: dusk/air/g.java
-- 146: dusk/light/s.java
-- 134: dev/sober/render/Render3D.java
-- 128: dusk/wave/f.java
-- 112: dusk/light/w.java
-- 112: dev/sober/gui/Backdrop.java
-- 110: dusk/gifts/Packs.java
-- 102: dusk/air/u.java
-- 98: dusk/optics/VisualTrio.java
-- 98: dev/sober/gui/Smooth.java
-- 86: dusk/air/t.java
-- 86: dev/sober/gui/DropdownScreen.java
-- 82: dusk/cord/ClientWidgets.java
-- 82: dev/sober/modules/Dialogs.java
-- 80: dusk/feather/w.java
-- 74: dusk/cord/Gfx.java
-- 72: dusk/air/Format.java
-- 70: dusk/cord/Shaders.java
-- 62: dusk/light/q.java
-- 60: dusk/Panorama.java
-- 60: dev/sober/gui/PanelScreen.java
-- 58: dev/sober/util/ShaderOverlay.java
-- 56: dev/sober/gui/GuiBatch.java
-- 52: dusk/light/Pipelines.java
-- 52: dev/sober/gui/GlassScreen.java
-- 46: dusk/air/d.java
-- 42: dusk/StreamGlass.java
-- 42: dusk/cord/Liquid.java
-- 42: dev/sober/gui/MonoKit.java
-- 38: dusk/Username.java
-- 38: dusk/toys/ToyRenderer.java
-- 38: dev/sober/gui/MenuKit.java
-- 36: dusk/light/j.java
-- 34: dev/sober/util/glyph/GlyphCanvas.java
-- 34: dev/sober/gui/GuiQuads.java
-- 32: dusk/air/l.java
-- 32: dev/sober/gui/CrispText.java
-- 30: dusk/feather/e.java
-- 28: dusk/cord/CordFinder.java
-- 28: dusk/Choreo.java
-- 26: dev/sober/gui/Fonts.java
-- 24: dev/sober/modules/ElytraSwap.java
-- 24: dev/sober/gui/SdfText.java
-- 22: dusk/bridge/BaseFindingPort.java
-- 22: dusk/festive/x.java
-- 22: dusk/airhooks/M1788.java
-- 22: dusk/lighthooks/M1670.java
-- 22: dusk/feather/d.java
-- 22: dusk/Plates.java
-- 22: dev/sober/combat/MaceBomberModule.java
-- 20: dusk/StreamHud.java
-- 20: dev/sober/modules/elytrafly/ElytraFlyInventory.java
-- 20: dev/sober/gui/BlockPickerScreen.java
-- 20: dev/sober/modules/ElytraFly.java
-- 18: dusk/Dance.java
-- 18: dusk/wave/i.java
-- 18: dev/sober/modules/AutoWalk.java
-- 18: dev/sober/mixin/WorldEventsMixin.java
-- 18: dev/sober/combat/SpearSwapModule.java
-- 18: dev/sober/gui/ScWidgets.java
-- 16: dusk/cord/input/ToyHook.java
-- 16: dusk/lighthooks/M1671.java
-- 16: dev/sober/gui/OverlayCanvas.java
-- 16: dev/sober/modules/ClickTp.java
-- 16: dev/sober/util/FoglessLines.java
-- 16: dev/sober/gui/SettingsPane.java
-- 14: dusk/cord/FieldKit.java
-- 14: dusk/cord/LobbyGlass.java
-- 14: dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
-- 14: dev/sober/gui/SharpTexture.java
-- 14: dev/sober/gui/Theme.java
-- 14: dev/sober/gui/Avatars.java
-- 14: dev/sober/modules/elytrafly/BounceMode.java
-- 14: dev/sober/util/glyph/GlyphTint.java
-- 12: dusk/mix/PlateEntity.java
-- 12: dusk/festive/r.java
-- 12: dusk/airhooks/M1786.java
-- 12: dusk/cord/input/GlassAccess.java
-- 12: dusk/lighthooks/M1673.java
-- 12: dusk/wearhooks/M1790.java
-- 12: dusk/NvgCanvas.java
-- 12: dev/sober/modules/EntityControl.java
-- 12: dev/sober/mixin/feature/SneakInputMixin.java
-- 12: dev/sober/modules/AutoTool.java
-- 12: dev/sober/modules/RtpMethod.java
-- 10: dusk/festive/Bounds.java
-- 10: dusk/feather/t.java
-- 10: dusk/LiveGlint.java
-- 10: dev/sober/modules/Freecam.java
-- 10: dev/sober/mixin/KeyboardInputMixin.java
-- 10: dev/sober/util/SeedGeodes.java
-- 10: dev/sober/combat/AimAssistModule.java
-- 8: dusk/mix/LocalProfile.java
-- 8: dusk/mix/GlintQueue.java
-- 8: dusk/mix/GlintDraw.java
-- 8: dusk/cord/input/ClearRain.java
-- 8: dusk/lighthooks/M1672.java
-- 8: dusk/wavehooks/M1695.java
-- 8: dusk/light/Entry.java
-- 8: dev/sober/modules/BoatNoclip.java
-- 8: dev/sober/modules/StaffLive.java
-- 8: dev/sober/modules/Jesus.java
-- 8: dev/sober/util/SeedCarvers.java
-- 8: dev/sober/util/pvp/InputControl.java
-- 8: dev/sober/gui/ColorWheel.java
-- 8: dev/sober/gui/ConfigPanel.java
-- 8: dev/sober/mixin/feature/BoatNoclipMixin.java
-- 8: dev/sober/mixin/feature/SneakPlayerMixin.java
-- 8: dev/sober/mixin/feature/EntityControlBoatMixin.java
-- 8: dev/sober/mixin/DialogScreenAccessor.java
-- 8: dev/sober/mixin/GameRendererAccessor.java
-- 8: dusk/BeatsCard.java
-- 8: dev/sober/render/TracerHud.java
-- 6: dusk/optics/hooks/FlameModel.java
-- 6: dusk/mix/Outfit.java
-- 6: dusk/cord/input/ClearFog.java
-- 6: dusk/Wheel.java
-- 6: dusk/feather/i.java
-- 6: dusk/wearhooks/Steps.java
-- 6: dev/sober/modules/speed/VanillaSpeedMode.java
-- 6: dev/sober/modules/Boatfly.java
-- 6: dev/sober/combat/AutomatedInventoryScreen.java
-- 6: dev/sober/combat/ItemUtils.java
-- 6: dev/sober/gui/SkinTab.java
-- 6: dev/sober/gui/ExactImage.java
-- 6: dev/sober/gui/Icons.java
-- 6: dev/sober/gui/RegionMap.java
-- 6: dev/sober/gui/SoberScreen.java
-- 6: dusk/camhooks/CameraMixin.java
-- 6: dev/sober/modules/speed/StrafeSpeedMode.java
-- 6: dev/sober/modules/PlayerESP.java
-- 6: dev/sober/modules/AuctionHouse.java
-- 6: dev/sober/combat/ShieldBreakerModule.java
-- 6: dev/sober/combat/AnchorMacroModule.java
-- 6: dev/sober/util/TracerEngine.java
-- 6: dev/sober/util/SeedWorld.java
-- 6: dev/sober/gui/UiSounds.java
-- 4: dusk/mix/FinishTexture.java
-- 4: dusk/mix/Items.java
-- 4: dusk/mix/SkyHook.java
-- 4: dusk/mix/Speed.java
-- 4: dusk/festive/w.java
-- 4: dusk/cord/input/ChatEditor.java
-- 4: dusk/cord/input/KeyboardHook.java
-- 4: dusk/cord/input/MouseHook.java
-- 4: dusk/lighthooks/M1677.java
-- 4: dusk/gifts/Custom.java
-- 4: dusk/wearhooks/Keys.java
-- 4: dev/sober/util/ExactDensity.java
-- 4: dev/sober/gui/ModulePreview.java
-- 4: dev/sober/ClickGuiKey.java
-- 4: dev/sober/mixin/MouseEventsMixin.java
-- 4: dev/sober/mixin/ClientPlayerStateAccessor.java
-- 4: dev/sober/mixin/feature/KeyEventsMixin.java
-- 4: dusk/mix/Shine.java
-- 4: dusk/PlayerTools.java
-- 4: dusk/airhooks/SnowBlast.java
-- 4: dusk/camhooks/KeyboardInputMixin.java
-- 4: dusk/wavehooks/M1696.java
-- 4: dusk/wavehooks/M1692.java
-- 4: dusk/wearhooks/M1791.java
-- 4: dusk/wearhooks/M1423.java
-- 4: dev/sober/modules/AdvancedFinder.java
-- 4: dev/sober/modules/Criticals.java
-- 4: dev/sober/modules/Product.java
-- 4: dev/sober/modules/elytrafly/ElytraFlightMode.java
-- 4: dev/sober/modules/FlySpeed.java
-- 4: dev/sober/modules/NoFall.java
-- 4: dev/sober/modules/KillAura.java
-- 4: dev/sober/combat/AutoInvTotemModule.java
-- 4: dev/sober/combat/TriggerBotModule.java
-- 4: dev/sober/gui/BrandTextures.java
-- 4: dev/sober/gui/CardTexture.java
-- 4: dev/sober/mixin/feature/ReachMixin.java
-- 4: dev/sober/mixin/feature/PlayerAttackMixin.java
-- 4: dev/sober/mixin/feature/VelocityMixin.java
-- 2: dusk/optics/hooks/TotemPop.java
-- 2: dusk/optics/hooks/VisualUpdate.java
-- 2: dev/sober/module/Category.java
-- 2: dusk/Landing.java
-- 2: dusk/bridge/Addons.java
-- 2: dusk/Wardrobe.java
-- 2: dusk/airhooks/FreshBlock.java
-- 2: dusk/cord/input/PearlHook.java
-- 2: dusk/cord/input/HudClock.java
-- 2: dusk/impact/PearlHit.java
-- 2: dusk/impact/PearlGone.java
-- 2: dusk/camhooks/EntityLookMixin.java
-- 2: dusk/feather/m.java
-- 2: dusk/Cameras.java
-- 2: dev/sober/module/BusModule.java
-- 2: dev/sober/modules/Speed.java
-- 2: dev/sober/modules/NetheriteVisuals.java
-- 2: dev/sober/setting/KeySetting.java
-- 2: dev/sober/modules/EntitySpeed.java
-- 2: dev/sober/modules/AuctionSniper.java
-- 2: dev/sober/modules/SusChunks.java
-- 2: dev/sober/modules/RelogMethod.java
-- 2: dev/sober/modules/AutoLog.java
-- 2: dev/sober/modules/FakePay.java
-- 2: dev/sober/combat/mix/Targeting.java
-- 2: dev/sober/combat/mix/Standing.java
-- 2: dev/sober/combat/TotemOffhandModule.java
-- 2: dev/sober/combat/HoverTotemModule.java
-- 2: dev/sober/combat/ElytraSwapModule.java
-- 2: dev/sober/combat/MaceSwapModule.java
-- 2: dev/sober/combat/InventoryUtils.java
-- 2: dev/sober/util/InvUtil.java
-- 2: dev/sober/gui/ScreenStyle.java
-- 2: dev/sober/gui/WorldLabel.java
-- 2: dev/sober/gui/NamedPresets.java
-- 2: dev/sober/input/SoberKeyPolling.java
-- 2: dev/sober/render/Glow.java
-- 2: dev/sober/mixin/ClientPlayerEntityMixin.java
-- 2: dev/sober/mixin/EntityMixin.java
-- 2: dev/sober/mixin/feature/FlyEntityMixin.java
-- 2: dev/sober/mixin/feature/JesusFluidMixin.java
-- 2: dev/sober/mixin/feature/ElytraFlyMixin.java
-- 2: dev/sober/mixin/feature/EntityControlEntityMixin.java
-- 2: dev/sober/mixin/feature/JesusEntityMixin.java
-- 2: dev/sober/mixin/feature/SpeedMixin.java
-- 2: dev/sober/mixin/PortedBlockUpdateMixin.java
-- 2: dev/sober/mixin/TickEventsMixin.java
-- 2: dev/sober/mixin/HudEventsMixin.java
+- 117: src/main/java/dusk/air/g.java
+- 82: src/main/java/dev/sober/render/Render3D.java
+- 73: src/main/java/dusk/air/u.java
+- 70: src/main/java/dev/sober/gui/Backdrop.java
+- 69: src/main/java/dusk/light/s.java
+- 67: src/main/java/dusk/wave/f.java
+- 55: src/main/java/dusk/gifts/Packs.java
+- 54: src/main/java/dusk/air/t.java
+- 54: src/main/java/dev/sober/gui/Smooth.java
+- 50: src/main/java/dusk/cord/Gfx.java
+- 49: src/main/java/dusk/cord/ClientWidgets.java
+- 47: src/main/java/dev/sober/gui/DropdownScreen.java
+- 45: src/main/java/dusk/cord/Shaders.java
+- 41: src/main/java/dusk/optics/VisualTrio.java
+- 40: src/main/java/dusk/air/Format.java
+- 40: src/main/java/dev/sober/modules/Dialogs.java
+- 39: src/main/java/dusk/feather/w.java
+- 39: src/main/java/dusk/light/w.java
+- 37: src/main/java/dusk/Panorama.java
+- 35: src/main/java/dusk/light/Pipelines.java
+- 33: src/main/java/dusk/light/q.java
+- 31: src/main/java/dusk/cord/Liquid.java
+- 31: src/main/java/dusk/StreamGlass.java
+- 31: src/main/java/dev/sober/gui/GuiBatch.java
+- 30: src/main/java/dusk/air/d.java
+- 28: src/main/java/dev/sober/gui/MenuKit.java
+- 28: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
+- 28: src/main/java/dev/sober/util/ShaderOverlay.java
+- 27: src/main/java/dev/sober/gui/PanelScreen.java
+- 23: src/main/java/dusk/toys/ToyRenderer.java
+- 22: src/main/java/dev/sober/gui/GlassScreen.java
+- 21: src/main/java/dusk/light/j.java
+- 21: src/main/java/dev/sober/gui/MonoKit.java
+- 20: src/main/java/dev/sober/gui/GuiQuads.java
+- 19: src/main/java/dusk/Username.java
+- 19: src/main/java/dev/sober/gui/SdfText.java
+- 18: src/main/java/dev/sober/gui/BlockPickerScreen.java
+- 17: src/main/java/dusk/Plates.java
+- 17: src/main/java/dusk/StreamHud.java
+- 17: src/main/java/dev/sober/gui/CrispText.java
+- 17: src/main/java/dev/sober/gui/ScWidgets.java
+- 15: src/main/java/dusk/bridge/BaseFindingPort.java
+- 15: src/main/java/dusk/cord/CordFinder.java
+- 14: src/main/java/dusk/air/l.java
+- 13: src/main/java/dusk/cord/FieldKit.java
+- 13: src/main/java/dev/sober/gui/OverlayCanvas.java
+- 13: src/main/java/dev/sober/modules/ElytraSwap.java
+- 12: src/main/java/dusk/feather/d.java
+- 12: src/main/java/dusk/festive/x.java
+- 12: src/main/java/dusk/airhooks/M1788.java
+- 12: src/main/java/dev/sober/gui/SettingsPane.java
+- 11: src/main/java/dusk/feather/e.java
+- 10: src/main/java/dusk/lighthooks/M1670.java
+- 10: src/main/java/dusk/cord/LobbyGlass.java
+- 10: src/main/java/dev/sober/gui/Fonts.java
+- 10: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
+- 9: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
+- 9: src/main/java/dev/sober/mixin/WorldEventsMixin.java
+- 9: src/main/java/dev/sober/util/FoglessLines.java
+- 9: src/main/java/dev/sober/combat/SpearSwapModule.java
+- 9: src/main/java/dev/sober/modules/ClickTp.java
+- 8: src/main/java/dusk/lighthooks/M1671.java
+- 8: src/main/java/dusk/cord/input/GlassAccess.java
+- 8: src/main/java/dusk/cord/input/ToyHook.java
+- 8: src/main/java/dev/sober/gui/Theme.java
+- 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
+- 8: src/main/java/dev/sober/combat/MaceBomberModule.java
+- 7: src/main/java/dusk/NvgCanvas.java
+- 7: src/main/java/dusk/lighthooks/M1673.java
+- 7: src/main/java/dusk/light/Entry.java
+- 7: src/main/java/dev/sober/gui/SharpTexture.java
+- 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
+- 6: src/main/java/dusk/wearhooks/M1790.java
+- 6: src/main/java/dusk/wave/i.java
+- 6: src/main/java/dev/sober/gui/Avatars.java
+- 6: src/main/java/dev/sober/modules/EntityControl.java
+- 6: src/main/java/dev/sober/modules/AutoWalk.java
+- 6: src/main/java/dev/sober/modules/StaffLive.java
+- 6: src/main/java/dev/sober/modules/AutoTool.java
+- 6: src/main/java/dev/sober/util/glyph/GlyphSwarm.java
+- 6: src/main/java/dev/sober/modules/ElytraFly.java
+- 6: src/main/java/dev/sober/modules/RtpMethod.java
+- 5: src/main/java/dusk/festive/Bounds.java
+- 5: src/main/java/dusk/wavehooks/M1695.java
+- 5: src/main/java/dusk/mix/PlateEntity.java
+- 5: src/main/java/dusk/LiveGlint.java
+- 5: src/main/java/dev/sober/modules/Jesus.java
+- 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
+- 5: src/main/java/dusk/wavehooks/M1692.java
+- 5: src/main/java/dev/sober/util/SeedGeodes.java
+- 5: src/main/java/dev/sober/util/TracerEngine.java
+- 4: src/main/java/dusk/wearhooks/Steps.java
+- 4: src/main/java/dusk/cord/input/ClearRain.java
+- 4: src/main/java/dusk/festive/r.java
+- 4: src/main/java/dev/sober/modules/Freecam.java
+- 4: src/main/java/dusk/mix/GlintQueue.java
+- 4: src/main/java/dusk/mix/GlintDraw.java
+- 4: src/main/java/dusk/airhooks/M1786.java
+- 4: src/main/java/dev/sober/gui/RegionMap.java
+- 4: src/main/java/dev/sober/gui/ColorWheel.java
+- 4: src/main/java/dev/sober/gui/ConfigPanel.java
+- 4: src/main/java/dev/sober/combat/ItemUtils.java
+- 4: src/main/java/dev/sober/modules/BoatNoclip.java
+- 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
+- 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
+- 4: src/main/java/dev/sober/util/SeedCarvers.java
+- 4: src/main/java/dev/sober/util/ExactDensity.java
+- 4: src/main/java/dusk/feather/t.java
+- 4: src/main/java/dusk/wearhooks/M1791.java
+- 4: src/main/java/dusk/wearhooks/M1423.java
+- 4: src/main/java/dusk/mix/Shine.java
+- 4: src/main/java/dusk/BeatsCard.java
+- 4: src/main/java/dev/sober/gui/UiSounds.java
+- 4: src/main/java/dev/sober/render/TracerHud.java
+- 4: src/main/java/dev/sober/combat/AimAssistModule.java
+- 4: src/main/java/dev/sober/modules/AuctionSniper.java
+- 4: src/main/java/dev/sober/modules/NetheriteVisuals.java
+- 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
+- 4: src/main/java/dev/sober/modules/Criticals.java
+- 4: src/main/java/dev/sober/modules/Product.java
+- 4: src/main/java/dev/sober/mixin/feature/ReachMixin.java
+- 4: src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java
+- 3: src/main/java/dev/sober/gui/SkinTab.java
+- 3: src/main/java/dev/sober/gui/Icons.java
+- 3: src/main/java/dev/sober/gui/ExactImage.java
+- 3: src/main/java/dev/sober/gui/SoberScreen.java
+- 3: src/main/java/dev/sober/ClickGuiKey.java
+- 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
+- 3: src/main/java/dev/sober/modules/Boatfly.java
+- 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
+- 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
+- 3: src/main/java/dev/sober/util/pvp/InputControl.java
+- 3: src/main/java/dusk/mix/LocalProfile.java
+- 3: src/main/java/dev/sober/gui/CardTexture.java
+- 3: src/main/java/dev/sober/combat/AnchorMacroModule.java
+- 3: src/main/java/dev/sober/setting/ItemSetting.java
+- 3: src/main/java/dev/sober/combat/TriggerBotModule.java
+- 3: src/main/java/dev/sober/combat/mix/Targeting.java
+- 3: src/main/java/dev/sober/combat/mix/Standing.java
+- 3: src/main/java/dev/sober/modules/NoFall.java
+- 3: src/main/java/dev/sober/modules/PlayerESP.java
+- 3: src/main/java/dev/sober/modules/AuctionHouse.java
+- 3: src/main/java/dev/sober/modules/KillAura.java
+- 2: src/main/java/dusk/wearhooks/Keys.java
+- 2: src/main/java/dusk/lighthooks/M1677.java
+- 2: src/main/java/dusk/lighthooks/M1672.java
+- 2: src/main/java/dusk/cord/input/KeyboardHook.java
+- 2: src/main/java/dusk/cord/input/ChatEditor.java
+- 2: src/main/java/dusk/cord/input/MouseHook.java
+- 2: src/main/java/dusk/festive/w.java
+- 2: src/main/java/dusk/gifts/Custom.java
+- 2: src/main/java/dusk/mix/SkyHook.java
+- 2: src/main/java/dusk/mix/Speed.java
+- 2: src/main/java/dusk/mix/Items.java
+- 2: src/main/java/dusk/mix/FinishTexture.java
+- 2: src/main/java/dusk/Dance.java
+- 2: src/main/java/dusk/Wheel.java
+- 2: src/main/java/dev/sober/gui/ModulePreview.java
+- 2: src/main/java/dev/sober/combat/AutomatedInventoryScreen.java
+- 2: src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java
+- 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
+- 2: src/main/java/dev/sober/mixin/feature/KeyEventsMixin.java
+- 2: src/main/java/dev/sober/mixin/MouseEventsMixin.java
+- 2: src/main/java/dusk/optics/hooks/TotemPop.java
+- 2: src/main/java/dusk/optics/hooks/VisualUpdate.java
+- 2: src/main/java/dusk/feather/m.java
+- 2: src/main/java/dusk/PlayerTools.java
+- 2: src/main/java/dusk/wavehooks/M1696.java
+- 2: src/main/java/dusk/mix/Outfit.java
+- 2: src/main/java/dusk/airhooks/FreshBlock.java
+- 2: src/main/java/dusk/airhooks/SnowBlast.java
+- 2: src/main/java/dusk/impact/PearlHit.java
+- 2: src/main/java/dusk/impact/PearlGone.java
+- 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
+- 2: src/main/java/dusk/camhooks/EntityLookMixin.java
+- 2: src/main/java/dusk/air/o.java
+- 2: src/main/java/dev/sober/gui/ScreenStyle.java
+- 2: src/main/java/dev/sober/gui/BrandTextures.java
+- 2: src/main/java/dev/sober/setting/BlockListSetting.java
+- 2: src/main/java/dev/sober/gui/NamedPresets.java
+- 2: src/main/java/dev/sober/combat/AutoInvTotemModule.java
+- 2: src/main/java/dev/sober/combat/ShieldBreakerModule.java
+- 2: src/main/java/dev/sober/modules/AdvancedFinder.java
+- 2: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
+- 2: src/main/java/dev/sober/util/GeodeClock.java
+- 2: src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/EntityControlEntityMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/VelocityMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/JesusEntityMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/SpeedMixin.java
+- 2: src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java
+- 2: src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java
+- 2: src/main/java/dev/sober/mixin/TickEventsMixin.java
+- 2: src/main/java/dev/sober/mixin/EntityMixin.java
+- 2: src/main/java/dev/sober/util/SeedWorld.java
+- 1: src/main/java/dev/sober/module/Category.java
+- 1: src/main/java/dusk/bridge/Addons.java
+- 1: src/main/java/dusk/Wardrobe.java
+- 1: src/main/java/dusk/cord/input/HudClock.java
+- 1: src/main/java/dusk/cord/input/ClearFog.java
+- 1: src/main/java/dusk/cord/input/PearlHook.java
+- 1: src/main/java/dusk/GlintFilter.java
+- 1: src/main/java/dusk/Cameras.java
+- 1: src/main/java/dusk/Choreo.java
+- 1: src/main/java/dusk/Landing.java
+- 1: src/main/java/dev/sober/module/BusModule.java
+- 1: src/main/java/dev/sober/setting/KeySetting.java
+- 1: src/main/java/dev/sober/gui/WorldLabel.java
+- 1: src/main/java/dev/sober/render/Glow.java
+- 1: src/main/java/dev/sober/input/SoberKeyPolling.java
+- 1: src/main/java/dev/sober/combat/HoverTotemModule.java
+- 1: src/main/java/dev/sober/combat/InventoryUtils.java
+- 1: src/main/java/dev/sober/combat/TotemOffhandModule.java
+- 1: src/main/java/dev/sober/combat/MaceSwapModule.java
+- 1: src/main/java/dev/sober/combat/ElytraSwapModule.java
+- 1: src/main/java/dev/sober/modules/AutoShop.java
+- 1: src/main/java/dev/sober/modules/EntitySpeed.java
+- 1: src/main/java/dev/sober/modules/FakePay.java
+- 1: src/main/java/dev/sober/modules/SusChunks.java
+- 1: src/main/java/dev/sober/modules/AutoLog.java
+- 1: src/main/java/dev/sober/modules/ServerText.java
+- 1: src/main/java/dev/sober/modules/RelogMethod.java
+- 1: src/main/java/dev/sober/modules/AutoSell.java
+- 1: src/main/java/dev/sober/util/InvUtil.java
