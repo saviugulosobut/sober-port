@@ -8,16 +8,7 @@ dependencies {
     modImplementation 'net.fabricmc:fabric-loader:0.18.4'
     modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.1+1.21.1'
     implementation 'org.lwjgl:lwjgl-nanovg:3.3.3'
-}
-
-// Fase 2: compila o codigo descompilado sem alterar, para medir as incompatibilidades
-sourceSets {
-    main {
-        java {
-            srcDirs = ['decompiled']
-            include 'dev/**', 'dusk/**'
-        }
-    }
+    compileOnly 'org.jspecify:jspecify:1.0.0'
 }
 
 tasks.withType(JavaCompile).configureEach {
