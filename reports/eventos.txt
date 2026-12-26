@@ -1,0 +1,76 @@
+== src/main/java/dev/sober/mixin/WorldEventsMixin.java
+13: import net.minecraft.client.render.WorldRenderer;
+23: @Mixin({WorldRenderer.class})
+== src/main/java/dusk/StreamHud.java
+20: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+21: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+22: import net.fabricmc.loader.api.FabricLoader;
+23: import net.minecraft.client.MinecraftClient;
+93: WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
+94: HudElementRegistry.addLast(Identifier.of("soberbeats", "player"), StreamHud::draw);
+95: ClientTickEvents.END_CLIENT_TICK.register(StreamHud::tick);
+== src/main/java/dusk/airhooks/M1788.java
+12: import net.minecraft.client.render.WorldRenderer;
+22: @Mixin({WorldRenderer.class})
+== src/main/java/dusk/bridge/BaseFindingPort.java
+25: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+26: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+27: import net.minecraft.block.BlockState;
+28: import net.minecraft.client.MinecraftClient;
+52: WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
+53: ClientChunkEvents.CHUNK_LOAD.register((Load)(var0, var1) -> {
+54: for (Module var3x : PORTED) {
+== src/main/java/dusk/cord/ClientWidgets.java
+38: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+39: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+40: import net.fabricmc.loader.api.FabricLoader;
+41: import net.minecraft.class_10799;
+523: WorldRenderEvents.END_MAIN
+524: .register(
+525: (EndMain)context -> {
+== src/main/java/dusk/cord/CordFinder.java
+19: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+20: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+21: import net.fabricmc.loader.api.FabricLoader;
+22: import net.minecraft.client.MinecraftClient;
+127: WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+128: if (this.isActive() && client().world != null && client().player != null) {
+129: this.draw();
+== src/main/java/dusk/cord/FieldKit.java
+31: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+32: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+33: import net.fabricmc.loader.api.FabricLoader;
+34: import net.minecraft.block.BlockState;
+153: WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
+154: }
+155: 
+== src/main/java/dusk/cord/LobbyGlass.java
+5: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+6: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+7: import net.minecraft.client.gui.DrawContext;
+8: 
+24: WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+25: scene.capture(requested);
+26: requested = false;
+== src/main/java/dusk/cord/Shaders.java
+27: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+28: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+29: import net.fabricmc.loader.api.FabricLoader;
+30: import net.minecraft.class_10789;
+67: WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+68: if (this.isActive()) {
+69: MinecraftClient mc = MinecraftClient.getInstance();
+== src/main/java/dusk/light/Entry.java
+4: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
+5: import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.BeforeTranslucent;
+6: 
+7: public final class Entry implements ClientModInitializer {
+9: WorldRenderEvents.BEFORE_TRANSLUCENT.register((BeforeTranslucent)var0 -> s.drawWorldMask());
+10: }
+11: }
+== src/main/java/dusk/lighthooks/M1673.java
+8: import net.minecraft.client.render.WorldRenderer;
+16: @Mixin({WorldRenderer.class})
+== src/main/java/dusk/wavehooks/M1695.java
+9: import net.minecraft.client.render.WorldRenderer;
+17: @Mixin({WorldRenderer.class})
