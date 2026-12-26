@@ -1,0 +1,27 @@
+plugins {
+    id 'fabric-loom' version '1.9.2'
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:1.21.1'
+    mappings 'net.fabricmc:yarn:1.21.1+build.3:v2'
+    modImplementation 'net.fabricmc:fabric-loader:0.18.4'
+    modImplementation 'net.fabricmc.fabric-api:fabric-api:0.116.1+1.21.1'
+    implementation 'org.lwjgl:lwjgl-nanovg:3.3.3'
+}
+
+// Fase 2: compila o codigo descompilado sem alterar, para medir as incompatibilidades
+sourceSets {
+    main {
+        java {
+            srcDirs = ['decompiled']
+            include 'dev/**', 'dusk/**'
+        }
+    }
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+    options.compilerArgs += ['-Xmaxerrs', '100000']
+}

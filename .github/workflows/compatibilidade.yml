@@ -1,0 +1,38 @@
+name: Compatibilidade 1.21.1
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - build.gradle
+      - tools/**
+      - .github/workflows/compatibilidade.yml
+
+permissions:
+  contents: write
+
+jobs:
+  compilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.11.1'
+      - name: Compilar (erros sao esperados)
+        run: |
+          mkdir -p reports
+          gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
+          python3 tools/resumo.py
+      - name: Salvar relatorio
+        run: |
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add reports
+          git diff --cached --quiet || git commit -m "Relatorio de compatibilidade 1.21.1"
+          git pull --rebase
+          git push
