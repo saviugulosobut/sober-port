@@ -3,7 +3,6 @@ package dev.sober.gui;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
-import org.joml.Matrix3x2fStack;
 
 final class NamedPresets {
    static float width(String var0, float var1, boolean var2) {
@@ -16,7 +15,7 @@ final class NamedPresets {
 
    static void label(SettingsPane var0, DrawContext var1, String var2, float var3, float var4, float var5, int var6, boolean var7) {
       TextRenderer var8 = MinecraftClient.getInstance().textRenderer;
-      Matrix3x2fStack var9 = var1.method_51448();
+      dev.sober.compat.Matriz2D var9 = dev.sober.compat.Matriz2D.of(var1);
       float var10 = width(var2, var5, var7);
       float var11 = (var10 - var8.getWidth(var2) * 0.9F) * 0.5F;
       var9.pushMatrix();

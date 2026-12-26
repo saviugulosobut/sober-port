@@ -6,7 +6,6 @@ import net.minecraft.class_11540;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
-import org.joml.Matrix3x2fStack;
 
 public final class LiveGlint {
    private static final Object KEY = new Object();
@@ -41,7 +40,7 @@ public final class LiveGlint {
          sword = new ItemStack(Items.NETHERITE_SWORD);
       }
 
-      Matrix3x2fStack var4 = var0.method_51448();
+      dev.sober.compat.Matriz2D var4 = dev.sober.compat.Matriz2D.of(var0);
       var4.pushMatrix();
 
       try {

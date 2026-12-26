@@ -17,7 +17,6 @@ import net.minecraft.item.Items;
 import net.minecraft.registry.Registries;
 import net.minecraft.text.StringVisitable;
 import net.minecraft.text.Text;
-import org.joml.Matrix3x2fStack;
 
 public class BlockPickerScreen extends Screen {
    private static final int CELL = 22;
@@ -120,7 +119,7 @@ public class BlockPickerScreen extends Screen {
       float var9 = 1.0F - (1.0F - var8) * (1.0F - var8) * (1.0F - var8) * (1.0F - var8);
       this.shownScroll = MenuKit.approach(this.shownScroll, this.scroll, 16.0F, var7);
       int var10 = Theme.accent();
-      Matrix3x2fStack var11 = context.method_51448();
+      dev.sober.compat.Matriz2D var11 = dev.sober.compat.Matriz2D.of(context);
       var11.pushMatrix();
       float var12 = 0.96F + 0.04F * var9;
       var11.translate(this.width / 2.0F, this.height / 2.0F + (1.0F - var9) * 6.0F);

@@ -13,7 +13,6 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
 import net.minecraft.client.texture.NativeImageBackedTexture;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.lwjgl.nanovg.NanoVG;
 import org.lwjgl.nanovg.NanoVGGL3;
 import org.lwjgl.opengl.GL33C;
@@ -262,7 +261,7 @@ final class NvgCanvas {
 
    void draw(DrawContext var1, float var2, float var3, float var4, float var5) {
       if (this.ready && this.id != null) {
-         Matrix3x2fStack var6 = var1.method_51448();
+         dev.sober.compat.Matriz2D var6 = dev.sober.compat.Matriz2D.of(var1);
          var6.pushMatrix();
 
          try {

@@ -13,7 +13,6 @@ import net.minecraft.client.sound.PositionedSoundInstance;
 import net.minecraft.sound.SoundEvent;
 import net.minecraft.sound.SoundEvents;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 
 public final class Packs {
    private static final String[] names = PackLoot.names;
@@ -67,11 +66,11 @@ public final class Packs {
 
    private static void card(DrawContext g, int x, int y, int w, int h, boolean on) {
       if (h > 25) {
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(x, y);
-         g.method_51448().scale(w / 240.0F, 1.0F);
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(x, y);
+         dev.sober.compat.Matriz2D.of(g).scale(w / 240.0F, 1.0F);
          LobbyGlass.lens(g, 0, 0, 240, h);
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
       }
 
       int r = Math.min(9, h / 2);
@@ -105,12 +104,12 @@ public final class Packs {
 
       for (Packs.Scrap p : this.scraps) {
          float f = (float)(t - p.time);
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(p.x + p.vx * f, p.y + p.vy * f + 180.0F * f * f);
-         g.method_51448().rotate(f * 12.0F + p.vx);
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(p.x + p.vx * f, p.y + p.vy * f + 180.0F * f * f);
+         dev.sober.compat.Matriz2D.of(g).rotate(f * 12.0F + p.vx);
          g.fill(-2, -1, 3, 2, p.tint);
          g.fill(-2, -1, 2, 0, 2013265919);
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
       }
    }
 
@@ -122,9 +121,9 @@ public final class Packs {
    }
 
    private void present(DrawContext g, int i, float x, float y, float size, int torn) {
-      g.method_51448().pushMatrix();
-      g.method_51448().translate(x, y);
-      g.method_51448().scale(size / 96.0F, size / 96.0F);
+      dev.sober.compat.Matriz2D.of(g).pushMatrix();
+      dev.sober.compat.Matriz2D.of(g).translate(x, y);
+      dev.sober.compat.Matriz2D.of(g).scale(size / 96.0F, size / 96.0F);
       if (torn == 0) {
          g.method_25290(class_10799.field_56883, box[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
          double phase = clock() * 2.9 + i * 2;
@@ -149,13 +148,13 @@ public final class Packs {
                int edge = 13 + k * 7 % 12;
                float f = (float)((clock() - this.tears[k]) / 0.19);
                if (f >= 0.0F && f < 1.0F) {
-                  g.method_51448().pushMatrix();
-                  g.method_51448().translate(l + 3.0F, -9.0F);
-                  g.method_51448().translate((k < 8 ? -1 : 1) * f * 13.0F, -f * 18.0F);
-                  g.method_51448().rotate((k < 8 ? -1 : 1) * f * 0.7F);
-                  g.method_51448().scale(1.0F - f * 0.78F, 1.0F - f);
+                  dev.sober.compat.Matriz2D.of(g).pushMatrix();
+                  dev.sober.compat.Matriz2D.of(g).translate(l + 3.0F, -9.0F);
+                  dev.sober.compat.Matriz2D.of(g).translate((k < 8 ? -1 : 1) * f * 13.0F, -f * 18.0F);
+                  dev.sober.compat.Matriz2D.of(g).rotate((k < 8 ? -1 : 1) * f * 0.7F);
+                  dev.sober.compat.Matriz2D.of(g).scale(1.0F - f * 0.78F, 1.0F - f);
                   g.method_25290(class_10799.field_56883, box[i], -3, -39, l + 48.0F, 0.0F, 6, edge + 48, 96, 96);
-                  g.method_51448().popMatrix();
+                  dev.sober.compat.Matriz2D.of(g).popMatrix();
                }
 
                for (int j = 0; j < 3; j++) {
@@ -168,7 +167,7 @@ public final class Packs {
          }
       }
 
-      g.method_51448().popMatrix();
+      dev.sober.compat.Matriz2D.of(g).popMatrix();
    }
 
    public static void draw(Screen s, DrawContext g, int x, int y, int w, int h, int mx, int my) {
@@ -177,18 +176,18 @@ public final class Packs {
          float x0 = x + w * 0.5F;
          float y0 = y + h * 0.5F;
          g.enableScissor(x, y, x + w, y + h);
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(x0, y0);
-         g.method_51448().scale(scale, scale);
-         g.method_51448().translate(-165.0F, -90.0F);
-         Matrix3x2fStack mat = g.method_51448();
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(x0, y0);
+         dev.sober.compat.Matriz2D.of(g).scale(scale, scale);
+         dev.sober.compat.Matriz2D.of(g).translate(-165.0F, -90.0F);
+         dev.sober.compat.Matriz2D mat = dev.sober.compat.Matriz2D.of(g);
          left = mat.m20() + 110.0F * mat.m00();
          right = mat.m20() + 220.0F * mat.m00();
          top = mat.m21() + 153.0F * mat.m11();
          bottom = mat.m21() + 172.0F * mat.m11();
          owner = s;
          pane.paint(g, (mx - x0) / scale + 165.0F, (my - y0) / scale + 90.0F);
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
          g.disableScissor();
       }
    }
@@ -250,14 +249,14 @@ public final class Packs {
                   u += 5.0F * (float)(Math.sin(95.0 * elapsed) * Math.exp(-13.0 * elapsed));
                }
 
-               g.method_51448().pushMatrix();
-               g.method_51448().translate(u, v);
-               g.method_51448()
+               dev.sober.compat.Matriz2D.of(g).pushMatrix();
+               dev.sober.compat.Matriz2D.of(g).translate(u, v);
+               dev.sober.compat.Matriz2D.of(g)
                   .rotate(
                      (float)(0.07 * Math.sin(t * 3.0 + kx) * (1.0F - focus) + (center ? 0.15 * Math.sin(90.0 * elapsed) * Math.exp(-12.0 * elapsed) : 0.0))
                   );
                this.present(g, Math.floorMod(kx, 3), 0.0F, 0.0F, size, center ? PackLoot.reel.wrap.torn : 0);
-               g.method_51448().popMatrix();
+               dev.sober.compat.Matriz2D.of(g).popMatrix();
             }
          }
 
@@ -272,34 +271,34 @@ public final class Packs {
          }
       } else {
          float rise = (float)(1.0 - Math.pow(1.0 - Math.min(1.0, age / 0.68), 3.0));
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(165.0F, 82.0F + 12.0F * rise);
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(165.0F, 82.0F + 12.0F * rise);
          float z = 1.08F - 0.26F * rise;
-         g.method_51448().scale(z, z);
+         dev.sober.compat.Matriz2D.of(g).scale(z, z);
          g.method_25290(class_10799.field_56883, open[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
          if (age < 0.8) {
-            g.method_51448().pushMatrix();
-            g.method_51448().translate(165.0F - 124.0F * rise, 82.0F - (float)(40.0 * Math.sin(age * 5.0)));
-            g.method_51448().rotate((float)(-age * 6.0));
+            dev.sober.compat.Matriz2D.of(g).pushMatrix();
+            dev.sober.compat.Matriz2D.of(g).translate(165.0F - 124.0F * rise, 82.0F - (float)(40.0 * Math.sin(age * 5.0)));
+            dev.sober.compat.Matriz2D.of(g).rotate((float)(-age * 6.0));
             float q = (float)(1.08 * (1.0 - age / 0.8));
-            g.method_51448().scale(q, q);
+            dev.sober.compat.Matriz2D.of(g).scale(q, q);
             g.method_25290(class_10799.field_56883, lids[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
-            g.method_51448().popMatrix();
+            dev.sober.compat.Matriz2D.of(g).popMatrix();
          }
 
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(165.0F, 90.0F - 37.0F * rise + (float)Math.sin(age * 3.0) * 2.0F);
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(165.0F, 90.0F - 37.0F * rise + (float)Math.sin(age * 3.0) * 2.0F);
          float kxx = rise + 0.12F * (float)Math.sin(10.0 * age) * (float)Math.exp(-2.0 * age);
-         g.method_51448().scale(kxx, kxx);
+         dev.sober.compat.Matriz2D.of(g).scale(kxx, kxx);
          if (Reel.foil(PackLoot.reel.won)) {
-            g.method_51448().rotate(0.7854F + 0.07F * (float)Math.sin(age * 2.0));
+            dev.sober.compat.Matriz2D.of(g).rotate(0.7854F + 0.07F * (float)Math.sin(age * 2.0));
             this.prize(g, PackLoot.reel.won, -18, -18, 36, 36);
          } else {
             this.prize(g, PackLoot.reel.won, -49, -24, 98, 48);
          }
 
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
       }
 
       this.particles(g, t);

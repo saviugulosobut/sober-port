@@ -38,7 +38,6 @@ import net.minecraft.util.math.Vec3d;
 import net.minecraft.world.RaycastContext;
 import net.minecraft.world.RaycastContext.FluidHandling;
 import net.minecraft.world.RaycastContext.ShapeType;
-import org.joml.Matrix3x2fStack;
 
 public final class Plates extends Module {
    static final Plates instance = new Plates();
@@ -321,7 +320,7 @@ public final class Plates extends Module {
       int var22 = 16 + (var33 ? 3 : 0) + (var34.isEmpty() ? 0 : 10);
       int var23 = (int)(255.0F * var7) << 24;
       var6 = Math.min(var6, (var1.getScaledWindowWidth() - 6.0F) / var21);
-      Matrix3x2fStack var24 = var1.method_51448();
+      dev.sober.compat.Matriz2D var24 = dev.sober.compat.Matriz2D.of(var1);
       var24.pushMatrix();
 
       try {

@@ -245,8 +245,8 @@ public final class GlassScreen extends Screen {
    }
 
    private void renderPane(DrawContext var1, int var2, int var3, int var4, int var5, int var6, int var7) {
-      var1.method_51448().pushMatrix();
-      var1.method_51448().scale(0.76F, 0.76F);
+      dev.sober.compat.Matriz2D.of(var1).pushMatrix();
+      dev.sober.compat.Matriz2D.of(var1).scale(0.76F, 0.76F);
       this.pane
          .render(
             var1,
@@ -259,7 +259,7 @@ public final class GlassScreen extends Screen {
             this.alpha(),
             this.delta
          );
-      var1.method_51448().popMatrix();
+      dev.sober.compat.Matriz2D.of(var1).popMatrix();
    }
 
    private static int onColor() {
@@ -329,14 +329,14 @@ public final class GlassScreen extends Screen {
          this.hits.clear();
          float var9 = mouseX / this.z;
          float var10 = mouseY / this.z;
-         context.method_51448().pushMatrix();
-         context.method_51448().scale(this.z, this.z);
+         dev.sober.compat.Matriz2D.of(context).pushMatrix();
+         dev.sober.compat.Matriz2D.of(context).scale(this.z, this.z);
          float var11 = 0.95F + 0.05F * this.alpha();
          float var12 = this.x + 186.0F;
          float var13 = this.y + 116.0F;
-         context.method_51448().translate(var12, var13);
-         context.method_51448().scale(var11, var11);
-         context.method_51448().translate(-var12, -var13);
+         dev.sober.compat.Matriz2D.of(context).translate(var12, var13);
+         dev.sober.compat.Matriz2D.of(context).scale(var11, var11);
+         dev.sober.compat.Matriz2D.of(context).translate(-var12, -var13);
          boolean var14 = tab == GlassScreen.Tab.MODULES
             && openStyle == GlassScreen.Open.SIDE
             && this.selected != null
@@ -362,7 +362,7 @@ public final class GlassScreen extends Screen {
             MenuKit.tooltip(context, var17, Math.round(var9), Math.round(var10), Math.round(this.vw), Math.round(this.vh), this.alpha());
          }
 
-         context.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(context).popMatrix();
       }
    }
 

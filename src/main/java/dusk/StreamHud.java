@@ -28,7 +28,6 @@ import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.client.sound.PositionedSoundInstance;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.Vec3d;
-import org.joml.Matrix3x2fStack;
 
 public final class StreamHud implements ClientModInitializer {
    static final NowPlaying media = new NowPlaying();
@@ -132,7 +131,7 @@ public final class StreamHud implements ClientModInitializer {
          int var9 = player.recent.get() && var3 != null ? var4.size() : 0;
          int var10 = 5 + (var5 - var7 - 10) * player.x.get() / 100;
          int var11 = 4 + Math.max(0, var6 - var8 - 8 - var9 * 12) * player.y.get() / 100;
-         Matrix3x2fStack var12 = var0.method_51448();
+         dev.sober.compat.Matriz2D var12 = dev.sober.compat.Matriz2D.of(var0);
          var12.pushMatrix();
 
          try {
@@ -189,7 +188,7 @@ public final class StreamHud implements ClientModInitializer {
 
                   float var28 = Math.min(1.45F, (var5 - 22.0F) / Math.max(1, var2.getWidth((String)var41.getValue())));
                   var28 = Math.max(0.85F, var28);
-                  Matrix3x2fStack var29 = var0.method_51448();
+                  dev.sober.compat.Matriz2D var29 = dev.sober.compat.Matriz2D.of(var0);
                   var29.pushMatrix();
 
                   try {

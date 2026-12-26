@@ -9,7 +9,6 @@ import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.ScreenRect;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 
 public final class OverlayCanvas {
    private static final float FONT_PX = 9.0F;
@@ -37,7 +36,7 @@ public final class OverlayCanvas {
                canvas = new OverlayCanvas(context);
             }
 
-            Matrix3x2fStack matrices = context.method_51448();
+            dev.sober.compat.Matriz2D matrices = dev.sober.compat.Matriz2D.of(context);
             matrices.pushMatrix();
             matrices.scale(scale, scale);
 
@@ -81,7 +80,7 @@ public final class OverlayCanvas {
       int top = (int)Math.floor(y1);
       int right = Math.max(left, (int)Math.ceil(x2));
       int bottom = Math.max(top, (int)Math.ceil(y2));
-      this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(this.context.method_51448()));
+      this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
    }
 
    public void popClipRect() {
@@ -205,7 +204,7 @@ public final class OverlayCanvas {
       if (text != null && !text.isEmpty() && abgr >>> 24 != 0) {
          TextRenderer font = MinecraftClient.getInstance().textRenderer;
          float scale = px / 9.0F;
-         Matrix3x2fStack matrices = this.context.method_51448();
+         dev.sober.compat.Matriz2D matrices = dev.sober.compat.Matriz2D.of(this.context);
          matrices.pushMatrix();
          matrices.translate(x, y);
          matrices.scale(scale, scale);

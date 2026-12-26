@@ -39,7 +39,6 @@ import net.minecraft.client.network.PlayerListEntry;
 import net.minecraft.entity.effect.StatusEffect;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.text.Text;
-import org.joml.Matrix3x2fStack;
 import org.lwjgl.glfw.GLFW;
 
 public final class ScWidgets {
@@ -129,7 +128,7 @@ public final class ScWidgets {
                SAVED_ON.put(var10, var11);
                if (var11 && measure(var10, var1, var2, var5)) {
                   float[] var13 = box(var10, var6, var7);
-                  Matrix3x2fStack var14 = var0.method_51448();
+                  dev.sober.compat.Matriz2D var14 = dev.sober.compat.Matriz2D.of(var0);
                   var14.pushMatrix();
                   var14.translate(var13[0], var13[1]);
                   var14.scale(var10.scale, var10.scale);
@@ -787,7 +786,7 @@ public final class ScWidgets {
    private static void mcText(DrawContext var0, String var1, float var2, float var3, float var4, int var5, boolean var6) {
       MinecraftClient var7 = MinecraftClient.getInstance();
       float var8 = var4 / 8.0F;
-      Matrix3x2fStack var9 = var0.method_51448();
+      dev.sober.compat.Matriz2D var9 = dev.sober.compat.Matriz2D.of(var0);
       var9.pushMatrix();
       var9.translate(var2, var3 - 7.0F * var8);
       var9.scale(var8, var8);

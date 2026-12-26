@@ -16,7 +16,6 @@ import net.minecraft.client.gl.SimpleFramebuffer;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.AbstractTexture;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.joml.Vector2f;
 
 public final class Backdrop {
@@ -251,7 +250,7 @@ public final class Backdrop {
          } else {
             MinecraftClient var12 = MinecraftClient.getInstance();
             float var13 = (float)var12.getWindow().getFramebufferWidth() / Math.max(1, var0.getScaledWindowWidth());
-            Matrix3x2fStack var14 = var0.method_51448();
+            dev.sober.compat.Matriz2D var14 = dev.sober.compat.Matriz2D.of(var0);
             Vector2f var15 = var14.transformPosition(var1, var2, new Vector2f());
             Vector2f var16 = var14.transformPosition(var1 + var3, var2, new Vector2f());
             float var17 = Math.abs(var16.x - var15.x) * var13 / var3;
@@ -316,7 +315,7 @@ public final class Backdrop {
          int var10 = var8.getWindow().getFramebufferHeight();
          float var11 = (float)var9 / Math.max(1, var0.getScaledWindowWidth());
          float var12 = (float)var10 / Math.max(1, var0.getScaledWindowHeight());
-         Matrix3x2fStack var13 = var0.method_51448();
+         dev.sober.compat.Matriz2D var13 = dev.sober.compat.Matriz2D.of(var0);
          Vector2f var14 = var13.transformPosition(var1, var2, new Vector2f());
          Vector2f var15 = var13.transformPosition(var1 + var3, var2 + var4, new Vector2f());
          float var16 = var14.x * var11;
@@ -386,7 +385,7 @@ public final class Backdrop {
                   var30.span(var31, 0, var20, var33, var21, 0);
                }
 
-               Matrix3x2fStack var43 = var0.method_51448();
+               dev.sober.compat.Matriz2D var43 = dev.sober.compat.Matriz2D.of(var0);
                var43.pushMatrix();
                var43.translate(var1, var2);
                var43.scale(var3 / var18, var4 / var19);

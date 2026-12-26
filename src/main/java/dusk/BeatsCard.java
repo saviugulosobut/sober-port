@@ -7,7 +7,6 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.render.Camera;
 import net.minecraft.util.math.Vec3d;
-import org.joml.Matrix3x2fStack;
 import org.lwjgl.nanovg.NVGColor;
 import org.lwjgl.nanovg.NVGPaint;
 import org.lwjgl.nanovg.NanoVG;
@@ -56,7 +55,7 @@ final class BeatsCard {
             int var9 = var8 == 0 ? 0 : 5 + var8 * 11 + 8;
             int var10 = 5 + (var5 - var7 - 10) * StreamHud.player.x.get() / 100;
             int var11 = 4 + Math.max(0, var6 - 54 - 8 - var9) * StreamHud.player.y.get() / 100;
-            Matrix3x2fStack var12 = var0.method_51448();
+            dev.sober.compat.Matriz2D var12 = dev.sober.compat.Matriz2D.of(var0);
             var12.pushMatrix();
 
             try {

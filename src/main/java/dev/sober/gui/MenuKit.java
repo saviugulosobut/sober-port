@@ -29,7 +29,6 @@ import net.minecraft.client.util.InputUtil.Type;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.Util;
-import org.joml.Matrix3x2fStack;
 
 public final class MenuKit {
    public static final Identifier BRAND = Identifier.of("sober", "textures/gui/brand.png");
@@ -549,14 +548,14 @@ public final class MenuKit {
       Identifier var5 = pendingImage;
       pendingImage = null;
       if (var5 != null) {
-         Matrix3x2fStack var6 = var0.method_51448();
+         dev.sober.compat.Matriz2D var6 = dev.sober.compat.Matriz2D.of(var0);
          var6.pushMatrix();
          var6.translate(var2 - var4 / 2.0F, var3 - var4 / 2.0F);
          var6.scale(var4 / 64.0F, var4 / 64.0F);
          var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
          var6.popMatrix();
       } else if (!var1.isEmpty()) {
-         Matrix3x2fStack var7 = var0.method_51448();
+         dev.sober.compat.Matriz2D var7 = dev.sober.compat.Matriz2D.of(var0);
          var7.pushMatrix();
          var7.translate(var2 - var4 / 2.0F, var3 - var4 / 2.0F);
          var7.scale(var4 / 16.0F, var4 / 16.0F);

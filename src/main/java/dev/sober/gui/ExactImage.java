@@ -8,7 +8,6 @@ import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
 import net.minecraft.client.util.Window;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.joml.Vector2f;
 
 final class ExactImage {
@@ -55,7 +54,7 @@ final class ExactImage {
 
    void draw(DrawContext var1, float var2, float var3, float var4, int var5) {
       if (var5 >>> 24 != 0 && !(var4 <= 0.0F) && this.load()) {
-         Matrix3x2fStack var6 = var1.method_51448();
+         dev.sober.compat.Matriz2D var6 = dev.sober.compat.Matriz2D.of(var1);
          Window var7 = MinecraftClient.getInstance().getWindow();
          float var8 = (float)var7.getFramebufferHeight() / Math.max(1, var7.getScaledHeight());
          float var9 = (float)Math.sqrt(var6.m00() * var6.m00() + var6.m01() * var6.m01());

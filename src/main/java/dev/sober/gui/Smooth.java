@@ -21,7 +21,6 @@ import net.minecraft.client.texture.NativeImage;
 import net.minecraft.client.texture.NativeImageBackedTexture;
 import net.minecraft.client.util.Window;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.joml.Vector2f;
 
 public final class Smooth {
@@ -163,7 +162,7 @@ public final class Smooth {
    }
 
    private static int scale(DrawContext var0) {
-      Matrix3x2fStack var1 = var0.method_51448();
+      dev.sober.compat.Matriz2D var1 = dev.sober.compat.Matriz2D.of(var0);
       double var2 = Math.max(Math.sqrt(var1.m00() * var1.m00() + var1.m01() * var1.m01()), Math.sqrt(var1.m10() * var1.m10() + var1.m11() * var1.m11()));
       if (!(var2 > 0.01)) {
          var2 = 1.0;
@@ -272,7 +271,7 @@ public final class Smooth {
    public static void triangle(DrawContext var0, float var1, float var2, float var3, int var4) {
       if (var4 >>> 24 != 0 && !(var3 <= 0.0F)) {
          ensureCreated();
-         Matrix3x2fStack var5 = var0.method_51448();
+         dev.sober.compat.Matriz2D var5 = dev.sober.compat.Matriz2D.of(var0);
          var5.pushMatrix();
          var5.translate(var1, var2);
          float var6 = var3 / 16.0F;
@@ -817,7 +816,7 @@ public final class Smooth {
    public static void softDot(DrawContext var0, float var1, float var2, float var3, int var4) {
       if (var4 >>> 24 != 0 && !(var3 <= 0.0F)) {
          ensureCreated();
-         Matrix3x2fStack var5 = var0.method_51448();
+         dev.sober.compat.Matriz2D var5 = dev.sober.compat.Matriz2D.of(var0);
          var5.pushMatrix();
          var5.translate(var1, var2);
          float var6 = var3 / 16.0F;
@@ -829,7 +828,7 @@ public final class Smooth {
 
    public static void horizontalGradient(DrawContext var0, int var1, int var2, int var3, int var4, int var5, int var6) {
       if (var3 > var1 && var4 > var2) {
-         Matrix3x2fStack var7 = var0.method_51448();
+         dev.sober.compat.Matriz2D var7 = dev.sober.compat.Matriz2D.of(var0);
          var7.pushMatrix();
          var7.translate(var1, var4);
          var7.rotate((float) (-Math.PI / 2));
@@ -903,7 +902,7 @@ public final class Smooth {
          if (var6 != null) {
             Window var7 = MinecraftClient.getInstance().getWindow();
             float var8 = (float)var7.getFramebufferHeight() / Math.max(1, var7.getScaledHeight());
-            Matrix3x2fStack var9 = var0.method_51448();
+            dev.sober.compat.Matriz2D var9 = dev.sober.compat.Matriz2D.of(var0);
             Vector2f var10 = var9.transformPosition(var1, var2, new Vector2f());
             int var11 = Math.round(var10.x * var8);
             int var12 = Math.round(var10.y * var8);
@@ -917,7 +916,7 @@ public final class Smooth {
    }
 
    static float pixelsPerUnit(DrawContext var0) {
-      Matrix3x2fStack var1 = var0.method_51448();
+      dev.sober.compat.Matriz2D var1 = dev.sober.compat.Matriz2D.of(var0);
       double var2 = Math.max(Math.sqrt(var1.m00() * var1.m00() + var1.m01() * var1.m01()), Math.sqrt(var1.m10() * var1.m10() + var1.m11() * var1.m11()));
       if (!(var2 > 0.01)) {
          var2 = 1.0;

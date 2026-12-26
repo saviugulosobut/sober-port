@@ -13,10 +13,10 @@ public final class LobbyGlass {
    public static void lens(DrawContext g, int x, int y, int width, int height) {
       requested = true;
       if (width <= 255 && height <= 255 && width >= 23) {
-         g.method_51448().pushMatrix();
-         g.method_51448().translate(x, y);
+         dev.sober.compat.Matriz2D.of(g).pushMatrix();
+         dev.sober.compat.Matriz2D.of(g).translate(x, y);
          scene.draw(g, 0, width, height, 124);
-         g.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(g).popMatrix();
       }
    }
 

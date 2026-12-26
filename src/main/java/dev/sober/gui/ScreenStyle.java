@@ -10,7 +10,6 @@ import net.minecraft.text.StringVisitable;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
 import net.minecraft.text.TextVisitFactory;
-import org.joml.Matrix3x2fStack;
 
 public final class ScreenStyle {
    private static final int CARD = 2895926;
@@ -188,7 +187,7 @@ public final class ScreenStyle {
          if (!formatted(var1)) {
             String var7 = Theme.crispFile(var6);
             if (!CrispText.canDisplay(var1, var7)) {
-               Matrix3x2fStack var8 = var0.method_51448();
+               dev.sober.compat.Matriz2D var8 = dev.sober.compat.Matriz2D.of(var0);
                var8.pushMatrix();
                var8.translate(var2, var3);
                var8.scale(var4, var4);

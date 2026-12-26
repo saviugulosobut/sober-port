@@ -65,7 +65,7 @@ final class GuiQuads {
    void submit(DrawContext var1, RenderPipeline var2, Identifier var3) {
       if (this.count != 0) {
          AbstractTexture var4 = MinecraftClient.getInstance().getTextureManager().getTexture(var3);
-         Matrix3x2f var5 = new Matrix3x2f(var1.method_51448());
+         Matrix3x2f var5 = dev.sober.compat.Matriz2D.of(var1).copia();
          ScreenRect var6 = var1.scissorStack.method_70863();
          int var7 = (int)Math.floor(this.minX);
          int var8 = (int)Math.floor(this.minY);

@@ -90,11 +90,11 @@ final class MonoKit {
    static void moduleIcon(DrawContext var0, Module var1, int var2, int var3, int var4) {
       Identifier var5 = ModuleIcons.of(var1);
       if (var5 != null) {
-         var0.method_51448().pushMatrix();
-         var0.method_51448().translate(var2, var3);
-         var0.method_51448().scale(var4 / 64.0F, var4 / 64.0F);
+         dev.sober.compat.Matriz2D.of(var0).pushMatrix();
+         dev.sober.compat.Matriz2D.of(var0).translate(var2, var3);
+         dev.sober.compat.Matriz2D.of(var0).scale(var4 / 64.0F, var4 / 64.0F);
          var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
-         var0.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(var0).popMatrix();
       } else {
          rect(var0, var2, var3, var4, var4, var4 / 4, -14935010);
          Icons.draw(var0, MenuKit.icon(var1), var2 + var4 / 5, var3 + var4 / 5, var4 - var4 * 2 / 5, -1);
@@ -104,20 +104,20 @@ final class MonoKit {
    static void phosphor(DrawContext var0, Module var1, String var2, int var3, int var4, int var5, int var6) {
       String var7 = var1.name.toLowerCase(Locale.ROOT).replaceAll("[^a-z0-9]+", "_").replaceAll("^_+|_+$", "");
       Identifier var8 = Identifier.of("sober", "textures/modicons2/" + var2 + "/" + var7 + ".png");
-      var0.method_51448().pushMatrix();
-      var0.method_51448().translate(var3, var4);
-      var0.method_51448().scale(var5 / 128.0F, var5 / 128.0F);
+      dev.sober.compat.Matriz2D.of(var0).pushMatrix();
+      dev.sober.compat.Matriz2D.of(var0).translate(var3, var4);
+      dev.sober.compat.Matriz2D.of(var0).scale(var5 / 128.0F, var5 / 128.0F);
       var0.method_25293(class_10799.field_56883, var8, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
-      var0.method_51448().popMatrix();
+      dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 
    static void mcIcon(DrawContext var0, String var1, int var2, int var3, int var4) {
       Identifier var5 = Identifier.of("sober", "textures/modicons2/mc_color/" + var1 + ".png");
-      var0.method_51448().pushMatrix();
-      var0.method_51448().translate(var2, var3);
-      var0.method_51448().scale(var4 / 16.0F, var4 / 16.0F);
+      dev.sober.compat.Matriz2D.of(var0).pushMatrix();
+      dev.sober.compat.Matriz2D.of(var0).translate(var2, var3);
+      dev.sober.compat.Matriz2D.of(var0).scale(var4 / 16.0F, var4 / 16.0F);
       var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 16, 16, 16, 16, 16, 16, -1);
-      var0.method_51448().popMatrix();
+      dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 
    static void iconFile(DrawContext var0, String var1, String var2, int var3, int var4, int var5, int var6) {
@@ -126,11 +126,11 @@ final class MonoKit {
          var7 = Identifier.of("sober", "textures/modicons2/" + var1 + "/block_esp.png");
       }
 
-      var0.method_51448().pushMatrix();
-      var0.method_51448().translate(var3, var4);
-      var0.method_51448().scale(var5 / 128.0F, var5 / 128.0F);
+      dev.sober.compat.Matriz2D.of(var0).pushMatrix();
+      dev.sober.compat.Matriz2D.of(var0).translate(var3, var4);
+      dev.sober.compat.Matriz2D.of(var0).scale(var5 / 128.0F, var5 / 128.0F);
       var0.method_25293(class_10799.field_56883, var7, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
-      var0.method_51448().popMatrix();
+      dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 
    static String slug(Module var0) {

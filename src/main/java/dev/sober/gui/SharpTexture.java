@@ -9,7 +9,6 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 
 final class SharpTexture {
    private static final float STEP = 0.84F;
@@ -57,7 +56,7 @@ final class SharpTexture {
 
    void draw(DrawContext var1, float var2, float var3, float var4, float var5, float var6, int var7) {
       if (var7 >>> 24 != 0 && !(var4 <= 0.0F) && !(var5 <= 0.0F) && this.load()) {
-         Matrix3x2fStack var8 = var1.method_51448();
+         dev.sober.compat.Matriz2D var8 = dev.sober.compat.Matriz2D.of(var1);
          float var9 = (float)Math.sqrt(var8.m00() * var8.m00() + var8.m01() * var8.m01());
          float var10 = var6 * var9 * MinecraftClient.getInstance().getWindow().method_4495();
          int var11 = var10 >= this.image.getWidth() ? 0 : Math.max(0, (int)Math.floor(Math.log(var10 / this.image.getWidth()) / Math.log(0.84F)));

@@ -13,7 +13,6 @@ import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.client.util.math.MatrixStack.Entry;
 import net.minecraft.entity.EntityType;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.joml.Quaternionf;
 import org.joml.Vector3f;
 
@@ -28,7 +27,7 @@ public final class ToyRenderer implements Toys.Mesh {
    };
 
    public static void preview(DrawContext g, int x, int y, int w, int h, int toy, float angle, int mode) {
-      Matrix3x2fStack mat = g.method_51448();
+      dev.sober.compat.Matriz2D mat = dev.sober.compat.Matriz2D.of(g);
       int left = Math.round(mat.m00() * x + mat.m20());
       int top = Math.round(mat.m11() * y + mat.m21());
       int width = Math.round(mat.m00() * w);

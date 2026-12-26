@@ -45,7 +45,6 @@ import net.minecraft.client.util.InputUtil;
 import net.minecraft.client.util.SkinTextures;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 
 public final class DropdownScreen extends Screen implements ModuleMenu {
    private static final int CANVAS_W = 1386;
@@ -498,7 +497,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
    }
 
    private void chevron(DrawContext var1, float var2, float var3, float var4, float var5, int var6) {
-      Matrix3x2fStack var7 = var1.method_51448();
+      dev.sober.compat.Matriz2D var7 = dev.sober.compat.Matriz2D.of(var1);
       var7.pushMatrix();
       var7.translate(var2, var3);
       var7.rotate(var5);
@@ -728,7 +727,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          this.renderScale = var7 = this.baseScale();
          this.hits.clear();
          this.tooltip = null;
-         Matrix3x2fStack var8 = context.method_51448();
+         dev.sober.compat.Matriz2D var8 = dev.sober.compat.Matriz2D.of(context);
          var8.pushMatrix();
          var8.translate(this.width / 2.0F, this.height / 2.0F);
          var8.scale(var7, var7);
@@ -1157,7 +1156,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          float var20 = this.anim("bool", var2, var18.get());
          int var21 = var3 + var5 - 26;
          float var22 = 1.0F - 0.06F * var16;
-         Matrix3x2fStack var23 = var1.method_51448();
+         dev.sober.compat.Matriz2D var23 = dev.sober.compat.Matriz2D.of(var1);
          var23.pushMatrix();
          var23.translate(var21 + 10, var14 + 9);
          var23.scale(var22, var22);
@@ -1571,7 +1570,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       boolean var16 = var8 == 6 || var8 == 1 && ConfigSlots.active() != var3;
       int var17 = var15 ? -7721158 : (var16 ? ACCENT : lerp(CARD, CARD_HOVER, var14));
       float var18 = 1.0F - 0.06F * var14;
-      Matrix3x2fStack var19 = var1.method_51448();
+      dev.sober.compat.Matriz2D var19 = dev.sober.compat.Matriz2D.of(var1);
       var19.pushMatrix();
       var19.translate(var4 + var6 / 2.0F, var5 + var7 / 2.0F);
       var19.scale(var18, var18);
@@ -1657,8 +1656,8 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          int var14 = Math.max(4, Math.min(var7 + 14, var9 - var19 - 6));
          float var15 = this.alpha;
          this.alpha = var15 * var4;
-         var1.method_51448().pushMatrix();
-         var1.method_51448().scale(var5, var5);
+         dev.sober.compat.Matriz2D.of(var1).pushMatrix();
+         dev.sober.compat.Matriz2D.of(var1).scale(var5, var5);
          this.rect(var1, var20, var14, var11 + 14, var19, 6, -266263510);
          int var16 = var14 + 7;
 
@@ -1667,7 +1666,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
             var16 += 11;
          }
 
-         var1.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(var1).popMatrix();
          this.alpha = var15;
       }
    }

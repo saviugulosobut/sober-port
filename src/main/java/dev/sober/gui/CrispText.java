@@ -29,7 +29,6 @@ import net.minecraft.client.texture.NativeImage;
 import net.minecraft.client.texture.NativeImageBackedTexture;
 import net.minecraft.client.util.Window;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 import org.joml.Vector2f;
 
 public final class CrispText {
@@ -129,7 +128,7 @@ public final class CrispText {
       if (!canDisplay(var1, "xuong-regular.ttf")) {
          if (!var1.isEmpty() && var7 >>> 24 != 0) {
             float var27 = vanillaScale(var5);
-            Matrix3x2fStack var28 = var0.method_51448();
+            dev.sober.compat.Matriz2D var28 = dev.sober.compat.Matriz2D.of(var0);
             var28.pushMatrix();
             var28.translate(var3, var4 - 7.0F * var27);
             var28.scale(var27, var27);
@@ -138,7 +137,7 @@ public final class CrispText {
          }
       } else {
          if (!var1.isEmpty() && var7 >>> 24 != 0) {
-            Matrix3x2fStack var8 = var0.method_51448();
+            dev.sober.compat.Matriz2D var8 = dev.sober.compat.Matriz2D.of(var0);
             float var9 = Smooth.pixelsPerUnit(var0);
             int var10 = Math.max(6, Math.round(var5 * var9));
             CrispText.Atlas var11 = atlas(var2, var10, var6);

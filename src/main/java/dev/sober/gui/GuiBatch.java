@@ -85,7 +85,7 @@ final class GuiBatch {
 
    private void submit(DrawContext var1, RenderPipeline var2, class_11231 var3, boolean var4, int var5) {
       if (this.count != 0) {
-         Matrix3x2f var6 = new Matrix3x2f(var1.method_51448());
+         Matrix3x2f var6 = dev.sober.compat.Matriz2D.of(var1).copia();
          ScreenRect var7 = var1.scissorStack.method_70863();
          ScreenRect var8 = new ScreenRect(this.minX, this.minY, this.maxX - this.minX, this.maxY - this.minY).method_71523(var6);
          ScreenRect var9 = var7 != null ? var7.intersection(var8) : var8;

@@ -21,7 +21,6 @@ import net.minecraft.client.gui.screen.Screen;
 import net.minecraft.client.util.InputUtil;
 import net.minecraft.text.Text;
 import net.minecraft.util.Identifier;
-import org.joml.Matrix3x2fStack;
 
 public final class PanelScreen extends Screen {
    private static final ExactImage WORDMARK = new ExactImage("textures/brand/lockup.png");
@@ -384,16 +383,16 @@ public final class PanelScreen extends Screen {
          this.hits.clear();
          this.tooltip = null;
          this.layout();
-         context.method_51448().pushMatrix();
-         context.method_51448().scale(this.z, this.z);
+         dev.sober.compat.Matriz2D.of(context).pushMatrix();
+         dev.sober.compat.Matriz2D.of(context).scale(this.z, this.z);
          float var7 = this.open - 1.0F;
          float var8 = this.closing ? this.open : 1.0F + 2.1F * var7 * var7 * var7 + 1.1F * var7 * var7;
          float var9 = 0.9F + 0.1F * var8;
          float var10 = this.wx + this.ww / 2.0F;
          float var11 = this.wy + this.wh / 2.0F;
-         context.method_51448().translate(var10, var11);
-         context.method_51448().scale(var9, var9);
-         context.method_51448().translate(-var10, -var11);
+         dev.sober.compat.Matriz2D.of(context).translate(var10, var11);
+         dev.sober.compat.Matriz2D.of(context).scale(var9, var9);
+         dev.sober.compat.Matriz2D.of(context).translate(-var10, -var11);
          int var12 = Math.round(mouseX / this.z);
          int var13 = Math.round(mouseY / this.z);
          byte var14 = 28;
@@ -425,7 +424,7 @@ public final class PanelScreen extends Screen {
             MenuKit.tooltip(context, var15, var12, var13, this.vw, this.vh, this.alpha);
          }
 
-         context.method_51448().popMatrix();
+         dev.sober.compat.Matriz2D.of(context).popMatrix();
       }
    }
 
@@ -798,7 +797,7 @@ public final class PanelScreen extends Screen {
       int var16 = Math.round(var4 + (24 - var14) / 2.0F);
       Identifier var17 = ModuleIcons.of(var2);
       if (var17 != null) {
-         Matrix3x2fStack var18 = var1.method_51448();
+         dev.sober.compat.Matriz2D var18 = dev.sober.compat.Matriz2D.of(var1);
          var18.pushMatrix();
          var18.translate(var15, var16);
          var18.scale(var14 / 64.0F, var14 / 64.0F);
