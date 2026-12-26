@@ -1,0 +1,148 @@
+== membros
+16 fill
+15 comp_4798
+14 comp_4799
+12 method_74226
+10 comp_4795
+8 add
+7 method_74245
+7 enableScissor
+7 disableScissor
+6 target
+6 x
+6 w
+5 method_75377
+5 comp_4801
+4 method_74227
+4 kind
+3 isEmpty
+3 bindable
+3 substring
+3 length
+3 comp_4797
+2 getCode
+2 method_25293
+2 toggle
+2 isActive
+2 y
+2 setFromId
+1 getCategory
+1 replace
+1 method_51439
+1 split
+1 contains
+1 startsWith
+1 switchTab
+1 method_4495
+1 getFramebufferHeight
+1 comp_4796
+== arquivos
+58 src/main/java/dev/sober/gui/DropdownScreen.java
+32 src/main/java/dev/sober/gui/PanelScreen.java
+30 src/main/java/dev/sober/gui/GlassScreen.java
+22 src/main/java/dev/sober/gui/SettingsPane.java
+13 src/main/java/dev/sober/gui/BlockPickerScreen.java
+9 src/main/java/dev/sober/gui/ConfigPanel.java
+6 src/main/java/dusk/cord/ClientWidgets.java
+6 src/main/java/dusk/gifts/Custom.java
+5 src/main/java/dev/sober/modules/AutoWalk.java
+3 src/main/java/dusk/wearhooks/Keys.java
+2 src/main/java/dusk/Wheel.java
+2 src/main/java/dev/sober/mixin/MouseEventsMixin.java
+2 src/main/java/dev/sober/mixin/feature/KeyEventsMixin.java
+2 src/main/java/dusk/gifts/Packs.java
+2 src/main/java/dusk/cord/input/ChatEditor.java
+1 src/main/java/dev/sober/combat/AutomatedInventoryScreen.java
+1 src/main/java/dusk/cord/input/KeyboardHook.java
+1 src/main/java/dusk/cord/input/MouseHook.java
+== linhas
+7 v.disableScissor();
+6 public boolean method_25402(class_11909 v, boolean v) {
+6 v.add(v);
+6 String v = v.method_74226();
+5 int v = v.comp_4795();
+5 return super.method_25404(v);
+5 if (v.method_75377()) {
+4 public boolean method_25404(class_11908 v) {
+4 public boolean method_25400(class_11905 v) {
+4 double v = v.comp_4798() / this.z;
+4 double v = v.comp_4799() / this.z;
+3 int v = v.method_74245();
+3 public boolean method_25403(class_11909 v, double v, double v) {
+3 public boolean method_25406(class_11909 v) {
+3 v.enableScissor(v, v, v + 166, v);
+2 return super.method_25402(v, v);
+2 this.binding = v.bindable() ? v : null;
+2 v.toggle();
+2 UiSounds.moduleToggle(v.isActive());
+2 return this.pane.release() || super.method_25406(v);
+2 if (!this.closing && v.method_74227()) {
+2 this.skins.typed(v.method_74226());
+2 v = v.substring(0, v.length() - 1);
+2 double v = this.uiX(v.comp_4798());
+2 double v = this.uiY(v.comp_4799());
+2 Setting v = (Setting)v.target();
+2 if (v.target() instanceof IntSetting v) {
+2 } else if (v.target() instanceof ColorSetting v) {
+2 float[] v = ColorWheel.pick(v, v, Math.round(v.x()), Math.round(v.y()), Math.round(v.w()));
+2 double v = Math.max(0.0, Math.min(1.0, (v - (v.x() + 4.0F)) / (v.w() - 8.0F)));
+2 if (!v.setFromId(this.editBuffer)) {
+2 this.renameBuffer = this.renameBuffer + v.method_74226();
+2 v.add(v.name);
+1 this.hover = slot(v.comp_4798() - this.width / 2, v.comp_4799() - this.height / 2);
+1 class_11908 key = new class_11908(event.key, event.scancode, event.mods);
+1 class_11909 click = new class_11909(0.0, 0.0, new class_11910(event.button, event.mods));
+1 Type type = key.getCategory();
+1 return SoberKeyPolling.isKeyDown(mc.getWindow(), key.getCode());
+1 return type == Type.MOUSE ? GLFW.glfwGetMouseButton(mc.getWindow().getHandle(), key.getCode()) == 1 : false;
+1 if (!v.isEmpty()) {
+1 if (!v.contains(v) && !v.contains(v.replace(' ', '_'))) {
+1 double v = v.comp_4798();
+1 double v = v.comp_4799();
+1 if (v.method_74245() == 1) {
+1 if (v.method_74227() && this.search.length() < 32) {
+1 this.search = this.search + v.method_74226();
+1 v.fill(v + 12, v - 6, v + 138 - 12, v - 5, this.c(654311423));
+1 v.enableScissor(this.gridX, this.gridY, this.gridX + this.gridW, this.gridY + v);
+1 v.fill(
+1 v.fill(Math.round(v + 33.0F), Math.round(v + 24.0F) - 1, Math.round(v + v), Math.round(v + 24.0F), this.c(704643071));
+1 v.method_25293(class_10799.field_56883, v, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, this.c(-1));
+1 v.fill(v + 12, v + 37, v + v - 12, v + 38, this.c(704643071));
+1 return tab == PanelScreen.Tab.SKINS && this.skins.drag(v.comp_4798() / this.z)
+1 : this.pane.drag(v.comp_4798() / this.z, v.comp_4799() / this.z) || super.method_25403(v, v, v);
+1 v.fill(v, v, Math.min(v, v + v), v + 1, v);
+1 v.fill(v, v - 1, Math.min(v, v + v), v, v);
+1 v.fill(v, v, v + 1, Math.min(v, v + v), v);
+1 v.fill(v - 1, v, v, Math.min(v, v + v), v);
+1 v.method_51439(this.textRenderer, Theme.text(v), v, v, this.col(v), false);
+1 while (!v.isEmpty() && this.textWidth(v + "...") > v) {
+1 while (!v.isEmpty() && this.textWidth(v) > v) {
+1 v = v.substring(1);
+1 v.method_25293(
+1 if (v.bindable()) {
+1 while (v.length() > 1 && CrispText.width(v + "...", v, v, 0.0F) > v) {
+1 v.enableScissor(v, v + 4, v + Math.round(20.0F * v), v + 14);
+1 v.fill(v, v - 4, v + 8, v - 3, v);
+1 v.fill(v, v, v + 5, v + 1, v);
+1 v.fill(v, v + 4, v + 5, v + 5, v);
+1 v.fill(v + 11, v + 4, v + 13, v + 5, v);
+1 for (String v : v.split(" ")) {
+1 double v = v.x() + 7.0F;
+1 double v = v.w() - 14.0F;
+1 if (v.kind() == DropdownScreen.Kind.WHEEL) {
+1 if (v.kind() == DropdownScreen.Kind.BRIGHTNESS) {
+1 return super.method_25403(v, v, v);
+1 return super.method_25406(v);
+1 if (include(v) && v.contains(v.name) == v && v.isActive() != v) {
+1 Profiles.Slot v = v.startsWith("~")
+1 public static boolean key(class_11908 v) {
+1 switch (v.comp_4795()) {
+1 if ((v.comp_4797() & 2) != 0) {
+1 public static boolean typed(class_11905 v) {
+1 v.switchTab(switch (v) {
+1 float v = (float)Math.max(1.0, (double)v.method_4495());
+1 float v = v.getFramebufferHeight() / 360.0F * 0.92F;
+1 v.enableScissor(this.listX, this.listY, this.listX + this.listW, this.listY + this.listH);
+1 v.fill(v + 12, v + 38, v + 196 - 12, v + 39, this.c(452984831));
+1 v.fill(v + 10, v + 34, v + 214 - 10, v + 35, this.c(452984831));
+1 v.fill(v, v + 44, this.listX + this.listW - 14, v + 45, this.c(452984831));
