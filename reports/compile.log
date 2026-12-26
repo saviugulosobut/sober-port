@@ -182,12 +182,6 @@ import com.mojang.blaze3d.buffers.GpuBufferSlice;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:24: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
                                                       ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:25: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:26: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:5: error: cannot find symbol
 import com.mojang.authlib.yggdrasil.response.NameAndId;
                                             ^
@@ -303,15 +297,6 @@ import net.minecraft.class_10055;
                                                                             ^
   symbol:   class class_10017
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:19: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                      ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:20: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:21: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/w.java:3: error: cannot find symbol
 import net.minecraft.class_10055;
                     ^
@@ -1116,12 +1101,6 @@ import net.minecraft.class_10789;
                            ^
   symbol:   class RenderPipeline
   location: class Gfx
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:31: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:32: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:3: error: package com.mojang.blaze3d.pipeline does not exist
 import com.mojang.blaze3d.pipeline.RenderPipeline;
                                   ^
@@ -1154,12 +1133,6 @@ import com.mojang.blaze3d.textures.FilterMode;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:11: error: package com.mojang.blaze3d.vertex.VertexFormat does not exist
 import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
                                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:27: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:28: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:30: error: cannot find symbol
 import net.minecraft.class_10789;
                     ^
@@ -1251,12 +1224,6 @@ import net.minecraft.class_12075;
                                                                                   ^
   symbol:   class class_12075
   location: class ToyHook
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:5: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:6: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:3: error: package com.mojang.blaze3d.pipeline does not exist
 import com.mojang.blaze3d.pipeline.BlendFunction;
                                   ^
@@ -1298,23 +1265,11 @@ import com.mojang.blaze3d.pipeline.RenderPipeline;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:37: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
                                                       ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:38: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:39: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:41: error: cannot find symbol
 import net.minecraft.class_10799;
                     ^
   symbol:   class class_10799
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:19: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:20: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -2096,12 +2051,6 @@ final class w implements class_11659 {
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:192: error: type Model does not take parameters
       default void model(Model<?> var1, MatrixStack var2) {
                               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:4: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:5: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.BeforeTranslucent;
-                                                                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Pipelines.java:3: error: package com.mojang.blaze3d.pipeline does not exist
 import com.mojang.blaze3d.pipeline.BlendFunction;
                                   ^
@@ -3341,14 +3290,6 @@ import net.minecraft.class_11228;
                                                             ^
   symbol:   method method_15987(Window,int)
   location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:52: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
-                                           ^
-  symbol:   class EndMain
-  location: class BaseFindingPort
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:52: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:65: error: cannot find symbol
       HudElementRegistry.addLast(Identifier.of("sober", "ported_sus_chunks"), (var0, var1) -> {
       ^
@@ -3587,19 +3528,6 @@ import net.minecraft.class_11228;
                              ^
   symbol:   class class_10055
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:93: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
-                                           ^
-  symbol:   class EndMain
-  location: class StreamHud
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:93: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
-                       ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:94: error: cannot find symbol
-      HudElementRegistry.addLast(Identifier.of("soberbeats", "player"), StreamHud::draw);
-      ^
-  symbol:   variable HudElementRegistry
-  location: class StreamHud
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:157: error: cannot find symbol
          var0.method_51433(var2, fit(var2, var3 == null ? "Spotify" : var3.title(), var7 - 63), var37, var11 + 8, -1, true);
              ^
@@ -4821,14 +4749,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                        ^
   symbol:   method method_31924()
   location: variable indices of type ShapeIndexBuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:153: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
-                                           ^
-  symbol:   class EndMain
-  location: class FieldKit
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:153: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
                         .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
                                                        ^
@@ -4857,14 +4777,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   class RenderPipeline
   location: class Shaders
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:67: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                           ^
-  symbol:   class EndMain
-  location: class Shaders
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:67: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:129: error: cannot find symbol
             .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
                                            ^
@@ -4998,14 +4910,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                            ^
   symbol:   method comp_3219()
   location: variable packet of type WorldTimeUpdateS2CPacket
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:24: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                           ^
-  symbol:   class EndMain
-  location: class LobbyGlass
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:24: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:47: error: cannot find symbol
                   .withVertexFormat(VertexFormats.field_1575, class_5596.field_27382)
                                                  ^
@@ -5102,14 +5006,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                          ^
   symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
   location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:525: error: cannot find symbol
-            (EndMain)context -> {
-             ^
-  symbol:   class EndMain
-  location: class ClientWidgets
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:523: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:550: error: cannot find symbol
       HudElementRegistry.addLast(Identifier.of("sobercord", "widgets"), (g, t) -> this.draw(g));
       ^
@@ -5150,14 +5046,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                            ^
   symbol:   method method_4873(PositionedSoundInstance)
   location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:127: error: cannot find symbol
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                           ^
-  symbol:   class EndMain
-  location: class CordFinder
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:127: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:292: error: cannot find symbol
                Vec3d pos = player.method_73189();
                                  ^
@@ -5911,14 +5799,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                               ^
   symbol:   variable TextureFormat
   location: class j
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:9: error: cannot find symbol
-      WorldRenderEvents.BEFORE_TRANSLUCENT.register((BeforeTranslucent)var0 -> s.drawWorldMask());
-                                                     ^
-  symbol:   class BeforeTranslucent
-  location: class Entry
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:9: error: package WorldRenderEvents does not exist
-      WorldRenderEvents.BEFORE_TRANSLUCENT.register((BeforeTranslucent)var0 -> s.drawWorldMask());
-                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Pipelines.java:26: error: cannot find symbol
       .withVertexFormat(VertexFormats.field_1585, class_5596.field_27382)
                                      ^
@@ -8678,10 +8558,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1,839 errors
+1,805 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798327010011.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798327237558.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -14115,11 +13995,6 @@ Execution failed for task ':compileJava'.
                                                                         ^
     symbol:   variable TextureFormat
     location: class f
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:52: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
-                                             ^
-    symbol:   class EndMain
-    location: class BaseFindingPort
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:65: error: cannot find symbol
         HudElementRegistry.addLast(Identifier.of("sober", "ported_sus_chunks"), (var0, var1) -> {
         ^
@@ -14210,16 +14085,6 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   class class_10055
     location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:93: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
-                                             ^
-    symbol:   class EndMain
-    location: class StreamHud
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:94: error: cannot find symbol
-        HudElementRegistry.addLast(Identifier.of("soberbeats", "player"), StreamHud::draw);
-        ^
-    symbol:   variable HudElementRegistry
-    location: class StreamHud
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:16: error: cannot find symbol
      private static final RenderLayer FELT = class_12249.method_75994(WOOL);
                                              ^
@@ -15035,11 +14900,6 @@ Execution failed for task ':compileJava'.
               ^
     symbol:   class RenderPass
     location: class Gfx
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:153: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
-                                             ^
-    symbol:   class EndMain
-    location: class FieldKit
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
                           .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
                                                                                                            ^
@@ -15049,11 +14909,6 @@ Execution failed for task ':compileJava'.
      private final RenderPipeline[] variants = new RenderPipeline[6];
                                                    ^
     symbol:   class RenderPipeline
-    location: class Shaders
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:67: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                             ^
-    symbol:   class EndMain
     location: class Shaders
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:129: error: cannot find symbol
               .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
@@ -15125,11 +14980,6 @@ Execution failed for task ':compileJava'.
                              ^
     symbol:   class class_10055
     location: class ToyHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:24: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                             ^
-    symbol:   class EndMain
-    location: class LobbyGlass
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:47: error: cannot find symbol
                     .withVertexFormat(VertexFormats.field_1575, class_5596.field_27382)
                                                    ^
@@ -15180,11 +15030,6 @@ Execution failed for task ':compileJava'.
                                                              ^
     symbol:   variable FilterMode
     location: class Liquid
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:525: error: cannot find symbol
-              (EndMain)context -> {
-               ^
-    symbol:   class EndMain
-    location: class ClientWidgets
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:550: error: cannot find symbol
         HudElementRegistry.addLast(Identifier.of("sobercord", "widgets"), (g, t) -> this.draw(g));
         ^
@@ -15210,11 +15055,6 @@ Execution failed for task ':compileJava'.
                                  ^
     symbol:   variable class_10799
     location: class ClientWidgets
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:127: error: cannot find symbol
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                                             ^
-    symbol:   class EndMain
-    location: class CordFinder
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -15615,11 +15455,6 @@ Execution failed for task ':compileJava'.
                                                                                 ^
     symbol:   variable TextureFormat
     location: class j
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:9: error: cannot find symbol
-        WorldRenderEvents.BEFORE_TRANSLUCENT.register((BeforeTranslucent)var0 -> s.drawWorldMask());
-                                                       ^
-    symbol:   class BeforeTranslucent
-    location: class Entry
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Pipelines.java:26: error: cannot find symbol
         .withVertexFormat(VertexFormats.field_1585, class_5596.field_27382)
                                        ^
@@ -16849,12 +16684,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:24: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
   import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
                                                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:25: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:26: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.BlendFunction;
                                     ^
@@ -16870,15 +16699,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:10: error: package com.mojang.blaze3d.vertex.VertexFormat does not exist
   import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:19: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                        ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:20: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:21: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Panorama.java:3: error: package com.mojang.blaze3d.buffers does not exist
   import com.mojang.blaze3d.buffers.GpuBuffer;
                                    ^
@@ -17029,12 +16849,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:13: error: package com.mojang.blaze3d.vertex.VertexFormat does not exist
   import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:31: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:32: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.RenderPipeline;
                                     ^
@@ -17047,24 +16861,12 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:11: error: package com.mojang.blaze3d.vertex.VertexFormat does not exist
   import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:27: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:28: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.RenderPipeline;
                                     ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:4: error: package com.mojang.blaze3d.textures does not exist
   import com.mojang.blaze3d.textures.GpuTextureView;
                                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:5: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:6: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.BlendFunction;
                                     ^
@@ -17086,18 +16888,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:37: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
   import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
                                                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:38: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:39: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:19: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:20: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:5: error: package com.mojang.blaze3d.buffers does not exist
   import com.mojang.blaze3d.buffers.GpuBufferSlice;
                                    ^
@@ -17179,12 +16969,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:4: error: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:5: error: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.BeforeTranslucent;
-                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Pipelines.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.BlendFunction;
                                     ^
@@ -17299,33 +17083,9 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:52: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:93: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:153: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
-                         ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
                           .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
                                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:67: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/LobbyGlass.java:24: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:523: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:127: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.END_MAIN.register((EndMain)context -> {
-                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/Entry.java:9: error: package WorldRenderEvents does not exist
-        WorldRenderEvents.BEFORE_TRANSLUCENT.register((BeforeTranslucent)var0 -> s.drawWorldMask());
-                         ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:179: error: package class_11719 does not exist
         if (var0 != class_11719.field_61972 && !class_11719.field_61972.equals(var0)) {
                                                            ^
@@ -17361,11 +17121,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GuiQuads.java:69: error: scissorStack has private access in DrawContext
            ScreenRect var6 = var1.scissorStack.method_70863();
                                  ^
-  1,839 errors
+  1,805 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 27s
+BUILD FAILED in 26s
 1 actionable task: 1 executed

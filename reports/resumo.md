@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 2065 em 215 arquivos
+Erros: 2006 em 213 arquivos
 
 ## Simbolos ausentes
 
@@ -62,7 +62,6 @@ Erros: 2065 em 215 arquivos
 - 7: class class_9922
 - 7: class class_11231
 - 7: variable Std140Builder
-- 7: class EndMain
 - 7: variable class_12249
 - 7: variable Type
 - 7: variable Usage
@@ -95,7 +94,6 @@ Erros: 2065 em 215 arquivos
 - 4: class class_11785
 - 4: class class_11519
 - 4: class class_11244
-- 4: variable HudElementRegistry
 - 4: method comp_1626()
 - 4: method method_1234(int,int)
 - 4: method method_68274(int)
@@ -104,29 +102,28 @@ Erros: 2065 em 215 arquivos
 - 4: variable AddressMode
 - 4: variable VertexFormatElement
 - 4: method name()
+- 4: variable field_56974
+- 4: variable class_12180
 
 ## Mensagens
 
-- 1511: cannot find symbol
+- 1502: cannot find symbol
 - 74: package com.mojang.blaze3d.textures does not exist
 - 54: package com.mojang.blaze3d.pipeline does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
 - 32: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
 - 28: package com.mojang.blaze3d.vertex.VertexFormat does not exist
-- 16: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
-- 16: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
-- 16: package WorldRenderEvents does not exist
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 8: incompatible types: String cannot be converted to int
 - 8: scissorStack has private access in DrawContext
-- 6: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
 - 6: package com.mojang.blaze3d.vertex does not exist
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
+- 4: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
 - 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
@@ -147,6 +144,9 @@ Erros: 2065 em 215 arquivos
 - 2: package net.minecraft.class_11683 does not exist
 - 2: package net.minecraft.class_11521 does not exist
 - 2: package net.minecraft.class_2558 does not exist
+- 2: package net.minecraft.class_2568 does not exist
+- 2: package net.minecraft.class_12185 does not exist
+- 2: package net.minecraft.class_342 does not exist
 
 ## Arquivos
 
@@ -158,12 +158,12 @@ Erros: 2065 em 215 arquivos
 - 54: src/main/java/dusk/air/t.java
 - 50: src/main/java/dusk/cord/Gfx.java
 - 48: src/main/java/dev/sober/gui/Smooth.java
-- 45: src/main/java/dusk/cord/Shaders.java
 - 41: src/main/java/dusk/optics/VisualTrio.java
 - 40: src/main/java/dusk/air/Format.java
 - 40: src/main/java/dev/sober/modules/Dialogs.java
 - 39: src/main/java/dusk/feather/w.java
 - 39: src/main/java/dusk/light/w.java
+- 38: src/main/java/dusk/cord/Shaders.java
 - 37: src/main/java/dusk/Panorama.java
 - 35: src/main/java/dusk/light/Pipelines.java
 - 33: src/main/java/dusk/light/q.java
@@ -175,20 +175,16 @@ Erros: 2065 em 215 arquivos
 - 28: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 28: src/main/java/dev/sober/util/ShaderOverlay.java
 - 26: src/main/java/dev/sober/gui/MenuKit.java
-- 24: src/main/java/dusk/cord/ClientWidgets.java
 - 22: src/main/java/dusk/toys/ToyRenderer.java
 - 21: src/main/java/dusk/light/j.java
 - 19: src/main/java/dusk/Username.java
 - 19: src/main/java/dev/sober/gui/GuiQuads.java
 - 19: src/main/java/dev/sober/gui/SdfText.java
+- 17: src/main/java/dusk/cord/ClientWidgets.java
 - 16: src/main/java/dusk/Plates.java
-- 15: src/main/java/dusk/bridge/BaseFindingPort.java
-- 15: src/main/java/dusk/StreamHud.java
-- 15: src/main/java/dusk/cord/CordFinder.java
 - 15: src/main/java/dev/sober/gui/CrispText.java
 - 15: src/main/java/dev/sober/gui/ScWidgets.java
 - 14: src/main/java/dusk/air/l.java
-- 13: src/main/java/dusk/cord/FieldKit.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/airhooks/M1788.java
@@ -207,16 +203,16 @@ Erros: 2065 em 215 arquivos
 - 9: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 9: src/main/java/dev/sober/modules/ClickTp.java
 - 9: src/main/java/dev/sober/combat/SpearSwapModule.java
+- 8: src/main/java/dusk/bridge/BaseFindingPort.java
 - 8: src/main/java/dusk/cord/input/GlassAccess.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
 - 8: src/main/java/dusk/lighthooks/M1671.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
+- 8: src/main/java/dusk/cord/CordFinder.java
 - 8: src/main/java/dev/sober/combat/MaceBomberModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
-- 7: src/main/java/dusk/cord/LobbyGlass.java
 - 7: src/main/java/dusk/lighthooks/M1673.java
-- 7: src/main/java/dusk/light/Entry.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 6: src/main/java/dusk/wave/i.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
@@ -226,6 +222,7 @@ Erros: 2065 em 215 arquivos
 - 6: src/main/java/dev/sober/gui/SharpTexture.java
 - 6: src/main/java/dev/sober/gui/Avatars.java
 - 6: src/main/java/dev/sober/modules/AutoTool.java
+- 6: src/main/java/dusk/cord/FieldKit.java
 - 6: src/main/java/dev/sober/util/glyph/GlyphSwarm.java
 - 6: src/main/java/dev/sober/modules/RtpMethod.java
 - 6: src/main/java/dev/sober/modules/ElytraFly.java
@@ -235,6 +232,7 @@ Erros: 2065 em 215 arquivos
 - 5: src/main/java/dev/sober/modules/Jesus.java
 - 5: src/main/java/dev/sober/gui/MonoKit.java
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
+- 5: src/main/java/dusk/StreamHud.java
 - 5: src/main/java/dusk/wavehooks/M1692.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
 - 5: src/main/java/dev/sober/util/TracerEngine.java

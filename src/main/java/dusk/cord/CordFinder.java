@@ -16,8 +16,8 @@ import java.nio.file.Files;
 import java.nio.file.Path;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.screen.ingame.InventoryScreen;
@@ -124,7 +124,7 @@ public final class CordFinder extends Module implements ClientModInitializer {
       }
 
       ClientTickEvents.END_CLIENT_TICK.register(this::tick);
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+      WorldRenderEvents.LAST.register((Last)context -> {
          if (this.isActive() && client().world != null && client().player != null) {
             this.draw();
          }

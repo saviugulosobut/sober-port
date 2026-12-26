@@ -28,8 +28,8 @@ import java.util.Map.Entry;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.EndTick;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.entity.BlockEntity;
@@ -150,7 +150,7 @@ public final class FieldKit implements ClientModInitializer {
 
       kit = this;
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)mc -> this.step());
-      WorldRenderEvents.END_MAIN.register((EndMain)ctx -> this.render(ctx.worldState().field_63082.field_63078));
+      WorldRenderEvents.LAST.register((Last)ctx -> this.render(ctx.camera().getPos()));
    }
 
    void save() {

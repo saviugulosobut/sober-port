@@ -35,8 +35,8 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.ClientStopping;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.EndTick;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
@@ -520,9 +520,9 @@ public final class ClientWidgets implements ClientModInitializer {
       this.ready = true;
       active = this;
       ClientLifecycleEvents.CLIENT_STOPPING.register((ClientStopping)mc -> this.liquid.release());
-      WorldRenderEvents.END_MAIN
+      WorldRenderEvents.LAST
          .register(
-            (EndMain)context -> {
+            (Last)context -> {
                MinecraftClient mc = MinecraftClient.getInstance();
                this.liquid
                   .capture(

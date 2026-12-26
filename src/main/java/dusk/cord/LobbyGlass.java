@@ -2,8 +2,8 @@ package dusk.cord;
 
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.ClientStopping;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.minecraft.client.gui.DrawContext;
 
 public final class LobbyGlass {
@@ -21,7 +21,7 @@ public final class LobbyGlass {
    }
 
    static {
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+      WorldRenderEvents.LAST.register((Last)context -> {
          scene.capture(requested);
          requested = false;
       });

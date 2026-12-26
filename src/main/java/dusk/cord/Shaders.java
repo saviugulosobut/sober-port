@@ -24,8 +24,8 @@ import java.util.Properties;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.ClientStopping;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.class_10789;
 import net.minecraft.block.enums.CameraSubmersionType;
@@ -64,7 +64,7 @@ public final class Shaders extends Module implements ClientModInitializer {
 
       this.ready = true;
       ClientLifecycleEvents.CLIENT_STOPPING.register((ClientStopping)mc -> this.release());
-      WorldRenderEvents.END_MAIN.register((EndMain)context -> {
+      WorldRenderEvents.LAST.register((Last)context -> {
          if (this.isActive()) {
             MinecraftClient mc = MinecraftClient.getInstance();
 

@@ -22,8 +22,8 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientChunkEvents.Load;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents.Disconnect;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.Camera;
@@ -49,7 +49,7 @@ public final class BaseFindingPort implements ClientModInitializer {
       Addons.add(var3);
       ScWidgets.remember(var3);
       ScWidgets.load();
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> render());
+      WorldRenderEvents.LAST.register((Last)var0 -> render());
       ClientChunkEvents.CHUNK_LOAD.register((Load)(var0, var1) -> {
          for (Module var3x : PORTED) {
             if (var3x.isActive()) {

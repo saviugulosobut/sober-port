@@ -16,9 +16,9 @@ import java.util.Properties;
 import java.util.Map.Entry;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents;
-import net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents.EndMain;
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
@@ -90,8 +90,8 @@ public final class StreamHud implements ClientModInitializer {
       }
 
       ready = true;
-      WorldRenderEvents.END_MAIN.register((EndMain)var0 -> glass.capture(player.isActive()));
-      HudElementRegistry.addLast(Identifier.of("soberbeats", "player"), StreamHud::draw);
+      WorldRenderEvents.LAST.register((Last)var0 -> glass.capture(player.isActive()));
+      HudRenderCallback.EVENT.register(StreamHud::draw);
       ClientTickEvents.END_CLIENT_TICK.register(StreamHud::tick);
    }
 
