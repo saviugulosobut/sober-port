@@ -25,10 +25,12 @@ jobs:
         with:
           gradle-version: '8.11.1'
       - name: Aplicar adaptacoes
-        run: python3 tools/portar_matrizes.py
-      - name: Compilar (erros sao esperados)
         run: |
           mkdir -p reports
+          python3 tools/portar_matrizes.py
+          python3 tools/usos_entrada.py
+      - name: Compilar (erros sao esperados)
+        run: |
           gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
           python3 tools/resumo.py
           python3 tools/trecho.py
@@ -37,6 +39,6 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add reports src
-          git diff --cached --quiet || git commit -m "Etapa 1: matrizes 2D e relatorio"
+          git diff --cached --quiet || git commit -m "Relatorio de compatibilidade 1.21.1"
           git pull --rebase
           git push
