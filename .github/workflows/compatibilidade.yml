@@ -31,6 +31,7 @@ jobs:
           python3 tools/portar_entrada.py
           python3 tools/portar_render3d.py
           python3 tools/portar_eventos.py
+          python3 tools/portar_hud.py
       - name: Compilar (erros sao esperados)
         run: |
           gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
