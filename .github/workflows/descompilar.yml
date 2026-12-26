@@ -1,0 +1,62 @@
+name: Descompilar Sober
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  descompilar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+
+      - name: Baixar o jar do Release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          mkdir work
+          gh release download --pattern '*.jar' --dir work
+          mv work/*.jar work/sober.jar
+
+      - name: Baixar Minecraft 1.21.11, mappings e ferramentas
+        run: |
+          set -euo pipefail
+          cd work
+          MC=1.21.11
+          FABRIC=https://maven.fabricmc.net/net/fabricmc
+          YARN=$(curl -fsS https://meta.fabricmc.net/v2/versions/yarn/$MC | jq -r '.[0].version')
+          curl -fsSL -o yarn.jar $FABRIC/yarn/$YARN/yarn-$YARN-mergedv2.jar
+          unzip -p yarn.jar mappings/mappings.tiny > mappings.tiny
+          VURL=$(curl -fsS https://piston-meta.mojang.com/mc/game/version_manifest_v2.json | jq -r --arg v $MC '.versions[] | select(.id==$v) | .url')
+          curl -fsSL -o client.jar $(curl -fsS $VURL | jq -r '.downloads.client.url')
+          curl -fsSL -o remapper.jar $FABRIC/tiny-remapper/0.11.1/tiny-remapper-0.11.1-fat.jar
+          curl -fsSL -o vineflower.jar https://repo1.maven.org/maven2/org/vineflower/vineflower/1.11.1/vineflower-1.11.1.jar
+
+      - name: Remapear e descompilar (o Sober nunca e executado)
+        run: |
+          set -euo pipefail
+          cd work
+          java -jar remapper.jar client.jar client-intermediary.jar mappings.tiny official intermediary
+          java -jar remapper.jar sober.jar sober-named.jar mappings.tiny intermediary named client-intermediary.jar
+          java -jar remapper.jar client-intermediary.jar client-named.jar mappings.tiny intermediary named
+          java -jar vineflower.jar -e=client-named.jar sober-named.jar saida
+
+      - name: Salvar o codigo no repositorio
+        run: |
+          set -euo pipefail
+          mkdir -p decompiled
+          cd work/saida
+          find . -type f \( -name '*.java' -o -name '*.json' -o -name '*.accesswidener' -o -name '*.txt' -o -name '*.md' -o -name '*.ps1' -o -name '*LICENSE*' \) -exec cp --parents {} ../../decompiled/ \;
+          cd ../..
+          git config user.name github-actions
+          git config user.email github-actions@users.noreply.github.com
+          git add decompiled
+          git commit -m "Codigo descompilado do Sober (1.21.11, nomes Yarn)"
+          git push
