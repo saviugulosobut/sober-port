@@ -1617,7 +1617,6 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
    private void configAction(int var1, Object var2) {
       if (var2 instanceof Integer var3 && var3 >= 0) {
          configs();
-         var3;
       }
 
       configs();
