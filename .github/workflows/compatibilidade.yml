@@ -28,6 +28,7 @@ jobs:
           mkdir -p reports
           gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
           python3 tools/resumo.py
+          python3 tools/trecho.py
       - name: Salvar relatorio
         run: |
           git config user.name github-actions
