@@ -1,0 +1,56 @@
+== decompiled/dev/sober/gui/DropdownScreen.java:1620
+1581:          Smooth.outline(var1, var4, var5, var6, var7, 6, this.col(-1864346005));
+1582:       }
+1583: 
+1584:       if ((var15 || var16) && var14 > 0.01F) {
+1585:          this.rect(var1, var4, var5, var6, var7, 6, withAlpha(16777215, Math.round(36.0F * var14)));
+1586:       }
+1587: 
+1588:       float var20;
+1589:       if ((var20 = this.press("caction" + var12)) > 0.0F) {
+1590:          this.rect(var1, var4, var5, var6, var7, 6, withAlpha(var16 ? 16777215 : ACCENT, Math.round(255.0F * var20 * 0.22F)));
+1591:       }
+1592: 
+1593:       String var21 = var15 ? "SURE?" : var2;
+1594:       this.text(var1, var21, var4 + (var6 - this.textWidth(var21)) / 2, var5 + (var7 - 8) / 2, var16 ? -16182498 : TEXT);
+1595:       var19.popMatrix();
+1596:       if (var11) {
+1597:          this.hit(DropdownScreen.Kind.CONFIG_ACTION, var4, var5, var6, var7, var3, var8);
+1598:       }
+1599: 
+1600:       if (var13) {
+1601:          this.hover("caction" + var12, (String)((Object[])null)[var8]);
+1602:       }
+1603:    }
+1604: 
+1605:    private void startRename(int var1) {
+1606:       configs();
+1607:       this.renaming = true;
+1608:       this.renameBuffer = ConfigSlots.name(var1);
+1609:       this.searching = false;
+1610:    }
+1611: 
+1612:    private void commitRename() {
+1613:       this.renaming = false;
+1614:       configs();
+1615:    }
+1616: 
+1617:    private void configAction(int var1, Object var2) {
+1618:       if (var2 instanceof Integer var3 && var3 >= 0) {
+1619:          configs();
+1620:          var3;
+1621:       }
+1622: 
+1623:       configs();
+1624:       SoberClient.CONFIG.save();
+1625:    }
+1626: 
+1627:    private void hover(Object var1, String var2) {
+1628:       if (var1 != this.hoveredKey && (this.hoveredKey == null || !this.hoveredKey.equals(var1))) {
+1629:          this.hoveredKey = var1;
+1630:          this.hoverStart = System.currentTimeMillis();
+1631:          if (var1 instanceof Module || var1 instanceof Category) {
+1632:             UiSounds.hover();
+1633:          }
+1634:       }
+1635: 
