@@ -1,5 +1,6 @@
 package dev.sober.compat;
 
+import net.minecraft.client.render.GameRenderer;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.RenderPhase;
 import net.minecraft.client.render.VertexFormat;
@@ -16,7 +17,7 @@ public final class Camadas extends RenderPhase {
     public static RenderLayer cor(String nome, boolean atravessa, boolean ordenar, boolean deslocar) {
         return RenderLayer.of(nome, VertexFormats.POSITION_COLOR, VertexFormat.DrawMode.QUADS, 1536, false, ordenar,
             RenderLayer.MultiPhaseParameters.builder()
-                .program(POSITION_COLOR_PROGRAM)
+                .program(new RenderPhase.ShaderProgram(GameRenderer::getPositionColorProgram))
                 .transparency(TRANSLUCENT_TRANSPARENCY)
                 .cull(DISABLE_CULLING)
                 .depthTest(atravessa ? ALWAYS_DEPTH_TEST : LEQUAL_DEPTH_TEST)
@@ -29,7 +30,7 @@ public final class Camadas extends RenderPhase {
     public static RenderLayer textura(String nome, Identifier textura, boolean atravessa, boolean somar, boolean ordenar) {
         return RenderLayer.of(nome, VertexFormats.POSITION_TEXTURE_COLOR, VertexFormat.DrawMode.QUADS, 1536, false, ordenar,
             RenderLayer.MultiPhaseParameters.builder()
-                .program(POSITION_TEXTURE_COLOR_PROGRAM)
+                .program(new RenderPhase.ShaderProgram(GameRenderer::getPositionTexColorProgram))
                 .texture(new RenderPhase.Texture(textura, true, false))
                 .transparency(somar ? LIGHTNING_TRANSPARENCY : TRANSLUCENT_TRANSPARENCY)
                 .cull(DISABLE_CULLING)
