@@ -1,0 +1,25 @@
+4 erros
+
+src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
+                .program(POSITION_COLOR_PROGRAM)
+                         ^
+  symbol:   variable POSITION_COLOR_PROGRAM
+  location: class Camadas
+
+src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
+                .program(POSITION_TEXTURE_COLOR_PROGRAM)
+                         ^
+  symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
+  location: class Camadas
+
+src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
+                  .program(POSITION_COLOR_PROGRAM)
+                           ^
+    symbol:   variable POSITION_COLOR_PROGRAM
+    location: class Camadas
+
+src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
+                  .program(POSITION_TEXTURE_COLOR_PROGRAM)
+                           ^
+    symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
+    location: class Camadas

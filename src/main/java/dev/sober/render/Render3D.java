@@ -1,22 +1,14 @@
 package dev.sober.render;
 
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.AddressMode;
-import com.mojang.blaze3d.textures.FilterMode;
 import dev.sober.SoberClient;
+import dev.sober.compat.Camadas;
+import dev.sober.compat.Imagem;
 import dev.sober.gui.Smooth;
 import java.io.InputStream;
 import java.util.Arrays;
 import java.util.HashMap;
 import java.util.LinkedHashMap;
 import java.util.Map;
-import net.minecraft.class_10799;
-import net.minecraft.class_12245;
-import net.minecraft.class_12247;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.VertexConsumer;
@@ -30,55 +22,7 @@ import net.minecraft.util.math.Box;
 import net.minecraft.util.math.Vec3d;
 
 public class Render3D {
-   private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-      .withLocation(Identifier.of("sober", "pipeline/esp_quads"))
-      .withCull(false)
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withDepthWrite(false)
-      .build();
-   private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-      .withLocation(Identifier.of("sober", "pipeline/depth_quads"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .build();
-   private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/esp_logo"))
-      .withCull(false)
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withDepthWrite(false)
-      .build();
-   private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/decal"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .build();
-   private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/glow_add"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .withBlend(BlendFunction.LIGHTNING)
-      .build();
-   private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/glow_add_xray"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withBlend(BlendFunction.LIGHTNING)
-      .build();
    public static final String[] GLOW_KINDS = new String[]{"dot", "spark", "ribbon", "ring", "puff", "flake"};
-   private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/glow_tint"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .withBlend(BlendFunction.TRANSLUCENT)
-      .build();
-   private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/glow_tint_xray"))
-      .withCull(false)
-      .withDepthWrite(false)
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withBlend(BlendFunction.TRANSLUCENT)
-      .build();
    private static final RenderLayer[] GLOW = new RenderLayer[GLOW_KINDS.length * 4];
    private static boolean glowTextures;
    private final VertexConsumer[] glowBuffers = new VertexConsumer[GLOW_KINDS.length * 4];
@@ -153,7 +97,7 @@ public class Render3D {
 
                      for (int var16 = 0; var16 < var5; var16++) {
                         for (int var17 = 0; var17 < var5; var17++) {
-                           int var18 = var1.method_61940(var6 * var5 + var16, var7 * var5 + var17);
+                           int var18 = Imagem.lerArgb(var1, var6 * var5 + var16, var7 * var5 + var17);
                            int var19 = var18 >>> 24;
                            var8 += var19;
                            var10 += (long)(var18 >> 16 & 0xFF) * var19;
@@ -167,7 +111,7 @@ public class Render3D {
                      int var26 = var8 == 0L ? 255 : (int)(var10 / var8);
                      int var27 = var8 == 0L ? 255 : (int)(var12 / var8);
                      int var20 = var8 == 0L ? 255 : (int)(var14 / var8);
-                     var4.method_61941(var6, var7, var25 << 24 | var26 << 16 | var27 << 8 | var20);
+                     Imagem.gravarArgb(var4, var6, var7, var25 << 24 | var26 << 16 | var27 << 8 | var20);
                   }
                }
 
@@ -203,18 +147,7 @@ public class Render3D {
                NativeImage var8 = new NativeImage(var3.getWidth(), var3.getHeight(), false);
                var8.copyFrom(var3);
                Smooth.register(var7, var8);
-               var1[var5] = RenderLayer.method_75940(
-                  "sober_decal_" + var4 + "_" + var6,
-                  class_12247.method_75927(DECAL_PIPELINE)
-                     .method_76560(
-                        "Sampler0",
-                        var7,
-                        () -> RenderSystem.getSamplerCache()
-                           .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                     )
-                     .method_75937()
-                     .method_75938()
-               );
+               var1[var5] = Camadas.textura("sober_decal_" + var4 + "_" + var6, var7, false, false, true);
             }
 
             var3.close();
@@ -240,7 +173,7 @@ public class Render3D {
             long var12 = 0L;
 
             for (int var14 = 0; var14 < 4; var14++) {
-               int var15 = var0.method_61940(Math.min(var0.getWidth() - 1, var5 * 2 + (var14 & 1)), Math.min(var0.getHeight() - 1, var4 * 2 + (var14 >> 1)));
+               int var15 = Imagem.lerArgb(var0, Math.min(var0.getWidth() - 1, var5 * 2 + (var14 & 1)), Math.min(var0.getHeight() - 1, var4 * 2 + (var14 >> 1)));
                int var16 = var15 >>> 24;
                var6 += var16;
                var8 += (long)(var15 >> 16 & 0xFF) * var16;
@@ -251,7 +184,7 @@ public class Render3D {
             int var17 = var6 == 0L ? 0 : (int)(var8 / var6);
             int var18 = var6 == 0L ? 0 : (int)(var10 / var6);
             int var19 = var6 == 0L ? 0 : (int)(var12 / var6);
-            var3.method_61941(var5, var4, (int)(var6 / 4L) << 24 | var17 << 16 | var18 << 8 | var19);
+            Imagem.gravarArgb(var3, var5, var4, (int)(var6 / 4L) << 24 | var17 << 16 | var18 << 8 | var19);
          }
       }
 
@@ -274,7 +207,7 @@ public class Render3D {
                }
             }
 
-            VertexConsumer var35 = this.immediate.method_73477(var13[var16]);
+            VertexConsumer var35 = this.immediate.getBuffer(var13[var16]);
             int var18 = var12.packed();
             double var19 = var8 / 2.0;
             double[][] var21 = new double[][]{{-var19, -var19, 0.0, 0.0}, {-var19, var19, 0.0, 1.0}, {var19, var19, 1.0, 1.0}, {var19, -var19, 1.0, 0.0}};
@@ -324,7 +257,7 @@ public class Render3D {
    public VertexConsumer glow(int var1, boolean var2, boolean var3) {
       int var4 = (var1 * 2 + (var2 ? 1 : 0)) * 2 + (var3 ? 1 : 0);
       if (this.glowBuffers[var4] == null) {
-         this.glowBuffers[var4] = this.immediate.method_73477(GLOW[var4]);
+         this.glowBuffers[var4] = this.immediate.getBuffer(GLOW[var4]);
       }
 
       return this.glowBuffers[var4];
@@ -392,13 +325,13 @@ public class Render3D {
    private VertexConsumer lineQuads() {
       if (this.depthTest) {
          if (this.depthLineQuads == null) {
-            this.depthLineQuads = this.immediate.method_73477(DEPTH_LINE_QUADS);
+            this.depthLineQuads = this.immediate.getBuffer(DEPTH_LINE_QUADS);
          }
 
          return this.depthLineQuads;
       } else {
          if (this.lineQuads == null) {
-            this.lineQuads = this.immediate.method_73477(LINE_QUADS);
+            this.lineQuads = this.immediate.getBuffer(LINE_QUADS);
          }
 
          return this.lineQuads;
@@ -583,7 +516,7 @@ public class Render3D {
             }
          }
 
-         VertexConsumer var33 = this.immediate.method_73477(LOGOS[var14]);
+         VertexConsumer var33 = this.immediate.getBuffer(LOGOS[var14]);
          int var16 = var11.packed();
          double var17 = var7 / 2.0;
          double[][] var19 = new double[][]{{-var17, -var17, 0.0, 0.0}, {-var17, var17, 0.0, 1.0}, {var17, var17, 1.0, 1.0}, {var17, -var17, 1.0, 0.0}};
@@ -860,13 +793,13 @@ public class Render3D {
    private VertexConsumer quads() {
       if (this.depthTest) {
          if (this.depthQuads == null) {
-            this.depthQuads = this.immediate.method_73477(DEPTH_QUADS);
+            this.depthQuads = this.immediate.getBuffer(DEPTH_QUADS);
          }
 
          return this.depthQuads;
       } else {
          if (this.quads == null) {
-            this.quads = this.immediate.method_73477(QUADS);
+            this.quads = this.immediate.getBuffer(QUADS);
          }
 
          return this.quads;
@@ -1013,42 +946,19 @@ public class Render3D {
             Identifier var2 = Identifier.of("sober", "dynamic/glow_" + GLOW_KINDS[var0]);
             boolean var3 = (var1 & 2) != 0;
             boolean var4 = (var1 & 1) != 0;
-            GLOW[var0 * 4 + var1] = RenderLayer.method_75940(
-               "sober_glow_" + GLOW_KINDS[var0] + (var3 ? "_xray" : "") + (var4 ? "_tint" : ""),
-               class_12247.method_75927(var4 ? (var3 ? TINT_XRAY_PIPELINE : TINT_PIPELINE) : (var3 ? GLOW_XRAY_PIPELINE : GLOW_PIPELINE))
-                  .method_76560(
-                     "Sampler0",
-                     var2,
-                     () -> RenderSystem.getSamplerCache()
-                        .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                  )
-                  .method_75937()
-                  .method_75938()
-            );
+            GLOW[var0 * 4 + var1] = Camadas.textura(
+               "sober_glow_" + GLOW_KINDS[var0] + (var3 ? "_xray" : "") + (var4 ? "_tint" : ""), var2, var3, !var4, true);
          }
       }
 
       for (int var5 = 0; var5 < LOGO_SIZES.length; var5++) {
          Identifier var6 = Identifier.of("sober", "dynamic/logo_mask_" + LOGO_SIZES[var5]);
-         LOGOS[var5] = RenderLayer.method_75940(
-            "sober_logo_" + LOGO_SIZES[var5],
-            class_12247.method_75927(LOGO_PIPELINE)
-               .method_76560(
-                  "Sampler0",
-                  var6,
-                  () -> RenderSystem.getSamplerCache()
-                     .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-               )
-               .method_75937()
-               .method_75938()
-         );
+         LOGOS[var5] = Camadas.textura("sober_logo_" + LOGO_SIZES[var5], var6, true, false, true);
       }
 
-      DEPTH_QUADS = RenderLayer.method_75940("sober_depth_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75938());
-      QUADS = RenderLayer.method_75940("sober_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-      LINE_QUADS = RenderLayer.method_75940("sober_line_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-      DEPTH_LINE_QUADS = RenderLayer.method_75940(
-         "sober_depth_line_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75930(class_12245.field_63976).method_75937().method_75938()
-      );
+      DEPTH_QUADS = Camadas.cor("sober_depth_quads", false, false, false);
+      QUADS = Camadas.cor("sober_quads", true, true, false);
+      LINE_QUADS = Camadas.cor("sober_line_quads", true, true, false);
+      DEPTH_LINE_QUADS = Camadas.cor("sober_depth_line_quads", false, true, true);
    }
 }

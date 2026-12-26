@@ -16,81 +16,6 @@ import net.minecraft.class_10889;
                     ^
   symbol:   class class_10889
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:3: error: package com.mojang.blaze3d.pipeline does not exist
-import com.mojang.blaze3d.pipeline.BlendFunction;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:4: error: package com.mojang.blaze3d.pipeline does not exist
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:5: error: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-                                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:6: error: cannot find symbol
-import com.mojang.blaze3d.platform.DepthTestFunction;
-                                  ^
-  symbol:   class DepthTestFunction
-  location: package com.mojang.blaze3d.platform
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:8: error: package com.mojang.blaze3d.textures does not exist
-import com.mojang.blaze3d.textures.AddressMode;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:9: error: package com.mojang.blaze3d.textures does not exist
-import com.mojang.blaze3d.textures.FilterMode;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:17: error: cannot find symbol
-import net.minecraft.class_10799;
-                    ^
-  symbol:   class class_10799
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:18: error: cannot find symbol
-import net.minecraft.class_12245;
-                    ^
-  symbol:   class class_12245
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:19: error: cannot find symbol
-import net.minecraft.class_12247;
-                    ^
-  symbol:   class class_12247
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-   private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-   private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-   private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-   private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-   private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-   private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-   private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-   private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Render3D
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:190: error: cannot find symbol
       public void method_68513(Random var1, List<class_10889> var2) {
                                                  ^
@@ -3256,336 +3181,6 @@ import net.minecraft.class_11228;
                                              ^
   symbol:   method $values()
   location: class Category
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:36: error: cannot find symbol
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                             ^
-  symbol:   variable DepthTestFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-   private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                   ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-   private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                             ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-   private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                        ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-   private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                         ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-   private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                                   ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-   private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                              ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:47: error: cannot find symbol
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                             ^
-  symbol:   variable DepthTestFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-   private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                  ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-   private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                            ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-   private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                       ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-   private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                   ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-   private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                             ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-   private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                        ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:59: error: cannot find symbol
-      .withBlend(BlendFunction.LIGHTNING)
-                 ^
-  symbol:   variable BlendFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-   private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                  ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-   private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                            ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-   private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                       ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:66: error: cannot find symbol
-      .withBlend(BlendFunction.LIGHTNING)
-                 ^
-  symbol:   variable BlendFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:65: error: cannot find symbol
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                             ^
-  symbol:   variable DepthTestFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-   private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                       ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-   private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                                 ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-   private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                            ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:73: error: cannot find symbol
-      .withBlend(BlendFunction.TRANSLUCENT)
-                 ^
-  symbol:   variable BlendFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-   private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                  ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-   private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                            ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-   private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                       ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:80: error: cannot find symbol
-      .withBlend(BlendFunction.TRANSLUCENT)
-                 ^
-  symbol:   variable BlendFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:79: error: cannot find symbol
-      .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                             ^
-  symbol:   variable DepthTestFunction
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-   private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                       ^
-  symbol:   class Snippet
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-   private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                                 ^
-  symbol:   variable class_10799
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-   private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                            ^
-  symbol:   variable RenderPipeline
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:156: error: cannot find symbol
-                           int var18 = var1.method_61940(var6 * var5 + var16, var7 * var5 + var17);
-                                           ^
-  symbol:   method method_61940(int,int)
-  location: variable var1 of type NativeImage
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:170: error: cannot find symbol
-                     var4.method_61941(var6, var7, var25 << 24 | var26 << 16 | var27 << 8 | var20);
-                         ^
-  symbol:   method method_61941(int,int,int)
-  location: variable var4 of type NativeImage
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:208: error: cannot find symbol
-                  class_12247.method_75927(DECAL_PIPELINE)
-                  ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                           .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                         ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                           .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                    ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                           .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                               ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                           .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                                  ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:212: error: cannot find symbol
-                        () -> RenderSystem.getSamplerCache()
-                                          ^
-  symbol:   method getSamplerCache()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:243: error: cannot find symbol
-               int var15 = var0.method_61940(Math.min(var0.getWidth() - 1, var5 * 2 + (var14 & 1)), Math.min(var0.getHeight() - 1, var4 * 2 + (var14 >> 1)));
-                               ^
-  symbol:   method method_61940(int,int)
-  location: variable var0 of type NativeImage
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:254: error: cannot find symbol
-            var3.method_61941(var5, var4, (int)(var6 / 4L) << 24 | var17 << 16 | var18 << 8 | var19);
-                ^
-  symbol:   method method_61941(int,int,int)
-  location: variable var3 of type NativeImage
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:277: error: cannot find symbol
-            VertexConsumer var35 = this.immediate.method_73477(var13[var16]);
-                                                 ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:327: error: cannot find symbol
-         this.glowBuffers[var4] = this.immediate.method_73477(GLOW[var4]);
-                                                ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:395: error: cannot find symbol
-            this.depthLineQuads = this.immediate.method_73477(DEPTH_LINE_QUADS);
-                                                ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:401: error: cannot find symbol
-            this.lineQuads = this.immediate.method_73477(LINE_QUADS);
-                                           ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:586: error: cannot find symbol
-         VertexConsumer var33 = this.immediate.method_73477(LOGOS[var14]);
-                                              ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:863: error: cannot find symbol
-            this.depthQuads = this.immediate.method_73477(DEPTH_QUADS);
-                                            ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:869: error: cannot find symbol
-            this.quads = this.immediate.method_73477(QUADS);
-                                       ^
-  symbol:   method method_73477(RenderLayer)
-  location: variable immediate of type Immediate
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1018: error: cannot find symbol
-               class_12247.method_75927(var4 ? (var3 ? TINT_XRAY_PIPELINE : TINT_PIPELINE) : (var3 ? GLOW_XRAY_PIPELINE : GLOW_PIPELINE))
-               ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                        .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                      ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                        .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                 ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                        .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                            ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                        .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                               ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1022: error: cannot find symbol
-                     () -> RenderSystem.getSamplerCache()
-                                       ^
-  symbol:   method getSamplerCache()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1035: error: cannot find symbol
-            class_12247.method_75927(LOGO_PIPELINE)
-            ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                     .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                   ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                     .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                              ^
-  symbol:   variable AddressMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                     .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                         ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                     .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                            ^
-  symbol:   variable FilterMode
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1039: error: cannot find symbol
-                  () -> RenderSystem.getSamplerCache()
-                                    ^
-  symbol:   method getSamplerCache()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1047: error: cannot find symbol
-      DEPTH_QUADS = RenderLayer.method_75940("sober_depth_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75938());
-                                                                  ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1048: error: cannot find symbol
-      QUADS = RenderLayer.method_75940("sober_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-                                                      ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1049: error: cannot find symbol
-      LINE_QUADS = RenderLayer.method_75940("sober_line_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-                                                                ^
-  symbol:   variable class_12247
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1051: error: cannot find symbol
-         "sober_depth_line_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75930(class_12245.field_63976).method_75937().method_75938()
-                                                                                               ^
-  symbol:   variable class_12245
-  location: class Render3D
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1051: error: cannot find symbol
-         "sober_depth_line_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75930(class_12245.field_63976).method_75937().method_75938()
-                                   ^
-  symbol:   variable class_12247
-  location: class Render3D
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Landing.java:48: error: cannot find symbol
       if (var0.method_73183() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
               ^
@@ -8910,6 +8505,16 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                             ^
   symbol:   method getSamplerCache()
   location: class RenderSystem
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
+                .program(POSITION_COLOR_PROGRAM)
+                         ^
+  symbol:   variable POSITION_COLOR_PROGRAM
+  location: class Camadas
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
+                .program(POSITION_TEXTURE_COLOR_PROGRAM)
+                         ^
+  symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
+  location: class Camadas
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:23: error: cannot find symbol
          new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
                                                                 ^
@@ -9083,10 +8688,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1,922 errors
+1,841 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798325237431.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798325904473.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -9660,76 +9265,6 @@ Execution failed for task ':compileJava'.
                                                ^
     symbol:   method $values()
     location: class Category
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:156: error: cannot find symbol
-                             int var18 = var1.method_61940(var6 * var5 + var16, var7 * var5 + var17);
-                                             ^
-    symbol:   method method_61940(int,int)
-    location: variable var1 of type NativeImage
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:170: error: cannot find symbol
-                       var4.method_61941(var6, var7, var25 << 24 | var26 << 16 | var27 << 8 | var20);
-                           ^
-    symbol:   method method_61941(int,int,int)
-    location: variable var4 of type NativeImage
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:212: error: cannot find symbol
-                          () -> RenderSystem.getSamplerCache()
-                                            ^
-    symbol:   method getSamplerCache()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:243: error: cannot find symbol
-                 int var15 = var0.method_61940(Math.min(var0.getWidth() - 1, var5 * 2 + (var14 & 1)), Math.min(var0.getHeight() - 1, var4 * 2 + (var14 >> 1)));
-                                 ^
-    symbol:   method method_61940(int,int)
-    location: variable var0 of type NativeImage
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:254: error: cannot find symbol
-              var3.method_61941(var5, var4, (int)(var6 / 4L) << 24 | var17 << 16 | var18 << 8 | var19);
-                  ^
-    symbol:   method method_61941(int,int,int)
-    location: variable var3 of type NativeImage
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:277: error: cannot find symbol
-              VertexConsumer var35 = this.immediate.method_73477(var13[var16]);
-                                                   ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:327: error: cannot find symbol
-           this.glowBuffers[var4] = this.immediate.method_73477(GLOW[var4]);
-                                                  ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:395: error: cannot find symbol
-              this.depthLineQuads = this.immediate.method_73477(DEPTH_LINE_QUADS);
-                                                  ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:401: error: cannot find symbol
-              this.lineQuads = this.immediate.method_73477(LINE_QUADS);
-                                             ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:586: error: cannot find symbol
-           VertexConsumer var33 = this.immediate.method_73477(LOGOS[var14]);
-                                                ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:863: error: cannot find symbol
-              this.depthQuads = this.immediate.method_73477(DEPTH_QUADS);
-                                              ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:869: error: cannot find symbol
-              this.quads = this.immediate.method_73477(QUADS);
-                                         ^
-    symbol:   method method_73477(RenderLayer)
-    location: variable immediate of type Immediate
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1022: error: cannot find symbol
-                       () -> RenderSystem.getSamplerCache()
-                                         ^
-    symbol:   method getSamplerCache()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1039: error: cannot find symbol
-                    () -> RenderSystem.getSamplerCache()
-                                      ^
-    symbol:   method getSamplerCache()
-    location: class RenderSystem
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Landing.java:48: error: cannot find symbol
         if (var0.method_73183() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
                 ^
@@ -12055,66 +11590,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_10889
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:6: error: cannot find symbol
-  import com.mojang.blaze3d.platform.DepthTestFunction;
-                                    ^
-    symbol:   class DepthTestFunction
-    location: package com.mojang.blaze3d.platform
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:17: error: cannot find symbol
-  import net.minecraft.class_10799;
-                      ^
-    symbol:   class class_10799
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:18: error: cannot find symbol
-  import net.minecraft.class_12245;
-                      ^
-    symbol:   class class_12245
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:19: error: cannot find symbol
-  import net.minecraft.class_12247;
-                      ^
-    symbol:   class class_12247
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-     private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-     private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-     private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-     private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-     private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-     private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-     private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-     private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Render3D
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:190: error: cannot find symbol
         public void method_68513(Random var1, List<class_10889> var2) {
                                                    ^
@@ -14535,266 +14010,6 @@ Execution failed for task ':compileJava'.
                                                                                                   ^
     symbol:   variable class_10725
     location: class Shape
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:36: error: cannot find symbol
-        .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                               ^
-    symbol:   variable DepthTestFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-     private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                     ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-     private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                               ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:33: error: cannot find symbol
-     private static final RenderPipeline QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                          ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-     private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                           ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-     private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                                                     ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:39: error: cannot find symbol
-     private static final RenderPipeline DEPTH_QUADS_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56860})
-                                                                ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:47: error: cannot find symbol
-        .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                               ^
-    symbol:   variable DepthTestFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-     private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                    ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-     private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                              ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:44: error: cannot find symbol
-     private static final RenderPipeline LOGO_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                         ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-     private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                     ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-     private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                               ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:50: error: cannot find symbol
-     private static final RenderPipeline DECAL_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                          ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:59: error: cannot find symbol
-        .withBlend(BlendFunction.LIGHTNING)
-                   ^
-    symbol:   variable BlendFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-     private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                    ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-     private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                              ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:55: error: cannot find symbol
-     private static final RenderPipeline GLOW_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                         ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:66: error: cannot find symbol
-        .withBlend(BlendFunction.LIGHTNING)
-                   ^
-    symbol:   variable BlendFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:65: error: cannot find symbol
-        .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                               ^
-    symbol:   variable DepthTestFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-     private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                         ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-     private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                                   ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:61: error: cannot find symbol
-     private static final RenderPipeline GLOW_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                              ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:73: error: cannot find symbol
-        .withBlend(BlendFunction.TRANSLUCENT)
-                   ^
-    symbol:   variable BlendFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-     private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                    ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-     private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                              ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:69: error: cannot find symbol
-     private static final RenderPipeline TINT_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                         ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:80: error: cannot find symbol
-        .withBlend(BlendFunction.TRANSLUCENT)
-                   ^
-    symbol:   variable BlendFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:79: error: cannot find symbol
-        .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-                               ^
-    symbol:   variable DepthTestFunction
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-     private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                         ^
-    symbol:   class Snippet
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-     private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                                   ^
-    symbol:   variable class_10799
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:75: error: cannot find symbol
-     private static final RenderPipeline TINT_XRAY_PIPELINE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                              ^
-    symbol:   variable RenderPipeline
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:208: error: cannot find symbol
-                    class_12247.method_75927(DECAL_PIPELINE)
-                    ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                             .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                           ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                             .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                      ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                             .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                 ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:213: error: cannot find symbol
-                             .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                                    ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1018: error: cannot find symbol
-                 class_12247.method_75927(var4 ? (var3 ? TINT_XRAY_PIPELINE : TINT_PIPELINE) : (var3 ? GLOW_XRAY_PIPELINE : GLOW_PIPELINE))
-                 ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                          .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                        ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                          .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                   ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                          .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                              ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1023: error: cannot find symbol
-                          .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                                 ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1035: error: cannot find symbol
-              class_12247.method_75927(LOGO_PIPELINE)
-              ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                       .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                     ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                       .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                ^
-    symbol:   variable AddressMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                       .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                           ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1040: error: cannot find symbol
-                       .method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-                                                                                                              ^
-    symbol:   variable FilterMode
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1047: error: cannot find symbol
-        DEPTH_QUADS = RenderLayer.method_75940("sober_depth_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75938());
-                                                                    ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1048: error: cannot find symbol
-        QUADS = RenderLayer.method_75940("sober_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-                                                        ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1049: error: cannot find symbol
-        LINE_QUADS = RenderLayer.method_75940("sober_line_quads", class_12247.method_75927(QUADS_PIPELINE).method_75937().method_75938());
-                                                                  ^
-    symbol:   variable class_12247
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1051: error: cannot find symbol
-           "sober_depth_line_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75930(class_12245.field_63976).method_75937().method_75938()
-                                                                                                 ^
-    symbol:   variable class_12245
-    location: class Render3D
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:1051: error: cannot find symbol
-           "sober_depth_line_quads", class_12247.method_75927(DEPTH_QUADS_PIPELINE).method_75930(class_12245.field_63976).method_75937().method_75938()
-                                     ^
-    symbol:   variable class_12247
-    location: class Render3D
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/f.java:69: error: cannot find symbol
         Builder var2 = RenderPipeline.builder(new Snippet[0])
         ^
@@ -17500,6 +16715,16 @@ Execution failed for task ':compileJava'.
                                                                                                                                        ^
     symbol:   variable FilterMode
     location: class Texture
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:19: error: cannot find symbol
+                  .program(POSITION_COLOR_PROGRAM)
+                           ^
+    symbol:   variable POSITION_COLOR_PROGRAM
+    location: class Camadas
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Camadas.java:32: error: cannot find symbol
+                  .program(POSITION_TEXTURE_COLOR_PROGRAM)
+                           ^
+    symbol:   variable POSITION_TEXTURE_COLOR_PROGRAM
+    location: class Camadas
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:23: error: cannot find symbol
            new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
                                                                   ^
@@ -17608,21 +16833,6 @@ Execution failed for task ':compileJava'.
                      ^
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:3: error: package com.mojang.blaze3d.pipeline does not exist
-  import com.mojang.blaze3d.pipeline.BlendFunction;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:4: error: package com.mojang.blaze3d.pipeline does not exist
-  import com.mojang.blaze3d.pipeline.RenderPipeline;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:5: error: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
-  import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-                                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:8: error: package com.mojang.blaze3d.textures does not exist
-  import com.mojang.blaze3d.textures.AddressMode;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/Render3D.java:9: error: package com.mojang.blaze3d.textures does not exist
-  import com.mojang.blaze3d.textures.FilterMode;
-                                    ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/f.java:3: error: package com.mojang.blaze3d.buffers does not exist
   import com.mojang.blaze3d.buffers.GpuBuffer;
                                    ^
@@ -18171,11 +17381,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GuiQuads.java:69: error: scissorStack has private access in DrawContext
            ScreenRect var6 = var1.scissorStack.method_70863();
                                  ^
-  1,922 errors
+  1,841 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 18s
+BUILD FAILED in 34s
 1 actionable task: 1 executed

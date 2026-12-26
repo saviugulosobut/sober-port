@@ -1,47 +1,47 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 2147 em 216 arquivos
+Erros: 2067 em 216 arquivos
 
 ## Simbolos ausentes
 
-- 59: variable class_10799
-- 58: class RenderPipeline
+- 51: variable class_10799
+- 50: class RenderPipeline
 - 39: class GpuTextureView
 - 35: class class_10055
 - 34: variable class_10789
 - 31: class GpuDevice
 - 29: method method_71639()
-- 27: class Snippet
-- 27: variable RenderPipeline
 - 25: class GpuBufferSlice
 - 24: class CommandEncoder
-- 24: method method_61941(int,int,int)
 - 23: class class_11659
 - 23: class class_10185
 - 23: variable class_5596
 - 23: method getDevice()
-- 21: class class_10799
+- 22: method method_61941(int,int,int)
 - 21: class RenderPass
 - 21: class GpuBuffer
 - 21: class class_10255
 - 21: method method_73189()
-- 20: variable DepthTestFunction
-- 20: variable FilterMode
-- 19: method getSamplerCache()
+- 20: class class_10799
+- 19: class Snippet
+- 19: variable RenderPipeline
 - 19: method method_71156()
 - 18: method method_67532()
 - 18: method method_15374(float)
 - 17: class class_12137
-- 16: variable BlendFunction
+- 17: variable FilterMode
+- 16: variable DepthTestFunction
+- 16: method getSamplerCache()
 - 15: method method_15362(float)
 - 14: method method_61496(int)
 - 14: variable class_9848
-- 12: class DepthTestFunction
 - 12: class GpuQuery
 - 12: class class_10017
 - 12: method method_15987(Window,int)
+- 12: variable BlendFunction
 - 12: method method_51433(TextRenderer,String,int,int,int,boolean)
 - 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
+- 11: class DepthTestFunction
 - 11: class class_10789
 - 11: class GpuTexture
 - 11: class class_11721
@@ -55,16 +55,12 @@ Erros: 2147 em 216 arquivos
 - 8: class class_9960
 - 8: class VertexFormatElement
 - 8: class class_12075
-- 8: method method_61940(int,int)
 - 8: variable field_60033
 - 8: variable field_54155
 - 8: method method_4495()
 - 7: class class_9925
 - 7: class class_9922
 - 7: class class_11231
-- 7: variable class_12247
-- 7: variable AddressMode
-- 7: method method_73477(RenderLayer)
 - 7: variable Std140Builder
 - 7: class EndMain
 - 7: variable class_12249
@@ -80,7 +76,7 @@ Erros: 2147 em 216 arquivos
 - 6: variable field_6017
 - 6: method method_1417(TeclaInput)
 - 6: method method_1433(CliqueInput)
-- 5: class class_12247
+- 6: method method_61940(int,int)
 - 5: class class_11419
 - 5: variable field_54196
 - 5: method method_71659()
@@ -89,6 +85,7 @@ Erros: 2147 em 216 arquivos
 - 5: method method_63535(Identifier)
 - 5: method method_71048()
 - 4: class class_10889
+- 4: class class_12247
 - 4: class class_11245
 - 4: class class_11228
 - 4: class class_11540
@@ -104,14 +101,17 @@ Erros: 2147 em 216 arquivos
 - 4: method method_68274(int)
 - 4: method getDynamicUniforms()
 - 4: method method_31924()
+- 4: variable AddressMode
+- 4: variable VertexFormatElement
+- 4: method name()
 
 ## Mensagens
 
-- 1583: cannot find symbol
-- 78: package com.mojang.blaze3d.textures does not exist
-- 58: package com.mojang.blaze3d.pipeline does not exist
+- 1513: cannot find symbol
+- 74: package com.mojang.blaze3d.textures does not exist
+- 54: package com.mojang.blaze3d.pipeline does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
-- 34: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
+- 32: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
 - 28: package com.mojang.blaze3d.vertex.VertexFormat does not exist
 - 16: package net.fabricmc.fabric.api.client.rendering.v1.world does not exist
 - 16: package net.fabricmc.fabric.api.client.rendering.v1.world.WorldRenderEvents does not exist
@@ -151,7 +151,6 @@ Erros: 2147 em 216 arquivos
 ## Arquivos
 
 - 117: src/main/java/dusk/air/g.java
-- 82: src/main/java/dev/sober/render/Render3D.java
 - 73: src/main/java/dusk/air/u.java
 - 69: src/main/java/dusk/light/s.java
 - 67: src/main/java/dusk/wave/f.java
@@ -324,6 +323,7 @@ Erros: 2147 em 216 arquivos
 - 2: src/main/java/dev/sober/combat/AutoInvTotemModule.java
 - 2: src/main/java/dev/sober/util/SeedWorld.java
 - 2: src/main/java/dev/sober/gui/BrandTextures.java
+- 2: src/main/java/dev/sober/compat/Camadas.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java
 - 2: src/main/java/dev/sober/mixin/EntityMixin.java
 - 2: src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java
