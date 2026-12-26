@@ -35,6 +35,7 @@ jobs:
       - name: Compilar (erros sao esperados)
         run: |
           mkdir -p reports
+          python3 tools/usos.py
           gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
           python3 tools/resumo.py
           python3 tools/trecho.py
