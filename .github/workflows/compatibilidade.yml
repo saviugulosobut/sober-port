@@ -28,7 +28,8 @@ jobs:
         run: |
           mkdir -p reports
           python3 tools/portar_matrizes.py
-          python3 tools/usos_entrada.py
+          python3 tools/portar_entrada.py
+          bash tools/nomes.sh
       - name: Compilar (erros sao esperados)
         run: |
           gradle compileJava --no-daemon --console=plain > reports/compile.log 2>&1 || true
@@ -39,6 +40,6 @@ jobs:
           git config user.name github-actions
           git config user.email github-actions@users.noreply.github.com
           git add reports src
-          git diff --cached --quiet || git commit -m "Relatorio de compatibilidade 1.21.1"
+          git diff --cached --quiet || git commit -m "Etapa 2: entrada e relatorio"
           git pull --rebase
           git push
