@@ -21,7 +21,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientChunkEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientChunkEvents.Load;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayConnectionEvents.Disconnect;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.minecraft.block.BlockState;
@@ -62,13 +62,13 @@ public final class BaseFindingPort implements ClientModInitializer {
          }
       });
       ClientPlayConnectionEvents.DISCONNECT.register((Disconnect)(var0, var1) -> LightLeak.clear());
-      HudElementRegistry.addLast(Identifier.of("sober", "ported_sus_chunks"), (var0, var1) -> {
+      HudRenderCallback.EVENT.register((var0, var1) -> {
          try {
             SusChunks.renderHud(var0);
          } catch (RuntimeException var3x) {
          }
       });
-      HudElementRegistry.addLast(Identifier.of("sober", "sc_hud"), (var0, var1) -> {
+      HudRenderCallback.EVENT.register((var0, var1) -> {
          try {
             ScWidgets.render(var0);
          } catch (RuntimeException var3x) {

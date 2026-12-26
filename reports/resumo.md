@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 2006 em 213 arquivos
+Erros: 1999 em 213 arquivos
 
 ## Simbolos ausentes
 
@@ -107,7 +107,7 @@ Erros: 2006 em 213 arquivos
 
 ## Mensagens
 
-- 1502: cannot find symbol
+- 1499: cannot find symbol
 - 74: package com.mojang.blaze3d.textures does not exist
 - 54: package com.mojang.blaze3d.pipeline does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
@@ -123,7 +123,6 @@ Erros: 2006 em 213 arquivos
 - 6: type Model does not take parameters
 - 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
-- 4: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
 - 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
@@ -147,6 +146,7 @@ Erros: 2006 em 213 arquivos
 - 2: package net.minecraft.class_2568 does not exist
 - 2: package net.minecraft.class_12185 does not exist
 - 2: package net.minecraft.class_342 does not exist
+- 2: package net.minecraft.class_304 does not exist
 
 ## Arquivos
 
@@ -180,11 +180,11 @@ Erros: 2006 em 213 arquivos
 - 19: src/main/java/dusk/Username.java
 - 19: src/main/java/dev/sober/gui/GuiQuads.java
 - 19: src/main/java/dev/sober/gui/SdfText.java
-- 17: src/main/java/dusk/cord/ClientWidgets.java
 - 16: src/main/java/dusk/Plates.java
 - 15: src/main/java/dev/sober/gui/CrispText.java
 - 15: src/main/java/dev/sober/gui/ScWidgets.java
 - 14: src/main/java/dusk/air/l.java
+- 14: src/main/java/dusk/cord/ClientWidgets.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/airhooks/M1788.java
@@ -203,7 +203,6 @@ Erros: 2006 em 213 arquivos
 - 9: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 9: src/main/java/dev/sober/modules/ClickTp.java
 - 9: src/main/java/dev/sober/combat/SpearSwapModule.java
-- 8: src/main/java/dusk/bridge/BaseFindingPort.java
 - 8: src/main/java/dusk/cord/input/GlassAccess.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
 - 8: src/main/java/dusk/lighthooks/M1671.java
@@ -254,6 +253,7 @@ Erros: 2006 em 213 arquivos
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/feather/t.java
+- 4: src/main/java/dusk/bridge/BaseFindingPort.java
 - 4: src/main/java/dusk/mix/Shine.java
 - 4: src/main/java/dusk/wearhooks/M1791.java
 - 4: src/main/java/dusk/wearhooks/M1423.java

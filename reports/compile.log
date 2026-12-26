@@ -179,9 +179,6 @@ import com.mojang.blaze3d.buffers.GpuBufferSlice;
                                                                               ^
   symbol:   class GpuBufferSlice
   location: class i
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:24: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                      ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:5: error: cannot find symbol
 import com.mojang.authlib.yggdrasil.response.NameAndId;
                                             ^
@@ -1262,9 +1259,6 @@ import net.minecraft.class_10789;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:4: error: package com.mojang.blaze3d.pipeline does not exist
 import com.mojang.blaze3d.pipeline.RenderPipeline;
                                   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:37: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                      ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:41: error: cannot find symbol
 import net.minecraft.class_10799;
                     ^
@@ -3290,16 +3284,6 @@ import net.minecraft.class_11228;
                                                             ^
   symbol:   method method_15987(Window,int)
   location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:65: error: cannot find symbol
-      HudElementRegistry.addLast(Identifier.of("sober", "ported_sus_chunks"), (var0, var1) -> {
-      ^
-  symbol:   variable HudElementRegistry
-  location: class BaseFindingPort
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:71: error: cannot find symbol
-      HudElementRegistry.addLast(Identifier.of("sober", "sc_hud"), (var0, var1) -> {
-      ^
-  symbol:   variable HudElementRegistry
-  location: class BaseFindingPort
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:89: error: cannot find symbol
                   if (var0x.isActive()) {
                            ^
@@ -5006,11 +4990,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                          ^
   symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
   location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:550: error: cannot find symbol
-      HudElementRegistry.addLast(Identifier.of("sobercord", "widgets"), (g, t) -> this.draw(g));
-      ^
-  symbol:   variable HudElementRegistry
-  location: class ClientWidgets
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:788: error: cannot find symbol
          RenderPipeline pipe = class_10799.field_56883;
          ^
@@ -8558,10 +8537,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1,805 errors
+1,800 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798327544787.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798328145416.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -13995,16 +13974,6 @@ Execution failed for task ':compileJava'.
                                                                         ^
     symbol:   variable TextureFormat
     location: class f
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:65: error: cannot find symbol
-        HudElementRegistry.addLast(Identifier.of("sober", "ported_sus_chunks"), (var0, var1) -> {
-        ^
-    symbol:   variable HudElementRegistry
-    location: class BaseFindingPort
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:71: error: cannot find symbol
-        HudElementRegistry.addLast(Identifier.of("sober", "sc_hud"), (var0, var1) -> {
-        ^
-    symbol:   variable HudElementRegistry
-    location: class BaseFindingPort
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:97: error: cannot find symbol
                     ProfileResult var3x = var6.sessionService().fetchProfile(((NameAndId)var2x.get()).id(), true);
                                                                                ^
@@ -15030,11 +14999,6 @@ Execution failed for task ':compileJava'.
                                                              ^
     symbol:   variable FilterMode
     location: class Liquid
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:550: error: cannot find symbol
-        HudElementRegistry.addLast(Identifier.of("sobercord", "widgets"), (g, t) -> this.draw(g));
-        ^
-    symbol:   variable HudElementRegistry
-    location: class ClientWidgets
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:788: error: cannot find symbol
            RenderPipeline pipe = class_10799.field_56883;
            ^
@@ -16681,9 +16645,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/i.java:3: error: package com.mojang.blaze3d.buffers does not exist
   import com.mojang.blaze3d.buffers.GpuBufferSlice;
                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:24: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                        ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:3: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.BlendFunction;
                                     ^
@@ -16885,9 +16846,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:4: error: package com.mojang.blaze3d.pipeline does not exist
   import com.mojang.blaze3d.pipeline.RenderPipeline;
                                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:37: error: package net.fabricmc.fabric.api.client.rendering.v1.hud does not exist
-  import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
-                                                        ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:5: error: package com.mojang.blaze3d.buffers does not exist
   import com.mojang.blaze3d.buffers.GpuBufferSlice;
                                    ^
@@ -17121,11 +17079,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GuiQuads.java:69: error: scissorStack has private access in DrawContext
            ScreenRect var6 = var1.scissorStack.method_70863();
                                  ^
-  1,805 errors
+  1,800 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 33s
+BUILD FAILED in 22s
 1 actionable task: 1 executed

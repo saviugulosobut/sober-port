@@ -34,7 +34,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.ClientStopping;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents.EndTick;
-import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
@@ -547,7 +547,7 @@ public final class ClientWidgets implements ClientModInitializer {
             this.trim(System.nanoTime());
          }
       });
-      HudElementRegistry.addLast(Identifier.of("sobercord", "widgets"), (g, t) -> this.draw(g));
+      HudRenderCallback.EVENT.register((g, t) -> this.draw(g));
    }
 
    private void save() {
