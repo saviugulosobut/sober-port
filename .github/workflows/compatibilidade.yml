@@ -12,11 +12,17 @@ on:
 permissions:
   contents: write
 
+# Uma execucao por vez, para os relatorios nao entrarem em conflito
+concurrency:
+  group: compatibilidade
+
 jobs:
   compilar:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: main
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
