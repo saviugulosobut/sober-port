@@ -65,7 +65,7 @@ final class BeatsCard {
                var12.popMatrix();
             }
 
-            float var13 = Math.max(1, var1.getWindow().method_4495());
+            float var13 = Math.max(1, (int)var1.getWindow().getScaleFactor());
             int var14 = var7 + 24;
             int var15 = 54 + var9 + 24;
             if (card.render(

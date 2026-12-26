@@ -70,7 +70,7 @@ final class ExactImage {
          var6.pushMatrix();
          var6.identity();
          var6.scale(1.0F / var8, 1.0F / var8);
-         var1.method_25293(class_10799.field_56883, this.current, var13, var14, 0.0F, 0.0F, var10, var11, this.texW, this.texH, this.texW, this.texH, var5);
+         dev.sober.compat.Gui2D.textura(var1, this.current, var13, var14, 0.0F, 0.0F, var10, var11, this.texW, this.texH, this.texW, this.texH, var5);
          var6.popMatrix();
       }
    }

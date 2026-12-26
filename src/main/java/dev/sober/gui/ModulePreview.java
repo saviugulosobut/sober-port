@@ -53,7 +53,7 @@ public final class ModulePreview {
 
    static void image(DrawContext var0, String var1, int var2, int var3, int var4, int var5, int var6) {
       Identifier var7 = images.computeIfAbsent(var1, var0x -> Identifier.of("dusk", "textures/preview/" + var0x + ".png"));
-      var0.method_25293(class_10799.field_56883, var7, var2, var3, 0.0F, 0.0F, var4, var5, 1, 1, 1, 1, var6);
+      dev.sober.compat.Gui2D.textura(var0, var7, var2, var3, 0.0F, 0.0F, var4, var5, 1, 1, 1, 1, var6);
    }
 
    public static void draw(DrawContext var0, Module var1, float var2, float var3, float var4, float var5, float var6) {

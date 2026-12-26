@@ -552,7 +552,7 @@ public final class MenuKit {
          var6.pushMatrix();
          var6.translate(var2 - var4 / 2.0F, var3 - var4 / 2.0F);
          var6.scale(var4 / 64.0F, var4 / 64.0F);
-         var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
+         dev.sober.compat.Gui2D.textura(var0, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
          var6.popMatrix();
       } else if (!var1.isEmpty()) {
          dev.sober.compat.Matriz2D var7 = dev.sober.compat.Matriz2D.of(var0);

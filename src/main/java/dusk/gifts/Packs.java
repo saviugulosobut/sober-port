@@ -81,7 +81,7 @@ public final class Packs {
             int dw = i == 1 ? w - r * 2 : r;
             int dh = j == 1 ? h - r * 2 : r;
             if (dw > 0 && dh > 0) {
-               g.method_25293(class_10799.field_56883, glass, x + dx, y + dy, i * 40.0F, j * 40.0F, dw, dh, 40, 40, 120, 120, on ? -1 : -813135736);
+               dev.sober.compat.Gui2D.textura(g, glass, x + dx, y + dy, i * 40.0F, j * 40.0F, dw, dh, 40, 40, 120, 120, on ? -1 : -813135736);
             }
          }
       }
@@ -116,7 +116,7 @@ public final class Packs {
       int tw = Reel.foil(i) ? 128 : 2048;
       int th = tw == 128 ? 128 : 1024;
       g.fill(x - 1, y - 1, x + w + 1, y + h + 1, -1);
-      g.method_25293(class_10799.field_56883, PackLoot.tex(i), x, y, 0.0F, 0.0F, w, h, tw, th, tw, th, -1);
+      dev.sober.compat.Gui2D.textura(g, PackLoot.tex(i), x, y, 0.0F, 0.0F, w, h, tw, th, tw, th, -1);
    }
 
    private void present(DrawContext g, int i, float x, float y, float size, int torn) {

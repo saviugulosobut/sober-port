@@ -93,7 +93,7 @@ final class MonoKit {
          dev.sober.compat.Matriz2D.of(var0).pushMatrix();
          dev.sober.compat.Matriz2D.of(var0).translate(var2, var3);
          dev.sober.compat.Matriz2D.of(var0).scale(var4 / 64.0F, var4 / 64.0F);
-         var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
+         dev.sober.compat.Gui2D.textura(var0, var5, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, -1);
          dev.sober.compat.Matriz2D.of(var0).popMatrix();
       } else {
          rect(var0, var2, var3, var4, var4, var4 / 4, -14935010);
@@ -107,7 +107,7 @@ final class MonoKit {
       dev.sober.compat.Matriz2D.of(var0).pushMatrix();
       dev.sober.compat.Matriz2D.of(var0).translate(var3, var4);
       dev.sober.compat.Matriz2D.of(var0).scale(var5 / 128.0F, var5 / 128.0F);
-      var0.method_25293(class_10799.field_56883, var8, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
+      dev.sober.compat.Gui2D.textura(var0, var8, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
       dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 
@@ -116,7 +116,7 @@ final class MonoKit {
       dev.sober.compat.Matriz2D.of(var0).pushMatrix();
       dev.sober.compat.Matriz2D.of(var0).translate(var2, var3);
       dev.sober.compat.Matriz2D.of(var0).scale(var4 / 16.0F, var4 / 16.0F);
-      var0.method_25293(class_10799.field_56883, var5, 0, 0, 0.0F, 0.0F, 16, 16, 16, 16, 16, 16, -1);
+      dev.sober.compat.Gui2D.textura(var0, var5, 0, 0, 0.0F, 0.0F, 16, 16, 16, 16, 16, 16, -1);
       dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 
@@ -129,7 +129,7 @@ final class MonoKit {
       dev.sober.compat.Matriz2D.of(var0).pushMatrix();
       dev.sober.compat.Matriz2D.of(var0).translate(var3, var4);
       dev.sober.compat.Matriz2D.of(var0).scale(var5 / 128.0F, var5 / 128.0F);
-      var0.method_25293(class_10799.field_56883, var7, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
+      dev.sober.compat.Gui2D.textura(var0, var7, 0, 0, 0.0F, 0.0F, 128, 128, 128, 128, 128, 128, var6);
       dev.sober.compat.Matriz2D.of(var0).popMatrix();
    }
 

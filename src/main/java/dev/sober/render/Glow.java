@@ -89,7 +89,7 @@ public final class Glow {
                   )
                   * 255.0
             );
-            var1.method_61941(var3, var2, var12 << 24 | 16777215);
+            dev.sober.compat.Imagem.gravarArgb(var1, var3, var2, var12 << 24 | 16777215);
          }
       }
 

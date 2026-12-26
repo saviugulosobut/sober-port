@@ -84,7 +84,7 @@ public final class BrandTextures {
 
             for (int dy = 0; dy < 2; dy++) {
                for (int dx = 0; dx < 2; dx++) {
-                  int c = src.method_61940(Math.min(src.getWidth() - 1, x * 2 + dx), Math.min(src.getHeight() - 1, y * 2 + dy));
+                  int c = dev.sober.compat.Imagem.lerArgb(src, Math.min(src.getWidth() - 1, x * 2 + dx), Math.min(src.getHeight() - 1, y * 2 + dy));
                   int ca = c >>> 24;
                   a += ca;
                   r += (long)(c >> 16 & 0xFF) * ca;
@@ -97,7 +97,7 @@ public final class BrandTextures {
             int outR = a == 0L ? 0 : (int)(r / a);
             int outG = a == 0L ? 0 : (int)(g / a);
             int outB = a == 0L ? 0 : (int)(b / a);
-            out.method_61941(x, y, outA << 24 | outR << 16 | outG << 8 | outB);
+            dev.sober.compat.Imagem.gravarArgb(out, x, y, outA << 24 | outR << 16 | outG << 8 | outB);
          }
       }
 

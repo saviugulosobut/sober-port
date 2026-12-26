@@ -67,7 +67,7 @@ public final class TracerHud {
                   var23 = (float)Math.sqrt(var21 * var21 + var22 * var22);
                }
 
-               float var37 = 1.0F / var1.getWindow().method_4495() * Math.max(1.0F, (float)var10[4]);
+               float var37 = 1.0F / (int)var1.getWindow().getScaleFactor() * Math.max(1.0F, (float)var10[4]);
                byte var25 = 10;
                float[] var26 = new float[var25];
                float[] var27 = new float[var25];

@@ -267,7 +267,7 @@ final class NvgCanvas {
          try {
             var6.translate(var2, var3);
             var6.scale(var4 / this.texW, var5 / this.texH);
-            var1.method_25293(class_10799.field_56883, this.id, 0, 0, 0.0F, 0.0F, this.texW, this.texH, this.texW, this.texH, this.texW, this.texH, -1);
+            dev.sober.compat.Gui2D.textura(var1, this.id, 0, 0, 0.0F, 0.0F, this.texW, this.texH, this.texW, this.texH, this.texW, this.texH, -1);
          } finally {
             var6.popMatrix();
          }
@@ -282,7 +282,7 @@ final class NvgCanvas {
             int var7 = var5 + var6 * 4;
             int var8 = var1.get(var7 + 3) & 255;
             if (var8 == 0) {
-               this.image.method_61941(var6, var4, 0);
+               dev.sober.compat.Imagem.gravarArgb(this.image, var6, var4, 0);
             } else {
                int var9 = var1.get(var7) & 255;
                int var10 = var1.get(var7 + 1) & 255;
@@ -293,7 +293,7 @@ final class NvgCanvas {
                   var11 = Math.min(255, (var11 * 255 + var8 / 2) / var8);
                }
 
-               this.image.method_61941(var6, var4, var8 << 24 | var9 << 16 | var10 << 8 | var11);
+               dev.sober.compat.Imagem.gravarArgb(this.image, var6, var4, var8 << 24 | var9 << 16 | var10 << 8 | var11);
             }
          }
       }

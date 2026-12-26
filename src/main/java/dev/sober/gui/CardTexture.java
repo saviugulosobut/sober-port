@@ -28,7 +28,7 @@ final class CardTexture {
             int g = rgba.get(i + 1) & 255;
             int b = rgba.get(i + 2) & 255;
             int a = rgba.get(i + 3) & 255;
-            image.method_61941(x, y, a << 24 | r << 16 | g << 8 | b);
+            dev.sober.compat.Imagem.gravarArgb(image, x, y, a << 24 | r << 16 | g << 8 | b);
          }
       }
 

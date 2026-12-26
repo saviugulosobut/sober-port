@@ -54,7 +54,7 @@ public final class SkinTab {
             int dw = i == 1 ? w - 2 * rad : rad;
             int dh = j == 1 ? h - 2 * rad : rad;
             if (dw > 0 && dh > 0) {
-               g.method_25293(class_10799.field_56883, surface, x + dx, y + dy, i * 40.0F, j * 40.0F, dw, dh, 40, 40, 120, 120, bg);
+               dev.sober.compat.Gui2D.textura(g, surface, x + dx, y + dy, i * 40.0F, j * 40.0F, dw, dh, 40, 40, 120, 120, bg);
             }
          }
       }
@@ -104,7 +104,7 @@ public final class SkinTab {
          }
 
          this.card(g, r, top, right, hh, -720101064);
-         g.method_25293(class_10799.field_56883, LIGHT, r + 2, top + 2, 0.0F, 0.0F, right - 4, hh - 4, 128, 128, 128, 128, 1174405119);
+         dev.sober.compat.Gui2D.textura(g, LIGHT, r + 2, top + 2, 0.0F, 0.0F, right - 4, hh - 4, 128, 128, 128, 128, 1174405119);
          this.text(g, Wardrobe.titles[Wardrobe.selected], r + 9, top + 6, right - 19, -1, false);
          if (right >= 180) {
             this.text(g, "Drag to turn", r + right - 79, top + 6, 74, -1118482, true);

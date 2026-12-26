@@ -1,10 +1,6 @@
 package dev.sober.gui;
 
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.AddressMode;
-import com.mojang.blaze3d.textures.FilterMode;
 import dev.sober.SoberClient;
 import java.io.InputStream;
 import java.util.HashMap;
@@ -12,9 +8,6 @@ import java.util.Iterator;
 import java.util.LinkedHashMap;
 import java.util.Map;
 import java.util.Map.Entry;
-import java.util.function.Supplier;
-import net.minecraft.class_10799;
-import net.minecraft.class_12137;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
@@ -46,10 +39,6 @@ public final class Smooth {
    public static final int BOTTOM_RIGHT = 8;
    public static final int ALL = 15;
    private static final GuiBatch BATCH;
-   private static final RenderPipeline SDF = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/sdf_shape"))
-      .withFragmentShader(Identifier.of("sober", "core/sdf_shape"))
-      .build();
    private static final GuiBatch SDF_BATCH = new GuiBatch();
    private static int sdfState;
    private static final GuiQuads LINES;
@@ -62,11 +51,16 @@ public final class Smooth {
    }
 
    public static void register(Identifier var0, NativeImage var1) {
-      MinecraftClient.getInstance().getTextureManager().registerTexture(var0, new Smooth.LinearTexture(var0::toString, var1));
+      NativeImageBackedTexture texture = new NativeImageBackedTexture(var1);
+      MinecraftClient.getInstance().getTextureManager().registerTexture(var0, texture);
+      texture.setFilter(true, false);
+      texture.bindTexture();
+      RenderSystem.texParameter(3553, 10242, 33071);
+      RenderSystem.texParameter(3553, 10243, 33071);
    }
 
    static float pixelScale() {
-      return MinecraftClient.getInstance().getWindow().method_4495();
+      return (int)MinecraftClient.getInstance().getWindow().getScaleFactor();
    }
 
    private static void ensureCreated() {
@@ -82,9 +76,9 @@ public final class Smooth {
                float var6 = var4 + 0.5F - var2;
                float var7 = (float)Math.sqrt(var5 * var5 + var6 * var6);
                float var8 = Math.max(0.0F, Math.min(1.0F, var2 - var7));
-               var0.method_61941(var3, var4, Math.round(var8 * 255.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var0, var3, var4, Math.round(var8 * 255.0F) << 24 | 16777215);
                float var9 = Math.max(0.0F, 1.0F - var7 / var2);
-               var1.method_61941(var3, var4, Math.round(var9 * var9 * var9 * 255.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var1, var3, var4, Math.round(var9 * var9 * var9 * 255.0F) << 24 | 16777215);
             }
          }
 
@@ -100,7 +94,7 @@ public final class Smooth {
                float var36 = (float)Math.sqrt(var32 * var32 + var34 * var34) / var27;
                float var10 = (var36 - 0.9F) / 0.05F;
                float var11 = var36 > 1.0F ? 0.0F : (float)Math.exp(-var10 * var10);
-               var26.method_61941(var28, var30, Math.round(var11 * 255.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var26, var28, var30, Math.round(var11 * 255.0F) << 24 | 16777215);
             }
          }
 
@@ -131,7 +125,7 @@ public final class Smooth {
                   }
                }
 
-               var29.method_61941(var13, var14, Math.round(var15 * 255.0F / 16.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var29, var13, var14, Math.round(var15 * 255.0F / 16.0F) << 24 | 16777215);
             }
          }
 
@@ -150,7 +144,7 @@ public final class Smooth {
    }
 
    private static int logoIndex(int var0) {
-      int var1 = (int)Math.ceil(var0 * MinecraftClient.getInstance().getWindow().method_4495());
+      int var1 = (int)Math.ceil(var0 * (int)MinecraftClient.getInstance().getWindow().getScaleFactor());
 
       for (int var2 = LOGO_SIZES.length - 1; var2 >= 0; var2--) {
          if (LOGO_SIZES[var2] >= var1) {
@@ -192,7 +186,7 @@ public final class Smooth {
                   var13 = Math.min(var13, Math.max(0.0F, Math.min(1.0F, var12 - var7 + 0.5F)));
                }
 
-               var5.method_61941(var8, var9, Math.round(var13 * 255.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var5, var8, var9, Math.round(var13 * 255.0F) << 24 | 16777215);
             }
          }
 
@@ -245,7 +239,7 @@ public final class Smooth {
             }
 
             corners(var9, var1, var2, var3, var4, var5, var7);
-            var9.submitTextured(var0, class_10799.field_56883, disc(var5, scale(var0), false), var6);
+            var9.submitTextured(var0, disc(var5, scale(var0), false), var6);
          } else {
             var0.fill(var1, var2, var1 + var3, var2 + var4, var6);
          }
@@ -276,24 +270,13 @@ public final class Smooth {
          var5.translate(var1, var2);
          float var6 = var3 / 16.0F;
          var5.scale(var6, var6);
-         var0.method_25293(class_10799.field_56883, TRIANGLE, -8, -8, 0.0F, 0.0F, 16, 16, 128, 128, 128, 128, var4);
+         dev.sober.compat.Gui2D.textura(var0, TRIANGLE, -8, -8, 0.0F, 0.0F, 16, 16, 128, 128, 128, 128, var4);
          var5.popMatrix();
       }
    }
 
    private static boolean sdfReady() {
-      if (sdfState == 0) {
-         try {
-            sdfState = RenderSystem.getDevice().precompilePipeline(SDF).isValid() ? 1 : -1;
-         } catch (RuntimeException var1) {
-            sdfState = -1;
-         }
-
-         if (sdfState < 0) {
-            SoberClient.LOG.warn("SDF GUI shader is not available, using texture shapes");
-         }
-      }
-
+      // PENDENTE: shader SDF ainda nao portado para a 1.21.1
       return sdfState > 0;
    }
 
@@ -307,7 +290,7 @@ public final class Smooth {
          float var13 = (var6 + 4.0F * var11) * 4.0F + 1.5F;
          GuiBatch var14 = SDF_BATCH.reset();
          var14.quad(var1, var2, var1 + var3, var2 + var4, var12, var13, var12 + 1.0F, var13 + 1.0F);
-         var14.submitTextured(var0, SDF, CIRCLE, var8);
+         var14.submitTextured(var0, CIRCLE, var8);
          return true;
       } else {
          return var3 > 0 && var4 > 0 && var8 >>> 24 == 0 && sdfState > 0;
@@ -335,7 +318,7 @@ public final class Smooth {
             solid(var7, var1 + var5, var2 + var5, var1 + var3 - var5, var2 + var4 - var5);
             edges(var7, var1, var2, var3, var4, var5);
             corners(var7, var1, var2, var3, var4, var5, 15);
-            var7.submitTextured(var0, class_10799.field_56883, disc(var5, scale(var0), false), var6);
+            var7.submitTextured(var0, disc(var5, scale(var0), false), var6);
          }
       }
    }
@@ -358,7 +341,7 @@ public final class Smooth {
          GuiBatch var7 = BATCH.reset();
          edges(var7, var1, var2, var3, var4, var5);
          corners(var7, var1, var2, var3, var4, var5, 15);
-         var7.submitTextured(var0, class_10799.field_56883, disc(var5, scale(var0), true), var6);
+         var7.submitTextured(var0, disc(var5, scale(var0), true), var6);
       }
    }
 
@@ -410,7 +393,7 @@ public final class Smooth {
                   }
                }
 
-               var5.method_61941(var8, var9, Math.round(clamp(var14) * 255.0F) << 24 | 16777215);
+               dev.sober.compat.Imagem.gravarArgb(var5, var8, var9, Math.round(clamp(var14) * 255.0F) << 24 | 16777215);
             }
          }
 
@@ -438,7 +421,7 @@ public final class Smooth {
             var8.quad(var1, var2 + var4 - var7, var1 + var3, var2 + var4, 0.0F, 0.5F, 1.0F, 1.0F);
          }
 
-         var8.submitTextured(var0, class_10799.field_56883, lens(var7, scale(var0), var5), var6);
+         var8.submitTextured(var0, lens(var7, scale(var0), var5), var6);
       }
    }
 
@@ -655,7 +638,7 @@ public final class Smooth {
          var5 = Math.max(1, Math.min(var5, Math.min(var3, var4) / 2));
          GuiBatch var8 = BATCH.reset();
          corners(var8, var1, var2, var3, var4, var5, var7);
-         var8.submitTextured(var0, class_10799.field_56883, disc(var5, scale(var0), true), var6);
+         var8.submitTextured(var0, disc(var5, scale(var0), true), var6);
       }
    }
 
@@ -686,7 +669,7 @@ public final class Smooth {
          ensureCreated();
          GuiQuads var3 = LINES.reset();
          var3.quad(var1, CENTER_UV, var2);
-         var3.submit(var0, class_10799.field_56883, CIRCLE);
+         var3.submit(var0, CIRCLE);
       }
    }
 
@@ -726,7 +709,7 @@ public final class Smooth {
             );
          }
 
-         var10.submit(var0, class_10799.field_56883, CIRCLE);
+         var10.submit(var0, CIRCLE);
       }
    }
 
@@ -802,14 +785,14 @@ public final class Smooth {
             }
          }
 
-         var7.submit(var0, class_10799.field_56883, CIRCLE);
+         var7.submit(var0, CIRCLE);
       }
    }
 
    public static void glow(DrawContext var0, int var1, int var2, int var3, int var4) {
       if (var4 >>> 24 != 0 && var3 > 0) {
          ensureCreated();
-         var0.method_25293(class_10799.field_56883, GLOW, var1 - var3, var2 - var3, 0.0F, 0.0F, var3 * 2, var3 * 2, 128, 128, 128, 128, var4);
+         dev.sober.compat.Gui2D.textura(var0, GLOW, var1 - var3, var2 - var3, 0.0F, 0.0F, var3 * 2, var3 * 2, 128, 128, 128, 128, var4);
       }
    }
 
@@ -821,7 +804,7 @@ public final class Smooth {
          var5.translate(var1, var2);
          float var6 = var3 / 16.0F;
          var5.scale(var6, var6);
-         var0.method_25293(class_10799.field_56883, GLOW, -16, -16, 0.0F, 0.0F, 32, 32, 128, 128, 128, 128, var4);
+         dev.sober.compat.Gui2D.textura(var0, GLOW, -16, -16, 0.0F, 0.0F, 32, 32, 128, 128, 128, 128, var4);
          var5.popMatrix();
       }
    }
@@ -840,7 +823,7 @@ public final class Smooth {
    public static void wave(DrawContext var0, int var1, int var2, int var3, int var4) {
       if (var4 >>> 24 != 0 && var3 > 0) {
          ensureCreated();
-         var0.method_25293(class_10799.field_56883, WAVE, var1 - var3, var2 - var3, 0.0F, 0.0F, var3 * 2, var3 * 2, 256, 256, 256, 256, var4);
+         dev.sober.compat.Gui2D.textura(var0, WAVE, var1 - var3, var2 - var3, 0.0F, 0.0F, var3 * 2, var3 * 2, 256, 256, 256, 256, var4);
       }
    }
 
@@ -849,7 +832,7 @@ public final class Smooth {
          ensureCreated();
          int var5 = logoIndex(var3);
          int var6 = LOGO_SIZES[var5];
-         var0.method_25293(class_10799.field_56883, LOGOS[var5], var1, var2, 0.0F, 0.0F, var3, var3, var6, var6, var6, var6, var4);
+         dev.sober.compat.Gui2D.textura(var0, LOGOS[var5], var1, var2, 0.0F, 0.0F, var3, var3, var6, var6, var6, var6, var4);
       }
    }
 
@@ -858,7 +841,7 @@ public final class Smooth {
          int var6 = Math.max(8, Math.min(384, Math.round(var3 * var4 * pixelScale())));
          Identifier var7 = brandTexture(var6);
          if (var7 != null) {
-            var0.method_25293(class_10799.field_56883, var7, var1, var2, 0.0F, 0.0F, var3, var3, var6, var6, var6, var6, var5);
+            dev.sober.compat.Gui2D.textura(var0, var7, var1, var2, 0.0F, 0.0F, var3, var3, var6, var6, var6, var6, var5);
          }
       }
    }
@@ -909,7 +892,7 @@ public final class Smooth {
             var9.pushMatrix();
             var9.identity();
             var9.scale(1.0F / var8, 1.0F / var8);
-            var0.method_25293(class_10799.field_56883, var6, var11, var12, 0.0F, 0.0F, var5, var5, var5, var5, var5, var5, var4);
+            dev.sober.compat.Gui2D.textura(var0, var6, var11, var12, 0.0F, 0.0F, var5, var5, var5, var5, var5, var5, var4);
             var9.popMatrix();
          }
       }
@@ -945,7 +928,7 @@ public final class Smooth {
             if (var1) {
                for (int var4 = 0; var4 < var7; var4++) {
                   for (int var5 = 0; var5 < var7; var5++) {
-                     var3.method_61941(var5, var4, var3.method_61940(var5, var4) & 0xFF000000 | 16777215);
+                     dev.sober.compat.Imagem.gravarArgb(var3, var5, var4, dev.sober.compat.Imagem.lerArgb(var3, var5, var4) & 0xFF000000 | 16777215);
                   }
                }
             }
@@ -982,7 +965,7 @@ public final class Smooth {
 
                for (int var26 = (int)var12; var26 < Math.min(var3, (int)Math.ceil(var13)); var26++) {
                   float var27 = var25 * (Math.min(var13, (float)(var26 + 1)) - Math.max(var12, (float)var26));
-                  int var28 = var0.method_61940(var26, var24);
+                  int var28 = dev.sober.compat.Imagem.lerArgb(var0, var26, var24);
                   double var29 = (var28 >>> 24) / 255.0 * var27;
                   var14 += var29;
                   var16 += (var28 >> 16 & 0xFF) * var29;
@@ -994,11 +977,11 @@ public final class Smooth {
 
             if (!(var14 <= 0.0) && !(var22 <= 0.0)) {
                int var31 = (int)Math.round(Math.min(1.0, var14 / var22 * var2) * 255.0);
-               var7.method_61941(
+               dev.sober.compat.Imagem.gravarArgb(var7, 
                   var11, var8, var31 << 24 | (int)Math.round(var16 / var14) << 16 | (int)Math.round(var18 / var14) << 8 | (int)Math.round(var20 / var14)
                );
             } else {
-               var7.method_61941(var11, var8, 0);
+               dev.sober.compat.Imagem.gravarArgb(var7, var11, var8, 0);
             }
          }
       }
@@ -1025,13 +1008,4 @@ public final class Smooth {
       BRAND_STEP = new HashMap<>();
    }
 
-   private static final class LinearTexture extends NativeImageBackedTexture {
-      LinearTexture(Supplier<String> var1, NativeImage var2) {
-         super(var1, var2);
-      }
-
-      public class_12137 method_75484() {
-         return RenderSystem.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
-      }
-   }
 }

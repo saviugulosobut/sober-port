@@ -177,9 +177,7 @@ public final class CrispText {
                CrispText.Glyph var32 = var18[var30];
                if (var32.page() >= 0) {
                   Identifier var33 = var11.pages.get(var32.page()).id;
-                  var0.method_25293(
-                     class_10799.field_56883,
-                     var33,
+                  dev.sober.compat.Gui2D.textura(var0, var33,
                      var19[var30] + var32.left(),
                      var16 + var32.top(),
                      var32.u(),
@@ -283,7 +281,7 @@ public final class CrispText {
 
                for (int var11 = 0; var11 < var7; var11++) {
                   for (int var12 = 0; var12 < var6; var12++) {
-                     var10.image.method_61941(this.x + var12, this.y + var11, this.boost[var8.getRGB(var12, var11) >>> 24] << 24 | 16777215);
+                     dev.sober.compat.Imagem.gravarArgb(var10.image, this.x + var12, this.y + var11, this.boost[var8.getRGB(var12, var11) >>> 24] << 24 | 16777215);
                   }
                }
 

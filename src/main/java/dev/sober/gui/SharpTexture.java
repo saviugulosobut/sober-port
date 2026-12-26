@@ -58,7 +58,7 @@ final class SharpTexture {
       if (var7 >>> 24 != 0 && !(var4 <= 0.0F) && !(var5 <= 0.0F) && this.load()) {
          dev.sober.compat.Matriz2D var8 = dev.sober.compat.Matriz2D.of(var1);
          float var9 = (float)Math.sqrt(var8.m00() * var8.m00() + var8.m01() * var8.m01());
-         float var10 = var6 * var9 * MinecraftClient.getInstance().getWindow().method_4495();
+         float var10 = var6 * var9 * (int)MinecraftClient.getInstance().getWindow().getScaleFactor();
          int var11 = var10 >= this.image.getWidth() ? 0 : Math.max(0, (int)Math.floor(Math.log(var10 / this.image.getWidth()) / Math.log(0.84F)));
          Identifier var12 = this.levels.get(var11);
          if (var12 == null) {
@@ -69,7 +69,7 @@ final class SharpTexture {
          var8.pushMatrix();
          var8.translate(var2, var3);
          var8.scale(var4 / var13[0], var5 / var13[1]);
-         var1.method_25293(class_10799.field_56883, var12, 0, 0, 0.0F, 0.0F, var13[0], var13[1], var13[0], var13[1], var13[0], var13[1], var7);
+         dev.sober.compat.Gui2D.textura(var1, var12, 0, 0, 0.0F, 0.0F, var13[0], var13[1], var13[0], var13[1], var13[0], var13[1], var7);
          var8.popMatrix();
       }
    }
@@ -119,7 +119,7 @@ final class SharpTexture {
 
                for (int var26 = (int)var12; var26 < Math.min(var3, (int)Math.ceil(var13)); var26++) {
                   float var27 = var25 * (Math.min(var13, (float)(var26 + 1)) - Math.max(var12, (float)var26));
-                  int var28 = var0.method_61940(var26, var24);
+                  int var28 = dev.sober.compat.Imagem.lerArgb(var0, var26, var24);
                   double var29 = (var28 >>> 24) / 255.0 * var27;
                   var14 += var29;
                   var16 += (var28 >> 16 & 0xFF) * var29;
@@ -131,11 +131,11 @@ final class SharpTexture {
 
             if (!(var14 <= 0.0) && !(var22 <= 0.0)) {
                int var31 = (int)Math.round(Math.min(1.0, var14 / var22) * 255.0);
-               var7.method_61941(
+               dev.sober.compat.Imagem.gravarArgb(var7, 
                   var11, var8, var31 << 24 | (int)Math.round(var16 / var14) << 16 | (int)Math.round(var18 / var14) << 8 | (int)Math.round(var20 / var14)
                );
             } else {
-               var7.method_61941(var11, var8, 0);
+               dev.sober.compat.Imagem.gravarArgb(var7, var11, var8, 0);
             }
          }
       }

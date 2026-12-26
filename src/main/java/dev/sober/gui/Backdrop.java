@@ -389,7 +389,7 @@ public final class Backdrop {
                var43.pushMatrix();
                var43.translate(var1, var2);
                var43.scale(var3 / var18, var4 / var19);
-               var31.submitTextured(var0, class_10799.field_56883, drawId, var27);
+               var31.submitTextured(var0, drawId, var27);
                var43.popMatrix();
                return true;
             }

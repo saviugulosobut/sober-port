@@ -25,7 +25,7 @@ public final class Avatars {
       if (var5 == null) {
          PlayerSkinDrawer.draw(var0, var1, var2, var3, var4);
       } else {
-         var0.method_25293(class_10799.field_56883, var5, var2, var3, 0.0F, 0.0F, var4, var4, 64, 64, 64, 64, -1);
+         dev.sober.compat.Gui2D.textura(var0, var5, var2, var3, 0.0F, 0.0F, var4, var4, 64, 64, 64, 64, -1);
       }
    }
 
@@ -56,8 +56,8 @@ public final class Avatars {
 
                for (int var7 = 0; var7 < 8; var7++) {
                   for (int var8 = 0; var8 < 8; var8++) {
-                     int var9 = var2.method_61940((8 + var8) * var21, (8 + var7) * var21) | 0xFF000000;
-                     int var10 = var2.method_61940((40 + var8) * var21, (8 + var7) * var21);
+                     int var9 = dev.sober.compat.Imagem.lerArgb(var2, (8 + var8) * var21, (8 + var7) * var21) | 0xFF000000;
+                     int var10 = dev.sober.compat.Imagem.lerArgb(var2, (40 + var8) * var21, (8 + var7) * var21);
                      var22[var7 * 8 + var8] = blend(var9, var10);
                   }
                }
@@ -72,7 +72,7 @@ public final class Avatars {
 
                for (int var26 = 0; var26 < 64; var26++) {
                   for (int var27 = 0; var27 < 64; var27++) {
-                     var25.method_61941(var27, var26, var23[var26 * 64 + var27]);
+                     dev.sober.compat.Imagem.gravarArgb(var25, var27, var26, var23[var26 * 64 + var27]);
                   }
                }
 

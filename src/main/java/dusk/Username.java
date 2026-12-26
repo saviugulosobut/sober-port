@@ -182,9 +182,7 @@ public final class Username extends StringSetting {
 
             for (int[] var17 : var13) {
                for (byte var18 = 4; var18 <= 6; var18 += 2) {
-                  var0.method_25293(
-                     class_10799.field_56883,
-                     var7.comp_1626().comp_3627(),
+                  dev.sober.compat.Gui2D.textura(var0, var7.comp_1626().comp_3627(),
                      var9 + var17[0] * var19,
                      var10 + var17[1] * var19,
                      var17[var18],

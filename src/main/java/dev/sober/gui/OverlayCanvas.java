@@ -27,7 +27,7 @@ public final class OverlayCanvas {
       lastFrame = now;
       float width = mc.getWindow().getFramebufferWidth();
       float height = mc.getWindow().getFramebufferHeight();
-      float scale = (float)(1.0 / mc.getWindow().method_4495());
+      float scale = (float)(1.0 / (int)mc.getWindow().getScaleFactor());
       OverlayCanvas canvas = null;
 
       for (Module module : SoberClient.MODULES.all()) {
@@ -72,7 +72,7 @@ public final class OverlayCanvas {
       int top = Math.round(Math.min(y1, y2));
       int w = Math.max(1, Math.round(Math.abs(x2 - x1)));
       int h = Math.max(1, Math.round(Math.abs(y2 - y1)));
-      this.context.method_25293(class_10799.field_56883, texture, left, top, 0.0F, 0.0F, w, h, w, h, w, h, argb(abgr));
+      this.dev.sober.compat.Gui2D.textura(context, texture, left, top, 0.0F, 0.0F, w, h, w, h, w, h, argb(abgr));
    }
 
    public void pushClipRect(float x1, float y1, float x2, float y2, boolean intersect) {

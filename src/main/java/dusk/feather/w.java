@@ -125,7 +125,7 @@ public final class w {
       try (NativeImage var4 = new NativeImage(var1, var2, false)) {
          for (int var5 = 0; var5 < var2; var5++) {
             for (int var6 = 0; var6 < var1; var6++) {
-               var4.method_61941(var6, var5, var0[var5 * var1 + var6]);
+               dev.sober.compat.Imagem.gravarArgb(var4, var6, var5, var0[var5 * var1 + var6]);
             }
          }
 
@@ -144,7 +144,7 @@ public final class w {
 
          for (int var9 = 0; var9 < var5; var9++) {
             for (int var10 = 0; var10 < var4; var10++) {
-               var8.method_61941(var10, var9, var6[var9 * var4 + var10]);
+               dev.sober.compat.Imagem.gravarArgb(var8, var10, var9, var6[var9 * var4 + var10]);
             }
          }
 

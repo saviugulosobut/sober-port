@@ -27,13 +27,13 @@ public final class ColorWheel {
                float var6 = var4 + 0.5F - var1;
                float var7 = (float)Math.sqrt(var5 * var5 + var6 * var6);
                if (var7 > var2 + 1.5F) {
-                  var0.method_61941(var3, var4, 0);
+                  dev.sober.compat.Imagem.gravarArgb(var0, var3, var4, 0);
                } else {
                   float var8 = (float)((Math.atan2(var6, var5) / (Math.PI * 2) + 1.0) % 1.0);
                   float var9 = Math.min(1.0F, var7 / var2);
                   float var10 = Math.max(0.0F, Math.min(1.0F, (var2 + 1.5F - var7) / 2.0F));
                   Color var11 = Color.fromHsv(var8, var9, 1.0F, Math.round(255.0F * var10));
-                  var0.method_61941(var3, var4, var11.packed());
+                  dev.sober.compat.Imagem.gravarArgb(var0, var3, var4, var11.packed());
                }
             }
          }
@@ -46,7 +46,7 @@ public final class ColorWheel {
       ensureCreated();
       int var6 = Math.round(255.0F * Math.max(0.15F, var4));
       int var7 = Math.round(255.0F * var5) << 24 | var6 << 16 | var6 << 8 | var6;
-      var0.method_25293(class_10799.field_56883, TEXTURE, var1, var2, 0.0F, 0.0F, var3, var3, 256, 256, 256, 256, var7);
+      dev.sober.compat.Gui2D.textura(var0, TEXTURE, var1, var2, 0.0F, 0.0F, var3, var3, 256, 256, 256, 256, var7);
    }
 
    public static float[] pick(double var0, double var2, int var4, int var5, int var6) {

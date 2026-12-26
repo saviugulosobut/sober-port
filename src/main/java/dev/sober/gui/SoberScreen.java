@@ -10,8 +10,7 @@ public final class SoberScreen {
          var7.pushMatrix();
          var7.translate(var2, var3);
          var7.scale(var4 / var1.width(), var5 / var1.height());
-         var0.method_25293(
-            class_10799.field_56883, var1.id(), 0, 0, 0.0F, 0.0F, var1.width(), var1.height(), var1.width(), var1.height(), var1.width(), var1.height(), var6
+         dev.sober.compat.Gui2D.textura(var0, var1.id(), 0, 0, 0.0F, 0.0F, var1.width(), var1.height(), var1.width(), var1.height(), var1.width(), var1.height(), var6
          );
          var7.popMatrix();
       }

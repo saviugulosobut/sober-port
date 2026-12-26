@@ -798,7 +798,7 @@ public final class PanelScreen extends Screen {
          var18.pushMatrix();
          var18.translate(var15, var16);
          var18.scale(var14 / 64.0F, var14 / 64.0F);
-         var1.method_25293(class_10799.field_56883, var17, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, this.c(-1));
+         dev.sober.compat.Gui2D.textura(var1, var17, 0, 0, 0.0F, 0.0F, 64, 64, 64, 64, 64, 64, this.c(-1));
          var18.popMatrix();
       } else {
          Smooth.rect(var1, var15, var16, var14, var14, 4, this.c(-14803424));

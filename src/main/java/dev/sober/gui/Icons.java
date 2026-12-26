@@ -19,7 +19,7 @@ public final class Icons {
       if (var5 >>> 24 != 0 && var4 > 0) {
          int var6 = Math.max(8, Math.min(256, (int)Math.ceil(var4 * Smooth.pixelScale())));
          Identifier var7 = CACHE.computeIfAbsent(var1.ordinal() * 1000 + var6, var2x -> build(var1, var6));
-         var0.method_25293(class_10799.field_56883, var7, var2, var3, 0.0F, 0.0F, var4, var4, var6, var6, var6, var6, var5);
+         dev.sober.compat.Gui2D.textura(var0, var7, var2, var3, 0.0F, 0.0F, var4, var4, var6, var6, var6, var6, var5);
       }
    }
 
@@ -41,7 +41,7 @@ public final class Icons {
                }
             }
 
-            var2.method_61941(var4, var5, Math.round(var6 * 255.0F / 25.0F) << 24 | 16777215);
+            dev.sober.compat.Imagem.gravarArgb(var2, var4, var5, Math.round(var6 * 255.0F / 25.0F) << 24 | 16777215);
          }
       }
 
