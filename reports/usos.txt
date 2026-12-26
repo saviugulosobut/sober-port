@@ -1,0 +1,46 @@
+== metodos
+59 popMatrix | var12.popMatrix();
+55 translate | var12.translate(var10, var11);
+53 pushMatrix | var12.pushMatrix();
+44 scale | var29.scale(var28, var28);
+15 target | if (this.editing != null && (var8 == null || var8.target() != this.editing)) {
+12 m00 | float var9 = (float)Math.sqrt(var8.m00() * var8.m00() + var8.m01() * var8.m01());
+8 m01 | float var9 = (float)Math.sqrt(var8.m00() * var8.m00() + var8.m01() * var8.m01());
+8 m11 | double var2 = Math.max(Math.sqrt(var1.m00() * var1.m00() + var1.m01() * var1.m01()), Math.sqrt(var1.m10() * var1.m10() + var1.m11() * var1.m11()));
+7 transformPosition | Vector2f var15 = var14.transformPosition(var1, var2, new Vector2f());
+7 rotate | var7.rotate(var5);
+7 index | MenuKit.selectPreset((Module)var8.target(), var8.index());
+5 method_61941 | var1.method_61941(var3, var4, Math.round(var9 * var9 * var9 * 255.0F) << 24 | 16777215);
+4 kind | if (this.binding != null && (var8 == null || var8.kind() != DropdownScreen.Kind.BIND)) {
+4 m10 | double var2 = Math.max(Math.sqrt(var1.m00() * var1.m00() + var1.m01() * var1.m01()), Math.sqrt(var1.m10() * var1.m10() + var1.m11() * var1.m11()));
+3 identity | var6.identity();
+3 submitTextured | var9.submitTextured(var0, class_10799.field_56883, disc(var5, scale(var0), false), var6);
+3 quad | var7.quad(
+3 m20 | int left = Math.round(mat.m00() * x + mat.m20());
+3 m21 | int top = Math.round(mat.m11() * y + mat.m21());
+2 get | float var24 = (float)(var19.get() - var19.min) / Math.max(1, var19.max - var19.min);
+2 hsv | float var9 = var7.hsv()[2];
+2 setHsv | var7.setHsv(var16[0], var16[1], var9 < 0.05F ? 1.0F : var9);
+1 getSettings | for (Setting var12 : var8.getSettings()) {
+1 display | String var27 = var19.display();
+1 cycle | var7.cycle(var4 != 1);
+1 setAlpha | var7.setAlpha((int)Math.round(var17 * 255.0));
+1 set | var19.set(var19.get() + var13 * (var16 ? 10 : 1));
+1 merge | var7.merge(var10.category, 1, Integer::sum);
+1 getOrDefault | var0.sort(Comparator.<Category>comparingInt(var1 -> -var7.getOrDefault(var1, 0)).thenComparing(var0x -> var0x.title));
+1 submit | var7.submit(var0, class_10799.field_56883, CIRCLE);
+1 getFramebufferHeight | float var8 = (float)var7.getFramebufferHeight() / Math.max(1, var7.getScaledHeight());
+1 getScaledHeight | float var8 = (float)var7.getFramebufferHeight() / Math.max(1, var7.getScaledHeight());
+1 getParent | Files.createDirectories(var9.getParent());
+1 createGraphics | Graphics2D var9 = var8.createGraphics();
+1 getRGB | var10.image.method_61941(this.x + var12, this.y + var11, this.boost[var8.getRGB(var12, var11) >>> 24] << 24 | 16777215);
+== outras linhas
+30 Matrix3x2fStack v = v.method_51448();
+2 Matrix3x2fStack v = context.method_51448();
+2 Matrix3x2f v = new Matrix3x2f(v.method_51448());
+2 Matrix3x2f pose,
+2 Matrix3x2fStack mat = g.method_51448();
+1 Matrix3x2fStack matrices = context.method_51448();
+1 this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(this.context.method_51448()));
+1 Matrix3x2fStack matrices = this.context.method_51448();
+1 g.method_51448()
