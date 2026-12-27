@@ -1,110 +1,77 @@
-== src/main/java/dev/sober/ClickGuiKey.java:23
-9: import net.minecraft.client.util.InputUtil.Key;
-10: import net.minecraft.client.util.InputUtil.Type;
-11: import net.minecraft.util.Identifier;
-12: 
-13: public final class ClickGuiKey {
-14:    private static KeyBinding binding;
-15:    private static Key lastBound;
-16:    private static int lastModuleKey;
-17: 
-18:    private ClickGuiKey() {
-19:    }
-20: 
-21:    public static void register() {
-22:       binding = KeyBindingHelper.registerKeyBinding(
-23:          new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
-24:       );
-25:    }
-26: 
-27:    public static void sync(MinecraftClient var0) {
-28:       MenuOptions var1 = SoberClient.MODULES.get(MenuOptions.class);
-29:       if (binding != null && var1 != null) {
-30:          push(var0, var1.getKey());
-31:       }
-== src/main/java/dev/sober/ClickGuiKey.java:5
-1: package dev.sober;
-2: 
-3: import dev.sober.gui.MenuOptions;
-4: import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-5: import net.minecraft.class_304.class_11900;
-6: import net.minecraft.client.MinecraftClient;
-7: import net.minecraft.client.option.KeyBinding;
-8: import net.minecraft.client.util.InputUtil;
-9: import net.minecraft.client.util.InputUtil.Key;
-10: import net.minecraft.client.util.InputUtil.Type;
-11: import net.minecraft.util.Identifier;
-12: 
-13: public final class ClickGuiKey {
-== src/main/java/dev/sober/combat/AimAssistModule.java:101
-87:                }
-88:             }
-89:          }
-90:       }
-91:    }
-92: 
-93:    private PlayerEntity findTarget() {
-94:       PlayerEntity result = null;
-95:       double nearest = this.radius.getDoubleValue();
-96: 
-97:       for (PlayerEntity candidate : mc.world.getPlayers()) {
-98:          if (candidate != mc.player && !candidate.isDead() && !(candidate.getHealth() <= 0.0F)) {
-99:             double distance = mc.player.distanceTo(candidate);
-100:             if (!(distance > this.radius.getDoubleValue())
-101:                && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.method_73189().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
-102:                && (!this.visibleOnly.get() || this.visible(candidate))
-103:                && distance < nearest) {
-104:                nearest = distance;
-105:                result = candidate;
-106:             }
-107:          }
-108:       }
-109: 
-== src/main/java/dev/sober/combat/AimAssistModule.java:114
-100:             if (!(distance > this.radius.getDoubleValue())
-101:                && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.method_73189().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
-102:                && (!this.visibleOnly.get() || this.visible(candidate))
-103:                && distance < nearest) {
-104:                nearest = distance;
-105:                result = candidate;
-106:             }
-107:          }
-108:       }
-109: 
-110:       return result;
-111:    }
-112: 
-113:    private boolean visible(PlayerEntity target) {
-114:       return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
-115:    }
-116: 
-117:    private boolean clearRay(Vec3d to) {
-118:       return mc.world.raycast(new RaycastContext(mc.player.getEyePos(), to, ShapeType.COLLIDER, FluidHandling.NONE, mc.player)).getType() == Type.MISS;
-119:    }
-120: 
-121:    private float[] anglesTo(Vec3d to) {
-122:       Vec3d delta = to.subtract(mc.player.getEyePos());
-== src/main/java/dev/sober/combat/AimAssistModule.java:69
-55:       this.visibleOnly = this.flag("Visible only", false);
-56:       this.horizontal = this.flag("Horizontal", true);
-57:       this.vertical = this.flag("Vertical", true);
-58:    }
-59: 
-60:    @Override
-61:    public void onEnable() {
-62:       this.sampledVertical = (float)this.verticalSpeed.sampleDouble();
-63:       this.sampledHorizontal = (float)this.horizontalSpeed.sampleDouble();
-64:    }
-65: 
-66:    @Override
-67:    public void frame(Action event) {
-68:       if (mc.player != null && mc.world != null && mc.currentScreen == null) {
-69:          if (!this.onlySlot.get() || mc.player.getInventory().method_67532() == this.slot.getIntValue() - 1) {
-70:             if (!this.onlyItem.get() || mc.player.getMainHandStack().getItem() == this.item.get()) {
-71:                if (!this.onLeftClick.get() || GLFW.glfwGetMouseButton(mc.getWindow().getHandle(), 0) == 1) {
-72:                   PlayerEntity target = this.findTarget();
-73:                   if (target != null) {
-74:                      double height = this.aimAt.get() == AimAssistModule.AimAt.Head ? 1.62 : (this.aimAt.get() == AimAssistModule.AimAt.Chest ? 1.0 : 0.5);
-75:                      float[] angles = this.anglesTo(target.method_73189().add(0.0, height, 0.0));
-76:                      if (!(this.angleDistance(angles) > this.fov.getIntValue() / 2.0)) {
-77:                         boolean looking = mc.crosshairTarget instanceof EntityHitResult hit && hit.getEntity() == target;
+76 erros
+dev/sober/gui/Avatars.java:7 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/ColorWheel.java:4 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/CrispText.java:25 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/DropdownScreen.java:451 [method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)] var1.method_25293(
+dev/sober/gui/ExactImage.java:5 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/Icons.java:5 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/MenuKit.java:23 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/ModulePreview.java:10 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/MonoKit.java:15 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/OverlayCanvas.java:6 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/PanelScreen.java:15 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/SharpTexture.java:7 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/SkinTab.java:7 [class class_10799] import net.minecraft.class_10799;
+dev/sober/gui/SoberScreen.java:3 [class class_10799] import net.minecraft.class_10799;
+dev/sober/util/ShaderOverlay.java:103 [variable class_10366] RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
+dusk/NvgCanvas.java:10 [class class_10799] import net.minecraft.class_10799;
+dusk/Panorama.java:16 [class class_10799] import net.minecraft.class_10799;
+dusk/Panorama.java:149 [variable class_10799] var12.setPipeline(class_10799.field_56875);
+dusk/Panorama.java:154 [method method_31924()] var12.setIndexBuffer(var10, var8.method_31924());
+dusk/StreamGlass.java:61 [method method_1234(int,int)] this.copy.method_1234(target.textureWidth, target.textureHeight);
+dusk/Username.java:12 [class class_10799] import net.minecraft.class_10799;
+dusk/air/Format.java:4 [package com.mojang.blaze3d.vertex does not exist] import com.mojang.blaze3d.vertex.VertexFormatElement;
+dusk/air/Format.java:5 [package com.mojang.blaze3d.vertex.VertexFormatElement does not exist] import com.mojang.blaze3d.vertex.VertexFormatElement.Type;
+dusk/air/Format.java:6 [package com.mojang.blaze3d.vertex.VertexFormatElement does not exist] import com.mojang.blaze3d.vertex.VertexFormatElement.Usage;
+dusk/air/Format.java:9 [class VertexFormatElement] public static final VertexFormatElement POS_LOCAL = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:9 [variable Type] public static final VertexFormatElement POS_LOCAL = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:9 [variable Usage] public static final VertexFormatElement POS_LOCAL = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:10 [class VertexFormatElement] public static final VertexFormatElement UV_SIZE = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:10 [variable Type] public static final VertexFormatElement UV_SIZE = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:10 [variable Usage] public static final VertexFormatElement UV_SIZE = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:11 [class VertexFormatElement] public static final VertexFormatElement RADII = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:11 [variable Type] public static final VertexFormatElement RADII = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:11 [variable Usage] public static final VertexFormatElement RADII = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:12 [class VertexFormatElement] public static final VertexFormatElement PARAMS = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:12 [variable Type] public static final VertexFormatElement PARAMS = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:12 [variable Usage] public static final VertexFormatElement PARAMS = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:13 [class VertexFormatElement] public static final VertexFormatElement CLIP = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:13 [variable Type] public static final VertexFormatElement CLIP = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:13 [variable Usage] public static final VertexFormatElement CLIP = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:14 [class VertexFormatElement] public static final VertexFormatElement EXTRA = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:14 [variable Type] public static final VertexFormatElement EXTRA = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:14 [variable Usage] public static final VertexFormatElement EXTRA = allocate(Type.FLOAT, Usage.GENERIC, 4);
+dusk/air/Format.java:15 [class VertexFormatElement] public static final VertexFormatElement COLOR2 = allocate(Type.UBYTE, Usage.COLOR, 4);
+dusk/air/Format.java:15 [variable Type] public static final VertexFormatElement COLOR2 = allocate(Type.UBYTE, Usage.COLOR, 4);
+dusk/air/Format.java:15 [variable Usage] public static final VertexFormatElement COLOR2 = allocate(Type.UBYTE, Usage.COLOR, 4);
+dusk/air/Format.java:23 [variable VertexFormatElement] .add("Color", VertexFormatElement.COLOR)
+dusk/air/Format.java:32 [variable VertexFormatElement] .add("Color", VertexFormatElement.COLOR)
+dusk/air/Format.java:48 [class Type] private static VertexFormatElement allocate(Type var0, Usage var1, int var2) {
+dusk/air/Format.java:48 [class Usage] private static VertexFormatElement allocate(Type var0, Usage var1, int var2) {
+dusk/air/Format.java:48 [class VertexFormatElement] private static VertexFormatElement allocate(Type var0, Usage var1, int var2) {
+dusk/air/Format.java:50 [variable VertexFormatElement] if (VertexFormatElement.byId(var3) == null) {
+dusk/air/Format.java:51 [variable VertexFormatElement] return VertexFormatElement.register(var3, 0, var0, var1, var2);
+dusk/air/u.java:927 [method method_31924()] var13.setIndexBuffer(var12, var11.method_31924());
+dusk/cord/ClientWidgets.java:41 [class class_10799] import net.minecraft.class_10799;
+dusk/cord/ClientWidgets.java:788 [variable class_10799] RenderPipeline pipe = class_10799.field_56883;
+dusk/cord/ClientWidgets.java:792 [method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)] g.method_25293(pipe, tex, 0, 0, 0.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
+dusk/cord/ClientWidgets.java:793 [method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)] g.method_25293(pipe, tex, cap, 0, 12.0F, 0.0F, width - 2 * cap, h, 64, 24, 88, 24, tint);
+dusk/cord/ClientWidgets.java:794 [method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)] g.method_25293(pipe, tex, width - cap, 0, 76.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
+dusk/cord/ClientWidgets.java:853 [variable class_10799] RenderPipeline pipe = class_10799.field_56883;
+dusk/cord/ClientWidgets.java:857 [method method_25291(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int)] g.method_25291(pipe, this.skin(210), 0, 0, 0.0F, 0.0F, 210, 87, 210, 87, alpha << 24 | 16777215);
+dusk/cord/ClientWidgets.java:860 [method method_25290(RenderPipeline,Identifier,int,int,float,float,int,int,int,int)] g.method_25290(pipe, CAPS, 0, 0, 0.0F, 0.0F, 210, 87, 210, 87);
+dusk/cord/ClientWidgets.java:867 [method method_25290(RenderPipeline,Identifier,int,int,float,float,int,int,int,int)] g.method_25290(pipe, GLOW, 0, 0, 0.0F, 0.0F, 17, 17, 17, 17);
+dusk/cord/ClientWidgets.java:869 [method method_25290(RenderPipeline,Identifier,int,int,int,int,int,int,int,int)] g.method_25290(pipe, PRESSED, key.x(), key.y(), key.x(), key.y(), key.width(), 11, 210, 87);
+dusk/cord/Gfx.java:89 [method method_31924()] pass.setIndexBuffer(indexBuffer, indices.method_31924());
+dusk/cord/Liquid.java:61 [method method_1234(int,int)] this.copy.method_1234(target.textureWidth, target.textureHeight);
+dusk/cord/Shaders.java:148 [method method_1234(int,int)] this.copy.method_1234(target.textureWidth, target.textureHeight);
+dusk/gifts/Packs.java:7 [class class_10799] import net.minecraft.class_10799;
+dusk/gifts/Packs.java:127 [variable class_10799] g.method_25290(class_10799.field_56883, box[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+dusk/gifts/Packs.java:140 [variable class_10799] g.method_25290(class_10799.field_56883, open[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+dusk/gifts/Packs.java:145 [variable class_10799] g.method_25290(class_10799.field_56883, box[i], l, -48, k * 6.0F, 0.0F, 6, 96, 96, 96);
+dusk/gifts/Packs.java:155 [variable class_10799] g.method_25290(class_10799.field_56883, box[i], -3, -39, l + 48.0F, 0.0F, 6, edge + 48, 96, 96);
+dusk/gifts/Packs.java:163 [variable class_10799] g.method_25290(class_10799.field_56883, box[i], ox, oy + 3, ox + 48.0F, oy + 51.0F, 2, 45 - oy, 96, 96);
+dusk/gifts/Packs.java:277 [variable class_10799] g.method_25290(class_10799.field_56883, open[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+dusk/gifts/Packs.java:285 [variable class_10799] g.method_25290(class_10799.field_56883, lids[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+dusk/light/q.java:132 [method method_31924()] var26.setIndexBuffer(var25, var24.method_31924());
+dusk/lighthooks/M1671.java:46 [class class_11279] private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
