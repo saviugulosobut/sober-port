@@ -109,7 +109,7 @@ final class NetheriteVisuals {
             );
       }
 
-      MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
+      MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
    }
 
    void render(

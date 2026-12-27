@@ -80,7 +80,7 @@ public final class Cameras {
          for (int var2 = 0; var2 < 2; var2++) {
             Module var3 = both[var2];
             int var4 = var3.getKey();
-            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
+            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.isKeyPressed(var0.getWindow().getHandle(), var4);
             if (previous[var2] != var4) {
                previous[var2] = var4;
                var1 = true;

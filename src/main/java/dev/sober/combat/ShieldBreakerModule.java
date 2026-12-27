@@ -63,7 +63,7 @@ public final class ShieldBreakerModule extends SoberModule {
          } else if (this.mode.get() == ShieldBreakerModule.Mode.Automatic || Combat.pressed(this.activateKey.get())) {
             if (mc.targetedEntity instanceof PlayerEntity player && player.isBlocking() && !this.behindShield(player)) {
                if (this.switchBack.get() && this.previousSlot == -1) {
-                  this.previousSlot = mc.player.getInventory().method_67532();
+                  this.previousSlot = mc.player.getInventory().selectedSlot;
                }
 
                if (InventoryUtils.selectItem(new Object[]{(Predicate<Item>)item -> item instanceof AxeItem, 0L})) {
@@ -80,7 +80,7 @@ public final class ShieldBreakerModule extends SoberModule {
    }
 
    private boolean behindShield(PlayerEntity player) {
-      Vec3d towardUs = mc.player.method_73189().subtract(player.method_73189()).normalize();
+      Vec3d towardUs = mc.player.getPos().subtract(player.getPos()).normalize();
       double yaw = Math.toRadians(player.getYaw());
       double pitch = Math.toRadians(player.getPitch());
       Vec3d facing = new Vec3d(-Math.sin(yaw) * Math.cos(pitch), -Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)).normalize();

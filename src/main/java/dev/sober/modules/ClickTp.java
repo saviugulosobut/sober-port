@@ -89,7 +89,7 @@ public final class ClickTp extends BusModule {
 
                double height = shape.isEmpty() ? 1.0 : shape.getMax(Axis.Y);
                Vec3d newPos = new Vec3d(pos.getX() + 0.5 + side.getOffsetX(), pos.getY() + height, pos.getZ() + 0.5 + side.getOffsetZ());
-               int packetsRequired = (int)Math.ceil(player.method_73189().distanceTo(newPos) / 10.0) - 1;
+               int packetsRequired = (int)Math.ceil(player.getPos().distanceTo(newPos) / 10.0) - 1;
                if (packetsRequired > 19) {
                   packetsRequired = 0;
                }

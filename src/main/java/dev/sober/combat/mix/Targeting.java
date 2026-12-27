@@ -16,7 +16,7 @@ abstract class Targeting {
       cancellable = true
    )
    private void sober$margin(CallbackInfoReturnable<Float> ci) {
-      if (this instanceof PlayerEntity p && p.method_73183().isClient()) {
+      if (this instanceof PlayerEntity p && p.getWorld().isClient()) {
          Combat.margin(p, ci);
       }
    }

@@ -109,7 +109,7 @@ public class RtpMethod extends Module {
          this.best = Double.MAX_VALUE;
          this.stage = RtpMethod.Stage.SEND;
          this.nextAt = 0L;
-         double here = this.distance(mc.player.method_73189());
+         double here = this.distance(mc.player.getPos());
          if (here <= this.limit()) {
             this.info("You are already %d blocks from 0 0, within the max distance of %d. Starting anyway.", new Object[]{(int)here, (int)this.limit()});
          }
@@ -172,7 +172,7 @@ public class RtpMethod extends Module {
             this.setEnabled(false);
          } else {
             this.tries++;
-            this.startPos = mc.player.method_73189();
+            this.startPos = mc.player.getPos();
             this.startWorld = mc.world;
             this.sentAt = now;
             this.deadline = now + this.timeout.get().intValue() * 1000L;
@@ -184,11 +184,11 @@ public class RtpMethod extends Module {
    }
 
    private void waitTeleport(long now) {
-      boolean moved = mc.world != this.startWorld || mc.player.method_73189().squaredDistanceTo(this.startPos) > 4096.0;
+      boolean moved = mc.world != this.startWorld || mc.player.getPos().squaredDistanceTo(this.startPos) > 4096.0;
       if (moved) {
          this.stage = RtpMethod.Stage.CHECK;
          this.landedAt = now;
-         this.landPos = mc.player.method_73189();
+         this.landPos = mc.player.getPos();
       } else if (now >= this.deadline) {
          if (this.notifyTries.get()) {
             this.info("Try %d: no teleport happened, trying again.", new Object[]{this.tries});
@@ -199,7 +199,7 @@ public class RtpMethod extends Module {
    }
 
    private void check(long now) {
-      Vec3d pos = mc.player.method_73189();
+      Vec3d pos = mc.player.getPos();
       if (pos.squaredDistanceTo(this.landPos) > 4096.0) {
          this.landPos = pos;
          this.landedAt = now;
@@ -266,7 +266,7 @@ public class RtpMethod extends Module {
          "Good spot after %d tries: X %d Y %d Z %d, only %d blocks from 0 0.", new Object[]{this.tries, pos.getX(), pos.getY(), pos.getZ(), (int)distance}
       );
       if (this.sound.get() && mc.getSoundManager() != null) {
-         mc.getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1.2F, 0.7F));
+         mc.getSoundManager().play(PositionedSoundInstance.master(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1.2F, 0.7F));
       }
 
       if (this.copy.get()) {

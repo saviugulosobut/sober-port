@@ -24,7 +24,7 @@ public abstract class PearlHook {
       if (level.isClient() && player == MinecraftClient.getInstance().player && ((ActionResult)result.getReturnValue()).isAccepted()) {
          MinecraftClient.getInstance()
             .getSoundManager()
-            .method_4873(PositionedSoundInstance.master(SoundEvent.of(Identifier.of("sobercord", "bubble")), 1.0F, 0.52F));
+            .play(PositionedSoundInstance.master(SoundEvent.of(Identifier.of("sobercord", "bubble")), 1.0F, 0.52F));
       }
    }
 }

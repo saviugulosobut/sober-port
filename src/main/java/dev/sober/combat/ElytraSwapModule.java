@@ -62,7 +62,7 @@ public final class ElytraSwapModule extends SoberModule {
 
          if (this.active) {
             if (this.previousSlot == -1) {
-               this.previousSlot = mc.player.getInventory().method_67532();
+               this.previousSlot = mc.player.getInventory().selectedSlot;
             }
 
             if (this.ticks < this.delay.getIntValue()) {

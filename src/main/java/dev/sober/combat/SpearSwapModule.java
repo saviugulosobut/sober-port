@@ -72,7 +72,7 @@ public final class SpearSwapModule extends SoberModule {
          }
 
          if (this.previousSlot == -1) {
-            this.previousSlot = mc.player.getInventory().method_67532();
+            this.previousSlot = mc.player.getInventory().selectedSlot;
          }
 
          boolean selected = this.lunge.get() && this.selectEnchanted(Enchantments.field_63420);

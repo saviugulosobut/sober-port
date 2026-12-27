@@ -778,7 +778,7 @@ public final class ScWidgets {
             CrispText.draw(var0, var1, var2, var3, var4, var5, var6, var7);
          } else {
             MinecraftClient var8 = MinecraftClient.getInstance();
-            var0.method_51439(var8.textRenderer, Text.literal(var1), Math.round(var3), Math.round(var4 - 7.0F), var7, false);
+            var0.drawText(var8.textRenderer, Text.literal(var1), Math.round(var3), Math.round(var4 - 7.0F), var7, false);
          }
       }
    }
@@ -792,7 +792,7 @@ public final class ScWidgets {
       var9.scale(var8, var8);
 
       try {
-         var0.method_51439(var7.textRenderer, Text.literal(var1), 0, 0, var5, var6);
+         var0.drawText(var7.textRenderer, Text.literal(var1), 0, 0, var5, var6);
       } finally {
          var9.popMatrix();
       }

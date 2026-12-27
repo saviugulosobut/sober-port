@@ -54,7 +54,7 @@ public final class ElytraFlyInventory {
       } else if (isGood.test(player.getOffHandStack())) {
          return 40;
       } else {
-         return isGood.test(player.getMainHandStack()) ? player.getInventory().method_67532() : find(isGood, 0, 8);
+         return isGood.test(player.getMainHandStack()) ? player.getInventory().selectedSlot : find(isGood, 0, 8);
       }
    }
 
@@ -112,12 +112,12 @@ public final class ElytraFlyInventory {
          ClientPlayerEntity player = mc.player;
          if (player != null && mc.interactionManager != null) {
             if (swapBack && previousSlot == -1) {
-               previousSlot = player.getInventory().method_67532();
+               previousSlot = player.getInventory().selectedSlot;
             } else if (!swapBack) {
                previousSlot = -1;
             }
 
-            player.getInventory().method_61496(slot);
+            player.getInventory().selectedSlot = slot;
             ((InteractionManagerAccessor)mc.interactionManager).sober$elytraFlySyncSelected();
             return true;
          } else {

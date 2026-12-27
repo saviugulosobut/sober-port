@@ -135,7 +135,7 @@ public abstract class BusModule extends Module {
 
    @Override
    public void onTick() {
-      if (this.holdMode && this.getKey() >= 0 && mc.getWindow() != null && !InputUtil.method_15987(mc.getWindow(), this.getKey())) {
+      if (this.holdMode && this.getKey() >= 0 && mc.getWindow() != null && !InputUtil.isKeyPressed(mc.getWindow().getHandle(), this.getKey())) {
          this.setEnabled(false);
       }
    }

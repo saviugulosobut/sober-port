@@ -35,7 +35,7 @@ public final class StrafeSpeedMode extends SpeedMode {
             this.stage++;
             break;
          case 3:
-            if (!player.method_73183().isSpaceEmpty(player.getBoundingBox().offset(0.0, player.getVelocity().y, 0.0))
+            if (!player.getWorld().isSpaceEmpty(player.getBoundingBox().offset(0.0, player.getVelocity().y, 0.0))
                || player.verticalCollision && this.stage > 0) {
                this.stage = 0;
             }

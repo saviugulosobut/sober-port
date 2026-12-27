@@ -56,7 +56,7 @@ public final class MaceSwapModule extends SoberModule {
          }
 
          if (this.previousSlot == -1) {
-            this.previousSlot = mc.player.getInventory().method_67532();
+            this.previousSlot = mc.player.getInventory().selectedSlot;
          }
 
          if (this.windBurst.get() == this.breach.get()) {

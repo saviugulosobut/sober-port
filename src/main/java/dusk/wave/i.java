@@ -98,7 +98,7 @@ public final class i {
          && var3.blasts.enabled()
          && var2.world != null
          && var2.player != null
-         && !(var2.player.method_73189().squaredDistanceTo(var0) > 2304.0)) {
+         && !(var2.player.getPos().squaredDistanceTo(var0) > 2304.0)) {
          double var4 = ground(var2.world, var0, var1 + 2.0);
          if (!Double.isNaN(var4)) {
             float var6 = Math.clamp(var1 / 4.0F, 0.5F, 1.6F);

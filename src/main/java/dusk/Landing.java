@@ -45,7 +45,7 @@ public final class Landing {
    }
 
    public static void hit(EnderPearlEntity var0, double var1, double var3, double var5, boolean var7) {
-      if (var0.method_73183() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
+      if (var0.getWorld() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
          MinecraftClient var18 = MinecraftClient.getInstance();
          ClientPlayerEntity var10 = var18.player;
          if (var10 != null && var8 == var18.world && var0.getOwner() == var10) {

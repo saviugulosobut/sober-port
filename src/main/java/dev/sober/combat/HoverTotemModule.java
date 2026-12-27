@@ -42,7 +42,7 @@ public final class HoverTotemModule extends SoberModule {
             if (hovered != null && hovered.getIndex() <= 35) {
                int destination = this.hotbarSlot.getIntValue() - 1;
                if (this.autoSwitch.get()) {
-                  mc.player.getInventory().method_61496(destination);
+                  mc.player.getInventory().selectedSlot = destination;
                }
 
                if (hovered.getStack().isOf(Items.TOTEM_OF_UNDYING)) {

@@ -32,7 +32,7 @@ public final class EntityControlVehicleHook {
    }
 
    public static Vec3d onEntityMove(Entity entity, MovementType type, Vec3d movement) {
-      if (type == MovementType.SELF && entity.method_73183().isClient()) {
+      if (type == MovementType.SELF && entity.getWorld().isClient()) {
          ClientPlayerEntity player = MinecraftClient.getInstance().player;
          if (player != null && player.getVehicle() == entity && entity.getControllingPassenger() == player) {
             Vec3d velocity = entity.getVelocity();
@@ -83,7 +83,7 @@ public final class EntityControlVehicleHook {
    }
 
    public static boolean locksBoatTurning(class_10255 boat) {
-      if (!anyActive || !boat.method_73183().isClient()) {
+      if (!anyActive || !boat.getWorld().isClient()) {
          return false;
       } else if (BoatNoclip.active != null) {
          return true;
@@ -140,7 +140,7 @@ public final class EntityControlVehicleHook {
          Key key = KeyBindingHelper.getBoundKeyOf(mapping);
          Type type = key.getCategory();
          if (type == Type.KEYSYM) {
-            return InputUtil.method_15987(mc.getWindow(), key.getCode());
+            return InputUtil.isKeyPressed(mc.getWindow().getHandle(), key.getCode());
          } else {
             return type == Type.MOUSE ? GLFW.glfwGetMouseButton(mc.getWindow().getHandle(), key.getCode()) == 1 : mapping.isPressed();
          }
@@ -150,7 +150,7 @@ public final class EntityControlVehicleHook {
    }
 
    public static boolean isOnAir(Entity entity) {
-      return entity.method_73183().getStatesInBox(entity.getBoundingBox().expand(0.0625).stretch(0.0, -0.55, 0.0)).allMatch(AbstractBlockState::isAir);
+      return entity.getWorld().getStatesInBox(entity.getBoundingBox().expand(0.0625).stretch(0.0, -0.55, 0.0)).allMatch(AbstractBlockState::isAir);
    }
 
    private static boolean isFreecamActive() {

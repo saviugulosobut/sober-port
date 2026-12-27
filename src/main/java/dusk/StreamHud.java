@@ -154,15 +154,15 @@ public final class StreamHud implements ClientModInitializer {
          }
 
          int var37 = var10 + 49;
-         var0.method_51433(var2, fit(var2, var3 == null ? "Spotify" : var3.title(), var7 - 63), var37, var11 + 8, -1, true);
-         var0.method_51433(var2, fit(var2, var3 == null ? media.status : var3.artist(), var7 - 63), var37, var11 + 20, -2037260, true);
+         var0.drawText(var2, fit(var2, var3 == null ? "Spotify" : var3.title(), var7 - 63), var37, var11 + 8, -1, true);
+         var0.drawText(var2, fit(var2, var3 == null ? media.status : var3.artist(), var7 - 63), var37, var11 + 20, -2037260, true);
          int var38 = var7 - 99;
          var0.fill(var37, var11 + 34, var37 + var38, var11 + 36, -1996488705);
          if (var16 > 0L) {
             var0.fill(var37, var11 + 34, var37 + (int)(var38 * var14 / var16), var11 + 36, -10289242);
          }
 
-         var0.method_51433(var2, clock(var14), var10 + var7 - 42, var11 + 30, -1376266, true);
+         var0.drawText(var2, clock(var14), var10 + var7 - 42, var11 + 30, -1376266, true);
 
          for (int var39 = 0; var39 < var9; var39++) {
             String[] var21 = ((String)var4.get(var39)).split("\n", 2);

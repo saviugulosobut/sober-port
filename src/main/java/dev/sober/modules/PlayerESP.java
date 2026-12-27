@@ -103,7 +103,7 @@ public class PlayerESP extends Module {
 
       for (PlayerEntity player : mc.world.getPlayers()) {
          if (player != mc.player && (!player.isInvisible() || player.isGlowing() || this.invisible.get())) {
-            Vec3d offset = player.getLerpedPos(delta).subtract(player.method_73189());
+            Vec3d offset = player.getLerpedPos(delta).subtract(player.getPos());
             Box box = player.getBoundingBox().offset(offset).expand(0.05);
             Color c = this.color.get();
             if (this.distanceColor.get()) {

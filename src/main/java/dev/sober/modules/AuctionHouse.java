@@ -374,7 +374,7 @@ final class AuctionHouse {
       } else {
          this.gui.closeAll();
          this.gui.closeInventory();
-         int previous = this.worker.call(() -> Gui.player().getInventory().method_67532());
+         int previous = this.worker.call(() -> Gui.player().getInventory().selectedSlot);
          int done = 0;
          int failures = 0;
 
@@ -412,7 +412,7 @@ final class AuctionHouse {
             this.worker.run(() -> {
                ClientPlayerEntity player = Gui.mc().player;
                if (player != null) {
-                  player.getInventory().method_61496(previous);
+                  player.getInventory().selectedSlot = previous;
                }
             });
          }

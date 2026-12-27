@@ -330,7 +330,7 @@ public final class ElytraFly extends BusModule {
          }
 
          if (this.noCrash.get() && player.isFallFlying() && !bounce) {
-            Vec3d position = player.method_73189();
+            Vec3d position = player.getPos();
             Vec3d lookAheadPos = position.add(player.getVelocity().normalize().multiply(this.crashLookAhead.getInt()));
             RaycastContext context = new RaycastContext(
                position, new Vec3d(lookAheadPos.x, player.getY(), lookAheadPos.z), ShapeType.COLLIDER, FluidHandling.NONE, player
@@ -355,7 +355,7 @@ public final class ElytraFly extends BusModule {
             if (underCollidable) {
                setMovement(player, aliased, event, event.x, -0.03F, event.z);
                player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
-               if (player.method_73189().y <= below.getY() + 1.34F) {
+               if (player.getPos().y <= below.getY() + 1.34F) {
                   setMovement(player, aliased, event, event.x, 0.0, event.z);
                   player.setSneaking(false);
                }

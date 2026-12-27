@@ -26,7 +26,7 @@ public class KeySetting extends Setting<Integer> {
       if (var1.currentScreen != null) {
          return false;
       } else if (this.value >= 0) {
-         return InputUtil.method_15987(var1.getWindow(), this.value);
+         return InputUtil.isKeyPressed(var1.getWindow().getHandle(), this.value);
       } else {
          KeyBinding var2 = this.fallback == null ? null : this.fallback.get();
          return var2 != null && var2.isPressed();

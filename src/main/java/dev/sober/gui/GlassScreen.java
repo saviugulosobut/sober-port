@@ -836,8 +836,8 @@ public final class GlassScreen extends Screen {
    public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
       double var9 = mouseX / this.z;
       double var11 = mouseY / this.z;
-      boolean var13 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-      boolean var14 = InputUtil.method_15987(this.client.getWindow(), 340);
+      boolean var13 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 341) || InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 345);
+      boolean var14 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 340);
       if (tab == GlassScreen.Tab.SKINS) {
          this.skins.scroll(verticalAmount);
          return true;

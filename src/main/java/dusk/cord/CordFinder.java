@@ -289,7 +289,7 @@ public final class CordFinder extends Module implements ClientModInitializer {
             if (point == null) {
                this.resetRoute();
             } else {
-               Vec3d pos = player.method_73189();
+               Vec3d pos = player.getPos();
                if (this.world != game.world || this.rider != player || !point.equals(this.target) || this.previous.squaredDistanceTo(pos) > 4096.0) {
                   this.resetRoute();
                   this.world = game.world;
@@ -372,7 +372,7 @@ public final class CordFinder extends Module implements ClientModInitializer {
                               if (detour || !(player.getRotationVector().dotProduct(delta.normalize()) < 0.85)) {
                                  if (this.dodge.clearForBoost(game, detour)) {
                                     PlayerInventory inventory = player.getInventory();
-                                    int old = inventory.method_67532();
+                                    int old = inventory.selectedSlot;
                                     Hand hand = Hand.MAIN_HAND;
                                     if (!player.getMainHandStack().isOf(Items.FIREWORK_ROCKET)) {
                                        if (player.getOffHandStack().isOf(Items.FIREWORK_ROCKET)) {
@@ -388,7 +388,7 @@ public final class CordFinder extends Module implements ClientModInitializer {
                                              return;
                                           }
 
-                                          inventory.method_61496(rocketIndex);
+                                          inventory.selectedSlot = rocketIndex;
                                        }
                                     }
 
@@ -397,8 +397,8 @@ public final class CordFinder extends Module implements ClientModInitializer {
                                           this.pace.used(now);
                                        }
                                     } finally {
-                                       if (inventory.method_67532() != old) {
-                                          inventory.method_61496(old);
+                                       if (inventory.selectedSlot != old) {
+                                          inventory.selectedSlot = old;
                                        }
                                     }
                                  }

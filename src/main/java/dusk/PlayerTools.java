@@ -111,7 +111,7 @@ public final class PlayerTools {
          for (int var2 = 0; var2 < items.length; var2++) {
             Module var3 = items[var2];
             int var4 = var3.getKey();
-            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
+            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.isKeyPressed(var0.getWindow().getHandle(), var4);
             if (keys[var2] != var4) {
                keys[var2] = var4;
                var1 = true;

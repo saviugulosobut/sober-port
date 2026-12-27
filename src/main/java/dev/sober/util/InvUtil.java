@@ -56,7 +56,7 @@ public final class InvUtil {
 
    public static void select(int hotbarSlot) {
       if (mc.player != null) {
-         mc.player.getInventory().method_61496(hotbarSlot);
+         mc.player.getInventory().selectedSlot = hotbarSlot;
       }
    }
 

@@ -207,7 +207,7 @@ public final class OverlayCanvas {
          matrices.pushMatrix();
          matrices.translate(x, y);
          matrices.scale(scale, scale);
-         this.context.method_51433(font, text, 0, 0, argb(abgr), shadow);
+         this.context.drawText(font, text, 0, 0, argb(abgr), shadow);
          matrices.popMatrix();
       }
    }

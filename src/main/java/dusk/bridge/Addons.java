@@ -221,7 +221,7 @@ public final class Addons implements ClientModInitializer {
             for (Module var3 : items) {
                try {
                   int var4 = var3.getKey();
-                  if (var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4)) {
+                  if (var4 >= 32 && var4 <= 348 && InputUtil.isKeyPressed(var0.getWindow().getHandle(), var4)) {
                      var6.add(var4);
                      if (!open && !held.contains(var4)) {
                         var3.toggle();

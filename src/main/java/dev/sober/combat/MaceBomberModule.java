@@ -108,8 +108,8 @@ public final class MaceBomberModule extends SoberModule {
             this.transition(MaceBomberModule.Phase.IDLE);
          } else {
             this.trackTarget();
-            Vec3d playerPosition = mc.player.method_73189();
-            Vec3d targetPosition = this.target.method_73189();
+            Vec3d playerPosition = mc.player.getPos();
+            Vec3d targetPosition = this.target.getPos();
             Vec3d velocity = mc.player.getVelocity();
             double height = playerPosition.y - targetPosition.y;
             double distance = horizontalDistance(playerPosition, targetPosition);
@@ -161,8 +161,8 @@ public final class MaceBomberModule extends SoberModule {
       this.selectMace();
       this.trackTarget();
       if (this.target != null && !this.target.isDead() && !this.target.isRemoved()) {
-         Vec3d position = mc.player.method_73189();
-         Vec3d destination = this.target.method_73189();
+         Vec3d position = mc.player.getPos();
+         Vec3d destination = this.target.getPos();
          double time = Math.min((position.y - destination.y) / Math.max(Math.abs(mc.player.getVelocity().y), 0.5), 20.0);
          this.aim(destination.add(this.targetVelocity.x * time, this.target.getHeight() / 2.0F, this.targetVelocity.z * time));
       }
@@ -193,13 +193,13 @@ public final class MaceBomberModule extends SoberModule {
          }
 
          if (armor != -1) {
-            int selected = mc.player.getInventory().method_67532();
-            mc.player.getInventory().method_61496(armor);
+            int selected = mc.player.getInventory().selectedSlot;
+            mc.player.getInventory().selectedSlot = armor;
 
             try {
                mc.interactionManager.interactItem(mc.player, Hand.MAIN_HAND);
             } finally {
-               mc.player.getInventory().method_61496(selected);
+               mc.player.getInventory().selectedSlot = selected;
             }
          }
       }
@@ -211,7 +211,7 @@ public final class MaceBomberModule extends SoberModule {
 
    private void trackTarget() {
       if (this.target != null) {
-         Vec3d position = this.target.method_73189();
+         Vec3d position = this.target.getPos();
          if (this.lastTargetPosition != null) {
             this.targetVelocity = position.subtract(this.lastTargetPosition);
          }

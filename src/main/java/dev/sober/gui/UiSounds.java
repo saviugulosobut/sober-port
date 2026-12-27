@@ -58,7 +58,7 @@ public final class UiSounds {
       MinecraftClient var3 = MinecraftClient.getInstance();
       float var4 = gui().volume.get().intValue() / 100.0F;
       if (!(var4 <= 0.0F) && var3.getSoundManager() != null) {
-         var3.getSoundManager().method_4873(PositionedSoundInstance.master(var0, var1, var2 * var4));
+         var3.getSoundManager().play(PositionedSoundInstance.master(var0, var1, var2 * var4));
       }
    }
 
@@ -68,7 +68,7 @@ public final class UiSounds {
       if (!(var4 <= 0.0F) && var3.getSoundManager() != null) {
          Identifier var5 = Identifier.of("sober", "ui." + var0);
          var3.getSoundManager()
-            .method_4873(
+            .play(
                new PositionedSoundInstance(
                   var5, SoundCategory.field_61058, var2 * var4, var1, SoundInstance.createRandom(), false, 0, AttenuationType.NONE, 0.0, 0.0, 0.0, true
                )

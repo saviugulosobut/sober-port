@@ -403,7 +403,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       } else if (Theme.smoothFont(var2)) {
          SdfText.draw(var1, var2, var3, var4, this.col(var5));
       } else {
-         var1.method_51439(this.textRenderer, Theme.text(var2), var3, var4, this.col(var5), false);
+         var1.drawText(this.textRenderer, Theme.text(var2), var3, var4, this.col(var5), false);
       }
    }
 
@@ -2032,8 +2032,8 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          double var11 = this.uiY(mouseY);
          int var13 = verticalAmount > 0.0 ? 1 : -1;
          DropdownScreen.Hit var14 = this.hitAt(var9, var11);
-         boolean var15 = InputUtil.method_15987(this.client.getWindow(), 341);
-         boolean var16 = InputUtil.method_15987(this.client.getWindow(), 340);
+         boolean var15 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 341);
+         boolean var16 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 340);
          Object var17;
          if (var15 && var14 != null && (var17 = var14.target()) instanceof IntSetting) {
             IntSetting var19 = (IntSetting)var17;

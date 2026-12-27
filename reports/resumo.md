@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 944 em 188 arquivos
+Erros: 835 em 161 arquivos
 
 ## Simbolos ausentes
 
@@ -8,18 +8,11 @@ Erros: 944 em 188 arquivos
 - 23: class class_11659
 - 23: class class_10185
 - 21: class class_10255
-- 21: method method_73189()
-- 18: method method_67532()
-- 14: method method_61496(int)
 - 14: variable class_9848
 - 12: class class_10017
-- 12: method method_15987(Window,int)
-- 12: method method_51433(TextRenderer,String,int,int,int,boolean)
-- 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
 - 11: class class_11721
 - 10: class class_10192
 - 9: class class_9909
-- 9: method method_4873(PositionedSoundInstance)
 - 8: class class_9960
 - 8: class class_12075
 - 8: variable field_54155
@@ -29,7 +22,6 @@ Erros: 944 em 188 arquivos
 - 7: variable field_54197
 - 6: class class_9916
 - 6: class class_11473
-- 6: method method_73183()
 - 6: method method_70778(Vec3d)
 - 6: method method_19335()
 - 6: variable field_6017
@@ -69,7 +61,6 @@ Erros: 944 em 188 arquivos
 - 3: variable field_56974
 - 3: method method_22907(Quaternionf)
 - 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
-- 3: method method_51439(TextRenderer,MutableText,int,int,int,boolean)
 - 3: class class_12337
 - 3: method method_61966()
 - 3: variable gx
@@ -104,10 +95,19 @@ Erros: 944 em 188 arquivos
 - 2: method comp_3724()
 - 2: method comp_3726()
 - 2: method comp_3725()
+- 2: method comp_3723()
+- 2: method comp_5245()
+- 2: method comp_5244()
+- 2: method comp_5243()
+- 2: method comp_5242()
+- 2: method comp_5241()
+- 2: method comp_5240()
+- 2: method comp_5239()
+- 2: method comp_5238()
 
 ## Mensagens
 
-- 708: cannot find symbol
+- 599: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
@@ -153,49 +153,42 @@ Erros: 944 em 188 arquivos
 - 41: src/main/java/dusk/optics/VisualTrio.java
 - 40: src/main/java/dev/sober/modules/Dialogs.java
 - 39: src/main/java/dusk/light/w.java
-- 31: src/main/java/dev/sober/gui/DropdownScreen.java
+- 28: src/main/java/dev/sober/gui/DropdownScreen.java
 - 22: src/main/java/dusk/toys/ToyRenderer.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 19: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 17: src/main/java/dusk/Username.java
 - 17: src/main/java/dusk/air/g.java
-- 15: src/main/java/dusk/Plates.java
-- 15: src/main/java/dev/sober/gui/ScWidgets.java
 - 14: src/main/java/dusk/light/s.java
 - 13: src/main/java/dusk/air/u.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 13: src/main/java/dusk/feather/w.java
+- 13: src/main/java/dev/sober/gui/ScWidgets.java
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
-- 11: src/main/java/dev/sober/gui/BlockPickerScreen.java
+- 11: src/main/java/dusk/Plates.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dusk/feather/e.java
-- 10: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 10: src/main/java/dev/sober/gui/PanelScreen.java
-- 9: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
-- 9: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 8: src/main/java/dusk/air/t.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
 - 8: src/main/java/dev/sober/util/FoglessLines.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
-- 8: src/main/java/dev/sober/gui/OverlayCanvas.java
-- 8: src/main/java/dev/sober/modules/ClickTp.java
-- 8: src/main/java/dev/sober/combat/MaceBomberModule.java
+- 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
+- 8: src/main/java/dev/sober/gui/PanelScreen.java
 - 7: src/main/java/dusk/airhooks/M1788.java
+- 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
-- 7: src/main/java/dusk/cord/ClientWidgets.java
-- 7: src/main/java/dusk/cord/CordFinder.java
+- 7: src/main/java/dev/sober/gui/OverlayCanvas.java
+- 7: src/main/java/dev/sober/modules/ClickTp.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
+- 6: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
-- 6: src/main/java/dev/sober/modules/AutoTool.java
 - 6: src/main/java/dusk/cord/FieldKit.java
-- 6: src/main/java/dev/sober/modules/RtpMethod.java
-- 6: src/main/java/dev/sober/modules/ElytraFly.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
 - 5: src/main/java/dusk/light/q.java
@@ -204,7 +197,6 @@ Erros: 944 em 188 arquivos
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
 - 5: src/main/java/dusk/wavehooks/M1692.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
-- 5: src/main/java/dev/sober/gui/GlassScreen.java
 - 5: src/main/java/dev/sober/gui/MenuKit.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
@@ -224,16 +216,13 @@ Erros: 944 em 188 arquivos
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/feather/t.java
 - 4: src/main/java/dusk/mix/Shine.java
-- 4: src/main/java/dusk/StreamHud.java
 - 4: src/main/java/dusk/cord/Gfx.java
 - 4: src/main/java/dusk/wearhooks/M1791.java
 - 4: src/main/java/dusk/wearhooks/M1423.java
 - 4: src/main/java/dev/sober/modules/Criticals.java
 - 4: src/main/java/dev/sober/modules/Product.java
-- 4: src/main/java/dev/sober/modules/AuctionSniper.java
+- 4: src/main/java/dev/sober/modules/ElytraFly.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
-- 4: src/main/java/dev/sober/combat/AimAssistModule.java
-- 4: src/main/java/dev/sober/gui/UiSounds.java
 - 4: src/main/java/dev/sober/mixin/feature/ReachMixin.java
 - 4: src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
@@ -245,16 +234,13 @@ Erros: 944 em 188 arquivos
 - 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
 - 3: src/main/java/dusk/bridge/BaseFindingPort.java
 - 3: src/main/java/dusk/mix/LocalProfile.java
-- 3: src/main/java/dev/sober/modules/PlayerESP.java
+- 3: src/main/java/dev/sober/modules/AutoTool.java
+- 3: src/main/java/dusk/cord/ClientWidgets.java
+- 3: src/main/java/dev/sober/modules/AuctionSniper.java
 - 3: src/main/java/dev/sober/modules/NoFall.java
-- 3: src/main/java/dev/sober/modules/AuctionHouse.java
 - 3: src/main/java/dev/sober/modules/KillAura.java
 - 3: src/main/java/dev/sober/setting/ItemSetting.java
-- 3: src/main/java/dev/sober/combat/mix/Targeting.java
-- 3: src/main/java/dev/sober/combat/mix/Standing.java
-- 3: src/main/java/dev/sober/combat/AnchorMacroModule.java
-- 3: src/main/java/dev/sober/combat/TriggerBotModule.java
-- 3: src/main/java/dev/sober/gui/CrispText.java
+- 3: src/main/java/dev/sober/gui/GlassScreen.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -269,10 +255,9 @@ Erros: 944 em 188 arquivos
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dusk/optics/hooks/VisualUpdate.java
 - 2: src/main/java/dusk/mix/Outfit.java
-- 2: src/main/java/dusk/PlayerTools.java
-- 2: src/main/java/dusk/air/o.java
 - 2: src/main/java/dusk/airhooks/FreshBlock.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
+- 2: src/main/java/dusk/cord/CordFinder.java
 - 2: src/main/java/dusk/impact/PearlHit.java
 - 2: src/main/java/dusk/impact/PearlGone.java
 - 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
@@ -280,16 +265,18 @@ Erros: 944 em 188 arquivos
 - 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/NvgCanvas.java
-- 2: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
-- 2: src/main/java/dev/sober/modules/AdvancedFinder.java
+- 2: src/main/java/dev/sober/modules/PlayerESP.java
 - 2: src/main/java/dev/sober/util/GeodeClock.java
 - 2: src/main/java/dev/sober/setting/BlockListSetting.java
-- 2: src/main/java/dev/sober/combat/ShieldBreakerModule.java
-- 2: src/main/java/dev/sober/combat/AutoInvTotemModule.java
+- 2: src/main/java/dev/sober/combat/mix/Targeting.java
+- 2: src/main/java/dev/sober/combat/mix/Standing.java
+- 2: src/main/java/dev/sober/combat/TriggerBotModule.java
 - 2: src/main/java/dev/sober/util/TracerEngine.java
 - 2: src/main/java/dev/sober/util/SeedWorld.java
+- 2: src/main/java/dev/sober/gui/UiSounds.java
 - 2: src/main/java/dev/sober/gui/CardTexture.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
+- 2: src/main/java/dev/sober/gui/CrispText.java
 - 2: src/main/java/dev/sober/render/TracerHud.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java
 - 2: src/main/java/dev/sober/mixin/EntityMixin.java
@@ -303,38 +290,24 @@ Erros: 944 em 188 arquivos
 - 2: src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java
 - 2: src/main/java/dev/sober/mixin/TickEventsMixin.java
 - 1: src/main/java/dev/sober/module/Category.java
-- 1: src/main/java/dusk/Landing.java
-- 1: src/main/java/dusk/wave/i.java
-- 1: src/main/java/dusk/bridge/Addons.java
-- 1: src/main/java/dusk/Wardrobe.java
-- 1: src/main/java/dusk/Choreo.java
+- 1: src/main/java/dusk/StreamHud.java
+- 1: src/main/java/dusk/PlayerTools.java
 - 1: src/main/java/dusk/air/Format.java
 - 1: src/main/java/dusk/cord/input/ClearFog.java
-- 1: src/main/java/dusk/cord/input/PearlHook.java
 - 1: src/main/java/dusk/cord/input/HudClock.java
-- 1: src/main/java/dusk/gifts/Packs.java
 - 1: src/main/java/dusk/GlintFilter.java
-- 1: src/main/java/dusk/Cameras.java
 - 1: src/main/java/dusk/BeatsCard.java
-- 1: src/main/java/dev/sober/module/BusModule.java
-- 1: src/main/java/dev/sober/modules/NetheriteVisuals.java
-- 1: src/main/java/dev/sober/setting/KeySetting.java
+- 1: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
+- 1: src/main/java/dev/sober/modules/AdvancedFinder.java
 - 1: src/main/java/dev/sober/modules/ServerText.java
 - 1: src/main/java/dev/sober/modules/AutoSell.java
 - 1: src/main/java/dev/sober/modules/AutoShop.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
 - 1: src/main/java/dev/sober/modules/SusChunks.java
+- 1: src/main/java/dev/sober/modules/AuctionHouse.java
 - 1: src/main/java/dev/sober/modules/RelogMethod.java
 - 1: src/main/java/dev/sober/modules/AutoLog.java
 - 1: src/main/java/dev/sober/modules/FakePay.java
-- 1: src/main/java/dev/sober/combat/TotemOffhandModule.java
-- 1: src/main/java/dev/sober/combat/HoverTotemModule.java
-- 1: src/main/java/dev/sober/combat/ElytraSwapModule.java
-- 1: src/main/java/dev/sober/combat/MaceSwapModule.java
-- 1: src/main/java/dev/sober/combat/InventoryUtils.java
-- 1: src/main/java/dev/sober/util/InvUtil.java
 - 1: src/main/java/dev/sober/gui/Avatars.java
-- 1: src/main/java/dev/sober/gui/ScreenStyle.java
 - 1: src/main/java/dev/sober/gui/WorldLabel.java
 - 1: src/main/java/dev/sober/gui/NamedPresets.java
-- 1: src/main/java/dev/sober/input/SoberKeyPolling.java

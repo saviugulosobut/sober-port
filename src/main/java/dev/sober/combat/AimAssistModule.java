@@ -66,13 +66,13 @@ public final class AimAssistModule extends SoberModule {
    @Override
    public void frame(Action event) {
       if (mc.player != null && mc.world != null && mc.currentScreen == null) {
-         if (!this.onlySlot.get() || mc.player.getInventory().method_67532() == this.slot.getIntValue() - 1) {
+         if (!this.onlySlot.get() || mc.player.getInventory().selectedSlot == this.slot.getIntValue() - 1) {
             if (!this.onlyItem.get() || mc.player.getMainHandStack().getItem() == this.item.get()) {
                if (!this.onLeftClick.get() || GLFW.glfwGetMouseButton(mc.getWindow().getHandle(), 0) == 1) {
                   PlayerEntity target = this.findTarget();
                   if (target != null) {
                      double height = this.aimAt.get() == AimAssistModule.AimAt.Head ? 1.62 : (this.aimAt.get() == AimAssistModule.AimAt.Chest ? 1.0 : 0.5);
-                     float[] angles = this.anglesTo(target.method_73189().add(0.0, height, 0.0));
+                     float[] angles = this.anglesTo(target.getPos().add(0.0, height, 0.0));
                      if (!(this.angleDistance(angles) > this.fov.getIntValue() / 2.0)) {
                         boolean looking = mc.crosshairTarget instanceof EntityHitResult hit && hit.getEntity() == target;
                         if (this.horizontal.get() && (!this.stopHorizontal.get() || !looking)) {
@@ -98,7 +98,7 @@ public final class AimAssistModule extends SoberModule {
          if (candidate != mc.player && !candidate.isDead() && !(candidate.getHealth() <= 0.0F)) {
             double distance = mc.player.distanceTo(candidate);
             if (!(distance > this.radius.getDoubleValue())
-               && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.method_73189().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
+               && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.getPos().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
                && (!this.visibleOnly.get() || this.visible(candidate))
                && distance < nearest) {
                nearest = distance;
@@ -111,7 +111,7 @@ public final class AimAssistModule extends SoberModule {
    }
 
    private boolean visible(PlayerEntity target) {
-      return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
+      return this.clearRay(target.getEyePos()) || this.clearRay(target.getPos().add(0.0, 1.0, 0.0)) || this.clearRay(target.getPos());
    }
 
    private boolean clearRay(Vec3d to) {

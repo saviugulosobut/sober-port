@@ -1534,21 +1534,6 @@ import net.minecraft.class_11228;
                                              ^
   symbol:   method $values()
   location: class Category
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Landing.java:48: error: cannot find symbol
-      if (var0.method_73183() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
-              ^
-  symbol:   method method_73183()
-  location: variable var0 of type EnderPearlEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/i.java:101: error: cannot find symbol
-         && !(var2.player.method_73189().squaredDistanceTo(var0) > 2304.0)) {
-                         ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/Addons.java:224: error: cannot find symbol
-                  if (var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4)) {
-                                                            ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:89: error: cannot find symbol
                   if (var0x.isActive()) {
                            ^
@@ -1647,11 +1632,6 @@ import net.minecraft.class_11228;
                                                            ^
   symbol:   method comp_1626()
   location: variable var7 of type SkinTextures
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Wardrobe.java:274: error: cannot find symbol
-               var3.getSoundManager().method_4873(PositionedSoundInstance.master(var7, var6, var5));
-                                     ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
       if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
                                                ^
@@ -1684,21 +1664,6 @@ import net.minecraft.class_11228;
                              ^
   symbol:   class class_10055
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:157: error: cannot find symbol
-         var0.method_51433(var2, fit(var2, var3 == null ? "Spotify" : var3.title(), var7 - 63), var37, var11 + 8, -1, true);
-             ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:158: error: cannot find symbol
-         var0.method_51433(var2, fit(var2, var3 == null ? media.status : var3.artist(), var7 - 63), var37, var11 + 20, -2037260, true);
-             ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:165: error: cannot find symbol
-         var0.method_51433(var2, clock(var14), var10 + var7 - 42, var11 + 30, -1376266, true);
-             ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var0 of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
                Vec3d var26 = var1.gameRenderer.method_70778(var25);
                                               ^
@@ -1737,36 +1702,16 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                              ^
   symbol:   variable field_54196
   location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Choreo.java:93: error: cannot find symbol
-               var2.method_4873(StreamHud.sound);
-                   ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: variable var2 of type SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
          if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                               ^
   symbol:   method id()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:114: error: cannot find symbol
-            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
-                                                                 ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:46: error: cannot find symbol
          if (var1 && !mc.player.method_68878()) {
                                ^
   symbol:   method method_68878()
   location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:49: error: cannot find symbol
-               int var3 = mc.player.getInventory().method_67532();
-                                                  ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:66: error: cannot find symbol
-                  mc.player.getInventory().method_61496(var4);
-                                          ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:88: error: cannot find symbol
             int var6 = EnchantmentHelper.getLevel(var5.method_46747(Enchantments.EFFICIENCY), var1);
                                                       ^
@@ -1777,11 +1722,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                         ^
   symbol:   method method_46747(RegistryKey<Enchantment>)
   location: variable var5 of type Registry
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:104: error: cannot find symbol
-         mc.player.getInventory().method_61496(this.previousSlot);
-                                 ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:233: error: cannot find symbol
                   class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
                   ^
@@ -1837,16 +1777,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                 ^
   symbol:   method byId(int)
   location: class VertexFormatElement
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/o.java:98: error: cannot find symbol
-                     var0.getSoundManager().method_4873(var12);
-                                           ^
-  symbol:   method method_4873(r)
-  location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/o.java:198: error: cannot find symbol
-         var0.getSoundManager().method_4873(var3);
-                               ^
-  symbol:   method method_4873(r)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:207: error: cannot find symbol
             Vector3fc var11 = var9.method_19335();
                                   ^
@@ -1948,11 +1878,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   variable field_60563
   location: class CameraSubmersionType
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/PearlHook.java:27: error: cannot find symbol
-            .method_4873(PositionedSoundInstance.master(SoundEvent.of(Identifier.of("sobercord", "bubble")), 1.0F, 0.52F));
-            ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:23: error: cannot find symbol
       if (state instanceof class_10055 a && ToyRenderer.submit(a, pose, nodes)) {
                            ^
@@ -1971,51 +1896,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   method name()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:389: error: cannot find symbol
-                        g.method_51433(f, keyName, x + 9 - f.getWidth(keyName) / 2, yy + 5, held ? -15260872 : -1, !held);
-                         ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:799: error: cannot find symbol
-         g.method_51433(f, row.label, tx, 4, light ? -13416087 : -1576708, !light);
-          ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:803: error: cannot find symbol
-         g.method_51433(f, row.value, tx + row.offset, 4, light ? -15722200 : -1, !light);
-          ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:942: error: cannot find symbol
-            MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(this.sound, 1.0F, volume / 100.0F));
-                                                           ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:292: error: cannot find symbol
-               Vec3d pos = player.method_73189();
-                                 ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:375: error: cannot find symbol
-                                    int old = inventory.method_67532();
-                                                       ^
-  symbol:   method method_67532()
-  location: variable inventory of type PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:391: error: cannot find symbol
-                                          inventory.method_61496(rocketIndex);
-                                                   ^
-  symbol:   method method_61496(int)
-  location: variable inventory of type PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:400: error: cannot find symbol
-                                       if (inventory.method_67532() != old) {
-                                                    ^
-  symbol:   method method_67532()
-  location: variable inventory of type PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:401: error: cannot find symbol
-                                          inventory.method_61496(old);
-                                                   ^
-  symbol:   method method_61496(int)
-  location: variable inventory of type PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
             Vector3fc l = cam.method_35689();
                              ^
@@ -2223,11 +2103,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                 ^
   symbol:   method method_22907(Quaternionf)
   location: variable poses of type MatrixStack
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/gifts/Packs.java:35: error: cannot find symbol
-      MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(e, pitch, gain));
-                                                     ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/GlintFilter.java:34: error: cannot find symbol
                || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
                                                    ^
@@ -2284,31 +2159,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                ^
   symbol:   method method_44443(DrawContext,SkinTextures,int,int,int,int)
   location: class PlayerSkinDrawer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:340: error: cannot find symbol
-               var1.method_51433(var9, "◆", 5, 4, var23 | 7461375, false);
-                   ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:346: error: cannot find symbol
-         var1.method_51439(var9, var19, var36, 4, var23 | var26 & 16777215, true);
-             ^
-  symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-  location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:348: error: cannot find symbol
-            var1.method_51433(var9, var18, var36 + var20, 4, var23 | 16740741, true);
-                ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:352: error: cannot find symbol
-            var1.method_51433(var9, var34, (var21 - var9.getWidth(var34)) / 2, 14, var23 | 14477823, true);
-                ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Cameras.java:83: error: cannot find symbol
-            boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
-                                                                 ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
    private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
                                                    ^
@@ -2364,11 +2214,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                   ^
   symbol:   class class_12337
   location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/module/BusModule.java:138: error: cannot find symbol
-      if (this.holdMode && this.getKey() >= 0 && mc.getWindow() != null && !InputUtil.method_15987(mc.getWindow(), this.getKey())) {
-                                                                                     ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
          if (options.forwardKey.method_1417(key)
                                ^
@@ -2534,11 +2379,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                  ^
   symbol:   class class_11522
   location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java:38: error: cannot find symbol
-            if (!player.method_73183().isSpaceEmpty(player.getBoundingBox().offset(0.0, player.getVelocity().y, 0.0))
-                       ^
-  symbol:   method method_73183()
-  location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java:63: error: cannot find symbol
       float yaw = player.method_61415(MinecraftClient.getInstance().method_61966().getTickDelta(true));
                                                                    ^
@@ -2554,21 +2394,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                      ^
   symbol:   variable field_54155
   location: variable input of type Input
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:238: error: cannot find symbol
-                        int selected = player.getInventory().method_67532();
-                                                            ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:404: error: cannot find symbol
          ? state.method_26216() && state.getHardness(world, pos) > 0.0F
                 ^
   symbol:   method method_26216()
   location: variable state of type BlockState
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:112: error: cannot find symbol
-      MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
-                                                     ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: scissorStack has private access in DrawContext
       this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
                   ^
@@ -2583,11 +2413,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
       this.context.scissorStack.pop();
                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:210: error: cannot find symbol
-         this.context.method_51433(font, text, 0, 0, argb(abgr), shadow);
-                     ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable context of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:48: error: cannot find symbol
       Vector3fc left = camera.method_35689();
                              ^
@@ -2708,11 +2533,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
       ^
   symbol:   class class_10185
   location: class ElytraSwap
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/setting/KeySetting.java:29: error: cannot find symbol
-         return InputUtil.method_15987(var1.getWindow(), this.value);
-                         ^
-  symbol:   method method_15987(Window,Integer)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ServerText.java:182: error: cannot find symbol
       for (Text line : ((LoreComponent)stack.method_58695(DataComponentTypes.LORE, LoreComponent.DEFAULT)).lines()) {
                                             ^
@@ -2755,11 +2575,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                       ^
   symbol:   method method_61966()
   location: variable mc of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/PlayerESP.java:106: error: cannot find symbol
-            Vec3d offset = player.getLerpedPos(delta).subtract(player.method_73189());
-                                                                     ^
-  symbol:   method method_73189()
-  location: variable player of type PlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoShop.java:167: error: cannot find symbol
          DonutUtils.command("order " + this.item.get().method_63680().getString());
                                                       ^
@@ -2778,36 +2593,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
          String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
                                                                                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:112: error: cannot find symbol
-         double here = this.distance(mc.player.method_73189());
-                                              ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:175: error: cannot find symbol
-            this.startPos = mc.player.method_73189();
-                                     ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:187: error: cannot find symbol
-      boolean moved = mc.world != this.startWorld || mc.player.method_73189().squaredDistanceTo(this.startPos) > 4096.0;
-                                                              ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:191: error: cannot find symbol
-         this.landPos = mc.player.method_73189();
-                                 ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:202: error: cannot find symbol
-      Vec3d pos = mc.player.method_73189();
-                           ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:269: error: cannot find symbol
-         mc.getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1.2F, 0.7F));
-                             ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
       return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                          ^
@@ -2818,11 +2603,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                                         ^
   symbol:   variable field_54197
   location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:333: error: cannot find symbol
-            Vec3d position = player.method_73189();
-                                   ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:344: error: cannot find symbol
          if (this.autoHover.get() && player.input.field_54155.comp_3164() && !isFreecamActive() && player.isFallFlying() && !bounce) {
                                                  ^
@@ -2837,11 +2617,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
                                                       ^
   symbol:   method method_61414(float)
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:358: error: cannot find symbol
-               if (player.method_73189().y <= below.getY() + 1.34F) {
-                         ^
-  symbol:   method method_73189()
   location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionSniper.java:126: error: cannot find symbol
          StringBuilder query = new StringBuilder(this.item.get().method_63680().getString());
@@ -2858,11 +2633,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                          ^
   symbol:   method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
   location: variable stack of type ItemStack
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionSniper.java:368: error: cannot find symbol
-                  InvUtil.moveToHotbar(main, mc.player.getInventory().method_67532());
-                                                                     ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NoFall.java:21: error: cannot find symbol
          && player.field_6017 > 2.0
                   ^
@@ -2884,11 +2654,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                   ^
   symbol:   variable field_5811
   location: class ActionResult
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:92: error: cannot find symbol
-               int packetsRequired = (int)Math.ceil(player.method_73189().distanceTo(newPos) / 10.0) - 1;
-                                                          ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:98: error: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
                   player.networkHandler.sendPacket(new OnGroundOnly(true, true));
                                                    ^
@@ -2959,21 +2724,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                          ^
   symbol:   method method_63624(ItemStack,EquipmentSlot)
   location: class LivingEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:57: error: cannot find symbol
-         return isGood.test(player.getMainHandStack()) ? player.getInventory().method_67532() : find(isGood, 0, 8);
-                                                                              ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:115: error: cannot find symbol
-               previousSlot = player.getInventory().method_67532();
-                                                   ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:120: error: cannot find symbol
-            player.getInventory().method_61496(slot);
-                                 ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
          class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
          ^
@@ -3034,16 +2784,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                      ^
   symbol:   variable field_59668
   location: class EntityType
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:377: error: cannot find symbol
-         int previous = this.worker.call(() -> Gui.player().getInventory().method_67532());
-                                                                          ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:415: error: cannot find symbol
-                  player.getInventory().method_61496(previous);
-                                       ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:441: error: cannot find symbol
       this.worker.run(() -> Gui.player().getInventory().method_61496(hotbar));
                                                        ^
@@ -3065,11 +2805,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   required: float,float,boolean
   found:    float,float,boolean,boolean
   reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:35: error: cannot find symbol
-      if (type == MovementType.SELF && entity.method_73183().isClient()) {
-                                             ^
-  symbol:   method method_73183()
-  location: variable entity of type Entity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:40: error: cannot find symbol
             if (noclip != null && entity instanceof class_10255 boat) {
                                                     ^
@@ -3085,16 +2820,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                       ^
   symbol:   variable field_54155
   location: variable input of type Input
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:143: error: cannot find symbol
-            return InputUtil.method_15987(mc.getWindow(), key.getCode());
-                            ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:153: error: cannot find symbol
-      return entity.method_73183().getStatesInBox(entity.getBoundingBox().expand(0.0625).stretch(0.0, -0.55, 0.0)).allMatch(AbstractBlockState::isAir);
-                   ^
-  symbol:   method method_73183()
-  location: variable entity of type Entity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/StaffLive.java:275: error: cannot find symbol
                            .withHoverEvent(new class_10613(Text.literal(stream.link())))
                                                ^
@@ -3135,46 +2860,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                          ^
   symbol:   method method_9262()
   location: interface FabricClientCommandSource
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:111: error: cannot find symbol
-            Vec3d playerPosition = mc.player.method_73189();
-                                            ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:112: error: cannot find symbol
-            Vec3d targetPosition = this.target.method_73189();
-                                              ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:164: error: cannot find symbol
-         Vec3d position = mc.player.method_73189();
-                                   ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:165: error: cannot find symbol
-         Vec3d destination = this.target.method_73189();
-                                        ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:196: error: cannot find symbol
-            int selected = mc.player.getInventory().method_67532();
-                                                   ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:197: error: cannot find symbol
-            mc.player.getInventory().method_61496(armor);
-                                    ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:202: error: cannot find symbol
-               mc.player.getInventory().method_61496(selected);
-                                       ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:214: error: cannot find symbol
-         Vec3d position = this.target.method_73189();
-                                     ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/setting/ItemSetting.java:34: error: cannot find symbol
             Item var4 = (Item)Registries.ITEM.method_63535(var3);
                                              ^
@@ -3203,56 +2888,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   symbol:   method method_63535(Identifier)
   location: variable BLOCK of type DefaultedRegistry<Block>
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Targeting.java:19: error: incompatible types: Targeting cannot be converted to PlayerEntity
-      if (this instanceof PlayerEntity p && p.method_73183().isClient()) {
+      if (this instanceof PlayerEntity p && p.getWorld().isClient()) {
           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Targeting.java:19: error: cannot find symbol
-      if (this instanceof PlayerEntity p && p.method_73183().isClient()) {
-                                             ^
-  symbol:   method method_73183()
-  location: variable p of type PlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Standing.java:21: error: incompatible types: Standing cannot be converted to PlayerEntity
-      if (this instanceof PlayerEntity p && p.method_73183().isClient() && !p.isMainPlayer() && Combat.standing()) {
+      if (this instanceof PlayerEntity p && p.getWorld().isClient() && !p.isMainPlayer() && Combat.standing()) {
           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Standing.java:21: error: cannot find symbol
-      if (this instanceof PlayerEntity p && p.method_73183().isClient() && !p.isMainPlayer() && Combat.standing()) {
-                                             ^
-  symbol:   method method_73183()
-  location: variable p of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:66: error: cannot find symbol
-                  this.previousSlot = mc.player.getInventory().method_67532();
-                                                              ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:83: error: cannot find symbol
-      Vec3d towardUs = mc.player.method_73189().subtract(player.method_73189()).normalize();
-                                ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:83: error: cannot find symbol
-      Vec3d towardUs = mc.player.method_73189().subtract(player.method_73189()).normalize();
-                                                               ^
-  symbol:   method method_73189()
-  location: variable player of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AutoInvTotemModule.java:110: error: cannot find symbol
-                  mc.player.getInventory().method_61496(this.totemSlot.getIntValue() - 1);
-                                          ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AutoInvTotemModule.java:128: error: cannot find symbol
-                           .clickSlot(inventory.getScreenHandler().syncId, slot, mc.player.getInventory().method_67532(), SlotActionType.SWAP, mc.player);
-                                                                                                         ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TotemOffhandModule.java:58: error: cannot find symbol
-               this.previousSlot = mc.player.getInventory().method_67532();
-                                                           ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/HoverTotemModule.java:45: error: cannot find symbol
-                  mc.player.getInventory().method_61496(destination);
-                                          ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:15: error: cannot find symbol
       Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
            ^
@@ -3288,51 +2928,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                              ^
   symbol:   variable field_63384
   location: class Items
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:75: error: cannot find symbol
-            this.previousSlot = mc.player.getInventory().method_67532();
-                                                        ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:78: error: cannot find symbol
          boolean selected = this.lunge.get() && this.selectEnchanted(Enchantments.field_63420);
                                                                                  ^
   symbol:   variable field_63420
   location: class Enchantments
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ElytraSwapModule.java:65: error: cannot find symbol
-               this.previousSlot = mc.player.getInventory().method_67532();
-                                                           ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceSwapModule.java:59: error: cannot find symbol
-            this.previousSlot = mc.player.getInventory().method_67532();
-                                                        ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:69: error: cannot find symbol
-         if (!this.onlySlot.get() || mc.player.getInventory().method_67532() == this.slot.getIntValue() - 1) {
-                                                             ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:75: error: cannot find symbol
-                     float[] angles = this.anglesTo(target.method_73189().add(0.0, height, 0.0));
-                                                          ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:101: error: cannot find symbol
-               && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.method_73189().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
-                                                                                        ^
-  symbol:   method method_73189()
-  location: variable candidate of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:114: error: cannot find symbol
-      return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
-                                                                      ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:114: error: cannot find symbol
-      return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
-                                                                                                                                 ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:21: error: cannot find symbol
       return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.method_58694(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
                                                                                 ^
@@ -3353,36 +2953,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                  ^
   symbol:   variable field_54196
   location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/InventoryUtils.java:14: error: cannot find symbol
-         c.player.getInventory().method_61496(i);
-                                ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:86: error: cannot find symbol
-      if (mc.player.getInventory().method_67532() != slot) {
-                                  ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:93: error: cannot find symbol
-         mc.player.getInventory().method_61496(slot);
-                                 ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:96: error: cannot find symbol
-      if (mc.player.getInventory().method_67532() == slot) {
-                                  ^
-  symbol:   method method_67532()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:56: error: cannot find symbol
-      Vec3d towardUs = mc.player.method_73189().subtract(target.method_73189()).normalize();
-                                ^
-  symbol:   method method_73189()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:56: error: cannot find symbol
-      Vec3d towardUs = mc.player.method_73189().subtract(target.method_73189()).normalize();
-                                                               ^
-  symbol:   method method_73189()
-  location: variable target of type PlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:79: error: cannot find symbol
                      if (!mc.player.isOnGround() && mc.player.field_6017 <= 0.0) {
                                                              ^
@@ -3536,11 +3106,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                   ^
   symbol:   method method_30278()
   location: class Framebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/InvUtil.java:59: error: cannot find symbol
-         mc.player.getInventory().method_61496(hotbarSlot);
-                                 ^
-  symbol:   method method_61496(int)
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:94: error: cannot find symbol
          Vector3fc fwd = camera.method_19335();
                                ^
@@ -3558,21 +3123,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
       (argument mismatch; WrapperLookup cannot be converted to RegistryLookup)
     method NoiseConfig.create(ChunkGeneratorSettings,RegistryEntryLookup<NoiseParameters>,long) is not applicable
       (argument mismatch; WrapperLookup cannot be converted to ChunkGeneratorSettings)
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:61: error: cannot find symbol
-         var3.getSoundManager().method_4873(PositionedSoundInstance.master(var0, var1, var2 * var4));
-                               ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:73: error: cannot find symbol
                   var5, SoundCategory.field_61058, var2 * var4, var1, SoundInstance.createRandom(), false, 0, AttenuationType.NONE, 0.0, 0.0, 0.0, true
                                      ^
   symbol:   variable field_61058
   location: class SoundCategory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:71: error: cannot find symbol
-            .method_4873(
-            ^
-  symbol:   method method_4873(PositionedSoundInstance)
-  location: class SoundManager
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:153: error: cannot find symbol
                play(SoundEvents.field_54891, 1.45F + var0, 0.45F);
                                ^
@@ -3586,21 +3141,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:403: error: incompatible types: Object cannot be converted to Module
          for (Module var11 : var8) {
                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:839: error: cannot find symbol
-      boolean var13 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                               ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:839: error: cannot find symbol
-      boolean var13 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                                                                       ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:840: error: cannot find symbol
-      boolean var14 = InputUtil.method_15987(this.client.getWindow(), 340);
-                               ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Fonts.java:7: error: cannot find symbol
    public static final class_11721 VANILLA = new class_11721(Identifier.of("sober", "vanilla"));
                                                  ^
@@ -3647,61 +3187,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                      ^
   first type:  boolean
   second type: float
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:142: error: cannot find symbol
-      context.method_51439(this.textRenderer, Theme.bold(Theme.label(this.setting.name)), this.px + 12, this.py + 10, withAlpha(Theme.text(), var13), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:144: error: cannot find symbol
-      context.method_51439(
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:159: error: cannot find symbol
-      context.method_51439(this.textRenderer, (Text)var19, var43 + 9, var16 + 5, withAlpha(this.search.isEmpty() ? -8618872 : Theme.text(), var13), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:170: error: cannot find symbol
-      context.method_51439(
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:226: error: cannot find symbol
-         context.method_51439(
-                ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:247: error: cannot find symbol
-         context.method_51439(this.textRenderer, Theme.text(var50), this.px + 12, var47 + 4, withAlpha(Theme.text(), var13), false);
-                ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:254: error: cannot find symbol
-         context.method_51439(this.textRenderer, var63, var57 + (var59 - this.textRenderer.getWidth(var63)) / 2, var47 + 4, withAlpha(-1, var13), false);
-                ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:267: error: cannot find symbol
-         context.method_51439(this.textRenderer, var49, this.px + 12, var47 + 4, withAlpha(-8618872, var13), false);
-                ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:272: error: cannot find symbol
-      context.method_51439(this.textRenderer, var54, this.px + 12, var51 + 5, withAlpha(var27 != null ? Theme.text() : -8618872, var13), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:278: error: cannot find symbol
-      context.method_51439(this.textRenderer, var62, var58 + (var56 - this.textRenderer.getWidth(var62)) / 2, var51 + 5, withAlpha(-1, var13), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:284: error: cannot find symbol
-      context.method_51439(this.textRenderer, var67, var65 + (var64 - this.textRenderer.getWidth(var67)) / 2, var51 + 5, withAlpha(-1775634, var13), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable context of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:179: error: cannot find symbol
       if (var0 != class_11719.field_61972 && !class_11719.field_61972.equals(var0)) {
                   ^
@@ -3727,26 +3212,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:612: error: incompatible types: Object cannot be converted to Module
       for (Module var10 : var7) {
                           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1063: error: cannot find symbol
-      boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                              ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1063: error: cannot find symbol
-      boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                                                                      ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1064: error: cannot find symbol
-      boolean var10 = InputUtil.method_15987(this.client.getWindow(), 340);
-                               ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScreenStyle.java:194: error: cannot find symbol
-               var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var5, false);
-                   ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var0 of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:33: error: cannot find symbol
    private static final Style TEXT_FONT = Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "geist_text")));
                                                                        ^
@@ -3757,11 +3222,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                         ^
   symbol:   class class_11721
   location: class RegionMap
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:406: error: cannot find symbol
-         var1.method_51439(this.textRenderer, Theme.text(var2), var3, var4, this.col(var5), false);
-             ^
-  symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-  location: variable var1 of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:689: error: cannot find symbol
             context.method_71278();
                    ^
@@ -3826,16 +3286,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                             ^
   symbol:   method method_74187()
   location: variable client of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2035: error: cannot find symbol
-         boolean var15 = InputUtil.method_15987(this.client.getWindow(), 341);
-                                  ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2036: error: cannot find symbol
-         boolean var16 = InputUtil.method_15987(this.client.getWindow(), 340);
-                                  ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2278: error: incompatible types: invalid method reference
          var7.merge(var10.category, 1, Integer::sum);
                                        ^
@@ -3887,16 +3337,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:567: error: incompatible types: Object cannot be converted to StatusEffectInstance
             for (StatusEffectInstance var4 : var2) {
                                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:781: error: cannot find symbol
-            var0.method_51439(var8.textRenderer, Text.literal(var1), Math.round(var3), Math.round(var4 - 7.0F), var7, false);
-                ^
-  symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-  location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:795: error: cannot find symbol
-         var0.method_51439(var7.textRenderer, Text.literal(var1), 0, 0, var5, var6);
-             ^
-  symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-  location: variable var0 of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/NamedPresets.java:26: error: cannot find symbol
          var1.method_25303(var8, var2, 0, 0, var6 | 0xFF000000);
              ^
@@ -3913,11 +3353,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
              ^
   symbol:   method method_71278()
   location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/CrispText.java:135: error: cannot find symbol
-            var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var7, false);
-                ^
-  symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-  location: variable var0 of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/CrispText.java:329: error: no suitable constructor found for NativeImageBackedTexture(var1::toString,NativeImage)
          super(var1::toString, var2);
          ^
@@ -3930,11 +3365,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                 ^
   symbol:   variable class_11900
   location: class ClickGuiKey
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/input/SoberKeyPolling.java:11: error: cannot find symbol
-      return InputUtil.method_15987(window, key);
-                      ^
-  symbol:   method method_15987(Window,int)
-  location: class InputUtil
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
                Vec3d var18 = var1.gameRenderer.method_70778(var11);
                                               ^
@@ -4083,10 +3513,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-856 errors
+742 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798369700011.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798371328921.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -4224,10 +3654,10 @@ Execution failed for task ':compileJava'.
                  List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
                                                                                            ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Targeting.java:19: error: incompatible types: Targeting cannot be converted to PlayerEntity
-        if (this instanceof PlayerEntity p && p.method_73183().isClient()) {
+        if (this instanceof PlayerEntity p && p.getWorld().isClient()) {
             ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Standing.java:21: error: incompatible types: Standing cannot be converted to PlayerEntity
-        if (this instanceof PlayerEntity p && p.method_73183().isClient() && !p.isMainPlayer() && Combat.standing()) {
+        if (this instanceof PlayerEntity p && p.getWorld().isClient() && !p.isMainPlayer() && Combat.standing()) {
             ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:403: error: incompatible types: Object cannot be converted to Module
            for (Module var11 : var8) {
@@ -4635,21 +4065,6 @@ Execution failed for task ':compileJava'.
                                                ^
     symbol:   method $values()
     location: class Category
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Landing.java:48: error: cannot find symbol
-        if (var0.method_73183() instanceof ClientWorld var8 && Dusk.mode(3) >= 0) {
-                ^
-    symbol:   method method_73183()
-    location: variable var0 of type EnderPearlEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/i.java:101: error: cannot find symbol
-           && !(var2.player.method_73189().squaredDistanceTo(var0) > 2304.0)) {
-                           ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/Addons.java:224: error: cannot find symbol
-                    if (var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4)) {
-                                                              ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:89: error: cannot find symbol
                     if (var0x.isActive()) {
                              ^
@@ -4730,31 +4145,11 @@ Execution failed for task ':compileJava'.
                                                              ^
     symbol:   method comp_1626()
     location: variable var7 of type SkinTextures
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Wardrobe.java:274: error: cannot find symbol
-                 var3.getSoundManager().method_4873(PositionedSoundInstance.master(var7, var6, var5));
-                                       ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
         if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
                                                  ^
     symbol:   method id()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:157: error: cannot find symbol
-           var0.method_51433(var2, fit(var2, var3 == null ? "Spotify" : var3.title(), var7 - 63), var37, var11 + 8, -1, true);
-               ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:158: error: cannot find symbol
-           var0.method_51433(var2, fit(var2, var3 == null ? media.status : var3.artist(), var7 - 63), var37, var11 + 20, -2037260, true);
-               ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:165: error: cannot find symbol
-           var0.method_51433(var2, clock(var14), var10 + var7 - 42, var11 + 30, -1376266, true);
-               ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var0 of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
                  Vec3d var26 = var1.gameRenderer.method_70778(var25);
                                                 ^
@@ -4765,36 +4160,16 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_63512()
     location: variable var7 of type PlayerEntityModel
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Choreo.java:93: error: cannot find symbol
-                 var2.method_4873(StreamHud.sound);
-                     ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: variable var2 of type SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
            if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                                 ^
     symbol:   method id()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:114: error: cannot find symbol
-              boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
-                                                                   ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:46: error: cannot find symbol
            if (var1 && !mc.player.method_68878()) {
                                  ^
     symbol:   method method_68878()
     location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:49: error: cannot find symbol
-                 int var3 = mc.player.getInventory().method_67532();
-                                                    ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:66: error: cannot find symbol
-                    mc.player.getInventory().method_61496(var4);
-                                            ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:88: error: cannot find symbol
               int var6 = EnchantmentHelper.getLevel(var5.method_46747(Enchantments.EFFICIENCY), var1);
                                                         ^
@@ -4805,11 +4180,6 @@ Execution failed for task ':compileJava'.
                                                                           ^
     symbol:   method method_46747(RegistryKey<Enchantment>)
     location: variable var5 of type Registry
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:104: error: cannot find symbol
-           mc.player.getInventory().method_61496(this.previousSlot);
-                                   ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:251: error: cannot find symbol
         rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
                          ^
@@ -4835,16 +4205,6 @@ Execution failed for task ':compileJava'.
                                   ^
     symbol:   method byId(int)
     location: class VertexFormatElement
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/o.java:98: error: cannot find symbol
-                       var0.getSoundManager().method_4873(var12);
-                                             ^
-    symbol:   method method_4873(r)
-    location: class SoundManager
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/o.java:198: error: cannot find symbol
-           var0.getSoundManager().method_4873(var3);
-                                 ^
-    symbol:   method method_4873(r)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:207: error: cannot find symbol
               Vector3fc var11 = var9.method_19335();
                                     ^
@@ -4890,11 +4250,6 @@ Execution failed for task ':compileJava'.
                                 ^
     symbol:   method method_19336()
     location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/PearlHook.java:27: error: cannot find symbol
-              .method_4873(PositionedSoundInstance.master(SoundEvent.of(Identifier.of("sobercord", "bubble")), 1.0F, 0.52F));
-              ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/HudClock.java:18: error: cannot find symbol
         ClientWidgets.timeSample(this, packet.comp_3219());
                                              ^
@@ -4905,51 +4260,6 @@ Execution failed for task ':compileJava'.
                                                    ^
     symbol:   method name()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:389: error: cannot find symbol
-                          g.method_51433(f, keyName, x + 9 - f.getWidth(keyName) / 2, yy + 5, held ? -15260872 : -1, !held);
-                           ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable g of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:799: error: cannot find symbol
-           g.method_51433(f, row.label, tx, 4, light ? -13416087 : -1576708, !light);
-            ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable g of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:803: error: cannot find symbol
-           g.method_51433(f, row.value, tx + row.offset, 4, light ? -15722200 : -1, !light);
-            ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable g of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:942: error: cannot find symbol
-              MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(this.sound, 1.0F, volume / 100.0F));
-                                                             ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:292: error: cannot find symbol
-                 Vec3d pos = player.method_73189();
-                                   ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:375: error: cannot find symbol
-                                      int old = inventory.method_67532();
-                                                         ^
-    symbol:   method method_67532()
-    location: variable inventory of type PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:391: error: cannot find symbol
-                                            inventory.method_61496(rocketIndex);
-                                                     ^
-    symbol:   method method_61496(int)
-    location: variable inventory of type PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:400: error: cannot find symbol
-                                         if (inventory.method_67532() != old) {
-                                                      ^
-    symbol:   method method_67532()
-    location: variable inventory of type PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:401: error: cannot find symbol
-                                            inventory.method_61496(old);
-                                                     ^
-    symbol:   method method_61496(int)
-    location: variable inventory of type PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
               Vector3fc l = cam.method_35689();
                                ^
@@ -5015,11 +4325,6 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_22907(Quaternionf)
     location: variable poses of type MatrixStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/gifts/Packs.java:35: error: cannot find symbol
-        MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(e, pitch, gain));
-                                                       ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/GlintFilter.java:34: error: cannot find symbol
                  || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
                                                      ^
@@ -5040,31 +4345,6 @@ Execution failed for task ':compileJava'.
                                  ^
     symbol:   method method_44443(DrawContext,SkinTextures,int,int,int,int)
     location: class PlayerSkinDrawer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:340: error: cannot find symbol
-                 var1.method_51433(var9, "◆", 5, 4, var23 | 7461375, false);
-                     ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var1 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:346: error: cannot find symbol
-           var1.method_51439(var9, var19, var36, 4, var23 | var26 & 16777215, true);
-               ^
-    symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-    location: variable var1 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:348: error: cannot find symbol
-              var1.method_51433(var9, var18, var36 + var20, 4, var23 | 16740741, true);
-                  ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var1 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:352: error: cannot find symbol
-              var1.method_51433(var9, var34, (var21 - var9.getWidth(var34)) / 2, 14, var23 | 14477823, true);
-                  ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var1 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Cameras.java:83: error: cannot find symbol
-              boolean var5 = var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4);
-                                                                   ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
               Vec3d var15 = var1.gameRenderer.method_70778(var14);
                                              ^
@@ -5075,11 +4355,6 @@ Execution failed for task ':compileJava'.
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/module/BusModule.java:138: error: cannot find symbol
-        if (this.holdMode && this.getKey() >= 0 && mc.getWindow() != null && !InputUtil.method_15987(mc.getWindow(), this.getKey())) {
-                                                                                       ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
            if (options.forwardKey.method_1417(key)
                                  ^
@@ -5140,41 +4415,21 @@ Execution failed for task ':compileJava'.
                                 ^
     symbol:   method method_1433(CliqueInput)
     location: variable jumpKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java:38: error: cannot find symbol
-              if (!player.method_73183().isSpaceEmpty(player.getBoundingBox().offset(0.0, player.getVelocity().y, 0.0))
-                         ^
-    symbol:   method method_73183()
-    location: variable player of type ClientPlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java:63: error: cannot find symbol
         float yaw = player.method_61415(MinecraftClient.getInstance().method_61966().getTickDelta(true));
                                                                      ^
     symbol:   method method_61966()
     location: class MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:238: error: cannot find symbol
-                          int selected = player.getInventory().method_67532();
-                                                              ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:404: error: cannot find symbol
            ? state.method_26216() && state.getHardness(world, pos) > 0.0F
                   ^
     symbol:   method method_26216()
     location: variable state of type BlockState
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:112: error: cannot find symbol
-        MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
-                                                       ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: cannot find symbol
         this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
                                                                                             ^
     symbol:   method method_65185(Matriz2D)
     location: class ScreenRect
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:210: error: cannot find symbol
-           this.context.method_51433(font, text, 0, 0, argb(abgr), shadow);
-                       ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable context of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:48: error: cannot find symbol
         Vector3fc left = camera.method_35689();
                                ^
@@ -5215,11 +4470,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
     location: variable modifiers of type AttributeModifiersComponent
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/setting/KeySetting.java:29: error: cannot find symbol
-           return InputUtil.method_15987(var1.getWindow(), this.value);
-                           ^
-    symbol:   method method_15987(Window,Integer)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ServerText.java:182: error: cannot find symbol
         for (Text line : ((LoreComponent)stack.method_58695(DataComponentTypes.LORE, LoreComponent.DEFAULT)).lines()) {
                                               ^
@@ -5240,11 +4490,6 @@ Execution failed for task ':compileJava'.
                         ^
     symbol:   method method_61966()
     location: variable mc of type MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/PlayerESP.java:106: error: cannot find symbol
-              Vec3d offset = player.getLerpedPos(delta).subtract(player.method_73189());
-                                                                       ^
-    symbol:   method method_73189()
-    location: variable player of type PlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoShop.java:167: error: cannot find symbol
            DonutUtils.command("order " + this.item.get().method_63680().getString());
                                                         ^
@@ -5260,46 +4505,11 @@ Execution failed for task ':compileJava'.
                                                                             ^
     symbol:   method getValue()
     location: variable k of type Object
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:112: error: cannot find symbol
-           double here = this.distance(mc.player.method_73189());
-                                                ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:175: error: cannot find symbol
-              this.startPos = mc.player.method_73189();
-                                       ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:187: error: cannot find symbol
-        boolean moved = mc.world != this.startWorld || mc.player.method_73189().squaredDistanceTo(this.startPos) > 4096.0;
-                                                                ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:191: error: cannot find symbol
-           this.landPos = mc.player.method_73189();
-                                   ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:202: error: cannot find symbol
-        Vec3d pos = mc.player.method_73189();
-                             ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RtpMethod.java:269: error: cannot find symbol
-           mc.getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.UI_TOAST_CHALLENGE_COMPLETE, 1.2F, 0.7F));
-                               ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
         return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                            ^
     symbol:   method method_70987()
     location: variable vehicle of type Entity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:333: error: cannot find symbol
-              Vec3d position = player.method_73189();
-                                     ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:352: error: cannot find symbol
                  player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
                                                         ^
@@ -5309,11 +4519,6 @@ Execution failed for task ':compileJava'.
                  player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
                                                         ^
     symbol:   method method_61414(float)
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:358: error: cannot find symbol
-                 if (player.method_73189().y <= below.getY() + 1.34F) {
-                           ^
-    symbol:   method method_73189()
     location: variable player of type ClientPlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionSniper.java:126: error: cannot find symbol
            StringBuilder query = new StringBuilder(this.item.get().method_63680().getString());
@@ -5330,16 +4535,6 @@ Execution failed for task ':compileJava'.
                                                                            ^
     symbol:   method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
     location: variable stack of type ItemStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionSniper.java:368: error: cannot find symbol
-                    InvUtil.moveToHotbar(main, mc.player.getInventory().method_67532());
-                                                                       ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:92: error: cannot find symbol
-                 int packetsRequired = (int)Math.ceil(player.method_73189().distanceTo(newPos) / 10.0) - 1;
-                                                            ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/SusChunks.java:452: error: cannot find symbol
                        if (shown.method_26216() && shown.getLuminance() <= 0) {
                                 ^
@@ -5355,21 +4550,6 @@ Execution failed for task ':compileJava'.
                            ^
     symbol:   method method_63624(ItemStack,EquipmentSlot)
     location: class LivingEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:57: error: cannot find symbol
-           return isGood.test(player.getMainHandStack()) ? player.getInventory().method_67532() : find(isGood, 0, 8);
-                                                                                ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:115: error: cannot find symbol
-                 previousSlot = player.getInventory().method_67532();
-                                                     ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:120: error: cannot find symbol
-              player.getInventory().method_61496(slot);
-                                   ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:157: error: cannot find symbol
         DefaultedList<ItemStack> items = player.getInventory().method_67533();
                                                               ^
@@ -5379,16 +4559,6 @@ Execution failed for task ':compileJava'.
         DefaultedList<ItemStack> items = player.getInventory().method_67533();
                                                               ^
     symbol:   method method_67533()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:377: error: cannot find symbol
-           int previous = this.worker.call(() -> Gui.player().getInventory().method_67532());
-                                                                            ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:415: error: cannot find symbol
-                    player.getInventory().method_61496(previous);
-                                         ^
-    symbol:   method method_61496(int)
     location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:441: error: cannot find symbol
         this.worker.run(() -> Gui.player().getInventory().method_61496(hotbar));
@@ -5405,21 +4575,6 @@ Execution failed for task ':compileJava'.
                                                                                                                          ^
     symbol:   method name()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:35: error: cannot find symbol
-        if (type == MovementType.SELF && entity.method_73183().isClient()) {
-                                               ^
-    symbol:   method method_73183()
-    location: variable entity of type Entity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:143: error: cannot find symbol
-              return InputUtil.method_15987(mc.getWindow(), key.getCode());
-                              ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:153: error: cannot find symbol
-        return entity.method_73183().getStatesInBox(entity.getBoundingBox().expand(0.0625).stretch(0.0, -0.55, 0.0)).allMatch(AbstractBlockState::isAir);
-                     ^
-    symbol:   method method_73183()
-    location: variable entity of type Entity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Jesus.java:96: error: cannot find symbol
                  boolean waterlogged = (Boolean)below.method_61767(Properties.WATERLOGGED, false);
                                                      ^
@@ -5435,46 +4590,6 @@ Execution failed for task ':compileJava'.
                                                            ^
     symbol:   method method_9262()
     location: interface FabricClientCommandSource
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:111: error: cannot find symbol
-              Vec3d playerPosition = mc.player.method_73189();
-                                              ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:112: error: cannot find symbol
-              Vec3d targetPosition = this.target.method_73189();
-                                                ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:164: error: cannot find symbol
-           Vec3d position = mc.player.method_73189();
-                                     ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:165: error: cannot find symbol
-           Vec3d destination = this.target.method_73189();
-                                          ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:196: error: cannot find symbol
-              int selected = mc.player.getInventory().method_67532();
-                                                     ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:197: error: cannot find symbol
-              mc.player.getInventory().method_61496(armor);
-                                      ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:202: error: cannot find symbol
-                 mc.player.getInventory().method_61496(selected);
-                                         ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceBomberModule.java:214: error: cannot find symbol
-           Vec3d position = this.target.method_73189();
-                                       ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/setting/ItemSetting.java:34: error: cannot find symbol
               Item var4 = (Item)Registries.ITEM.method_63535(var3);
                                                ^
@@ -5502,126 +4617,11 @@ Execution failed for task ':compileJava'.
                                                  ^
     symbol:   method method_63535(Identifier)
     location: variable BLOCK of type DefaultedRegistry<Block>
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Targeting.java:19: error: cannot find symbol
-        if (this instanceof PlayerEntity p && p.method_73183().isClient()) {
-                                               ^
-    symbol:   method method_73183()
-    location: variable p of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Standing.java:21: error: cannot find symbol
-        if (this instanceof PlayerEntity p && p.method_73183().isClient() && !p.isMainPlayer() && Combat.standing()) {
-                                               ^
-    symbol:   method method_73183()
-    location: variable p of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:66: error: cannot find symbol
-                    this.previousSlot = mc.player.getInventory().method_67532();
-                                                                ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:83: error: cannot find symbol
-        Vec3d towardUs = mc.player.method_73189().subtract(player.method_73189()).normalize();
-                                  ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ShieldBreakerModule.java:83: error: cannot find symbol
-        Vec3d towardUs = mc.player.method_73189().subtract(player.method_73189()).normalize();
-                                                                 ^
-    symbol:   method method_73189()
-    location: variable player of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AutoInvTotemModule.java:110: error: cannot find symbol
-                    mc.player.getInventory().method_61496(this.totemSlot.getIntValue() - 1);
-                                            ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AutoInvTotemModule.java:128: error: cannot find symbol
-                             .clickSlot(inventory.getScreenHandler().syncId, slot, mc.player.getInventory().method_67532(), SlotActionType.SWAP, mc.player);
-                                                                                                           ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TotemOffhandModule.java:58: error: cannot find symbol
-                 this.previousSlot = mc.player.getInventory().method_67532();
-                                                             ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/HoverTotemModule.java:45: error: cannot find symbol
-                    mc.player.getInventory().method_61496(destination);
-                                            ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:75: error: cannot find symbol
-              this.previousSlot = mc.player.getInventory().method_67532();
-                                                          ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ElytraSwapModule.java:65: error: cannot find symbol
-                 this.previousSlot = mc.player.getInventory().method_67532();
-                                                             ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/MaceSwapModule.java:59: error: cannot find symbol
-              this.previousSlot = mc.player.getInventory().method_67532();
-                                                          ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:69: error: cannot find symbol
-           if (!this.onlySlot.get() || mc.player.getInventory().method_67532() == this.slot.getIntValue() - 1) {
-                                                               ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:75: error: cannot find symbol
-                       float[] angles = this.anglesTo(target.method_73189().add(0.0, height, 0.0));
-                                                            ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:101: error: cannot find symbol
-                 && (!this.filterFov.get() || !(this.angleDistance(this.anglesTo(candidate.method_73189().add(0.0, 1.0, 0.0))) > this.fov.getIntValue() / 2.0))
-                                                                                          ^
-    symbol:   method method_73189()
-    location: variable candidate of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:114: error: cannot find symbol
-        return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
-                                                                        ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AimAssistModule.java:114: error: cannot find symbol
-        return this.clearRay(target.getEyePos()) || this.clearRay(target.method_73189().add(0.0, 1.0, 0.0)) || this.clearRay(target.method_73189());
-                                                                                                                                   ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:21: error: cannot find symbol
         return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.method_58694(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
                                                                                   ^
     symbol:   method method_58694(ComponentType<ItemEnchantmentsComponent>)
     location: variable stack of type ItemStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/InventoryUtils.java:14: error: cannot find symbol
-           c.player.getInventory().method_61496(i);
-                                  ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:86: error: cannot find symbol
-        if (mc.player.getInventory().method_67532() != slot) {
-                                    ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:93: error: cannot find symbol
-           mc.player.getInventory().method_61496(slot);
-                                   ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/AnchorMacroModule.java:96: error: cannot find symbol
-        if (mc.player.getInventory().method_67532() == slot) {
-                                    ^
-    symbol:   method method_67532()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:56: error: cannot find symbol
-        Vec3d towardUs = mc.player.method_73189().subtract(target.method_73189()).normalize();
-                                  ^
-    symbol:   method method_73189()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:56: error: cannot find symbol
-        Vec3d towardUs = mc.player.method_73189().subtract(target.method_73189()).normalize();
-                                                                 ^
-    symbol:   method method_73189()
-    location: variable target of type PlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:29: error: cannot find symbol
         return new FoglessLines(camera.getPos(), camera.method_19335(), pixelScale(partialTick));
                                                        ^
@@ -5642,11 +4642,6 @@ Execution failed for task ':compileJava'.
                                                                                                     ^
     symbol:   method method_30278()
     location: class Framebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/InvUtil.java:59: error: cannot find symbol
-           mc.player.getInventory().method_61496(hotbarSlot);
-                                   ^
-    symbol:   method method_61496(int)
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:94: error: cannot find symbol
            Vector3fc fwd = camera.method_19335();
                                  ^
@@ -5657,121 +4652,16 @@ Execution failed for task ':compileJava'.
                                  ^
     symbol:   method method_19335()
     location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:61: error: cannot find symbol
-           var3.getSoundManager().method_4873(PositionedSoundInstance.master(var0, var1, var2 * var4));
-                                 ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/UiSounds.java:71: error: cannot find symbol
-              .method_4873(
-              ^
-    symbol:   method method_4873(PositionedSoundInstance)
-    location: class SoundManager
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:147: error: cannot find symbol
         float var2 = (float)Math.max(1.0, (double)var1.method_4495());
                                                       ^
     symbol:   method method_4495()
     location: variable var1 of type Window
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:839: error: cannot find symbol
-        boolean var13 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                 ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:839: error: cannot find symbol
-        boolean var13 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                                                                         ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:840: error: cannot find symbol
-        boolean var14 = InputUtil.method_15987(this.client.getWindow(), 340);
-                                 ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:142: error: cannot find symbol
-        context.method_51439(this.textRenderer, Theme.bold(Theme.label(this.setting.name)), this.px + 12, this.py + 10, withAlpha(Theme.text(), var13), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:144: error: cannot find symbol
-        context.method_51439(
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:159: error: cannot find symbol
-        context.method_51439(this.textRenderer, (Text)var19, var43 + 9, var16 + 5, withAlpha(this.search.isEmpty() ? -8618872 : Theme.text(), var13), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:170: error: cannot find symbol
-        context.method_51439(
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:226: error: cannot find symbol
-           context.method_51439(
-                  ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:247: error: cannot find symbol
-           context.method_51439(this.textRenderer, Theme.text(var50), this.px + 12, var47 + 4, withAlpha(Theme.text(), var13), false);
-                  ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:254: error: cannot find symbol
-           context.method_51439(this.textRenderer, var63, var57 + (var59 - this.textRenderer.getWidth(var63)) / 2, var47 + 4, withAlpha(-1, var13), false);
-                  ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:267: error: cannot find symbol
-           context.method_51439(this.textRenderer, var49, this.px + 12, var47 + 4, withAlpha(-8618872, var13), false);
-                  ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:272: error: cannot find symbol
-        context.method_51439(this.textRenderer, var54, this.px + 12, var51 + 5, withAlpha(var27 != null ? Theme.text() : -8618872, var13), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:278: error: cannot find symbol
-        context.method_51439(this.textRenderer, var62, var58 + (var56 - this.textRenderer.getWidth(var62)) / 2, var51 + 5, withAlpha(-1, var13), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/BlockPickerScreen.java:284: error: cannot find symbol
-        context.method_51439(this.textRenderer, var67, var65 + (var64 - this.textRenderer.getWidth(var67)) / 2, var51 + 5, withAlpha(-1775634, var13), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable context of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Avatars.java:23: error: cannot find symbol
         Identifier var5 = face(var1.comp_1626().comp_3627());
                                    ^
     symbol:   method comp_1626()
     location: variable var1 of type SkinTextures
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1063: error: cannot find symbol
-        boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1063: error: cannot find symbol
-        boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-                                                                                        ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1064: error: cannot find symbol
-        boolean var10 = InputUtil.method_15987(this.client.getWindow(), 340);
-                                 ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScreenStyle.java:194: error: cannot find symbol
-                 var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var5, false);
-                     ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:406: error: cannot find symbol
-           var1.method_51439(this.textRenderer, Theme.text(var2), var3, var4, this.col(var5), false);
-               ^
-    symbol:   method method_51439(TextRenderer,Text,int,int,int,boolean)
-    location: variable var1 of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:689: error: cannot find symbol
               context.method_71278();
                      ^
@@ -5812,31 +4702,11 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   method method_74187()
     location: variable client of type MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2035: error: cannot find symbol
-           boolean var15 = InputUtil.method_15987(this.client.getWindow(), 341);
-                                    ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2036: error: cannot find symbol
-           boolean var16 = InputUtil.method_15987(this.client.getWindow(), 340);
-                                    ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/WorldLabel.java:20: error: cannot find symbol
            Vec3d ndc = mc.gameRenderer.method_70778(world);
                                       ^
     symbol:   method method_70778(Vec3d)
     location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:781: error: cannot find symbol
-              var0.method_51439(var8.textRenderer, Text.literal(var1), Math.round(var3), Math.round(var4 - 7.0F), var7, false);
-                  ^
-    symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:795: error: cannot find symbol
-           var0.method_51439(var7.textRenderer, Text.literal(var1), 0, 0, var5, var6);
-               ^
-    symbol:   method method_51439(TextRenderer,MutableText,int,int,int,boolean)
-    location: variable var0 of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/NamedPresets.java:26: error: cannot find symbol
            var1.method_25303(var8, var2, 0, 0, var6 | 0xFF000000);
                ^
@@ -5847,16 +4717,6 @@ Execution failed for task ':compileJava'.
                ^
     symbol:   method method_71278()
     location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/CrispText.java:135: error: cannot find symbol
-              var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var7, false);
-                  ^
-    symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/input/SoberKeyPolling.java:11: error: cannot find symbol
-        return InputUtil.method_15987(window, key);
-                        ^
-    symbol:   method method_15987(Window,int)
-    location: class InputUtil
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
                  Vec3d var18 = var1.gameRenderer.method_70778(var11);
                                                 ^
@@ -8171,11 +7031,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  856 errors
+  742 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 30s
+BUILD FAILED in 28s
 1 actionable task: 1 executed

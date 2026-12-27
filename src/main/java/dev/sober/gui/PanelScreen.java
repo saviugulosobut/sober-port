@@ -1060,8 +1060,8 @@ public final class PanelScreen extends Screen {
 
    @Override
    public boolean mouseScrolled(double mouseX, double mouseY, double horizontalAmount, double verticalAmount) {
-      boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
-      boolean var10 = InputUtil.method_15987(this.client.getWindow(), 340);
+      boolean var9 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 341) || InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 345);
+      boolean var10 = InputUtil.isKeyPressed(this.client.getWindow().getHandle(), 340);
       if (tab == PanelScreen.Tab.SKINS) {
          this.skins.scroll(verticalAmount);
          return true;

@@ -386,7 +386,7 @@ public final class ClientWidgets implements ClientModInitializer {
                         }
 
                         String keyName = f.trimToWidth(key.getBoundKeyLocalizedText().getString(), 16);
-                        g.method_51433(f, keyName, x + 9 - f.getWidth(keyName) / 2, yy + 5, held ? -15260872 : -1, !held);
+                        g.drawText(f, keyName, x + 9 - f.getWidth(keyName) / 2, yy + 5, held ? -15260872 : -1, !held);
                      }
 
                      dev.sober.compat.Matriz2D.of(g).popMatrix();
@@ -796,11 +796,11 @@ public final class ClientWidgets implements ClientModInitializer {
       boolean light = this.hud.style.get() == ClientWidgets.Style.Pearl;
       int tx = (width - row.offset - f.getWidth(row.value)) / 2;
       if (!row.label.isEmpty()) {
-         g.method_51433(f, row.label, tx, 4, light ? -13416087 : -1576708, !light);
+         g.drawText(f, row.label, tx, 4, light ? -13416087 : -1576708, !light);
       }
 
       if (!row.value.isEmpty()) {
-         g.method_51433(f, row.value, tx + row.offset, 4, light ? -15722200 : -1, !light);
+         g.drawText(f, row.value, tx + row.offset, 4, light ? -15722200 : -1, !light);
       }
 
       dev.sober.compat.Matriz2D.of(g).popMatrix();
@@ -939,7 +939,7 @@ public final class ClientWidgets implements ClientModInitializer {
 
       void play(int volume) {
          if (this.sound != null && volume > 0) {
-            MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(this.sound, 1.0F, volume / 100.0F));
+            MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(this.sound, 1.0F, volume / 100.0F));
          }
       }
    }

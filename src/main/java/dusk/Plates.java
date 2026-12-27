@@ -337,19 +337,19 @@ public final class Plates extends Module {
             if (var2 instanceof AbstractClientPlayerEntity var35) {
                PlayerSkinDrawer.method_44443(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
             } else {
-               var1.method_51433(var9, "◆", 5, 4, var23 | 7461375, false);
+               var1.drawText(var9, "◆", 5, 4, var23 | 7461375, false);
             }
          }
 
          int var36 = var11 ? 18 : 6;
          int var26 = this.yes("team_colours") && var2 != null && var2.getScoreboardTeam() != null ? var2.getTeamColorValue() : 16777215;
-         var1.method_51439(var9, var19, var36, 4, var23 | var26 & 16777215, true);
+         var1.drawText(var9, var19, var36, 4, var23 | var26 & 16777215, true);
          if (!var18.isEmpty()) {
-            var1.method_51433(var9, var18, var36 + var20, 4, var23 | 16740741, true);
+            var1.drawText(var9, var18, var36 + var20, 4, var23 | 16740741, true);
          }
 
          if (!var34.isEmpty()) {
-            var1.method_51433(var9, var34, (var21 - var9.getWidth(var34)) / 2, 14, var23 | 14477823, true);
+            var1.drawText(var9, var34, (var21 - var9.getWidth(var34)) / 2, 14, var23 | 14477823, true);
          }
 
          if (var33) {

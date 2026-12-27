@@ -46,7 +46,7 @@ public class AutoTool extends Module {
          if (var1 && !mc.player.method_68878()) {
             BlockState var2 = mc.world.getBlockState(((BlockHitResult)mc.crosshairTarget).getBlockPos());
             if (!var2.isAir()) {
-               int var3 = mc.player.getInventory().method_67532();
+               int var3 = mc.player.getInventory().selectedSlot;
                int var4 = var3;
                double var5 = this.score(mc.player.getInventory().getStack(var3), var2);
 
@@ -63,7 +63,7 @@ public class AutoTool extends Module {
                      this.previousSlot = var3;
                   }
 
-                  mc.player.getInventory().method_61496(var4);
+                  mc.player.getInventory().selectedSlot = var4;
                }
             }
          } else {
@@ -101,7 +101,7 @@ public class AutoTool extends Module {
 
    private void restore() {
       if (this.previousSlot != -1 && this.switchBack.get() && mc.player != null) {
-         mc.player.getInventory().method_61496(this.previousSlot);
+         mc.player.getInventory().selectedSlot = this.previousSlot;
       }
 
       this.previousSlot = -1;

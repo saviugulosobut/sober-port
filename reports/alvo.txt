@@ -1,4 +1,4 @@
-304 erros no alvo; 1712 linhas de erro no log
+280 erros no alvo; 1484 linhas de erro no log
 
 
 
@@ -524,20 +524,20 @@ src/main/java/dusk/air/Format.java:50: error: cannot find symbol
   symbol:   method byId(int)
   location: class VertexFormatElement
 
-src/main/java/dusk/air/o.java:98: error: cannot find symbol
-                     var0.getSoundManager().method_4873(var12);
-                                           ^
-  symbol:   method method_4873(r)
-  location: class SoundManager
-
-src/main/java/dusk/air/o.java:198: error: cannot find symbol
-         var0.getSoundManager().method_4873(var3);
-                               ^
-  symbol:   method method_4873(r)
-  location: class SoundManager
-
 src/main/java/dusk/air/u.java:207: error: cannot find symbol
             Vector3fc var11 = var9.method_19335();
                                   ^
   symbol:   method method_19335()
+  location: variable var9 of type Camera
+
+src/main/java/dusk/air/u.java:223: error: cannot find symbol
+                  ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
+                                                                                           ^
+  symbol:   variable class_12206
+  location: class u
+
+src/main/java/dusk/air/u.java:223: error: cannot find symbol
+                  ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
+                                                              ^
+  symbol:   method method_75756()
   location: variable var9 of type Camera

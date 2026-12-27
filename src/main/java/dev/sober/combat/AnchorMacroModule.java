@@ -83,17 +83,17 @@ public final class AnchorMacroModule extends SoberModule {
 
    private void detonate(BlockHitResult hit) {
       int slot = this.detonateSlot.getIntValue() - 1;
-      if (mc.player.getInventory().method_67532() != slot) {
+      if (mc.player.getInventory().selectedSlot != slot) {
          if (this.switchTicks < this.switchDelay.getIntValue()) {
             this.switchTicks++;
             return;
          }
 
          this.switchTicks = 0;
-         mc.player.getInventory().method_61496(slot);
+         mc.player.getInventory().selectedSlot = slot;
       }
 
-      if (mc.player.getInventory().method_67532() == slot) {
+      if (mc.player.getInventory().selectedSlot == slot) {
          if (this.detonateTicks < this.detonateDelay.getIntValue()) {
             this.detonateTicks++;
          } else {

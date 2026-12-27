@@ -191,7 +191,7 @@ public final class ScreenStyle {
                var8.pushMatrix();
                var8.translate(var2, var3);
                var8.scale(var4, var4);
-               var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var5, false);
+               var0.drawText(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var5, false);
                var8.popMatrix();
             } else {
                float var11 = 9.4F * var4 * Theme.crispScale();

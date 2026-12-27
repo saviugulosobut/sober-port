@@ -16,7 +16,7 @@ public abstract class BoatNoclipMixin {
    private boolean sober$boatNoclipCollide(boolean original) {
       if (original && BoatNoclip.active != null) {
          class_10255 boat = (class_10255)this;
-         return !boat.method_73183().isClient() || boat.method_5642() != MinecraftClient.getInstance().player;
+         return !boat.getWorld().isClient() || boat.method_5642() != MinecraftClient.getInstance().player;
       } else {
          return original;
       }

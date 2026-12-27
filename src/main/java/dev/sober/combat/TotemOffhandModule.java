@@ -55,7 +55,7 @@ public final class TotemOffhandModule extends SoberModule {
             }
          } else {
             if (this.previousSlot == -1) {
-               this.previousSlot = mc.player.getInventory().method_67532();
+               this.previousSlot = mc.player.getInventory().selectedSlot;
             }
 
             if (!InventoryUtils.selectHotbarItem(Items.TOTEM_OF_UNDYING)) {

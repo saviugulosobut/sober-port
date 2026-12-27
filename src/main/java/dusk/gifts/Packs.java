@@ -32,7 +32,7 @@ public final class Packs {
    private final Random random = new Random();
 
    private static void sound(SoundEvent e, float pitch, float gain) {
-      MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(e, pitch, gain));
+      MinecraftClient.getInstance().getSoundManager().play(PositionedSoundInstance.master(e, pitch, gain));
    }
 
    public static void reset() {

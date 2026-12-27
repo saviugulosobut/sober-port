@@ -235,7 +235,7 @@ final class AdvancedFinder {
                   if (!this.scans.isEmpty() && !(this.budget < 1.0)) {
                      List<AdvancedFinder.Probe> probes = this.collect(world, eye);
                      if (!probes.isEmpty()) {
-                        int selected = player.getInventory().method_67532();
+                        int selected = player.getInventory().selectedSlot;
                         int slot = probeSlot(player, selected);
                         if (slot < 0) {
                            if (this.handWarning <= 0) {

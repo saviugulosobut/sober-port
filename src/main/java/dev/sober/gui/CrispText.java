@@ -132,7 +132,7 @@ public final class CrispText {
             var28.pushMatrix();
             var28.translate(var3, var4 - 7.0F * var27);
             var28.scale(var27, var27);
-            var0.method_51433(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var7, false);
+            var0.drawText(MinecraftClient.getInstance().textRenderer, var1, 0, 0, var7, false);
             var28.popMatrix();
          }
       } else {

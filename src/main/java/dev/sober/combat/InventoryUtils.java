@@ -11,7 +11,7 @@ final class InventoryUtils {
    static void selectHotbarSlot(int i) {
       MinecraftClient c = MinecraftClient.getInstance();
       if (i >= 0 && i < 9 && c.player != null) {
-         c.player.getInventory().method_61496(i);
+         c.player.getInventory().selectedSlot = i;
          ((Sync)c.interactionManager).sober$sync();
       }
    }

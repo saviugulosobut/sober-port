@@ -139,9 +139,9 @@ public class BlockPickerScreen extends Screen {
 
       Smooth.rect(context, this.px, this.py, this.pw, this.ph, 12, withAlpha(Theme.panelSolid(242), var13));
       Smooth.outline(context, this.px, this.py, this.pw, this.ph, 12, withAlpha(352321535, var13));
-      context.method_51439(this.textRenderer, Theme.bold(Theme.label(this.setting.name)), this.px + 12, this.py + 10, withAlpha(Theme.text(), var13), false);
+      context.drawText(this.textRenderer, Theme.bold(Theme.label(this.setting.name)), this.px + 12, this.py + 10, withAlpha(Theme.text(), var13), false);
       String var42 = this.setting.get().size() + " selected";
-      context.method_51439(
+      context.drawText(
          this.textRenderer,
          Theme.text(Theme.label(var42)),
          this.px + this.pw - 12 - this.textRenderer.getWidth(Theme.text(Theme.label(var42))),
@@ -156,7 +156,7 @@ public class BlockPickerScreen extends Screen {
       Smooth.rect(context, var43, var16, var17, var18, 9, withAlpha(452984831, var13));
       Smooth.outline(context, var43, var16, var17, var18, 9, withAlpha(this.search.isEmpty() ? 318767103 : var10 & 16777215 | -1610612736, var13));
       Object var19 = this.search.isEmpty() ? Theme.text(Theme.label("Search blocks...")) : Text.literal(this.search).setStyle(Theme.style());
-      context.method_51439(this.textRenderer, (Text)var19, var43 + 9, var16 + 5, withAlpha(this.search.isEmpty() ? -8618872 : Theme.text(), var13), false);
+      context.drawText(this.textRenderer, (Text)var19, var43 + 9, var16 + 5, withAlpha(this.search.isEmpty() ? -8618872 : Theme.text(), var13), false);
       if (!this.search.isEmpty() && System.currentTimeMillis() / 530L % 2L == 0L) {
          int var20 = var43 + 10 + this.textRenderer.getWidth((StringVisitable)var19);
          context.fill(var20, var16 + 4, var20 + 1, var16 + 13, withAlpha(Theme.text(), var13));
@@ -167,7 +167,7 @@ public class BlockPickerScreen extends Screen {
       boolean var22 = mouseX >= var44 && mouseX < var44 + var21 && mouseY >= var16 && mouseY < var16 + var18;
       Smooth.rect(context, var44, var16, var21, var18, 9, withAlpha(this.onlySelected ? var10 & 16777215 | 1342177280 : (var22 ? 620756991 : 452984831), var13));
       Text var23 = Theme.text(Theme.label("Selected"));
-      context.method_51439(
+      context.drawText(
          this.textRenderer,
          var23,
          var44 + (var21 - this.textRenderer.getWidth(var23)) / 2,
@@ -223,7 +223,7 @@ public class BlockPickerScreen extends Screen {
       context.disableScissor();
       if (this.shown.isEmpty()) {
          Text var45 = Theme.text(Theme.label(this.onlySelected ? "No blocks selected" : "Nothing found"));
-         context.method_51439(
+         context.drawText(
             this.textRenderer, var45, this.px + (this.pw - this.textRenderer.getWidth(var45)) / 2, var25 + var26 / 2 - 4, withAlpha(-8618872, var13), false
          );
       }
@@ -244,14 +244,14 @@ public class BlockPickerScreen extends Screen {
             var50 = var50.substring(0, var50.length() - 2) + "…";
          }
 
-         context.method_51439(this.textRenderer, Theme.text(var50), this.px + 12, var47 + 4, withAlpha(Theme.text(), var13), false);
+         context.drawText(this.textRenderer, Theme.text(var50), this.px + 12, var47 + 4, withAlpha(Theme.text(), var13), false);
          Integer var55 = this.setting.color(this.focused);
          int var57 = this.paletteX(-1);
          byte var59 = 30;
          boolean var61 = mouseX >= var57 && mouseX < var57 + var59 && mouseY >= var47 && mouseY < var47 + 14 + 2;
          Smooth.rect(context, var57, var47, var59, 16, 7, withAlpha(var55 == null ? var10 & 16777215 | 1879048192 : (var61 ? 822083583 : 452984831), var13));
          Text var63 = Theme.text(Theme.label("Auto"));
-         context.method_51439(this.textRenderer, var63, var57 + (var59 - this.textRenderer.getWidth(var63)) / 2, var47 + 4, withAlpha(-1, var13), false);
+         context.drawText(this.textRenderer, var63, var57 + (var59 - this.textRenderer.getWidth(var63)) / 2, var47 + 4, withAlpha(-1, var13), false);
 
          for (int var38 = 0; var38 < PALETTE.length; var38++) {
             int var39 = this.paletteX(var38);
@@ -264,24 +264,24 @@ public class BlockPickerScreen extends Screen {
          }
       } else {
          Text var49 = Theme.text(Theme.label("Right click a block to give it its own color"));
-         context.method_51439(this.textRenderer, var49, this.px + 12, var47 + 4, withAlpha(-8618872, var13), false);
+         context.drawText(this.textRenderer, var49, this.px + 12, var47 + 4, withAlpha(-8618872, var13), false);
       }
 
       int var51 = this.py + this.ph - 24;
       Text var54 = var27 != null ? Theme.text(var27.getName().getString()) : Theme.text(Theme.label("Click to select"));
-      context.method_51439(this.textRenderer, var54, this.px + 12, var51 + 5, withAlpha(var27 != null ? Theme.text() : -8618872, var13), false);
+      context.drawText(this.textRenderer, var54, this.px + 12, var51 + 5, withAlpha(var27 != null ? Theme.text() : -8618872, var13), false);
       byte var56 = 54;
       int var58 = this.px + this.pw - 12 - var56;
       boolean var60 = mouseX >= var58 && mouseX < var58 + var56 && mouseY >= var51 && mouseY < var51 + 18;
       Smooth.rect(context, var58, var51, var56, 18, 9, withAlpha(var10 & 16777215 | (var60 ? -805306368 : -1879048192), var13));
       Text var62 = Theme.bold(Theme.label("Done"));
-      context.method_51439(this.textRenderer, var62, var58 + (var56 - this.textRenderer.getWidth(var62)) / 2, var51 + 5, withAlpha(-1, var13), false);
+      context.drawText(this.textRenderer, var62, var58 + (var56 - this.textRenderer.getWidth(var62)) / 2, var51 + 5, withAlpha(-1, var13), false);
       byte var64 = 50;
       int var65 = var58 - var64 - 6;
       boolean var66 = mouseX >= var65 && mouseX < var65 + var64 && mouseY >= var51 && mouseY < var51 + 18;
       Smooth.rect(context, var65, var51, var64, 18, 9, withAlpha(var66 ? 822083583 : 452984831, var13));
       Text var67 = Theme.text(Theme.label("Clear"));
-      context.method_51439(this.textRenderer, var67, var65 + (var64 - this.textRenderer.getWidth(var67)) / 2, var51 + 5, withAlpha(-1775634, var13), false);
+      context.drawText(this.textRenderer, var67, var65 + (var64 - this.textRenderer.getWidth(var67)) / 2, var51 + 5, withAlpha(-1775634, var13), false);
       var11.popMatrix();
    }
 

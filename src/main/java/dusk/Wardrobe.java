@@ -271,7 +271,7 @@ public final class Wardrobe extends Module {
             if (!(var5 <= 0.0F)) {
                float var6 = (this.pitch.get().intValue() + (var4.nextFloat() * 2.0F - 1.0F) * this.variation.get().intValue()) * 0.01F;
                SoundEvent var7 = SoundEvent.of(Identifier.of("soberkeys", this.sound(var1, var2, var4.nextInt(1, 13))));
-               var3.getSoundManager().method_4873(PositionedSoundInstance.master(var7, var6, var5));
+               var3.getSoundManager().play(PositionedSoundInstance.master(var7, var6, var5));
             }
          }
       }

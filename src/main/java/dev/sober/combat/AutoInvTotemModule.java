@@ -107,7 +107,7 @@ public final class AutoInvTotemModule extends SoberModule {
                }
 
                if (this.autoSwitch.get()) {
-                  mc.player.getInventory().method_61496(this.totemSlot.getIntValue() - 1);
+                  mc.player.getInventory().selectedSlot = this.totemSlot.getIntValue() - 1;
                }
 
                if (this.delayTicks <= 0) {
@@ -125,7 +125,7 @@ public final class AutoInvTotemModule extends SoberModule {
                      int slot = this.randomTotemSlot();
                      if (slot != -1) {
                         mc.interactionManager
-                           .clickSlot(inventory.getScreenHandler().syncId, slot, mc.player.getInventory().method_67532(), SlotActionType.SWAP, mc.player);
+                           .clickSlot(inventory.getScreenHandler().syncId, slot, mc.player.getInventory().selectedSlot, SlotActionType.SWAP, mc.player);
                         return;
                      }
                   }

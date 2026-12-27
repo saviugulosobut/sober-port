@@ -365,7 +365,7 @@ public class AuctionSniper extends Module {
                   this.resellQueued = false;
                   return false;
                } else {
-                  InvUtil.moveToHotbar(main, mc.player.getInventory().method_67532());
+                  InvUtil.moveToHotbar(main, mc.player.getInventory().selectedSlot);
                   return true;
                }
             } else {

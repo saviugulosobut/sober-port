@@ -53,7 +53,7 @@ public final class TriggerBotModule extends SoberModule {
    }
 
    private boolean behindShield(PlayerEntity target) {
-      Vec3d towardUs = mc.player.method_73189().subtract(target.method_73189()).normalize();
+      Vec3d towardUs = mc.player.getPos().subtract(target.getPos()).normalize();
       double yaw = Math.toRadians(target.getYaw());
       double pitch = Math.toRadians(target.getPitch());
       Vec3d facing = new Vec3d(-Math.sin(yaw) * Math.cos(pitch), -Math.sin(pitch), Math.cos(yaw) * Math.cos(pitch)).normalize();

@@ -8,6 +8,6 @@ public final class SoberKeyPolling {
    }
 
    public static boolean isKeyDown(Window window, int key) {
-      return InputUtil.method_15987(window, key);
+      return InputUtil.isKeyPressed(window.getHandle(), key);
    }
 }

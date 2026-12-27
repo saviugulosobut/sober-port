@@ -95,7 +95,7 @@ public final class o {
                         THUNDER, false, Atmosphere.WEATHER.volume.floatValue() * var11 * (0.4F + 0.6F * exposure), 0.9F + (float)Math.random() * 0.13F
                      );
                      oneShots.add(var12);
-                     var0.getSoundManager().method_4873(var12);
+                     var0.getSoundManager().play(var12);
                   }
                }
             }
@@ -195,7 +195,7 @@ public final class o {
          }
 
          o.r var3 = new o.r(var2, true, 0.0F, 1.0F);
-         var0.getSoundManager().method_4873(var3);
+         var0.getSoundManager().play(var3);
          return var3;
       } else {
          return var1;

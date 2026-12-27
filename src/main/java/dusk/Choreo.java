@@ -90,7 +90,7 @@ final class Choreo {
                   0.0,
                   true
                );
-               var2.method_4873(StreamHud.sound);
+               var2.play(StreamHud.sound);
             }
          }
       }
