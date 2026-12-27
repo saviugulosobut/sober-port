@@ -1,6 +1,7 @@
 package dev.sober.gui;
 
 import dev.sober.compat.Gui2D;
+import dev.sober.compat.Sombreadores;
 import java.util.Arrays;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.render.BufferBuilder;
@@ -52,20 +53,27 @@ final class GuiBatch {
    }
 
    void submitColored(DrawContext context, int color) {
-      this.submit(context, null, color);
+      this.submit(context, null, color, false);
    }
 
    void submitTextured(DrawContext context, Identifier texture, int color) {
-      this.submit(context, texture, color);
+      this.submit(context, texture, color, false);
    }
 
-   private void submit(DrawContext context, Identifier texture, int color) {
+   void submitSdf(DrawContext context, Identifier texture, int color) {
+      this.submit(context, texture, color, true);
+   }
+
+   private void submit(DrawContext context, Identifier texture, int color, boolean sdf) {
       if (this.count == 0) {
          return;
       }
 
       Matrix4f m = context.getMatrices().peek().getPositionMatrix();
       BufferBuilder b = texture == null ? Gui2D.iniciarCor(context) : Gui2D.iniciarTextura(context, texture);
+      if (sdf) {
+         com.mojang.blaze3d.systems.RenderSystem.setShader(Sombreadores::sdf);
+      }
 
       for (int i = 0; i < this.count; i++) {
          int o = i * 4;
