@@ -12,6 +12,7 @@
   "environment": "client",
   "entrypoints": {
     "client": [
+      "dev.sober.compat.Sombreadores",
       "dev.sober.SoberClient",
       "dusk.light.Entry",
       "dusk.cord.CordFinder",

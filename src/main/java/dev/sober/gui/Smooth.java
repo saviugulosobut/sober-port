@@ -276,8 +276,7 @@ public final class Smooth {
    }
 
    private static boolean sdfReady() {
-      // PENDENTE: shader SDF ainda nao portado para a 1.21.1
-      return sdfState > 0;
+      return dev.sober.compat.Sombreadores.sdf() != null;
    }
 
    private static boolean sdf(DrawContext var0, int var1, int var2, int var3, int var4, float var5, int var6, float var7, int var8) {
@@ -290,7 +289,7 @@ public final class Smooth {
          float var13 = (var6 + 4.0F * var11) * 4.0F + 1.5F;
          GuiBatch var14 = SDF_BATCH.reset();
          var14.quad(var1, var2, var1 + var3, var2 + var4, var12, var13, var12 + 1.0F, var13 + 1.0F);
-         var14.submitTextured(var0, CIRCLE, var8);
+         var14.submitSdf(var0, CIRCLE, var8);
          return true;
       } else {
          return var3 > 0 && var4 > 0 && var8 >>> 24 == 0 && sdfState > 0;

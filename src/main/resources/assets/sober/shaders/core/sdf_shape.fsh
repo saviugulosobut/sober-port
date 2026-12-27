@@ -1,10 +1,10 @@
-#version 330
+#version 150
 
 // SoberClient GUI shapes drawn as signed distance fields: every edge is anti-aliased per screen pixel.
 // The quad's UV carries the data: floor(uv / 4) = (radius px, mode + 4 * param px), the rest is the 0..1 local position.
 // mode 0 = fill, 1 = outline, 2 = soft shadow (quad padded by param), 3 = glass rim (bright top, soft sides)
 
-#moj_import <minecraft:dynamictransforms.glsl>
+uniform vec4 ColorModulator;
 
 uniform sampler2D Sampler0;
 
