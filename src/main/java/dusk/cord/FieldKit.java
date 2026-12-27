@@ -420,9 +420,9 @@ public final class FieldKit implements ClientModInitializer {
       if (mc.world != null && this.world == mc.world && mc.player != null && !mc.options.hudHidden) {
          Camera camera = mc.gameRenderer.getCamera();
          if (eye != null) {
-            forward = vector(camera.method_19335());
-            left = vector(camera.method_35689());
-            up = vector(camera.method_19336());
+            forward = vector(camera.getHorizontalPlane());
+            left = vector(camera.getDiagonalPlane());
+            up = vector(camera.getVerticalPlane());
             unit = Math.tan(Math.toRadians(mc.options.getFov().getValue().intValue() * 0.5)) / Math.max(1, mc.getWindow().getFramebufferHeight());
             float partial = camera.getLastTickDelta();
             Vec3d playerEye = mc.player.getCameraPosVec(partial);

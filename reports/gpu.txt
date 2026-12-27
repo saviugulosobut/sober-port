@@ -44,7 +44,6 @@
 4 BlendFunction.TRANSLUCENT
 4 encadeado.withBlend
 4 GpuQuery.close
-4 GpuBufferSlice.method_75756
 4 CommandEncoder/GpuDevice.createTexture
 4 CommandEncoder/GpuDevice.createTextureView
 4 GpuDevice.createBuffer

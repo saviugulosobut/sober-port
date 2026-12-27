@@ -45,9 +45,9 @@ public final class GlyphCanvas implements class_12175 {
       this.camX = eye.x;
       this.camY = eye.y;
       this.camZ = eye.z;
-      Vector3fc left = camera.method_35689();
-      Vector3fc up = camera.method_19336();
-      Vector3fc forward = camera.method_19335();
+      Vector3fc left = camera.getDiagonalPlane();
+      Vector3fc up = camera.getVerticalPlane();
+      Vector3fc forward = camera.getHorizontalPlane();
       this.rightX = -left.x();
       this.rightY = -left.y();
       this.rightZ = -left.z();

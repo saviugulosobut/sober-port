@@ -486,8 +486,8 @@ public final class CordFinder extends Module implements ClientModInitializer {
             double extent = height / count * 0.11;
             this.line(b, p.add(0.0, -extent, 0.0), p.add(0.0, extent, 0.0), scale * 0.14, tint(ice, 110.0 * glow));
             float size = (float)(scale * (0.65 + glow * 0.6));
-            Vector3fc l = cam.method_35689();
-            Vector3fc u = cam.method_19336();
+            Vector3fc l = cam.getDiagonalPlane();
+            Vector3fc u = cam.getVerticalPlane();
             Gfx.softDisc(
                b,
                (float)p.x,

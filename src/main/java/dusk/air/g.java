@@ -25,7 +25,6 @@ import java.util.OptionalInt;
 import java.util.OptionalLong;
 import dev.sober.compat.gpu.UniformType;
 import dev.sober.compat.gpu.Amostrador;
-import net.minecraft.class_12206;
 import dev.sober.compat.quadro.Quadro;
 import dev.sober.compat.quadro.Passo;
 import dev.sober.compat.quadro.Alca;
@@ -248,13 +247,13 @@ public final class g {
       float var2 = var1.getLastTickDelta();
       float var3 = t.storminess();
       float var4 = zenith[0] * 0.2126F + zenith[1] * 0.7152F + zenith[2] * 0.0722F;
-      rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
+      rgb((Integer)dev.sober.compat.quadro.Ambiente.neblina(var2), horizon);
       if (!var0.getDimension().hasSkyLight()) {
          System.arraycopy(horizon, 0, zenith, 0, 3);
          daylight = 0.0F;
          sunStrength = 0.0F;
       } else {
-         rgb((Integer)var1.method_75756().method_75689(class_12206.field_63746, var2), zenith);
+         rgb((Integer)dev.sober.compat.quadro.Ambiente.ceu(var2), zenith);
          float var5 = 0.3F * (zenith[0] + zenith[1] + zenith[2]) / 3.0F + 0.04F;
          float var6 = 0.45F * (horizon[0] + horizon[1] + horizon[2]) / 3.0F + 0.04F;
 
@@ -268,8 +267,8 @@ public final class g {
             domeFresh = true;
          }
 
-         float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
-         daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
+         float var8 = (Float)dev.sober.compat.quadro.Ambiente.anguloDoSol(var2) * (float) (Math.PI / 180.0);
+         daylight = MathHelper.clamp((Float)dev.sober.compat.quadro.Ambiente.luzDoCeu(var2), 0.0F, 1.0F);
          float var9 = dev.sober.compat.Trig.cosseno(var8);
          float var10 = (1.0F - var3 * 0.9F) * (1.0F - var0.getRainGradient(var2) * 0.85F);
          sunX = -dev.sober.compat.Trig.seno(var8);

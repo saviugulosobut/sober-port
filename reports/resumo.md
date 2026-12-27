@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 804 em 159 arquivos
+Erros: 779 em 155 arquivos
 
 ## Simbolos ausentes
 
@@ -18,15 +18,12 @@ Erros: 804 em 159 arquivos
 - 7: variable field_54197
 - 6: class class_11473
 - 6: method method_70778(Vec3d)
-- 6: method method_19335()
 - 6: variable field_6017
 - 6: method method_1417(TeclaInput)
 - 6: method method_1433(CliqueInput)
 - 5: class class_9922
 - 5: class class_11419
 - 5: variable field_54196
-- 5: variable class_12206
-- 5: method method_75756()
 - 5: method method_63535(Identifier)
 - 5: method method_71048()
 - 4: class class_10889
@@ -52,8 +49,6 @@ Erros: 804 em 159 arquivos
 - 3: class class_12160
 - 3: method comp_1629()
 - 3: method id()
-- 3: method method_35689()
-- 3: method method_19336()
 - 3: variable field_56974
 - 3: method method_22907(Quaternionf)
 - 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
@@ -65,7 +60,6 @@ Erros: 804 em 159 arquivos
 - 2: class class_9975
 - 2: class class_12250
 - 2: class class_11246
-- 2: class class_12206
 - 2: class class_10042
 - 2: class class_11279
 - 2: class class_10034
@@ -104,10 +98,16 @@ Erros: 804 em 159 arquivos
 - 2: method method_68878()
 - 2: method method_46747(RegistryKey<Enchantment>)
 - 2: method comp_2883()
+- 2: method comp_4594()
+- 2: variable field_1576
+- 2: method method_71659()
+- 2: method method_26216()
+- 2: method method_63624(ItemStack,EquipmentSlot)
+- 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
 
 ## Mensagens
 
-- 568: cannot find symbol
+- 543: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
@@ -156,8 +156,8 @@ Erros: 804 em 159 arquivos
 - 28: src/main/java/dev/sober/gui/DropdownScreen.java
 - 22: src/main/java/dusk/toys/ToyRenderer.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
-- 19: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 17: src/main/java/dusk/Username.java
+- 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 14: src/main/java/dusk/light/s.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 13: src/main/java/dusk/feather/w.java
@@ -169,15 +169,14 @@ Erros: 804 em 159 arquivos
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dusk/feather/e.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 9: src/main/java/dusk/air/g.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
-- 8: src/main/java/dev/sober/util/FoglessLines.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
 - 8: src/main/java/dev/sober/gui/PanelScreen.java
 - 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
+- 7: src/main/java/dev/sober/util/FoglessLines.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 7: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 7: src/main/java/dev/sober/modules/ClickTp.java
@@ -185,10 +184,8 @@ Erros: 804 em 159 arquivos
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
-- 6: src/main/java/dusk/cord/FieldKit.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
-- 5: src/main/java/dusk/air/u.java
 - 5: src/main/java/dusk/light/q.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
@@ -233,6 +230,7 @@ Erros: 804 em 159 arquivos
 - 3: src/main/java/dusk/bridge/BaseFindingPort.java
 - 3: src/main/java/dusk/mix/LocalProfile.java
 - 3: src/main/java/dev/sober/modules/AutoTool.java
+- 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/cord/ClientWidgets.java
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
 - 3: src/main/java/dev/sober/modules/NoFall.java
@@ -255,7 +253,6 @@ Erros: 804 em 159 arquivos
 - 2: src/main/java/dusk/mix/Outfit.java
 - 2: src/main/java/dusk/airhooks/FreshBlock.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
-- 2: src/main/java/dusk/cord/CordFinder.java
 - 2: src/main/java/dusk/impact/PearlHit.java
 - 2: src/main/java/dusk/impact/PearlGone.java
 - 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
@@ -269,7 +266,6 @@ Erros: 804 em 159 arquivos
 - 2: src/main/java/dev/sober/combat/mix/Targeting.java
 - 2: src/main/java/dev/sober/combat/mix/Standing.java
 - 2: src/main/java/dev/sober/combat/TriggerBotModule.java
-- 2: src/main/java/dev/sober/util/TracerEngine.java
 - 2: src/main/java/dev/sober/util/SeedWorld.java
 - 2: src/main/java/dev/sober/gui/UiSounds.java
 - 2: src/main/java/dev/sober/gui/CardTexture.java

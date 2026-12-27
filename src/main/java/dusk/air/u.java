@@ -18,7 +18,6 @@ import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.OptionalInt;
 import java.util.Random;
-import net.minecraft.class_12206;
 import dev.sober.compat.quadro.Quadro;
 import dev.sober.compat.quadro.Passo;
 import dev.sober.compat.quadro.Alca;
@@ -204,7 +203,7 @@ public final class u {
             camX = var10.x;
             camY = var10.y;
             camZ = var10.z;
-            Vector3fc var11 = var9.method_19335();
+            Vector3fc var11 = var9.getHorizontalPlane();
             forwardX = var11.x();
             forwardY = var11.y();
             forwardZ = var11.z();
@@ -220,7 +219,7 @@ public final class u {
                intensity = intensity + (var8.intensity.floatValue() - intensity) * var12;
                air = approach(air, var9.getSubmersionType() == CameraSubmersionType.NONE ? 1.0F : 0.0F, var7 * 3.0F);
                lit = var4.getDimension().hasSkyLight()
-                  ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
+                  ? 0.3F + 0.7F * MathHelper.clamp((Float)dev.sober.compat.quadro.Ambiente.luzDoCeu(var9.getLastTickDelta()), 0.0F, 1.0F)
                   : 0.55F;
                int var13 = var8.mode.is("Snow") ? 1 : (var8.mode.is("Fire") ? 2 : 0);
 

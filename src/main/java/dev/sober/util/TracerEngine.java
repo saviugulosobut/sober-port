@@ -91,11 +91,11 @@ public final class TracerEngine {
    public static boolean isInFront(Camera camera, Vec3d target) {
       if (MobilePerformance.active()) {
          Vec3d position = camera.getPos();
-         Vector3fc fwd = camera.method_19335();
+         Vector3fc fwd = camera.getHorizontalPlane();
          return (target.x - position.x) * fwd.x() + (target.y - position.y) * fwd.y() + (target.z - position.z) * fwd.z() > 0.05;
       } else {
          Vec3d delta = target.subtract(camera.getPos());
-         Vector3fc fwd = camera.method_19335();
+         Vector3fc fwd = camera.getHorizontalPlane();
          return delta.x * fwd.x() + delta.y * fwd.y() + delta.z * fwd.z() > 0.05;
       }
    }

@@ -1,18 +1,6 @@
-232 erros no alvo; 1422 linhas de erro no log
+194 erros no alvo; 1372 linhas de erro no log
 
 
-
-src/main/java/dusk/air/g.java:28: error: cannot find symbol
-import net.minecraft.class_12206;
-                    ^
-  symbol:   class class_12206
-  location: package net.minecraft
-
-src/main/java/dusk/air/u.java:21: error: cannot find symbol
-import net.minecraft.class_12206;
-                    ^
-  symbol:   class class_12206
-  location: package net.minecraft
 
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
@@ -350,83 +338,11 @@ src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotat
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
       VisualTrio.tick((MinecraftClient)this);
 
-src/main/java/dusk/air/g.java:251: error: cannot find symbol
-      rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
-                                                    ^
-  symbol:   variable class_12206
-  location: class g
-
-src/main/java/dusk/air/g.java:251: error: cannot find symbol
-      rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
-                       ^
-  symbol:   method method_75756()
-  location: variable var1 of type Camera
-
-src/main/java/dusk/air/g.java:257: error: cannot find symbol
-         rgb((Integer)var1.method_75756().method_75689(class_12206.field_63746, var2), zenith);
-                                                       ^
-  symbol:   variable class_12206
-  location: class g
-
-src/main/java/dusk/air/g.java:257: error: cannot find symbol
-         rgb((Integer)var1.method_75756().method_75689(class_12206.field_63746, var2), zenith);
-                          ^
-  symbol:   method method_75756()
-  location: variable var1 of type Camera
-
-src/main/java/dusk/air/g.java:271: error: cannot find symbol
-         float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
-                                                              ^
-  symbol:   variable class_12206
-  location: class g
-
-src/main/java/dusk/air/g.java:271: error: cannot find symbol
-         float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
-                                 ^
-  symbol:   method method_75756()
-  location: variable var1 of type Camera
-
-src/main/java/dusk/air/g.java:272: error: cannot find symbol
-         daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
-                                                                             ^
-  symbol:   variable class_12206
-  location: class g
-
-src/main/java/dusk/air/g.java:272: error: cannot find symbol
-         daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
-                                                ^
-  symbol:   method method_75756()
-  location: variable var1 of type Camera
-
 src/main/java/dusk/air/Format.java:50: error: cannot find symbol
          if (VertexFormatElement.byId(var3) == null) {
                                 ^
   symbol:   method byId(int)
   location: class VertexFormatElement
-
-src/main/java/dusk/air/u.java:207: error: cannot find symbol
-            Vector3fc var11 = var9.method_19335();
-                                  ^
-  symbol:   method method_19335()
-  location: variable var9 of type Camera
-
-src/main/java/dusk/air/u.java:223: error: cannot find symbol
-                  ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
-                                                                                           ^
-  symbol:   variable class_12206
-  location: class u
-
-src/main/java/dusk/air/u.java:223: error: cannot find symbol
-                  ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
-                                                              ^
-  symbol:   method method_75756()
-  location: variable var9 of type Camera
-
-src/main/java/dusk/air/u.java:265: error: cannot find symbol
-                        var21.method_61928(var1.field_53091);
-                             ^
-  symbol:   method method_61928(Alca)
-  location: variable var21 of type Passo
 
 src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
          .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
@@ -464,24 +380,6 @@ src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
   symbol:   variable l
   location: class FieldKit
 
-src/main/java/dusk/cord/FieldKit.java:423: error: cannot find symbol
-            forward = vector(camera.method_19335());
-                                   ^
-  symbol:   method method_19335()
-  location: variable camera of type Camera
-
-src/main/java/dusk/cord/FieldKit.java:424: error: cannot find symbol
-            left = vector(camera.method_35689());
-                                ^
-  symbol:   method method_35689()
-  location: variable camera of type Camera
-
-src/main/java/dusk/cord/FieldKit.java:425: error: cannot find symbol
-            up = vector(camera.method_19336());
-                              ^
-  symbol:   method method_19336()
-  location: variable camera of type Camera
-
 src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
    private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                            ^
@@ -493,18 +391,6 @@ src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
                                                  ^
   symbol:   method name()
   location: class GameProfile
-
-src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
-            Vector3fc l = cam.method_35689();
-                             ^
-  symbol:   method method_35689()
-  location: variable cam of type Camera
-
-src/main/java/dusk/cord/CordFinder.java:490: error: cannot find symbol
-            Vector3fc u = cam.method_19336();
-                             ^
-  symbol:   method method_19336()
-  location: variable cam of type Camera
 
 src/main/java/dusk/feather/w.java:105: error: cannot find symbol
       return albedo == null ? null : albedo.method_71659();
@@ -541,3 +427,117 @@ src/main/java/dusk/feather/w.java:167: error: cannot find symbol
                                                        ^
   symbol: variable field_56974
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:168: error: cannot find symbol
+
+src/main/java/dusk/feather/w.java:168: error: cannot find symbol
+         this.field_63613 = var3;
+             ^
+  symbol: variable field_63613
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: cannot find symbol
+
+src/main/java/dusk/feather/w.java:173: error: cannot find symbol
+            var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+                                    ^
+  symbol: variable field_56974
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1696.java:20: error: cannot find symbol
+
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                                                       ^
+  symbol:   variable RenderStateDataKey
+  location: class s
+
+src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
+      M1605 var3 = (M1605)var0;
+                          ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+               Vector3fc var8 = var6.method_76648(var7);
+
+src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+               Vector3fc var8 = var6.method_76648(var7);
+                                    ^
+  symbol:   method method_76648(int)
+  location: variable var6 of type BakedQuad
+
+src/main/java/dusk/light/q.java:112: error: cannot find symbol
+            class_12337[] var12 = new class_12337[this.runs.size()];
+            ^
+  symbol:   class class_12337
+  location: class q
+
+src/main/java/dusk/light/q.java:112: error: cannot find symbol
+            class_12337[] var12 = new class_12337[this.runs.size()];
+                                      ^
+  symbol:   class class_12337
+  location: class q
+
+src/main/java/dusk/light/q.java:121: error: cannot find symbol
+               var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
+                               ^
+  symbol:   class class_12337
+  location: class q
+
+src/main/java/dusk/light/q.java:136: error: cannot find symbol
+                  class_12337 var16 = var12[var27];
+                  ^
+  symbol:   class class_12337
+  location: class q
+
+src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
+   private static final class_12185 COLLECTOR = new class_12185();
+                                                    ^
+  symbol:   class class_12185
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:69: error: cannot find symbol
+         return class_12180.method_75554(COLLECTOR);
+                ^
+  symbol:   variable class_12180
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
+         class_12160 standard = new class_12160();
+         ^
+  symbol:   class class_12160
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
+         class_12160 standard = new class_12160();
+                                    ^
+  symbol:   class class_12160
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
+         class_12160 onTop = new class_12160();
+         ^
+  symbol:   class class_12160
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
+         class_12160 onTop = new class_12160();
+                                 ^
+  symbol:   class class_12160
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:83: error: cannot find symbol
+         for (class_12186 instance : COLLECTOR.method_75558()) {
+              ^
+  symbol:   class class_12186
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
+            class_12075 state = new class_12075();
+            ^
+  symbol:   class class_12075
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
+            class_12075 state = new class_12075();
+                                    ^
+  symbol:   class class_12075
+  location: class ShaderOverlay
+
+src/main/java/dev/sober/util/ShaderOverlay.java:95: error: cannot find symbol
+               projectionBuffer = new class_11286("sober overlay");
+                                      ^
+  symbol:   class class_11286
+  location: class ShaderOverlay
