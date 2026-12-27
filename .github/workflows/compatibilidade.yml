@@ -46,6 +46,7 @@ jobs:
           python3 tools/portar_sdf.py
           python3 tools/portar_backdrop.py
           python3 tools/portar_gpu.py
+          python3 tools/portar_desenho.py
           python3 tools/portar_api.py
           python3 tools/usos_gpu.py
       - name: Compilar (erros sao esperados)
