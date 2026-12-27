@@ -13,16 +13,14 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `Render3D`, eventos de desenho no mundo e HUD
 - `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`
 - Shaders `sdf_shape` e `liquid_glass`
-- Camada de GPU parte 1 (`compat/gpu`): `GpuTexture`, `GpuTextureView`, `GpuBuffer`, `GpuBufferSlice`, `Std140Builder`, `Amostrador`, `GpuQuery`, enums. Ainda não ligada a nenhum arquivo.
+- Camada de GPU parte 1: texturas, buffers, `Std140Builder`, `Amostrador`, `GpuQuery`
+- Camada de GPU parte 2: `RenderPipeline`, `Compilador` (GLSL e `#moj_import`), `GpuDevice`, `CommandEncoder`, `RenderPass`, `Sistema`, `Alvo`, e `tools/portar_gpu.py`
 
-Erros: sem mudança desde o Backdrop (1791 em 207 arquivos).
+Erros: 1103 em 201 arquivos (antes 1791 em 207). Nenhum em `dev/sober/compat`.
 
-## Próximo passo: camada de GPU parte 2
-Uso completo em `reports/gpu.txt`.
-1. `RenderPipeline` (builder, Snippet, defines, blend, profundidade) e `DepthTestFunction`, `BlendFunction`.
-2. Compilação GLSL: resolver `#moj_import` (Fog, DynamicTransforms, Projection), blocos uniformes e samplers. Ler os shaders em `reports/shaders.txt`.
-3. `GpuDevice`, `CommandEncoder`, `RenderPass`, restaurando o estado do GL.
-4. Script que troca os imports (`class_12137` -> `Amostrador`, `class_10799` -> pipelines).
+## Próximo passo
+1. `class_10799` (RenderPipelines do jogo, usado no desenho 2D): trocar pelas chamadas do `DrawContext` da 1.21.1.
+2. Erros restantes de GPU nos arquivos que usam a camada (`dusk/air`, `dusk/light`, `ShaderOverlay`): `VertexFormatElement`, `method_1234` (resize), `method_31924` (tipo de índice), projeção.
 
 ## Depois
 - `SdfText`, texto no `DrawContext`, movimento do jogador (`class_10185`), `MathHelper.sin/cos`, atalhos.
@@ -34,3 +32,6 @@ Uso completo em `reports/gpu.txt`.
 - `VIEW_OFFSET_Z_LAYERING` nas linhas com profundidade do `Render3D`.
 - Ordem de desenho, filtro das texturas e shader das formas do menu.
 - O vidro do `Backdrop` pode borrar também o HUD já desenhado.
+- Log "Sober: falha no shader": compilação GLSL só acontece no jogo.
+- `Sistema.setShaderFog` mantém a neblina trocada até outra chamada: ver se precisa zerar por frame.
+- O cache de pipelines não é limpo no recarregamento de recursos (F3+T).
