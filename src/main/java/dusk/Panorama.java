@@ -1,12 +1,13 @@
 package dusk;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.systems.RenderSystem.ShapeIndexBuffer;
-import com.mojang.blaze3d.vertex.VertexFormat;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.IndicesSequenciais;
+import net.minecraft.client.render.VertexFormat;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.gifts.PackLoot;
 import java.util.HashMap;
 import java.util.Map;
@@ -91,7 +92,7 @@ public final class Panorama {
 
       GpuBuffer var11;
       try (BufferAllocator var1 = BufferAllocator.method_72201(32768 * var0.getVertexSize())) {
-         BufferBuilder var2 = new BufferBuilder(var1, class_5596.field_27382, var0);
+         BufferBuilder var2 = new BufferBuilder(var1, DrawMode.QUADS, var0);
 
          for (int var3 = 0; var3 < 64; var3++) {
             for (int var4 = 0; var4 < 128; var4++) {
@@ -103,7 +104,7 @@ public final class Panorama {
          }
 
          try (BuiltBuffer var10 = var2.end()) {
-            var11 = RenderSystem.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
+            var11 = Sistema.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
          }
       }
 
@@ -115,14 +116,14 @@ public final class Panorama {
 
       GpuBuffer var4;
       try (BufferAllocator var1 = BufferAllocator.method_72201(4 * var0.getVertexSize())) {
-         BufferBuilder var2 = new BufferBuilder(var1, class_5596.field_27382, var0);
+         BufferBuilder var2 = new BufferBuilder(var1, DrawMode.QUADS, var0);
          var2.vertex(-1.0F, 1.0F, 0.0F).texture(0.0F, 0.0F).color(-1);
          var2.vertex(-1.0F, -1.0F, 0.0F).texture(0.0F, 1.0F).color(-1);
          var2.vertex(1.0F, -1.0F, 0.0F).texture(1.0F, 1.0F).color(-1);
          var2.vertex(1.0F, 1.0F, 0.0F).texture(1.0F, 0.0F).color(-1);
 
          try (BuiltBuffer var3 = var2.end()) {
-            var4 = RenderSystem.getDevice().createBuffer(() -> "Sky disk", 40, var3.getBuffer());
+            var4 = Sistema.getDevice().createBuffer(() -> "Sky disk", 40, var3.getBuffer());
          }
       }
 
@@ -135,18 +136,18 @@ public final class Panorama {
          MinecraftClient var5 = MinecraftClient.getInstance();
          Framebuffer var6 = var5.getFramebuffer();
          AbstractTexture var7 = var5.getTextureManager().getTexture(var4);
-         ShapeIndexBuffer var8 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
+         IndicesSequenciais var8 = Sistema.getSequentialBuffer(DrawMode.QUADS);
          int var9 = var3 ? 6 : '쀀';
          GpuBuffer var10 = var8.method_68274(var9);
-         GpuBufferSlice var11 = RenderSystem.getDynamicUniforms()
+         GpuBufferSlice var11 = Sistema.getDynamicUniforms()
             .method_71106(var1, new Vector4f(SkyMotion.light(), SkyMotion.light(), SkyMotion.light(), var2), new Vector3f(), new Matrix4f());
-         RenderPass var12 = RenderSystem.getDevice()
+         RenderPass var12 = Sistema.getDevice()
             .createCommandEncoder()
-            .createRenderPass(() -> "Sober sky layer", var6.method_71639(), OptionalInt.empty(), var6.method_71640(), OptionalDouble.empty());
+            .createRenderPass(() -> "Sober sky layer", dev.sober.compat.gpu.Alvo.cor(var6), OptionalInt.empty(), dev.sober.compat.gpu.Alvo.profundidade(var6), OptionalDouble.empty());
 
          try {
             var12.setPipeline(class_10799.field_56875);
-            RenderSystem.bindDefaultUniforms(var12);
+            Sistema.bindDefaultUniforms(var12);
             var12.setUniform("DynamicTransforms", var11);
             var12.bindTexture("Sampler0", var7.method_71659(), var7.method_75484());
             var12.setVertexBuffer(0, var3 ? quad : mesh);

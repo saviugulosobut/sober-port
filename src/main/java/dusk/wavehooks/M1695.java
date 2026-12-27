@@ -1,6 +1,6 @@
 package dusk.wavehooks;
 
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.Wave;
 import dusk.wave.i;
 import net.minecraft.class_9922;

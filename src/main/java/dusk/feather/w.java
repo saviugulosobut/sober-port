@@ -1,19 +1,20 @@
 package dusk.feather;
 
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.AddressMode;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.textures.TextureFormat;
+import dev.sober.compat.gpu.AddressMode;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.TextureFormat;
 import dusk.Wardrobe;
 import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.OptionalDouble;
 import java.util.concurrent.CompletableFuture;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.texture.AbstractTexture;
 import net.minecraft.client.texture.NativeImage;
@@ -33,7 +34,7 @@ public final class w {
    @Nullable
    private static w.a glow;
    @Nullable
-   private static class_12137 sampler;
+   private static Amostrador sampler;
    private static boolean broken;
 
    private w() {
@@ -63,7 +64,7 @@ public final class w {
             try {
                w.n var0 = painting.join();
                painting = null;
-               GpuDevice var1 = RenderSystem.getDevice();
+               GpuDevice var1 = Sistema.getDevice();
                if (sampler == null) {
                   int var2 = Math.max(1, Math.min(8, var1.getMaxSupportedAnisotropy()));
                   sampler = var1.createSampler(
@@ -110,7 +111,7 @@ public final class w {
    }
 
    @Nullable
-   static class_12137 sampler() {
+   static Amostrador sampler() {
       return sampler;
    }
 
@@ -160,8 +161,8 @@ public final class w {
    }
 
    private static final class a extends AbstractTexture {
-      a(String var1, NativeImage[] var2, class_12137 var3) {
-         GpuDevice var4 = RenderSystem.getDevice();
+      a(String var1, NativeImage[] var2, Amostrador var3) {
+         GpuDevice var4 = Sistema.getDevice();
          this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
          this.field_60597 = var4.createTextureView(this.field_56974);
          this.field_63613 = var3;

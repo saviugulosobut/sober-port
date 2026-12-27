@@ -1,29 +1,30 @@
 package dusk.air;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.buffers.Std140Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.GpuQuery;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.Std140Builder;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.GpuQuery;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.AddressMode;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTexture;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.textures.TextureFormat;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.AddressMode;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTexture;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.TextureFormat;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.Atmosphere;
 import java.nio.ByteBuffer;
 import java.util.Locale;
 import java.util.OptionalInt;
 import java.util.OptionalLong;
-import net.minecraft.class_10789;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.UniformType;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.class_12206;
 import net.minecraft.class_9909;
 import net.minecraft.class_9916;
@@ -50,8 +51,8 @@ public final class g {
       .withLocation(Atmosphere.id("pipeline/surface"))
       .withVertexShader(Atmosphere.id("core/weather_surface"))
       .withFragmentShader(Atmosphere.id("core/weather_surface"))
-      .withUniform("Fog", class_10789.field_60031)
-      .withUniform("WeatherSurface", class_10789.field_60031)
+      .withUniform("Fog", UniformType.UNIFORM_BUFFER)
+      .withUniform("WeatherSurface", UniformType.UNIFORM_BUFFER)
       .withSampler("SceneSampler")
       .withSampler("DepthSampler")
       .withSampler("RainSampler")
@@ -60,13 +61,13 @@ public final class g {
       .withDepthWrite(false)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
       .withCull(false)
-      .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+      .withVertexFormat(null, DrawMode.TRIANGLES)
       .build();
    private static final RenderPipeline SKY = RenderPipeline.builder(new Snippet[0])
       .withLocation(Atmosphere.id("pipeline/dome"))
       .withVertexShader(Atmosphere.id("core/weather_surface"))
       .withFragmentShader(Atmosphere.id("core/weather_sky"))
-      .withUniform("WeatherSurface", class_10789.field_60031)
+      .withUniform("WeatherSurface", UniformType.UNIFORM_BUFFER)
       .withSampler("SceneSampler")
       .withSampler("DepthSampler")
       .withSampler("PreviousSampler")
@@ -74,15 +75,15 @@ public final class g {
       .withDepthWrite(false)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
       .withCull(false)
-      .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+      .withVertexFormat(null, DrawMode.TRIANGLES)
       .build();
    private static final RenderPipeline PIPELINE_MASKED = RenderPipeline.builder(new Snippet[0])
       .withLocation(Atmosphere.id("pipeline/surface_masked"))
       .withVertexShader(Atmosphere.id("core/weather_surface"))
       .withFragmentShader(Atmosphere.id("core/weather_surface"))
       .withShaderDefine("MASKED")
-      .withUniform("Fog", class_10789.field_60031)
-      .withUniform("WeatherSurface", class_10789.field_60031)
+      .withUniform("Fog", UniformType.UNIFORM_BUFFER)
+      .withUniform("WeatherSurface", UniformType.UNIFORM_BUFFER)
       .withSampler("SceneSampler")
       .withSampler("DepthSampler")
       .withSampler("RainSampler")
@@ -92,14 +93,14 @@ public final class g {
       .withDepthWrite(false)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
       .withCull(false)
-      .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+      .withVertexFormat(null, DrawMode.TRIANGLES)
       .build();
    private static final RenderPipeline SKY_MASKED = RenderPipeline.builder(new Snippet[0])
       .withLocation(Atmosphere.id("pipeline/dome_masked"))
       .withVertexShader(Atmosphere.id("core/weather_surface"))
       .withFragmentShader(Atmosphere.id("core/weather_sky"))
       .withShaderDefine("MASKED")
-      .withUniform("WeatherSurface", class_10789.field_60031)
+      .withUniform("WeatherSurface", UniformType.UNIFORM_BUFFER)
       .withSampler("SceneSampler")
       .withSampler("DepthSampler")
       .withSampler("PreviousSampler")
@@ -108,7 +109,7 @@ public final class g {
       .withDepthWrite(false)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
       .withCull(false)
-      .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+      .withVertexFormat(null, DrawMode.TRIANGLES)
       .build();
    private static final l MAP = new l();
    private static final Matrix4f viewProj = new Matrix4f();
@@ -293,13 +294,13 @@ public final class g {
 
    private static void draw(Framebuffer var0, GpuBufferSlice var1, Vec3d var2, @Nullable GpuTextureView var3) {
       try {
-         GpuTextureView var4 = var0.method_71639();
-         GpuTextureView var5 = var0.method_71640();
+         GpuTextureView var4 = dev.sober.compat.gpu.Alvo.cor(var0);
+         GpuTextureView var5 = dev.sober.compat.gpu.Alvo.profundidade(var0);
          if (var4 == null || var5 == null) {
             return;
          }
 
-         GpuDevice var6 = RenderSystem.getDevice();
+         GpuDevice var6 = Sistema.getDevice();
          RenderPipeline var7 = var3 != null ? PIPELINE_MASKED : PIPELINE;
          RenderPipeline var8 = var3 != null ? SKY_MASKED : SKY;
          if (!var6.precompilePipeline(var7).isValid() || !var6.precompilePipeline(var8).isValid()) {
@@ -319,8 +320,8 @@ public final class g {
 
          var11.copyTextureToTexture(var4.texture(), scene, 0, 0, 0, 0, 0, var9, var10);
          var11.writeToBuffer(uniforms.slice(), uniforms(var9, var10, var2));
-         class_12137 var13 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
-         class_12137 var14 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
+         Amostrador var13 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
+         Amostrador var14 = Sistema.getSamplerCache().method_75294(FilterMode.LINEAR);
          GpuQuery var15 = timing ? beginTiming(var11) : null;
 
          try {
@@ -367,7 +368,7 @@ public final class g {
                var16.bindTexture(
                   "SkySampler",
                   domeViews[dome],
-                  RenderSystem.getSamplerCache().method_75293(AddressMode.REPEAT, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
+                  Sistema.getSamplerCache().method_75293(AddressMode.REPEAT, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
                );
                if (var3 != null) {
                   var16.bindTexture("HandMaskSampler", var3, var13);

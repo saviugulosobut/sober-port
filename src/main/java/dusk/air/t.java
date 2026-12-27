@@ -1,23 +1,24 @@
 package dusk.air;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.buffers.Std140Builder;
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.Std140Builder;
+import dev.sober.compat.gpu.BlendFunction;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTextureView;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.Atmosphere;
 import java.nio.ByteBuffer;
 import java.util.OptionalInt;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.class_9909;
 import net.minecraft.class_9916;
 import net.minecraft.class_9925;
@@ -36,14 +37,14 @@ public final class t {
       .withLocation(Atmosphere.id("pipeline/air"))
       .withVertexShader(Atmosphere.id("core/weather_atmosphere"))
       .withFragmentShader(Atmosphere.id("core/weather_atmosphere"))
-      .withUniform("Fog", class_10789.field_60031)
-      .withUniform("WeatherAtmosphere", class_10789.field_60031)
+      .withUniform("Fog", UniformType.UNIFORM_BUFFER)
+      .withUniform("WeatherAtmosphere", UniformType.UNIFORM_BUFFER)
       .withSampler("DepthSampler")
       .withBlend(BlendFunction.TRANSLUCENT_PREMULTIPLIED_ALPHA)
       .withDepthWrite(false)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
       .withCull(false)
-      .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+      .withVertexFormat(null, DrawMode.TRIANGLES)
       .build();
    private static final Matrix4f inverse = new Matrix4f();
    private static GpuBuffer uniforms;
@@ -99,13 +100,13 @@ public final class t {
                   () -> {
                      try {
                         Framebuffer var4x = (Framebuffer)var11.get();
-                        GpuTextureView var5 = var4x.method_71639();
-                        GpuTextureView var6x = var4x.method_71640();
+                        GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4x);
+                        GpuTextureView var6x = dev.sober.compat.gpu.Alvo.profundidade(var4x);
                         if (var5 == null || var6x == null) {
                            return;
                         }
 
-                        GpuDevice var7x = RenderSystem.getDevice();
+                        GpuDevice var7x = Sistema.getDevice();
                         if (!var7x.precompilePipeline(PIPELINE).isValid()) {
                            error = "Atmosphere shader compilation failed";
                            return;
@@ -132,7 +133,7 @@ public final class t {
                            var11x.setPipeline(PIPELINE);
                            var11x.setUniform("Fog", var2);
                            var11x.setUniform("WeatherAtmosphere", uniforms);
-                           var11x.bindTexture("DepthSampler", var6x, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
+                           var11x.bindTexture("DepthSampler", var6x, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
                            var11x.draw(0, 3);
                         } catch (Throwable var15) {
                            if (var11x != null) {

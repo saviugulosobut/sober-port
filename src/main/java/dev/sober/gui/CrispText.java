@@ -1,8 +1,9 @@
 package dev.sober.gui;
 
+import dev.sober.compat.gpu.Sistema;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.AddressMode;
-import com.mojang.blaze3d.textures.FilterMode;
+import dev.sober.compat.gpu.AddressMode;
+import dev.sober.compat.gpu.FilterMode;
 import dev.sober.SoberClient;
 import it.unimi.dsi.fastutil.ints.Int2FloatOpenHashMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
@@ -22,7 +23,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
 import net.minecraft.class_10799;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
@@ -329,8 +330,8 @@ public final class CrispText {
          super(var1::toString, var2);
       }
 
-      public class_12137 method_75484() {
-         return RenderSystem.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
+      public Amostrador method_75484() {
+         return Sistema.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
       }
    }
 }

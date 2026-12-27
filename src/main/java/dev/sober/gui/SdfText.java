@@ -1,11 +1,11 @@
 package dev.sober.gui;
 
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.BlendFunction;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import net.minecraft.client.render.VertexFormat.DrawMode;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.render.VertexFormats;
 import net.minecraft.util.Identifier;
@@ -15,12 +15,12 @@ public final class SdfText {
       .withLocation(Identifier.of("sober", "sdf_text"))
       .withVertexShader(Identifier.ofVanilla("core/position_tex_color"))
       .withFragmentShader(Identifier.of("sober", "sdf_text"))
-      .withUniform("DynamicTransforms", class_10789.field_60031)
-      .withUniform("Projection", class_10789.field_60031)
+      .withUniform("DynamicTransforms", UniformType.UNIFORM_BUFFER)
+      .withUniform("Projection", UniformType.UNIFORM_BUFFER)
       .withSampler("Sampler0")
       .withBlend(BlendFunction.TRANSLUCENT)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withVertexFormat(VertexFormats.field_1575, class_5596.field_27382)
+      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
       .build();
    private static final Identifier ATLAS = Identifier.of("sober", "textures/font/xuong_regular_sdf.png");
    private static final GuiBatch BATCH = new GuiBatch();

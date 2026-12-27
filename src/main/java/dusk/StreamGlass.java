@@ -1,15 +1,16 @@
 package dusk;
 
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.GpuDevice;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.BlendFunction;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.GpuDevice;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.FilterMode;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.cord.input.GlassAccess;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.gl.SimpleFramebuffer;
@@ -37,18 +38,18 @@ final class StreamGlass {
                   .withLocation(Identifier.of("sobercord", "liquid"))
                   .withVertexShader("core/position_tex_color")
                   .withFragmentShader(Identifier.of("sobercord", "core/liquid"))
-                  .withUniform("DynamicTransforms", class_10789.field_60031)
-                  .withUniform("Projection", class_10789.field_60031)
+                  .withUniform("DynamicTransforms", UniformType.UNIFORM_BUFFER)
+                  .withUniform("Projection", UniformType.UNIFORM_BUFFER)
                   .withSampler("Sampler0")
                   .withBlend(BlendFunction.TRANSLUCENT)
                   .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
                   .withDepthWrite(false)
                   .withCull(false)
-                  .withVertexFormat(VertexFormats.field_1575, class_5596.field_27382)
+                  .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
                   .build();
             }
 
-            GpuDevice gpu = RenderSystem.getDevice();
+            GpuDevice gpu = Sistema.getDevice();
             if (!gpu.precompilePipeline(this.pipe).isValid()) {
                throw new IllegalStateException("Glass compilation failed");
             }
@@ -61,7 +62,7 @@ final class StreamGlass {
             }
 
             gpu.createCommandEncoder()
-               .copyTextureToTexture(target.method_30277(), this.copy.method_30277(), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
+               .copyTextureToTexture(dev.sober.compat.gpu.Alvo.texCor(target), dev.sober.compat.gpu.Alvo.texCor(this.copy), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
          } catch (RuntimeException var4) {
             this.failed = true;
             this.release();
@@ -77,8 +78,8 @@ final class StreamGlass {
          ((GlassAccess)g)
             .sober$glass(
                this.pipe,
-               this.copy.method_71639(),
-               RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR),
+               dev.sober.compat.gpu.Alvo.cor(this.copy),
+               Sistema.getSamplerCache().method_75294(FilterMode.LINEAR),
                0,
                y,
                width,

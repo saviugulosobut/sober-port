@@ -1,6 +1,6 @@
 package dusk.wave;
 
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.Wave;
 import it.unimi.dsi.fastutil.ints.Int2ObjectMap;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;

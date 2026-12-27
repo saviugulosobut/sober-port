@@ -1,14 +1,15 @@
 package dusk.cord;
 
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.FilterMode;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dev.sober.SoberClient;
 import dev.sober.module.Category;
 import dev.sober.module.Module;
@@ -27,7 +28,7 @@ import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.C
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
@@ -120,13 +121,13 @@ public final class Shaders extends Module implements ClientModInitializer {
             .withFragmentShader(Identifier.of("sobercord", "core/lumen"))
             .withShaderDefine("LOOK", index % 3)
             .withShaderDefine("SUBMERGED", underwater ? 1 : 0)
-            .withUniform("Projection", class_10789.field_60031)
+            .withUniform("Projection", UniformType.UNIFORM_BUFFER)
             .withSampler("Scene")
             .withSampler("Depth")
             .withDepthWrite(false)
             .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
             .withCull(false)
-            .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+            .withVertexFormat(null, DrawMode.TRIANGLES)
             .build();
       }
 
@@ -135,8 +136,8 @@ public final class Shaders extends Module implements ClientModInitializer {
 
    private void render(MinecraftClient mc) {
       Framebuffer target = mc.getFramebuffer();
-      if (target.textureWidth > 0 && target.textureHeight > 0 && target.method_71640() != null) {
-         GpuDevice device = RenderSystem.getDevice();
+      if (target.textureWidth > 0 && target.textureHeight > 0 && dev.sober.compat.gpu.Alvo.profundidade(target) != null) {
+         GpuDevice device = Sistema.getDevice();
          RenderPipeline pipe = this.pipeline(!ClearView.on() && mc.gameRenderer.getCamera().getSubmersionType() == CameraSubmersionType.WATER);
          if (!device.precompilePipeline(pipe).isValid()) {
             throw new IllegalStateException("Lumen compile failed");
@@ -148,14 +149,14 @@ public final class Shaders extends Module implements ClientModInitializer {
             }
 
             CommandEncoder encoder = device.createCommandEncoder();
-            encoder.copyTextureToTexture(target.method_30277(), this.copy.method_30277(), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
-            RenderPass pass = encoder.createRenderPass(() -> "Lumen", target.method_71639(), OptionalInt.empty());
+            encoder.copyTextureToTexture(dev.sober.compat.gpu.Alvo.texCor(target), dev.sober.compat.gpu.Alvo.texCor(this.copy), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
+            RenderPass pass = encoder.createRenderPass(() -> "Lumen", dev.sober.compat.gpu.Alvo.cor(target), OptionalInt.empty());
 
             try {
                pass.setPipeline(pipe);
-               RenderSystem.bindDefaultUniforms(pass);
-               pass.bindTexture("Scene", this.copy.method_71639(), RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-               pass.bindTexture("Depth", target.method_71640(), RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
+               Sistema.bindDefaultUniforms(pass);
+               pass.bindTexture("Scene", dev.sober.compat.gpu.Alvo.cor(this.copy), Sistema.getSamplerCache().method_75294(FilterMode.LINEAR));
+               pass.bindTexture("Depth", dev.sober.compat.gpu.Alvo.profundidade(target), Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
                pass.draw(0, 3);
             } catch (Throwable var10) {
                if (pass != null) {

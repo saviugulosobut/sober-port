@@ -1,8 +1,8 @@
 package dusk.cord.input;
 
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.gui.DrawContext;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Invoker;
@@ -13,7 +13,7 @@ public interface GlassAccess {
    void sober$glass(
       RenderPipeline var1,
       GpuTextureView var2,
-      class_12137 var3,
+      Amostrador var3,
       int var4,
       int var5,
       int var6,

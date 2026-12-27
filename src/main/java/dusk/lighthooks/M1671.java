@@ -2,7 +2,7 @@ package dusk.lighthooks;
 
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.light.s;
 import net.minecraft.class_11279;
 import net.minecraft.class_11659;

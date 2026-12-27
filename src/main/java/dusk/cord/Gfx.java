@@ -1,19 +1,20 @@
 package dusk.cord;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.BlendFunction;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Builder;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.systems.RenderSystem.ShapeIndexBuffer;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.IndicesSequenciais;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import java.util.OptionalDouble;
 import java.util.OptionalInt;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.render.BufferBuilder;
@@ -41,14 +42,14 @@ public final class Gfx {
    private static RenderPipeline pipeline(String name, BlendFunction blend, boolean depthTest) {
       Builder builder = RenderPipeline.builder(new Snippet[0])
          .withLocation(Identifier.of("sobercord", "pipeline/" + name))
-         .withUniform("DynamicTransforms", class_10789.field_60031)
-         .withUniform("Projection", class_10789.field_60031)
+         .withUniform("DynamicTransforms", UniformType.UNIFORM_BUFFER)
+         .withUniform("Projection", UniformType.UNIFORM_BUFFER)
          .withVertexShader("core/position_color")
          .withFragmentShader("core/position_color")
          .withBlend(blend)
          .withDepthWrite(false)
          .withCull(false)
-         .withVertexFormat(VertexFormats.field_1576, class_5596.field_27382);
+         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
       if (!depthTest) {
          builder = builder.withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST);
       }
@@ -57,7 +58,7 @@ public final class Gfx {
    }
 
    public static BufferBuilder begin() {
-      return Tessellator.getInstance().method_60827(class_5596.field_27382, VertexFormats.field_1576);
+      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.field_1576);
    }
 
    public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
@@ -67,22 +68,22 @@ public final class Gfx {
    public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
       BuiltBuffer mesh = builder.endNullable();
       if (mesh != null) {
-         GpuBufferSlice transforms = RenderSystem.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
+         GpuBufferSlice transforms = Sistema.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
          BuiltBuffer var5 = mesh;
 
          try {
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-            ShapeIndexBuffer indices = RenderSystem.getSequentialBuffer(mesh.getDrawParameters().comp_752());
+            IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
             int indexCount = mesh.getDrawParameters().indexCount();
             GpuBuffer indexBuffer = indices.method_68274(indexCount);
             Framebuffer target = MinecraftClient.getInstance().getFramebuffer();
-            RenderPass pass = RenderSystem.getDevice()
+            RenderPass pass = Sistema.getDevice()
                .createCommandEncoder()
-               .createRenderPass(() -> "myclient immediate draw", target.method_71639(), OptionalInt.empty(), target.method_71640(), OptionalDouble.empty());
+               .createRenderPass(() -> "myclient immediate draw", dev.sober.compat.gpu.Alvo.cor(target), OptionalInt.empty(), dev.sober.compat.gpu.Alvo.profundidade(target), OptionalDouble.empty());
 
             try {
                pass.setPipeline(pipeline);
-               RenderSystem.bindDefaultUniforms(pass);
+               Sistema.bindDefaultUniforms(pass);
                pass.setUniform("DynamicTransforms", transforms);
                pass.setVertexBuffer(0, vertices);
                pass.setIndexBuffer(indexBuffer, indices.method_31924());

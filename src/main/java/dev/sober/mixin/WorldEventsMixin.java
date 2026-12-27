@@ -1,7 +1,7 @@
 package dev.sober.mixin;
 
 import com.llamalad7.mixinextras.sugar.Local;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dev.sober.event.impl.Render3DEvent;
 import dev.sober.util.ShaderOverlay;
 import dev.sober.util.TracerEngine;

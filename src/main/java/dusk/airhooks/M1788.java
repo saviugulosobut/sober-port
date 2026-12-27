@@ -1,6 +1,6 @@
 package dusk.airhooks;
 
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.air.g;
 import dusk.air.t;
 import dusk.air.u;

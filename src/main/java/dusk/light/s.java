@@ -1,15 +1,16 @@
 package dusk.light;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.Std140Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.GpuQuery;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.Std140Builder;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.GpuQuery;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTextureView;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTextureView;
 import dusk.ItemGlow;
 import dusk.Wave;
 import dusk.lighthooks.M1605;
@@ -23,7 +24,7 @@ import java.util.function.Consumer;
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
 import net.minecraft.class_10017;
 import net.minecraft.class_11659;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
@@ -359,7 +360,7 @@ public final class s {
                }
 
                Framebuffer var0 = MinecraftClient.getInstance().getFramebuffer();
-               GpuTextureView var1 = var0.method_71640();
+               GpuTextureView var1 = dev.sober.compat.gpu.Alvo.profundidade(var0);
                if (var1 == null) {
                   WORLD.reset();
                   return;
@@ -454,7 +455,7 @@ public final class s {
             handSlot(1, ARM_TRACK, armBounds);
             handSlot(2, HELD_TRACK, heldBounds);
             Framebuffer var13 = var0.getFramebuffer();
-            GpuTextureView var11 = var13.method_71640();
+            GpuTextureView var11 = dev.sober.compat.gpu.Alvo.profundidade(var13);
             if (var11 == null) {
                HAND.reset();
                return;
@@ -621,7 +622,7 @@ public final class s {
          try {
             MinecraftClient var3 = MinecraftClient.getInstance();
             Framebuffer var4 = var3.getFramebuffer();
-            GpuTextureView var5 = var4.method_71639();
+            GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4);
             if (var5 == null || !TARGETS.fits(var4.textureWidth, var4.textureHeight)) {
                return;
             }
@@ -631,12 +632,12 @@ public final class s {
                return;
             }
 
-            GpuDevice var7 = RenderSystem.getDevice();
+            GpuDevice var7 = Sistema.getDevice();
             CommandEncoder var8 = var7.createCommandEncoder();
             ensureUniforms(var7);
             writeUniforms(var8, var6);
             int var9 = writeSteps(var8, var6);
-            class_12137 var10 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
+            Amostrador var10 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
             GpuQuery var11 = timing ? beginTiming(var8) : null;
 
             try {
@@ -853,7 +854,7 @@ public final class s {
    }
 
    private static boolean ready() {
-      GpuDevice var0 = RenderSystem.getDevice();
+      GpuDevice var0 = Sistema.getDevice();
       return true
          && valid(var0, Pipelines.RADIANCE_MASK)
          && valid(var0, Pipelines.RADIANCE_SEED)

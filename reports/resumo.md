@@ -1,62 +1,36 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 1791 em 207 arquivos
+Erros: 1103 em 201 arquivos
 
 ## Simbolos ausentes
 
-- 39: class RenderPipeline
 - 35: class class_10055
-- 34: class GpuTextureView
-- 34: variable class_10789
-- 31: class GpuDevice
-- 25: class GpuBufferSlice
-- 24: class CommandEncoder
 - 23: class class_11659
 - 23: class class_10185
-- 23: variable class_5596
-- 21: class GpuBuffer
 - 21: class class_10255
 - 21: method method_73189()
-- 20: method getDevice()
-- 19: class RenderPass
 - 19: method method_71156()
 - 18: class class_10799
 - 18: method method_67532()
 - 18: method method_15374(float)
-- 16: class Snippet
-- 16: variable RenderPipeline
-- 16: variable DepthTestFunction
-- 15: class class_12137
 - 15: method method_15362(float)
-- 14: variable FilterMode
 - 14: method method_61496(int)
 - 14: variable class_9848
-- 13: method getSamplerCache()
-- 12: class GpuQuery
 - 12: class class_10017
 - 12: method method_15987(Window,int)
-- 12: variable BlendFunction
 - 12: method method_51433(TextRenderer,String,int,int,int,boolean)
 - 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
-- 11: class DepthTestFunction
-- 11: class class_10789
 - 11: class class_11721
-- 11: method method_71639()
-- 10: class GpuTexture
 - 10: class class_10192
-- 10: method method_71640()
 - 10: variable class_10799
 - 9: class class_9909
-- 9: variable TextureFormat
 - 9: method method_4873(PositionedSoundInstance)
 - 8: class class_9960
 - 8: class VertexFormatElement
 - 8: class class_12075
-- 8: variable field_60033
 - 8: variable field_54155
 - 7: class class_9925
 - 7: class class_9922
-- 7: variable Std140Builder
 - 7: variable class_12249
 - 7: variable Type
 - 7: variable Usage
@@ -81,18 +55,16 @@ Erros: 1791 em 207 arquivos
 - 4: class class_11245
 - 4: class class_11228
 - 4: class class_11540
-- 4: class VertexFormat
 - 4: class class_12077
 - 4: class class_9976
 - 4: class class_11785
 - 4: class class_11519
-- 4: method method_30277()
 - 4: method comp_1626()
 - 4: method method_68274(int)
-- 4: method getDynamicUniforms()
 - 4: method method_31924()
 - 4: variable VertexFormatElement
 - 4: method name()
+- 4: method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)
 - 4: variable class_12180
 - 4: method method_63680()
 - 3: class class_12249
@@ -103,25 +75,48 @@ Erros: 1791 em 207 arquivos
 - 3: class class_12180
 - 3: class class_11286
 - 3: class class_12160
-- 3: class Builder
+- 3: method comp_1629()
+- 3: method id()
+- 3: method method_1234(int,int)
+- 3: method getVertexSize()
+- 3: method method_71659()
+- 3: method method_35689()
+- 3: method method_19336()
+- 3: variable field_56974
+- 3: method method_22907(Quaternionf)
+- 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
+- 3: method method_51439(TextRenderer,MutableText,int,int,int,boolean)
+- 3: class class_12337
+- 3: method method_61966()
+- 3: variable gx
+- 2: class NameAndId
+- 2: class class_10442
+- 2: class class_9975
+- 2: class class_12250
+- 2: class class_11246
+- 2: class class_12206
+- 2: class VertexFormat
+- 2: class class_10042
+- 2: class class_11279
+- 2: class class_10034
+- 2: class RenderStateDataKey
+- 2: class class_11515
+- 2: class class_11791
+- 2: class class_11792
+- 2: class class_11414
 
 ## Mensagens
 
-- 1323: cannot find symbol
-- 64: package com.mojang.blaze3d.textures does not exist
-- 52: package com.mojang.blaze3d.buffers does not exist
-- 46: package com.mojang.blaze3d.pipeline does not exist
-- 28: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
-- 28: package com.mojang.blaze3d.vertex.VertexFormat does not exist
+- 853: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-- 6: package com.mojang.blaze3d.vertex does not exist
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 6: incompatible types: String cannot be converted to int
 - 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
+- 4: package com.mojang.blaze3d.vertex does not exist
 - 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
@@ -147,69 +142,59 @@ Erros: 1791 em 207 arquivos
 - 2: package net.minecraft.class_12185 does not exist
 - 2: package net.minecraft.class_342 does not exist
 - 2: package net.minecraft.class_304 does not exist
+- 2: annotation value not of an allowable type
+- 2: incompatible types: VisualUpdate cannot be converted to MinecraftClient
+- 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
+- 2: incompatible types: Object cannot be converted to BakedQuad
+- 2: incompatible types: inference variable U has incompatible bounds
 
 ## Arquivos
 
-- 117: src/main/java/dusk/air/g.java
-- 73: src/main/java/dusk/air/u.java
-- 69: src/main/java/dusk/light/s.java
-- 67: src/main/java/dusk/wave/f.java
-- 54: src/main/java/dusk/air/t.java
-- 50: src/main/java/dusk/cord/Gfx.java
 - 41: src/main/java/dusk/optics/VisualTrio.java
 - 40: src/main/java/dusk/air/Format.java
 - 40: src/main/java/dev/sober/modules/Dialogs.java
 - 39: src/main/java/dusk/light/w.java
-- 38: src/main/java/dusk/cord/Shaders.java
-- 37: src/main/java/dusk/Panorama.java
-- 37: src/main/java/dusk/feather/w.java
-- 35: src/main/java/dusk/light/Pipelines.java
-- 33: src/main/java/dusk/light/q.java
-- 31: src/main/java/dusk/StreamGlass.java
-- 31: src/main/java/dusk/cord/Liquid.java
-- 31: src/main/java/dev/sober/gui/DropdownScreen.java
-- 30: src/main/java/dusk/air/d.java
+- 32: src/main/java/dev/sober/gui/DropdownScreen.java
+- 31: src/main/java/dusk/air/u.java
 - 28: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
-- 28: src/main/java/dev/sober/util/ShaderOverlay.java
-- 25: src/main/java/dev/sober/gui/MenuKit.java
 - 22: src/main/java/dusk/toys/ToyRenderer.java
-- 21: src/main/java/dusk/light/j.java
-- 19: src/main/java/dev/sober/gui/SdfText.java
+- 22: src/main/java/dev/sober/util/ShaderOverlay.java
+- 20: src/main/java/dusk/air/g.java
 - 18: src/main/java/dusk/Username.java
+- 17: src/main/java/dusk/cord/ClientWidgets.java
 - 16: src/main/java/dusk/Plates.java
+- 15: src/main/java/dusk/light/s.java
 - 15: src/main/java/dev/sober/gui/ScWidgets.java
-- 14: src/main/java/dusk/air/l.java
-- 14: src/main/java/dusk/cord/ClientWidgets.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
-- 13: src/main/java/dev/sober/gui/CrispText.java
+- 13: src/main/java/dusk/feather/w.java
 - 12: src/main/java/dusk/festive/x.java
-- 12: src/main/java/dusk/airhooks/M1788.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
+- 11: src/main/java/dusk/Panorama.java
 - 11: src/main/java/dusk/feather/e.java
 - 11: src/main/java/dev/sober/gui/PanelScreen.java
 - 11: src/main/java/dev/sober/gui/BlockPickerScreen.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
+- 9: src/main/java/dusk/air/t.java
 - 9: src/main/java/dusk/gifts/Packs.java
+- 9: src/main/java/dusk/light/q.java
 - 9: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 9: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 9: src/main/java/dev/sober/util/FoglessLines.java
-- 9: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 9: src/main/java/dev/sober/modules/ClickTp.java
 - 9: src/main/java/dev/sober/combat/SpearSwapModule.java
-- 8: src/main/java/dusk/cord/input/GlassAccess.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
-- 8: src/main/java/dusk/lighthooks/M1671.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dusk/cord/CordFinder.java
 - 8: src/main/java/dev/sober/combat/MaceBomberModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
-- 7: src/main/java/dusk/lighthooks/M1673.java
+- 7: src/main/java/dusk/airhooks/M1788.java
+- 7: src/main/java/dev/sober/gui/MenuKit.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
-- 6: src/main/java/dusk/wave/i.java
+- 7: src/main/java/dusk/cord/Gfx.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
@@ -220,8 +205,8 @@ Erros: 1791 em 207 arquivos
 - 6: src/main/java/dev/sober/modules/ElytraFly.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
-- 5: src/main/java/dusk/wavehooks/M1695.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
+- 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
 - 5: src/main/java/dusk/StreamHud.java
 - 5: src/main/java/dusk/wavehooks/M1692.java
@@ -233,6 +218,7 @@ Erros: 1791 em 207 arquivos
 - 4: src/main/java/dusk/festive/r.java
 - 4: src/main/java/dusk/airhooks/M1786.java
 - 4: src/main/java/dusk/cord/input/ClearRain.java
+- 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dusk/wearhooks/Steps.java
 - 4: src/main/java/dev/sober/modules/Freecam.java
@@ -241,11 +227,14 @@ Erros: 1791 em 207 arquivos
 - 4: src/main/java/dev/sober/util/SeedCarvers.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/gui/RegionMap.java
+- 4: src/main/java/dev/sober/gui/CrispText.java
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/feather/t.java
 - 4: src/main/java/dusk/bridge/BaseFindingPort.java
+- 4: src/main/java/dusk/StreamGlass.java
 - 4: src/main/java/dusk/mix/Shine.java
+- 4: src/main/java/dusk/cord/Liquid.java
 - 4: src/main/java/dusk/wearhooks/M1791.java
 - 4: src/main/java/dusk/wearhooks/M1423.java
 - 4: src/main/java/dev/sober/modules/NetheriteVisuals.java
@@ -257,6 +246,7 @@ Erros: 1791 em 207 arquivos
 - 4: src/main/java/dev/sober/gui/UiSounds.java
 - 4: src/main/java/dev/sober/mixin/feature/ReachMixin.java
 - 4: src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java
+- 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dusk/NvgCanvas.java
 - 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
 - 3: src/main/java/dev/sober/modules/Boatfly.java
@@ -265,6 +255,7 @@ Erros: 1791 em 207 arquivos
 - 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
 - 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
 - 3: src/main/java/dusk/mix/LocalProfile.java
+- 3: src/main/java/dusk/cord/Shaders.java
 - 3: src/main/java/dev/sober/modules/PlayerESP.java
 - 3: src/main/java/dev/sober/modules/NoFall.java
 - 3: src/main/java/dev/sober/modules/AuctionHouse.java
@@ -274,6 +265,7 @@ Erros: 1791 em 207 arquivos
 - 3: src/main/java/dev/sober/combat/mix/Standing.java
 - 3: src/main/java/dev/sober/combat/AnchorMacroModule.java
 - 3: src/main/java/dev/sober/combat/TriggerBotModule.java
+- 3: src/main/java/dev/sober/gui/SdfText.java
 - 3: src/main/java/dev/sober/render/TracerHud.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
@@ -283,11 +275,13 @@ Erros: 1791 em 207 arquivos
 - 2: src/main/java/dusk/festive/w.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
+- 2: src/main/java/dusk/wavehooks/M1695.java
 - 2: src/main/java/dev/sober/gui/Avatars.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dusk/optics/hooks/VisualUpdate.java
+- 2: src/main/java/dusk/wave/i.java
 - 2: src/main/java/dusk/mix/Outfit.java
 - 2: src/main/java/dusk/PlayerTools.java
 - 2: src/main/java/dusk/air/o.java

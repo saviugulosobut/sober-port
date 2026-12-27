@@ -1,10 +1,11 @@
 package dusk.light;
 
-import com.mojang.blaze3d.systems.GpuDevice;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuDevice;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.GpuTexture;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.textures.TextureFormat;
+import dev.sober.compat.gpu.GpuTexture;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.TextureFormat;
 
 final class j {
    private GpuTexture mask;
@@ -21,7 +22,7 @@ final class j {
    void ensure(int var1, int var2) {
       if (this.mask == null || this.width != var1 || this.height != var2) {
          this.close();
-         GpuDevice var3 = RenderSystem.getDevice();
+         GpuDevice var3 = Sistema.getDevice();
          byte var4 = 13;
          int var5 = (var1 + 1) / 2;
          int var6 = (var2 + 1) / 2;

@@ -1,17 +1,18 @@
 package dusk.air;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.buffers.Std140Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.Std140Builder;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.systems.RenderSystem.ShapeIndexBuffer;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.IndicesSequenciais;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTextureView;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.Atmosphere;
 import java.nio.ByteBuffer;
 import java.util.Arrays;
@@ -128,7 +129,7 @@ public final class u {
       waiting = 0;
       if (var0 != 0 && waitingFog != null && true) {
          Framebuffer var1 = MinecraftClient.getInstance().getFramebuffer();
-         RenderSystem.setShaderFog(waitingFog);
+         Sistema.setShaderFog(waitingFog);
          draw(var1, var1, var0, null);
       }
    }
@@ -245,7 +246,7 @@ public final class u {
 
                if (quads != 0) {
                   try {
-                     if (!RenderSystem.getDevice().precompilePipeline(d.PARTICLES).isValid()) {
+                     if (!Sistema.getDevice().precompilePipeline(d.PARTICLES).isValid()) {
                         report(new IllegalStateException("Weather particle shader compilation failed"));
                         return;
                      }
@@ -271,7 +272,7 @@ public final class u {
                      class_9925 var17 = var1.field_53091;
                      int var18 = quads;
                      var21.method_61929(() -> {
-                        RenderSystem.setShaderFog(var2);
+                        Sistema.setShaderFog(var2);
                         draw((Framebuffer)var16.get(), (Framebuffer)var17.get(), var18, null);
                      });
                   } catch (Throwable var19) {
@@ -846,13 +847,13 @@ public final class u {
 
    private static void draw(Framebuffer var0, Framebuffer var1, int var2, GpuTextureView var3) {
       try {
-         GpuTextureView var4 = var0.method_71639();
-         GpuTextureView var5 = var1.method_71640();
+         GpuTextureView var4 = dev.sober.compat.gpu.Alvo.cor(var0);
+         GpuTextureView var5 = dev.sober.compat.gpu.Alvo.profundidade(var1);
          if (var4 == null || var5 == null) {
             return;
          }
 
-         GpuDevice var6 = RenderSystem.getDevice();
+         GpuDevice var6 = Sistema.getDevice();
          RenderPipeline var7 = var3 != null ? d.PARTICLES_MASKED : d.PARTICLES;
          if (!var6.precompilePipeline(var7).isValid()) {
             return;
@@ -890,7 +891,7 @@ public final class u {
                .putVec4(0.0F, 0.0F, 0.0F, 0.0F)
                .get()
          );
-         GpuBufferSlice var19 = RenderSystem.getDynamicUniforms()
+         GpuBufferSlice var19 = Sistema.getDynamicUniforms()
             .method_71106(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
          if (afterLevel) {
             if (projection == null || projection.isClosed()) {
@@ -903,25 +904,25 @@ public final class u {
             var8.writeToBuffer(projection.slice(), Std140Builder.intoBuffer(projectionStaging.clear()).putMat4f(levelProjection).get());
          }
 
-         ShapeIndexBuffer var11 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
+         IndicesSequenciais var11 = Sistema.getSequentialBuffer(DrawMode.QUADS);
          GpuBuffer var12 = var11.method_68274(var2 * 6);
          RenderPass var13 = var8.createRenderPass(() -> "Sober custom weather", var4, OptionalInt.empty());
 
          try {
             var13.setPipeline(var7);
-            RenderSystem.bindDefaultUniforms(var13);
+            Sistema.bindDefaultUniforms(var13);
             if (afterLevel) {
                var13.setUniform("Projection", projection);
                var13.setUniform("Fog", waitingFog);
             }
 
             if (var3 != null) {
-               var13.bindTexture("HandMaskSampler", var3, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
+               var13.bindTexture("HandMaskSampler", var3, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
             }
 
             var13.setUniform("DynamicTransforms", var19);
             var13.setUniform("SoberWeatherParticles", uniforms);
-            var13.bindTexture("DepthSampler", var5, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
+            var13.bindTexture("DepthSampler", var5, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
             var13.setVertexBuffer(0, vertexBuffer);
             var13.setIndexBuffer(var12, var11.method_31924());
             var13.drawIndexed(0, 0, var2 * 6, 1);

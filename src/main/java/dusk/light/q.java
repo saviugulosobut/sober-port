@@ -1,14 +1,15 @@
 package dusk.light;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.systems.RenderSystem.ShapeIndexBuffer;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.IndicesSequenciais;
+import dev.sober.compat.gpu.GpuTextureView;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.lighthooks.M1677;
 import java.util.ArrayList;
 import java.util.List;
@@ -47,7 +48,7 @@ final class q {
          return this.builder;
       } else {
          this.endRun();
-         this.builder = new BufferBuilder(this.bytes, class_5596.field_27382, VertexFormats.field_1585);
+         this.builder = new BufferBuilder(this.bytes, DrawMode.QUADS, VertexFormats.POSITION_TEXTURE);
          this.builderSlot = var1;
          this.builderType = var2;
          return this.builder;
@@ -93,9 +94,9 @@ final class q {
 
       try {
          if (!this.runs.isEmpty()) {
-            GpuDevice var4 = RenderSystem.getDevice();
+            GpuDevice var4 = Sistema.getDevice();
             CommandEncoder var5 = var4.createCommandEncoder();
-            int var6 = VertexFormats.field_1585.getVertexSize();
+            int var6 = VertexFormats.POSITION_TEXTURE.getVertexSize();
             this.ensureBuffer(var4, (long)this.vertices * var6);
             int var7 = 0;
 
@@ -104,7 +105,7 @@ final class q {
                var7 = Math.max(var7, var9.vertexCount / 4);
             }
 
-            ShapeIndexBuffer var24 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
+            IndicesSequenciais var24 = Sistema.getSequentialBuffer(DrawMode.QUADS);
             GpuBuffer var25 = var24.method_68274(var7 * 6);
             Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
             GpuBufferSlice[] var11 = new GpuBufferSlice[128];
@@ -113,7 +114,7 @@ final class q {
             for (int var13 = 0; var13 < this.runs.size(); var13++) {
                q.e var14 = this.runs.get(var13);
                if (var11[var14.slot] == null) {
-                  var11[var14.slot] = RenderSystem.getDynamicUniforms()
+                  var11[var14.slot] = Sistema.getDynamicUniforms()
                      .method_71106(var10, new Vector4f(var14.slot / 255.0F, 0.0F, 0.0F, 1.0F), new Vector3f(), new Matrix4f());
                }
 
@@ -126,7 +127,7 @@ final class q {
 
             try {
                var26.setPipeline(Pipelines.RADIANCE_MASK);
-               RenderSystem.bindDefaultUniforms(var26);
+               Sistema.bindDefaultUniforms(var26);
                var26.setVertexBuffer(0, this.vertexBuffer);
                var26.setIndexBuffer(var25, var24.method_31924());
 
@@ -159,7 +160,7 @@ final class q {
          }
 
          if (var3) {
-            RenderSystem.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
+            Sistema.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
          }
       } finally {
          this.reset();

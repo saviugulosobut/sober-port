@@ -1,6 +1,7 @@
 package dev.sober.util;
 
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import com.mojang.blaze3d.systems.RenderSystem;
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandles;
@@ -97,7 +98,7 @@ public final class ShaderOverlay {
             Immediate buffers = mc.getBufferBuilders().getEntityVertexConsumers();
             MatrixStack poseStack = new MatrixStack();
             Matrix4fStack modelView = RenderSystem.getModelViewStack();
-            GpuBufferSlice previousFog = RenderSystem.getShaderFog();
+            GpuBufferSlice previousFog = Sistema.getShaderFog();
             RenderSystem.backupProjectionMatrix();
             RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
             modelView.pushMatrix();
@@ -105,21 +106,21 @@ public final class ShaderOverlay {
 
             try {
                if (!standard.method_76659()) {
-                  RenderSystem.setShaderFog(fog);
+                  Sistema.setShaderFog(fog);
                   standard.method_75477(poseStack, buffers, state, viewRotation);
                   buffers.draw();
                }
 
                if (!onTop.method_76659()) {
-                  RenderSystem.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                  RenderSystem.setShaderFog(onTopFog);
+                  Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
+                  Sistema.setShaderFog(onTopFog);
                   onTop.method_75477(poseStack, buffers, state, viewRotation);
                   buffers.draw();
                }
             } finally {
                modelView.popMatrix();
                RenderSystem.restoreProjectionMatrix();
-               RenderSystem.setShaderFog(previousFog);
+               Sistema.setShaderFog(previousFog);
             }
          }
       }

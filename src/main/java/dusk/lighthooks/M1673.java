@@ -1,6 +1,6 @@
 package dusk.lighthooks;
 
-import com.mojang.blaze3d.buffers.GpuBufferSlice;
+import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.light.s;
 import net.minecraft.class_9922;
 import net.minecraft.client.render.Camera;

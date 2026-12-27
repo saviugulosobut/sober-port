@@ -1,10 +1,10 @@
 package dev.sober.gui;
 
-import com.mojang.blaze3d.pipeline.BlendFunction;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.BlendFunction;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dev.sober.SoberClient;
 import dev.sober.module.Category;
 import dev.sober.module.Module;
@@ -19,7 +19,7 @@ import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 import java.util.Map.Entry;
-import net.minecraft.class_10789;
+import dev.sober.compat.gpu.UniformType;
 import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
@@ -36,12 +36,12 @@ public final class MenuKit {
       .withLocation(Identifier.of("sober", "icon_sdf"))
       .withVertexShader(Identifier.ofVanilla("core/position_tex_color"))
       .withFragmentShader(Identifier.of("sober", "icon_sdf"))
-      .withUniform("DynamicTransforms", class_10789.field_60031)
-      .withUniform("Projection", class_10789.field_60031)
+      .withUniform("DynamicTransforms", UniformType.UNIFORM_BUFFER)
+      .withUniform("Projection", UniformType.UNIFORM_BUFFER)
       .withSampler("Sampler0")
       .withBlend(BlendFunction.TRANSLUCENT)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withVertexFormat(VertexFormats.field_1575, class_5596.field_27382)
+      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
       .build();
    static final int DARK = -15069650;
    static final int TEXT = -855051;

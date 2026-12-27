@@ -1,514 +1,439 @@
 == dev/sober/gui/CrispText.java
-332 public class_12137 method_75484() {
-333 return RenderSystem.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
-== dev/sober/gui/MenuKit.java
-35 static final RenderPipeline ICON_PIPELINE = RenderPipeline.builder(new Snippet[0])
-39 .withUniform("DynamicTransforms", class_10789.field_60031)
-40 .withUniform("Projection", class_10789.field_60031)
-42 .withBlend(BlendFunction.TRANSLUCENT)
-43 .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-== dev/sober/gui/SdfText.java
-14 private static final RenderPipeline PIPELINE = RenderPipeline.builder(new Snippet[0])
+334 return Sistema.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
 == dev/sober/gui/Smooth.java
 58 RenderSystem.texParameter(3553, 10242, 33071);
 59 RenderSystem.texParameter(3553, 10243, 33071);
-== dev/sober/mixin/WorldEventsMixin.java
-68 @Local(argsOnly = true) GpuBufferSlice fog,
-79 private static GpuBufferSlice sober$onTopFog(GpuBufferSlice fog, Camera camera) {
 == dev/sober/util/ShaderOverlay.java
-76 public static void render(Camera camera, Matrix4f viewRotation, Matrix4f projection, GpuBufferSlice fog, GpuBufferSlice onTopFog) {
-89 state.field_63078 = camera.method_71156();
-99 Matrix4fStack modelView = RenderSystem.getModelViewStack();
-100 GpuBufferSlice previousFog = RenderSystem.getShaderFog();
-101 RenderSystem.backupProjectionMatrix();
-102 RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
-108 RenderSystem.setShaderFog(fog);
-114 RenderSystem.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-115 RenderSystem.setShaderFog(onTopFog);
-121 RenderSystem.restoreProjectionMatrix();
-122 RenderSystem.setShaderFog(previousFog);
+77 public static void render(Camera camera, Matrix4f viewRotation, Matrix4f projection, GpuBufferSlice fog, GpuBufferSlice onTopFog) {
+90 state.field_63078 = camera.method_71156();
+100 Matrix4fStack modelView = RenderSystem.getModelViewStack();
+101 GpuBufferSlice previousFog = Sistema.getShaderFog();
+102 RenderSystem.backupProjectionMatrix();
+103 RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
+122 RenderSystem.restoreProjectionMatrix();
 == dusk/Panorama.java
-32 static GpuBuffer mesh;
-33 static GpuBuffer quad;
-70 mesh.close();
-75 quad.close();
-89 static GpuBuffer build() {
-92 GpuBuffer var11;
-106 var11 = RenderSystem.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
-113 static GpuBuffer sprite() {
-116 GpuBuffer var4;
-125 var4 = RenderSystem.getDevice().createBuffer(() -> "Sky disk", 40, var3.getBuffer());
-138 ShapeIndexBuffer var8 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
-140 GpuBuffer var10 = var8.method_68274(var9);
-141 GpuBufferSlice var11 = RenderSystem.getDynamicUniforms()
-143 RenderPass var12 = RenderSystem.getDevice()
-145 .createRenderPass(() -> "Sober sky layer", var6.method_71639(), OptionalInt.empty(), var6.method_71640(), OptionalDouble.empty());
-148 var12.setPipeline(class_10799.field_56875);
-149 RenderSystem.bindDefaultUniforms(var12);
-150 var12.setUniform("DynamicTransforms", var11);
-151 var12.bindTexture("Sampler0", var7.method_71659(), var7.method_75484());
-152 var12.setVertexBuffer(0, var3 ? quad : mesh);
-153 var12.setIndexBuffer(var10, var8.method_31924());
-154 var12.drawIndexed(0, 0, var9, 1);
-158 var12.close();
-174 return new Matrix4f(RenderSystem.getModelViewMatrix());
+33 static GpuBuffer mesh;
+34 static GpuBuffer quad;
+71 mesh.close();
+76 quad.close();
+90 static GpuBuffer build() {
+93 GpuBuffer var11;
+107 var11 = Sistema.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
+114 static GpuBuffer sprite() {
+117 GpuBuffer var4;
+141 GpuBuffer var10 = var8.method_68274(var9);
+142 GpuBufferSlice var11 = Sistema.getDynamicUniforms()
+144 RenderPass var12 = Sistema.getDevice()
+149 var12.setPipeline(class_10799.field_56875);
+151 var12.setUniform("DynamicTransforms", var11);
+152 var12.bindTexture("Sampler0", var7.method_71659(), var7.method_75484());
+153 var12.setVertexBuffer(0, var3 ? quad : mesh);
+154 var12.setIndexBuffer(var10, var8.method_31924());
+155 var12.drawIndexed(0, 0, var9, 1);
+159 var12.close();
+175 return new Matrix4f(RenderSystem.getModelViewMatrix());
 == dusk/StreamGlass.java
-23 private RenderPipeline pipe;
-36 this.pipe = RenderPipeline.builder(new Snippet[0])
-51 GpuDevice gpu = RenderSystem.getDevice();
-52 if (!gpu.precompilePipeline(this.pipe).isValid()) {
-63 gpu.createCommandEncoder()
-64 .copyTextureToTexture(target.method_30277(), this.copy.method_30277(), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
-80 this.copy.method_71639(),
-81 RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR),
-== dusk/air/d.java
-12 static final RenderPipeline PARTICLES = RenderPipeline.builder(new Snippet[0])
-18 .withUniform("Fog", class_10789.field_60031)
-19 .withUniform("SoberWeatherParticles", class_10789.field_60031)
-21 .withBlend(BlendFunction.TRANSLUCENT_PREMULTIPLIED_ALPHA)
-27 static final RenderPipeline PARTICLES_MASKED = RenderPipeline.builder(new Snippet[0])
+24 private RenderPipeline pipe;
+37 this.pipe = RenderPipeline.builder(new Snippet[0])
+44 .withBlend(BlendFunction.TRANSLUCENT)
+45 .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
+52 GpuDevice gpu = Sistema.getDevice();
+53 if (!gpu.precompilePipeline(this.pipe).isValid()) {
+64 gpu.createCommandEncoder()
+82 Sistema.getSamplerCache().method_75294(FilterMode.LINEAR),
 == dusk/air/g.java
-54 .withUniform("WeatherSurface", class_10789.field_60031)
-65 private static final RenderPipeline SKY = RenderPipeline.builder(new Snippet[0])
-79 private static final RenderPipeline PIPELINE_MASKED = RenderPipeline.builder(new Snippet[0])
-97 private static final RenderPipeline SKY_MASKED = RenderPipeline.builder(new Snippet[0])
-119 private static GpuBufferSlice waitingFog;
-140 private static GpuBuffer uniforms;
-144 private static GpuTexture scene;
-146 private static GpuTextureView sceneView;
-147 private static final GpuTexture[] domes = new GpuTexture[2];
-148 private static final GpuTextureView[] domeViews = new GpuTextureView[2];
-157 private static GpuQuery pendingQuery;
-168 focal = var1.m11();
-172 if (afterLevel && var2.enabled() && var2.ground.enabled()) {
-179 GpuBufferSlice var1 = waitingFog;
-186 public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-192 if (var3.isPaused()) {
-215 boolean var9 = var7 != null && var8.enabled() && var8.ground.enabled();
-224 Vec3d var13 = var12.method_71156();
-226 if (var12.getSubmersionType() == CameraSubmersionType.NONE) {
-232 class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
-233 var1.field_53091 = var14.method_61933(var1.field_53091);
-235 var14.method_61929(() -> draw((Framebuffer)var15.get(), var2, var13, null));
-247 float var2 = var1.getLastTickDelta();
-250 rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
-251 if (!var0.getDimension().hasSkyLight()) {
-256 rgb((Integer)var1.method_75756().method_75689(class_12206.field_63746, var2), zenith);
-270 float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
-271 daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
-273 float var10 = (1.0F - var3 * 0.9F) * (1.0F - var0.getRainGradient(var2) * 0.85F);
-294 private static void draw(Framebuffer var0, GpuBufferSlice var1, Vec3d var2, @Nullable GpuTextureView var3) {
-296 GpuTextureView var4 = var0.method_71639();
-297 GpuTextureView var5 = var0.method_71640();
-302 GpuDevice var6 = RenderSystem.getDevice();
-303 RenderPipeline var7 = var3 != null ? PIPELINE_MASKED : PIPELINE;
-304 RenderPipeline var8 = var3 != null ? SKY_MASKED : SKY;
-305 if (!var6.precompilePipeline(var7).isValid() || !var6.precompilePipeline(var8).isValid()) {
-310 int var9 = var4.getWidth(0);
-311 int var10 = var4.getHeight(0);
-312 ensure(var6, var9, var10, var4.texture().getFormat());
-313 CommandEncoder var11 = var6.createCommandEncoder();
-315 GpuTextureView var12 = MAP.view();
-320 var11.copyTextureToTexture(var4.texture(), scene, 0, 0, 0, 0, 0, var9, var10);
-321 var11.writeToBuffer(uniforms.slice(), uniforms(var9, var10, var2));
-322 class_12137 var13 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
-323 class_12137 var14 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-324 GpuQuery var15 = timing ? beginTiming(var11) : null;
-327 RenderPass var16 = var11.createRenderPass(() -> "Sober weather sky", domeViews[dome ^ 1], OptionalInt.empty());
-330 var16.setPipeline(var8);
-331 var16.setUniform("WeatherSurface", uniforms);
-332 var16.bindTexture("SceneSampler", sceneView, var14);
-333 var16.bindTexture("DepthSampler", var5, var13);
-334 var16.bindTexture("PreviousSampler", domeViews[dome], var13);
-336 var16.bindTexture("HandMaskSampler", var3, var13);
-339 var16.draw(0, 3);
-343 var16.close();
-358 var16 = var11.createRenderPass(() -> "Sober weather surfaces", var4, OptionalInt.empty());
-361 var16.setPipeline(var7);
-362 var16.setUniform("Fog", var1);
-366 var16.bindTexture("RainSampler", var12, var13);
-367 var16.bindTexture(
-370 RenderSystem.getSamplerCache().method_75293(AddressMode.REPEAT, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
-394 var11.timerQueryEnd(var15);
-416 Std140Builder.intoBuffer(staging.clear())
-417 .putMat4f(inverse)
-418 .putMat4f(viewProj)
-419 .putVec4(var0, var1, 2.0F / (focal * var1), time % 3600.0F)
-420 .putVec4((float)(var2.x - var4), (float)(var2.y - var5), (float)(var2.z - var6), (float)var2.y)
-421 .putIVec4(var4, var5, var6, debug)
-422 .putVec4(rain, snow, fire, var3.coverage.floatValue())
-423 .putVec4(var3.reflections.enabled() ? 1.0F : 0.0F, u.flash(), var3.wind.floatValue(), var3.intensity.floatValue())
-424 .putVec4(sunX, sunY, sunZ, sunStrength)
-425 .putVec4(sunColor[0], sunColor[1], sunColor[2], daylight)
-426 .putVec4(zenith[0], zenith[1], zenith[2], 0.05F)
-427 .putVec4(horizon[0], horizon[1], horizon[2], MinecraftClient.getInstance().gameRenderer.getFarPlaneDistance())
-428 .putVec4(1.0F - (float)Math.exp(-var7 * 6.0F), 1.0F - (float)Math.exp(-var7 * 0.8), domeFresh ? 1.0F : 0.0F, 0.0F)
-435 private static void ensure(GpuDevice var0, int var1, int var2, TextureFormat var3) {
-437 uniforms = var0.createBuffer(() -> "Sober weather ground", 136, 4384L);
-443 domes[var4] = var0.createTexture(() -> "Sober weather sky dome", 12, TextureFormat.RGBA8, 32, 8, 1, 1);
-444 domeViews[var4] = var0.createTextureView(domes[var4]);
-450 if (scene == null || scene.getWidth(0) != var1 || scene.getHeight(0) != var2 || scene.getFormat() != var3) {
-452 scene = var0.createTexture(() -> "Sober weather ground scene", 5, var3, var1, var2, 1, 1);
-453 sceneView = var0.createTextureView(scene);
-484 String[] var1 = var0.split(";");
-511 private static GpuQuery beginTiming(CommandEncoder var0) {
-513 OptionalLong var1 = pendingQuery.getValue();
-514 if (var1.isEmpty()) {
-518 pendingQuery.close();
-520 timingMillis = timingMillis + var1.getAsLong() / 1000000.0;
-531 return var0.timerQueryBegin();
-536 sceneView.close();
-541 scene.close();
-551 domeViews[var0].close();
-556 domes[var0].close();
-562 uniforms.close();
-== dusk/air/l.java
-51 private GpuTexture texture;
-53 private GpuTextureView view;
-62 GpuTextureView view() {
-78 this.texture.close();
-79 this.view.close();
-124 void upload(GpuDevice var1, CommandEncoder var2) {
-126 this.texture = var1.createTexture(() -> "Sober rain map", 13, TextureFormat.RGBA8, 1024, 1024, 1, 1);
-127 this.view = var1.createTextureView(this.texture);
-128 var2.clearColorTexture(this.texture, 0);
-150 var2.writeToTexture(this.texture, var5, net.minecraft.client.texture.NativeImage.Format.RGBA, 0, 0, var4 % 64 * 16, var4 / 64 * 16, 16, 16);
-167 WorldChunk var7 = var1.getChunkManager().getChunk(var2, var3, ChunkStatus.FULL, false);
-196 FluidState var26 = var21 > var1.getBottomY() ? var7.getFluidState(var19, var21 - 1, var18) : Fluids.EMPTY.getDefaultState();
+50 private static final RenderPipeline PIPELINE = RenderPipeline.builder(new Snippet[0])
+66 private static final RenderPipeline SKY = RenderPipeline.builder(new Snippet[0])
+80 private static final RenderPipeline PIPELINE_MASKED = RenderPipeline.builder(new Snippet[0])
+98 private static final RenderPipeline SKY_MASKED = RenderPipeline.builder(new Snippet[0])
+120 private static GpuBufferSlice waitingFog;
+141 private static GpuBuffer uniforms;
+145 private static GpuTexture scene;
+147 private static GpuTextureView sceneView;
+148 private static final GpuTexture[] domes = new GpuTexture[2];
+149 private static final GpuTextureView[] domeViews = new GpuTextureView[2];
+158 private static GpuQuery pendingQuery;
+169 focal = var1.m11();
+173 if (afterLevel && var2.enabled() && var2.ground.enabled()) {
+180 GpuBufferSlice var1 = waitingFog;
+187 public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
+193 if (var3.isPaused()) {
+216 boolean var9 = var7 != null && var8.enabled() && var8.ground.enabled();
+225 Vec3d var13 = var12.method_71156();
+227 if (var12.getSubmersionType() == CameraSubmersionType.NONE) {
+233 class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
+234 var1.field_53091 = var14.method_61933(var1.field_53091);
+236 var14.method_61929(() -> draw((Framebuffer)var15.get(), var2, var13, null));
+248 float var2 = var1.getLastTickDelta();
+251 rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
+252 if (!var0.getDimension().hasSkyLight()) {
+257 rgb((Integer)var1.method_75756().method_75689(class_12206.field_63746, var2), zenith);
+271 float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
+272 daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
+274 float var10 = (1.0F - var3 * 0.9F) * (1.0F - var0.getRainGradient(var2) * 0.85F);
+295 private static void draw(Framebuffer var0, GpuBufferSlice var1, Vec3d var2, @Nullable GpuTextureView var3) {
+297 GpuTextureView var4 = dev.sober.compat.gpu.Alvo.cor(var0);
+298 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.profundidade(var0);
+303 GpuDevice var6 = Sistema.getDevice();
+304 RenderPipeline var7 = var3 != null ? PIPELINE_MASKED : PIPELINE;
+305 RenderPipeline var8 = var3 != null ? SKY_MASKED : SKY;
+306 if (!var6.precompilePipeline(var7).isValid() || !var6.precompilePipeline(var8).isValid()) {
+311 int var9 = var4.getWidth(0);
+312 int var10 = var4.getHeight(0);
+313 ensure(var6, var9, var10, var4.texture().getFormat());
+314 CommandEncoder var11 = var6.createCommandEncoder();
+316 GpuTextureView var12 = MAP.view();
+321 var11.copyTextureToTexture(var4.texture(), scene, 0, 0, 0, 0, 0, var9, var10);
+322 var11.writeToBuffer(uniforms.slice(), uniforms(var9, var10, var2));
+323 Amostrador var13 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
+324 Amostrador var14 = Sistema.getSamplerCache().method_75294(FilterMode.LINEAR);
+325 GpuQuery var15 = timing ? beginTiming(var11) : null;
+328 RenderPass var16 = var11.createRenderPass(() -> "Sober weather sky", domeViews[dome ^ 1], OptionalInt.empty());
+331 var16.setPipeline(var8);
+332 var16.setUniform("WeatherSurface", uniforms);
+333 var16.bindTexture("SceneSampler", sceneView, var14);
+334 var16.bindTexture("DepthSampler", var5, var13);
+335 var16.bindTexture("PreviousSampler", domeViews[dome], var13);
+337 var16.bindTexture("HandMaskSampler", var3, var13);
+340 var16.draw(0, 3);
+344 var16.close();
+359 var16 = var11.createRenderPass(() -> "Sober weather surfaces", var4, OptionalInt.empty());
+362 var16.setPipeline(var7);
+363 var16.setUniform("Fog", var1);
+367 var16.bindTexture("RainSampler", var12, var13);
+368 var16.bindTexture(
+371 Sistema.getSamplerCache().method_75293(AddressMode.REPEAT, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false)
+395 var11.timerQueryEnd(var15);
+417 Std140Builder.intoBuffer(staging.clear())
+418 .putMat4f(inverse)
+419 .putMat4f(viewProj)
+420 .putVec4(var0, var1, 2.0F / (focal * var1), time % 3600.0F)
+421 .putVec4((float)(var2.x - var4), (float)(var2.y - var5), (float)(var2.z - var6), (float)var2.y)
+422 .putIVec4(var4, var5, var6, debug)
+423 .putVec4(rain, snow, fire, var3.coverage.floatValue())
+424 .putVec4(var3.reflections.enabled() ? 1.0F : 0.0F, u.flash(), var3.wind.floatValue(), var3.intensity.floatValue())
+425 .putVec4(sunX, sunY, sunZ, sunStrength)
+426 .putVec4(sunColor[0], sunColor[1], sunColor[2], daylight)
+427 .putVec4(zenith[0], zenith[1], zenith[2], 0.05F)
+428 .putVec4(horizon[0], horizon[1], horizon[2], MinecraftClient.getInstance().gameRenderer.getFarPlaneDistance())
+429 .putVec4(1.0F - (float)Math.exp(-var7 * 6.0F), 1.0F - (float)Math.exp(-var7 * 0.8), domeFresh ? 1.0F : 0.0F, 0.0F)
+436 private static void ensure(GpuDevice var0, int var1, int var2, TextureFormat var3) {
+438 uniforms = var0.createBuffer(() -> "Sober weather ground", 136, 4384L);
+444 domes[var4] = var0.createTexture(() -> "Sober weather sky dome", 12, TextureFormat.RGBA8, 32, 8, 1, 1);
+445 domeViews[var4] = var0.createTextureView(domes[var4]);
+451 if (scene == null || scene.getWidth(0) != var1 || scene.getHeight(0) != var2 || scene.getFormat() != var3) {
+453 scene = var0.createTexture(() -> "Sober weather ground scene", 5, var3, var1, var2, 1, 1);
+454 sceneView = var0.createTextureView(scene);
+485 String[] var1 = var0.split(";");
+512 private static GpuQuery beginTiming(CommandEncoder var0) {
+514 OptionalLong var1 = pendingQuery.getValue();
+515 if (var1.isEmpty()) {
+519 pendingQuery.close();
+521 timingMillis = timingMillis + var1.getAsLong() / 1000000.0;
+532 return var0.timerQueryBegin();
+537 sceneView.close();
+542 scene.close();
+552 domeViews[var0].close();
+557 domes[var0].close();
+563 uniforms.close();
 == dusk/air/t.java
-40 .withUniform("WeatherAtmosphere", class_10789.field_60031)
-95 class_9916 var10 = var0.method_61911("soberair_weather_atmosphere");
-96 var1.field_53091 = var10.method_61933(var1.field_53091);
-98 var10.method_61929(
-102 GpuTextureView var5 = var4x.method_71639();
-103 GpuTextureView var6x = var4x.method_71640();
-108 GpuDevice var7x = RenderSystem.getDevice();
-109 if (!var7x.precompilePipeline(PIPELINE).isValid()) {
-115 uniforms = var7x.createBuffer(() -> "Sober weather sky", 136, 128L);
-119 Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
-120 ByteBuffer var9x = Std140Builder.intoBuffer(staging.clear())
-122 .putVec4(var5.getWidth(0), var5.getHeight(0), time, u.flash())
-123 .putVec4(rain, snow, fire, storm)
-124 .putVec4((float)(var8x.x % 4096.0), (float)var8x.y, (float)(var8x.z % 4096.0), Math.max(196.0F, (float)var8x.y + 45.0F))
-125 .putVec4(Math.max(0.18F, 1.0F - level.getAmbientDarkness() / 15.0F), var7.intensity.floatValue(), 0.0F, 0.0F)
-127 CommandEncoder var10x = var7x.createCommandEncoder();
-128 var10x.writeToBuffer(uniforms.slice(), var9x);
-129 RenderPass var11x = var10x.createRenderPass(() -> "Sober weather atmosphere", var5, OptionalInt.empty());
-132 var11x.setPipeline(PIPELINE);
-133 var11x.setUniform("Fog", var2);
-134 var11x.setUniform("WeatherAtmosphere", uniforms);
-135 var11x.bindTexture("DepthSampler", var6x, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
-136 var11x.draw(0, 3);
-140 var11x.close();
+43 .withBlend(BlendFunction.TRANSLUCENT_PREMULTIPLIED_ALPHA)
+96 class_9916 var10 = var0.method_61911("soberair_weather_atmosphere");
+97 var1.field_53091 = var10.method_61933(var1.field_53091);
+99 var10.method_61929(
+103 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4x);
+104 GpuTextureView var6x = dev.sober.compat.gpu.Alvo.profundidade(var4x);
+109 GpuDevice var7x = Sistema.getDevice();
+110 if (!var7x.precompilePipeline(PIPELINE).isValid()) {
+116 uniforms = var7x.createBuffer(() -> "Sober weather sky", 136, 128L);
+120 Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
+121 ByteBuffer var9x = Std140Builder.intoBuffer(staging.clear())
+123 .putVec4(var5.getWidth(0), var5.getHeight(0), time, u.flash())
+124 .putVec4(rain, snow, fire, storm)
+125 .putVec4((float)(var8x.x % 4096.0), (float)var8x.y, (float)(var8x.z % 4096.0), Math.max(196.0F, (float)var8x.y + 45.0F))
+126 .putVec4(Math.max(0.18F, 1.0F - level.getAmbientDarkness() / 15.0F), var7.intensity.floatValue(), 0.0F, 0.0F)
+128 CommandEncoder var10x = var7x.createCommandEncoder();
+129 var10x.writeToBuffer(uniforms.slice(), var9x);
+130 RenderPass var11x = var10x.createRenderPass(() -> "Sober weather atmosphere", var5, OptionalInt.empty());
+133 var11x.setPipeline(PIPELINE);
+134 var11x.setUniform("Fog", var2);
+135 var11x.setUniform("WeatherAtmosphere", uniforms);
+136 var11x.bindTexture("DepthSampler", var6x, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
+137 var11x.draw(0, 3);
+141 var11x.close();
 == dusk/air/u.java
-101 private static GpuBuffer vertexBuffer;
-108 private static GpuBuffer projection;
-131 RenderSystem.setShaderFog(waitingFog);
-198 Vec3d var10 = var9.method_71156();
-211 fade = approach(fade, var8.enabled() ? 1.0F : 0.0F, var7 / 1.2F);
-212 if (fade == 0.0F && !var8.enabled()) {
-221 lit = var4.getDimension().hasSkyLight()
-222 ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
-248 if (!RenderSystem.getDevice().precompilePipeline(d.PARTICLES).isValid()) {
-260 class_9916 var21 = var0.method_61911("soberair_weather_particles");
-263 var1.field_53094 = var21.method_61933(var1.field_53094);
-267 var1.field_53091 = var21.method_61933(var1.field_53091);
-273 var21.method_61929(() -> {
-274 RenderSystem.setShaderFog(var2);
-847 private static void draw(Framebuffer var0, Framebuffer var1, int var2, GpuTextureView var3) {
-850 GpuTextureView var5 = var1.method_71640();
-856 RenderPipeline var7 = var3 != null ? d.PARTICLES_MASKED : d.PARTICLES;
-857 if (!var6.precompilePipeline(var7).isValid()) {
-861 CommandEncoder var8 = var6.createCommandEncoder();
-863 if (uniforms == null || uniforms.isClosed()) {
-864 uniforms = var6.createBuffer(() -> "Sober weather uniforms", 136, 48L);
-870 if (vertexBuffer == null || vertexBuffer.isClosed() || vertexBuffer.size() < var9) {
-872 vertexBuffer.close();
-881 vertexBuffer = var6.createBuffer(() -> "Sober weather vertices", 40, Math.min(6200L * QUAD, var10));
-884 var8.writeToBuffer(vertexBuffer.slice(0L, var9), vertices);
-885 var8.writeToBuffer(
-886 uniforms.slice(),
-888 .putVec4(0.05F, MinecraftClient.getInstance().gameRenderer.getFarPlaneDistance(), 0.14F, 0.0F)
-889 .putVec4(var4.getWidth(0), var4.getHeight(0), time, flash)
-890 .putVec4(0.0F, 0.0F, 0.0F, 0.0F)
-893 GpuBufferSlice var19 = RenderSystem.getDynamicUniforms()
-894 .method_71106(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
-896 if (projection == null || projection.isClosed()) {
-897 projection = var6.createBuffer(() -> "Sober weather projection", 136, 64L);
-903 var8.writeToBuffer(projection.slice(), Std140Builder.intoBuffer(projectionStaging.clear()).putMat4f(levelProjection).get());
-906 ShapeIndexBuffer var11 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
-907 GpuBuffer var12 = var11.method_68274(var2 * 6);
-908 RenderPass var13 = var8.createRenderPass(() -> "Sober custom weather", var4, OptionalInt.empty());
-911 var13.setPipeline(var7);
-912 RenderSystem.bindDefaultUniforms(var13);
-914 var13.setUniform("Projection", projection);
-915 var13.setUniform("Fog", waitingFog);
-919 var13.bindTexture("HandMaskSampler", var3, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
-922 var13.setUniform("DynamicTransforms", var19);
-923 var13.setUniform("SoberWeatherParticles", uniforms);
-924 var13.bindTexture("DepthSampler", var5, RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
-925 var13.setVertexBuffer(0, vertexBuffer);
-926 var13.setIndexBuffer(var12, var11.method_31924());
-927 var13.drawIndexed(0, 0, var2 * 6, 1);
-931 var13.close();
-1010 projection.close();
-1108 float var13 = var12.isEmpty() ? Float.NEGATIVE_INFINITY : var9 + var12.getHeight(var1, this.pos);
-== dusk/airhooks/M1788.java
-40 GpuBufferSlice var8,
-54 private void soberAir$surfaces(class_9909 var1, GpuBufferSlice var2, CallbackInfo var3) {
-63 private void soberAir$weather(class_9909 var1, GpuBufferSlice var2, CallbackInfo var3) {
-== dusk/cord/ClientWidgets.java
-788 RenderPipeline pipe = class_10799.field_56883;
+102 private static GpuBuffer vertexBuffer;
+109 private static GpuBuffer projection;
+199 Vec3d var10 = var9.method_71156();
+212 fade = approach(fade, var8.enabled() ? 1.0F : 0.0F, var7 / 1.2F);
+213 if (fade == 0.0F && !var8.enabled()) {
+222 lit = var4.getDimension().hasSkyLight()
+223 ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
+261 class_9916 var21 = var0.method_61911("soberair_weather_particles");
+264 var1.field_53094 = var21.method_61933(var1.field_53094);
+268 var1.field_53091 = var21.method_61933(var1.field_53091);
+274 var21.method_61929(() -> {
+848 private static void draw(Framebuffer var0, Framebuffer var1, int var2, GpuTextureView var3) {
+851 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.profundidade(var1);
+857 RenderPipeline var7 = var3 != null ? d.PARTICLES_MASKED : d.PARTICLES;
+858 if (!var6.precompilePipeline(var7).isValid()) {
+862 CommandEncoder var8 = var6.createCommandEncoder();
+864 if (uniforms == null || uniforms.isClosed()) {
+865 uniforms = var6.createBuffer(() -> "Sober weather uniforms", 136, 48L);
+871 if (vertexBuffer == null || vertexBuffer.isClosed() || vertexBuffer.size() < var9) {
+873 vertexBuffer.close();
+882 vertexBuffer = var6.createBuffer(() -> "Sober weather vertices", 40, Math.min(6200L * QUAD, var10));
+885 var8.writeToBuffer(vertexBuffer.slice(0L, var9), vertices);
+886 var8.writeToBuffer(
+887 uniforms.slice(),
+889 .putVec4(0.05F, MinecraftClient.getInstance().gameRenderer.getFarPlaneDistance(), 0.14F, 0.0F)
+890 .putVec4(var4.getWidth(0), var4.getHeight(0), time, flash)
+891 .putVec4(0.0F, 0.0F, 0.0F, 0.0F)
+894 GpuBufferSlice var19 = Sistema.getDynamicUniforms()
+895 .method_71106(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
+897 if (projection == null || projection.isClosed()) {
+898 projection = var6.createBuffer(() -> "Sober weather projection", 136, 64L);
+904 var8.writeToBuffer(projection.slice(), Std140Builder.intoBuffer(projectionStaging.clear()).putMat4f(levelProjection).get());
+908 GpuBuffer var12 = var11.method_68274(var2 * 6);
+909 RenderPass var13 = var8.createRenderPass(() -> "Sober custom weather", var4, OptionalInt.empty());
+912 var13.setPipeline(var7);
+915 var13.setUniform("Projection", projection);
+916 var13.setUniform("Fog", waitingFog);
+920 var13.bindTexture("HandMaskSampler", var3, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
+923 var13.setUniform("DynamicTransforms", var19);
+924 var13.setUniform("SoberWeatherParticles", uniforms);
+925 var13.bindTexture("DepthSampler", var5, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
+926 var13.setVertexBuffer(0, vertexBuffer);
+927 var13.setIndexBuffer(var12, var11.method_31924());
+928 var13.drawIndexed(0, 0, var2 * 6, 1);
+932 var13.close();
+1011 projection.close();
+1109 float var13 = var12.isEmpty() ? Float.NEGATIVE_INFINITY : var9 + var12.getHeight(var1, this.pos);
 == dusk/cord/Gfx.java
-30 public static final RenderPipeline GLOW = pipeline("glow", BlendFunction.LIGHTNING, true);
-31 public static final RenderPipeline GLOW_NO_DEPTH = pipeline("glow_no_depth", BlendFunction.LIGHTNING, false);
-32 public static final RenderPipeline BLEND = pipeline("blend", BlendFunction.TRANSLUCENT, true);
-33 public static final RenderPipeline BLEND_NO_DEPTH = pipeline("blend_no_depth", BlendFunction.TRANSLUCENT, false);
-41 private static RenderPipeline pipeline(String name, BlendFunction blend, boolean depthTest) {
-42 Builder builder = RenderPipeline.builder(new Snippet[0])
-53 builder = builder.withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST);
-63 public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
-64 draw(pipeline, builder, RenderSystem.getModelViewMatrix());
-67 public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
-70 GpuBufferSlice transforms = RenderSystem.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
-74 GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-75 ShapeIndexBuffer indices = RenderSystem.getSequentialBuffer(mesh.getDrawParameters().comp_752());
-77 GpuBuffer indexBuffer = indices.method_68274(indexCount);
-79 RenderPass pass = RenderSystem.getDevice()
-81 .createRenderPass(() -> "myclient immediate draw", target.method_71639(), OptionalInt.empty(), target.method_71640(), OptionalDouble.empty());
-84 pass.setPipeline(pipeline);
-85 RenderSystem.bindDefaultUniforms(pass);
-86 pass.setUniform("DynamicTransforms", transforms);
-87 pass.setVertexBuffer(0, vertices);
-88 pass.setIndexBuffer(indexBuffer, indices.method_31924());
-89 pass.drawIndexed(0, 0, indexCount, 1);
-93 pass.close();
+31 public static final RenderPipeline GLOW = pipeline("glow", BlendFunction.LIGHTNING, true);
+32 public static final RenderPipeline GLOW_NO_DEPTH = pipeline("glow_no_depth", BlendFunction.LIGHTNING, false);
+33 public static final RenderPipeline BLEND = pipeline("blend", BlendFunction.TRANSLUCENT, true);
+34 public static final RenderPipeline BLEND_NO_DEPTH = pipeline("blend_no_depth", BlendFunction.TRANSLUCENT, false);
+42 private static RenderPipeline pipeline(String name, BlendFunction blend, boolean depthTest) {
+43 Builder builder = RenderPipeline.builder(new Snippet[0])
+54 builder = builder.withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST);
+64 public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
+65 draw(pipeline, builder, RenderSystem.getModelViewMatrix());
+68 public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
+71 GpuBufferSlice transforms = Sistema.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
+75 GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+78 GpuBuffer indexBuffer = indices.method_68274(indexCount);
+80 RenderPass pass = Sistema.getDevice()
+85 pass.setPipeline(pipeline);
+87 pass.setUniform("DynamicTransforms", transforms);
+88 pass.setVertexBuffer(0, vertices);
+89 pass.setIndexBuffer(indexBuffer, indices.method_31924());
+90 pass.drawIndexed(0, 0, indexCount, 1);
+94 pass.close();
 == dusk/cord/Shaders.java
-42 private final RenderPipeline[] variants = new RenderPipeline[6];
-114 private RenderPipeline pipeline(boolean underwater) {
-117 this.variants[index] = RenderPipeline.builder(new Snippet[0])
-138 if (target.textureWidth > 0 && target.textureHeight > 0 && target.method_71640() != null) {
-139 GpuDevice device = RenderSystem.getDevice();
-140 RenderPipeline pipe = this.pipeline(!ClearView.on() && mc.gameRenderer.getCamera().getSubmersionType() == CameraSubmersionType.WATER);
-141 if (!device.precompilePipeline(pipe).isValid()) {
-150 CommandEncoder encoder = device.createCommandEncoder();
-151 encoder.copyTextureToTexture(target.method_30277(), this.copy.method_30277(), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
-152 RenderPass pass = encoder.createRenderPass(() -> "Lumen", target.method_71639(), OptionalInt.empty());
-155 pass.setPipeline(pipe);
-157 pass.bindTexture("Scene", this.copy.method_71639(), RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-158 pass.bindTexture("Depth", target.method_71640(), RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST));
-159 pass.draw(0, 3);
-== dusk/cord/input/GlassAccess.java
-14 RenderPipeline var1,
-15 GpuTextureView var2,
-16 class_12137 var3,
+43 private final RenderPipeline[] variants = new RenderPipeline[6];
+115 private RenderPipeline pipeline(boolean underwater) {
+118 this.variants[index] = RenderPipeline.builder(new Snippet[0])
+140 GpuDevice device = Sistema.getDevice();
+141 RenderPipeline pipe = this.pipeline(!ClearView.on() && mc.gameRenderer.getCamera().getSubmersionType() == CameraSubmersionType.WATER);
+142 if (!device.precompilePipeline(pipe).isValid()) {
+151 CommandEncoder encoder = device.createCommandEncoder();
+152 encoder.copyTextureToTexture(dev.sober.compat.gpu.Alvo.texCor(target), dev.sober.compat.gpu.Alvo.texCor(this.copy), 0, 0, 0, 0, 0, target.textureWidth, target.textureHeight);
+153 RenderPass pass = encoder.createRenderPass(() -> "Lumen", dev.sober.compat.gpu.Alvo.cor(target), OptionalInt.empty());
+156 pass.setPipeline(pipe);
+158 pass.bindTexture("Scene", dev.sober.compat.gpu.Alvo.cor(this.copy), Sistema.getSamplerCache().method_75294(FilterMode.LINEAR));
+159 pass.bindTexture("Depth", dev.sober.compat.gpu.Alvo.profundidade(target), Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
+160 pass.draw(0, 3);
 == dusk/feather/w.java
-36 private static class_12137 sampler;
-66 GpuDevice var1 = RenderSystem.getDevice();
-68 int var2 = Math.max(1, Math.min(8, var1.getMaxSupportedAnisotropy()));
-69 sampler = var1.createSampler(
-70 AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, var2, OptionalDouble.empty()
-103 static GpuTextureView albedoView() {
-108 static GpuTextureView glowView() {
-113 static class_12137 sampler() {
-132 var4.writeTo(var3);
-163 a(String var1, NativeImage[] var2, class_12137 var3) {
-164 GpuDevice var4 = RenderSystem.getDevice();
-165 this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
-166 this.field_60597 = var4.createTextureView(this.field_56974);
-168 CommandEncoder var5 = var4.createCommandEncoder();
-172 var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-180 var4.close();
+67 GpuDevice var1 = Sistema.getDevice();
+69 int var2 = Math.max(1, Math.min(8, var1.getMaxSupportedAnisotropy()));
+70 sampler = var1.createSampler(
+71 AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, var2, OptionalDouble.empty()
+104 static GpuTextureView albedoView() {
+109 static GpuTextureView glowView() {
+133 var4.writeTo(var3);
+165 GpuDevice var4 = Sistema.getDevice();
+166 this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
+167 this.field_60597 = var4.createTextureView(this.field_56974);
+169 CommandEncoder var5 = var4.createCommandEncoder();
+173 var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+181 var4.close();
 == dusk/light/j.java
-10 private GpuTexture mask;
-11 private GpuTexture coarseA;
-12 private GpuTexture coarseB;
-13 private GpuTexture field;
-14 GpuTextureView maskView;
-15 GpuTextureView coarseAView;
-16 GpuTextureView coarseBView;
-17 GpuTextureView fieldView;
-24 GpuDevice var3 = RenderSystem.getDevice();
-28 this.mask = var3.createTexture(() -> "Sober Item Glow mask", var4, TextureFormat.RED8, var1, var2, 1, 1);
-29 this.coarseA = var3.createTexture(() -> "Sober Item Glow coarse field A", var4, TextureFormat.RGBA8, var5, var6, 1, 1);
-30 this.coarseB = var3.createTexture(() -> "Sober Item Glow coarse field B", var4, TextureFormat.RGBA8, var5, var6, 1, 1);
-31 this.field = var3.createTexture(() -> "Sober Item Glow field", var4, TextureFormat.RGBA8, var1, var2, 1, 1);
-32 this.maskView = var3.createTextureView(this.mask);
-33 this.coarseAView = var3.createTextureView(this.coarseA);
-34 this.coarseBView = var3.createTextureView(this.coarseB);
-35 this.fieldView = var3.createTextureView(this.field);
-47 this.maskView.close();
-48 this.coarseAView.close();
-49 this.coarseBView.close();
-50 this.fieldView.close();
-51 this.mask.close();
-52 this.coarseA.close();
-53 this.coarseB.close();
-54 this.field.close();
+11 private GpuTexture mask;
+12 private GpuTexture coarseA;
+13 private GpuTexture coarseB;
+14 private GpuTexture field;
+15 GpuTextureView maskView;
+16 GpuTextureView coarseAView;
+17 GpuTextureView coarseBView;
+18 GpuTextureView fieldView;
+25 GpuDevice var3 = Sistema.getDevice();
+29 this.mask = var3.createTexture(() -> "Sober Item Glow mask", var4, TextureFormat.RED8, var1, var2, 1, 1);
+30 this.coarseA = var3.createTexture(() -> "Sober Item Glow coarse field A", var4, TextureFormat.RGBA8, var5, var6, 1, 1);
+31 this.coarseB = var3.createTexture(() -> "Sober Item Glow coarse field B", var4, TextureFormat.RGBA8, var5, var6, 1, 1);
+32 this.field = var3.createTexture(() -> "Sober Item Glow field", var4, TextureFormat.RGBA8, var1, var2, 1, 1);
+33 this.maskView = var3.createTextureView(this.mask);
+34 this.coarseAView = var3.createTextureView(this.coarseA);
+35 this.coarseBView = var3.createTextureView(this.coarseB);
+36 this.fieldView = var3.createTextureView(this.field);
+48 this.maskView.close();
+49 this.coarseAView.close();
+50 this.coarseBView.close();
+51 this.fieldView.close();
+52 this.mask.close();
+53 this.coarseA.close();
+54 this.coarseB.close();
+55 this.field.close();
 == dusk/light/q.java
-39 private GpuBuffer vertexBuffer;
-78 BuiltBuffer var2 = var1.endNullable();
-80 int var3 = var2.getDrawParameters().vertexCount();
-84 var2.close();
-91 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
-103 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
-107 ShapeIndexBuffer var24 = RenderSystem.getSequentialBuffer(class_5596.field_27382);
-108 GpuBuffer var25 = var24.method_68274(var7 * 6);
-109 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
-110 GpuBufferSlice[] var11 = new GpuBufferSlice[128];
-116 var11[var14.slot] = RenderSystem.getDynamicUniforms()
-123 RenderPass var26 = var5.createRenderPass(
-128 var26.setPipeline(Pipelines.RADIANCE_MASK);
-129 RenderSystem.bindDefaultUniforms(var26);
-130 var26.setVertexBuffer(0, this.vertexBuffer);
-131 var26.setIndexBuffer(var25, var24.method_31924());
-137 var26.setUniform("DynamicTransforms", var11[var15.slot]);
-138 var26.bindTexture("Sampler0", var16.comp_5226(), var16.comp_5227());
-139 var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);
-145 var26.close();
-162 RenderSystem.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
-180 private void ensureBuffer(GpuDevice var1, long var2) {
-181 if (this.vertexBuffer == null || this.vertexBuffer.size() < var2) {
-189 this.vertexBuffer.close();
-192 this.vertexBuffer = var1.createBuffer(() -> "Sober Item Glow mask vertices (" + this.name + ")", 40, var4);
+40 private GpuBuffer vertexBuffer;
+79 BuiltBuffer var2 = var1.endNullable();
+81 int var3 = var2.getDrawParameters().vertexCount();
+85 var2.close();
+92 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
+104 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
+109 GpuBuffer var25 = var24.method_68274(var7 * 6);
+110 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
+111 GpuBufferSlice[] var11 = new GpuBufferSlice[128];
+124 RenderPass var26 = var5.createRenderPass(
+129 var26.setPipeline(Pipelines.RADIANCE_MASK);
+131 var26.setVertexBuffer(0, this.vertexBuffer);
+132 var26.setIndexBuffer(var25, var24.method_31924());
+138 var26.setUniform("DynamicTransforms", var11[var15.slot]);
+139 var26.bindTexture("Sampler0", var16.comp_5226(), var16.comp_5227());
+140 var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);
+146 var26.close();
+163 Sistema.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
+181 private void ensureBuffer(GpuDevice var1, long var2) {
+182 if (this.vertexBuffer == null || this.vertexBuffer.size() < var2) {
+190 this.vertexBuffer.close();
+193 this.vertexBuffer = var1.createBuffer(() -> "Sober Item Glow mask vertices (" + this.name + ")", 40, var4);
 == dusk/light/s.java
-119 private static GpuBuffer slotUniforms;
-120 private static GpuBuffer stepUniforms;
-177 Framebuffer var7 = var5.getFramebuffer();
-231 s.h var7 = (s.h)TRACKS.get(var0.getId());
-234 var7 = new s.h(hash(var0.getId()));
-235 TRACKS.put(var0.getId(), var7);
-241 if (var0 instanceof LivingEntity var11 && var11.isDead()) {
-247 if (var2.health.enabled() && var0 instanceof LivingEntity var13 && var13.getMaxHealth() > 0.0F) {
-248 float var14 = Math.clamp(var13.getHealth() / var13.getMaxHealth(), 0.0F, 1.0F);
-266 Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
-281 var1.setData(MARK, new s.k(frame, var24));
-312 s.k var2 = (s.k)var0.getData(MARK);
-330 s.h var4 = (s.h)TRACKS.get(var0.getId());
-348 RenderLayer var3 = var1.isOutline() ? var1 : var1.getAffectedOutline().orElse(null);
-362 GpuTextureView var1 = var0.method_71640();
-399 handMatrix.set(hudProjection).mul(RenderSystem.getModelViewMatrix());
-411 if (var0 != null && !var0.isEmpty()) {
-412 heldNow[heldNow[0] == null ? 0 : 1] = var0.getItem();
-439 float var5 = var1 == null ? 1.0F : Math.clamp(var1.getHealth() / Math.max(var1.getMaxHealth(), 1.0F), 0.0F, 1.0F);
-446 int var10 = RARITY[Math.max(var1.getMainHandStack().getRarity().ordinal(), var1.getOffHandStack().getRarity().ordinal())];
-456 Framebuffer var13 = var0.getFramebuffer();
-457 GpuTextureView var11 = var13.method_71640();
-489 var1.push();
-490 var0.rotate(var1);
-492 Matrix4f var4 = var1.peek().getPositionMatrix();
-511 var1.pop();
-516 var0.transform(corner.set(var1, var2, var3, 1.0F));
-567 var0.transform(
-608 if (var4 != null && (var4.hasStatusEffect(StatusEffects.BLINDNESS) || var4.hasStatusEffect(StatusEffects.DARKNESS))) {
-624 GpuTextureView var5 = var4.method_71639();
-634 GpuDevice var7 = RenderSystem.getDevice();
-635 CommandEncoder var8 = var7.createCommandEncoder();
-639 class_12137 var10 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
-640 GpuQuery var11 = timing ? beginTiming(var8) : null;
-653 GpuTextureView var13 = TARGETS.coarseAView;
-654 GpuTextureView var14 = TARGETS.coarseBView;
-657 GpuTextureView var16 = var13;
-660 var4x.setUniform("RadianceStep", stepUniforms.slice(var17, 16L));
-667 GpuTextureView var24 = var13;
-669 var2.bindTexture("MaskSampler", TARGETS.maskView, var10);
-670 var2.bindTexture("FloodSampler", var24, var10);
-678 var8.timerQueryEnd(var11);
-692 private static void pass(CommandEncoder var0, String var1, GpuTextureView var2, boolean var3, RenderPipeline var4, int var5, Consumer<RenderPass> var6) {
-693 RenderPass var7 = var0.createRenderPass(() -> "Sober Item Glow " + var1, var2, var3 ? OptionalInt.of(0) : OptionalInt.empty());
-696 var7.setPipeline(var4);
-697 var7.setUniform("SoberRadiance", uniforms);
-698 var7.setUniform("SoberRadianceSlots", slotUniforms);
-700 var7.draw(0, var5);
-704 var7.close();
-706 var11.addSuppressed(var10);
-808 private static void writeUniforms(CommandEncoder var0, int var1) {
-811 Std140Builder var4 = Std140Builder.intoBuffer(staging.clear())
-812 .putVec4(width, height, px, flow)
-813 .putVec4(lineWidth * px, line, halo, wisps)
-814 .putVec4(var2, var3, 0.4F + 0.8F * glow, fill)
-815 .putVec4(palette[0], palette[1], palette[2], fade)
-816 .putVec4(palette[3], palette[4], palette[5], var1)
-817 .putVec4(palette[6], palette[7], palette[8], sparkles);
-820 var4.putVec4(rects[var5 * 4], rects[var5 * 4 + 1], rects[var5 * 4 + 2], rects[var5 * 4 + 3]);
-823 var0.writeToBuffer(uniforms.slice(), var4.get());
-824 Std140Builder var7 = Std140Builder.intoBuffer(slotStaging.clear());
-827 var7.putVec4(slots[var6], slots[var6 + 1], slots[var6 + 2], slots[var6 + 3]);
-830 var0.writeToBuffer(slotUniforms.slice(0L, slotCount * 16L * 4L), var7.get());
-841 private static int writeSteps(CommandEncoder var0, int var1) {
-847 stepStaging.putFloat(var3++ * stepStride, var4);
-851 var0.writeToBuffer(stepUniforms.slice(0L, (long)var3 * stepStride), stepStaging);
-856 GpuDevice var0 = RenderSystem.getDevice();
-865 private static boolean valid(GpuDevice var0, RenderPipeline var1) {
-866 return var0.precompilePipeline(var1).isValid();
-869 private static void ensureUniforms(GpuDevice var0) {
-871 uniforms = var0.createBuffer(() -> "Sober Item Glow uniforms", 136, 352L);
-873 slotUniforms = var0.createBuffer(() -> "Sober Item Glow slots", 136, 8192L);
-875 stepStride = Math.max(16, var0.getUniformOffsetAlignment());
-876 stepUniforms = var0.createBuffer(() -> "Sober Item Glow flood steps", 136, stepStride * 8L);
-882 String var1 = var0.toString();
-883 if (!var1.equals(lastError)) {
-906 timingGpu = timingGpu + var1.getAsLong() / 1000000.0;
-999 s.measure(var1.method_63512(), var2, this.bounds());
-1009 Matrix4f var3 = var2.peek().getPositionMatrix();
-1015 s.include(var3, var8.x(), var8.y(), var8.z(), var4);
-1022 Matrix4f var2 = var1.peek().getPositionMatrix();
-== dusk/lighthooks/M1671.java
-22 private static final String HUD_PROJECTION = "Lnet/minecraft/client/renderer/CachedPerspectiveProjectionMatrixBuffer;getBuffer(IIF)Lcom/mojang/blaze3d/buffers/GpuBufferSlice;";
-43 target = "Lnet/minecraft/class_11279;method_71095(IIF)Lcom/mojang/blaze3d/buffers/GpuBufferSlice;"
-46 private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
-48 return (GpuBufferSlice)var5.call(new Object[]{var1, var2, var3, var4});
+120 private static GpuBuffer slotUniforms;
+121 private static GpuBuffer stepUniforms;
+178 Framebuffer var7 = var5.getFramebuffer();
+232 s.h var7 = (s.h)TRACKS.get(var0.getId());
+235 var7 = new s.h(hash(var0.getId()));
+236 TRACKS.put(var0.getId(), var7);
+242 if (var0 instanceof LivingEntity var11 && var11.isDead()) {
+248 if (var2.health.enabled() && var0 instanceof LivingEntity var13 && var13.getMaxHealth() > 0.0F) {
+249 float var14 = Math.clamp(var13.getHealth() / var13.getMaxHealth(), 0.0F, 1.0F);
+267 Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
+282 var1.setData(MARK, new s.k(frame, var24));
+313 s.k var2 = (s.k)var0.getData(MARK);
+331 s.h var4 = (s.h)TRACKS.get(var0.getId());
+349 RenderLayer var3 = var1.isOutline() ? var1 : var1.getAffectedOutline().orElse(null);
+363 GpuTextureView var1 = dev.sober.compat.gpu.Alvo.profundidade(var0);
+400 handMatrix.set(hudProjection).mul(RenderSystem.getModelViewMatrix());
+412 if (var0 != null && !var0.isEmpty()) {
+413 heldNow[heldNow[0] == null ? 0 : 1] = var0.getItem();
+440 float var5 = var1 == null ? 1.0F : Math.clamp(var1.getHealth() / Math.max(var1.getMaxHealth(), 1.0F), 0.0F, 1.0F);
+447 int var10 = RARITY[Math.max(var1.getMainHandStack().getRarity().ordinal(), var1.getOffHandStack().getRarity().ordinal())];
+457 Framebuffer var13 = var0.getFramebuffer();
+458 GpuTextureView var11 = dev.sober.compat.gpu.Alvo.profundidade(var13);
+490 var1.push();
+491 var0.rotate(var1);
+493 Matrix4f var4 = var1.peek().getPositionMatrix();
+512 var1.pop();
+517 var0.transform(corner.set(var1, var2, var3, 1.0F));
+568 var0.transform(
+609 if (var4 != null && (var4.hasStatusEffect(StatusEffects.BLINDNESS) || var4.hasStatusEffect(StatusEffects.DARKNESS))) {
+625 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4);
+635 GpuDevice var7 = Sistema.getDevice();
+636 CommandEncoder var8 = var7.createCommandEncoder();
+640 Amostrador var10 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
+641 GpuQuery var11 = timing ? beginTiming(var8) : null;
+654 GpuTextureView var13 = TARGETS.coarseAView;
+655 GpuTextureView var14 = TARGETS.coarseBView;
+658 GpuTextureView var16 = var13;
+661 var4x.setUniform("RadianceStep", stepUniforms.slice(var17, 16L));
+668 GpuTextureView var24 = var13;
+670 var2.bindTexture("MaskSampler", TARGETS.maskView, var10);
+671 var2.bindTexture("FloodSampler", var24, var10);
+679 var8.timerQueryEnd(var11);
+693 private static void pass(CommandEncoder var0, String var1, GpuTextureView var2, boolean var3, RenderPipeline var4, int var5, Consumer<RenderPass> var6) {
+694 RenderPass var7 = var0.createRenderPass(() -> "Sober Item Glow " + var1, var2, var3 ? OptionalInt.of(0) : OptionalInt.empty());
+697 var7.setPipeline(var4);
+698 var7.setUniform("SoberRadiance", uniforms);
+699 var7.setUniform("SoberRadianceSlots", slotUniforms);
+701 var7.draw(0, var5);
+705 var7.close();
+707 var11.addSuppressed(var10);
+809 private static void writeUniforms(CommandEncoder var0, int var1) {
+812 Std140Builder var4 = Std140Builder.intoBuffer(staging.clear())
+813 .putVec4(width, height, px, flow)
+814 .putVec4(lineWidth * px, line, halo, wisps)
+815 .putVec4(var2, var3, 0.4F + 0.8F * glow, fill)
+816 .putVec4(palette[0], palette[1], palette[2], fade)
+817 .putVec4(palette[3], palette[4], palette[5], var1)
+818 .putVec4(palette[6], palette[7], palette[8], sparkles);
+821 var4.putVec4(rects[var5 * 4], rects[var5 * 4 + 1], rects[var5 * 4 + 2], rects[var5 * 4 + 3]);
+824 var0.writeToBuffer(uniforms.slice(), var4.get());
+825 Std140Builder var7 = Std140Builder.intoBuffer(slotStaging.clear());
+828 var7.putVec4(slots[var6], slots[var6 + 1], slots[var6 + 2], slots[var6 + 3]);
+831 var0.writeToBuffer(slotUniforms.slice(0L, slotCount * 16L * 4L), var7.get());
+842 private static int writeSteps(CommandEncoder var0, int var1) {
+848 stepStaging.putFloat(var3++ * stepStride, var4);
+852 var0.writeToBuffer(stepUniforms.slice(0L, (long)var3 * stepStride), stepStaging);
+857 GpuDevice var0 = Sistema.getDevice();
+866 private static boolean valid(GpuDevice var0, RenderPipeline var1) {
+867 return var0.precompilePipeline(var1).isValid();
+870 private static void ensureUniforms(GpuDevice var0) {
+872 uniforms = var0.createBuffer(() -> "Sober Item Glow uniforms", 136, 352L);
+874 slotUniforms = var0.createBuffer(() -> "Sober Item Glow slots", 136, 8192L);
+876 stepStride = Math.max(16, var0.getUniformOffsetAlignment());
+877 stepUniforms = var0.createBuffer(() -> "Sober Item Glow flood steps", 136, stepStride * 8L);
+883 String var1 = var0.toString();
+884 if (!var1.equals(lastError)) {
+907 timingGpu = timingGpu + var1.getAsLong() / 1000000.0;
+1000 s.measure(var1.method_63512(), var2, this.bounds());
+1010 Matrix4f var3 = var2.peek().getPositionMatrix();
+1016 s.include(var3, var8.x(), var8.y(), var8.z(), var4);
+1023 Matrix4f var2 = var1.peek().getPositionMatrix();
 == dusk/wave/f.java
-38 private static final RenderPipeline PIPELINE = pipeline("shockwave", false);
-39 private static final RenderPipeline PIPELINE_MASKED = pipeline("shockwave_masked", true);
-47 private static GpuTexture ground;
-49 private static GpuTextureView groundView;
-68 private static RenderPipeline pipeline(String var0, boolean var1) {
-74 .withUniform("SoberShockwave", class_10789.field_60031)
-79 var2.withShaderDefine("MASKED").withSampler("HandMaskSampler");
-82 return var2.withoutBlend()
-97 Framebuffer var1 = var0.getFramebuffer();
-98 GpuTextureView var2 = var1.method_71639();
-99 GpuTexture var3 = var1.method_30277();
-100 GpuTextureView var4 = var1.method_71640();
-102 GpuDevice var5 = RenderSystem.getDevice();
-103 if (var5.precompilePipeline(PIPELINE).isValid()) {
-106 CommandEncoder var6 = var5.createCommandEncoder();
-108 var6.writeToTexture(ground, groundBytes.clear(), Format.RGBA, 0, 0, 0, 0, 192, 64);
-109 var6.copyTextureToTexture(var3, scene, 0, 0, 0, 0, 0, var1.textureWidth, var1.textureHeight);
-111 RenderPipeline var8 = var7 != null && var5.precompilePipeline(PIPELINE_MASKED).isValid() ? PIPELINE_MASKED : PIPELINE;
-114 Std140Builder var11 = Std140Builder.intoBuffer(staging.clear())
-115 .putMat4f(i.viewProj)
-116 .putMat4f(i.inverse)
-117 .putVec4(var1.textureWidth, var1.textureHeight, var9.glow.floatValue(), 0.0F)
-118 .putVec4((float)(i.originX - i.camX), (float)(i.originZ - i.camZ), (float)(i.baseY - i.camY), 64.0F)
-119 .putVec4(i.highest + 0.01F, i.deepest + 0.01F, i.focal * var1.textureHeight * 0.5F, 0.0F)
-120 .putVec4(channel(var10.first, 16), channel(var10.first, 8), channel(var10.first, 0), 0.0F)
-121 .putVec4(channel(var10.second, 16), channel(var10.second, 8), channel(var10.second, 0), 0.0F)
-122 .putVec4(channel(var10.accent, 16), channel(var10.accent, 8), channel(var10.accent, 0), 0.0F)
-123 .putVec4(rect[0], rect[1], rect[2], rect[3]);
-124 var6.writeToBuffer(uniforms.slice(), var11.get());
-125 class_12137 var12 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
-126 GpuQuery var13 = timing ? beginTiming(var6) : null;
-129 RenderPass var14 = var6.createRenderPass(() -> "Sober shockwave", var2, OptionalInt.empty());
-132 var14.setPipeline(var8);
-133 RenderSystem.bindDefaultUniforms(var14);
-134 var14.setUniform("Fog", i.fog);
-135 var14.setUniform("SoberShockwave", uniforms);
-136 var14.bindTexture("DepthSampler", var4, var12);
-137 var14.bindTexture("SceneSampler", sceneView, var12);
-138 var14.bindTexture("GroundSampler", groundView, var12);
-140 var14.bindTexture("HandMaskSampler", (GpuTextureView)var7, var12);
-143 var14.draw(0, 6);
-147 var14.close();
-161 var6.timerQueryEnd(var13);
-306 private static void ensure(GpuDevice var0, int var1, int var2) {
-308 uniforms = var0.createBuffer(() -> "Sober shockwave", 136, 240L);
-311 ground = var0.createTexture(() -> "Sober shockwave ground", 5, TextureFormat.RGBA8, 192, 64, 1, 1);
-312 groundView = var0.createTextureView(ground);
-321 scene = var0.createTexture(() -> "Sober shockwave scene", 5, TextureFormat.RGBA8, var1, var2, 1, 1);
-== dusk/wave/i.java
-53 static GpuBufferSlice fog;
-97 if (var3.enabled()
-244 public static void beginFrame(Camera var0, Matrix4fc var1, Matrix4fc var2, GpuBufferSlice var3) {
-250 Vec3d var4 = var0.method_71156();
+39 private static final RenderPipeline PIPELINE = pipeline("shockwave", false);
+40 private static final RenderPipeline PIPELINE_MASKED = pipeline("shockwave_masked", true);
+48 private static GpuTexture ground;
+50 private static GpuTextureView groundView;
+69 private static RenderPipeline pipeline(String var0, boolean var1) {
+70 Builder var2 = RenderPipeline.builder(new Snippet[0])
+80 var2.withShaderDefine("MASKED").withSampler("HandMaskSampler");
+83 return var2.withoutBlend()
+98 Framebuffer var1 = var0.getFramebuffer();
+99 GpuTextureView var2 = dev.sober.compat.gpu.Alvo.cor(var1);
+100 GpuTexture var3 = dev.sober.compat.gpu.Alvo.texCor(var1);
+101 GpuTextureView var4 = dev.sober.compat.gpu.Alvo.profundidade(var1);
+103 GpuDevice var5 = Sistema.getDevice();
+104 if (var5.precompilePipeline(PIPELINE).isValid()) {
+107 CommandEncoder var6 = var5.createCommandEncoder();
+109 var6.writeToTexture(ground, groundBytes.clear(), Format.RGBA, 0, 0, 0, 0, 192, 64);
+110 var6.copyTextureToTexture(var3, scene, 0, 0, 0, 0, 0, var1.textureWidth, var1.textureHeight);
+112 RenderPipeline var8 = var7 != null && var5.precompilePipeline(PIPELINE_MASKED).isValid() ? PIPELINE_MASKED : PIPELINE;
+115 Std140Builder var11 = Std140Builder.intoBuffer(staging.clear())
+116 .putMat4f(i.viewProj)
+117 .putMat4f(i.inverse)
+118 .putVec4(var1.textureWidth, var1.textureHeight, var9.glow.floatValue(), 0.0F)
+119 .putVec4((float)(i.originX - i.camX), (float)(i.originZ - i.camZ), (float)(i.baseY - i.camY), 64.0F)
+120 .putVec4(i.highest + 0.01F, i.deepest + 0.01F, i.focal * var1.textureHeight * 0.5F, 0.0F)
+121 .putVec4(channel(var10.first, 16), channel(var10.first, 8), channel(var10.first, 0), 0.0F)
+122 .putVec4(channel(var10.second, 16), channel(var10.second, 8), channel(var10.second, 0), 0.0F)
+123 .putVec4(channel(var10.accent, 16), channel(var10.accent, 8), channel(var10.accent, 0), 0.0F)
+124 .putVec4(rect[0], rect[1], rect[2], rect[3]);
+125 var6.writeToBuffer(uniforms.slice(), var11.get());
+126 Amostrador var12 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
+127 GpuQuery var13 = timing ? beginTiming(var6) : null;
+130 RenderPass var14 = var6.createRenderPass(() -> "Sober shockwave", var2, OptionalInt.empty());
+133 var14.setPipeline(var8);
+135 var14.setUniform("Fog", i.fog);
+136 var14.setUniform("SoberShockwave", uniforms);
+137 var14.bindTexture("DepthSampler", var4, var12);
+138 var14.bindTexture("SceneSampler", sceneView, var12);
+139 var14.bindTexture("GroundSampler", groundView, var12);
+141 var14.bindTexture("HandMaskSampler", (GpuTextureView)var7, var12);
+144 var14.draw(0, 6);
+148 var14.close();
+162 var6.timerQueryEnd(var13);
+307 private static void ensure(GpuDevice var0, int var1, int var2) {
+309 uniforms = var0.createBuffer(() -> "Sober shockwave", 136, 240L);
+312 ground = var0.createTexture(() -> "Sober shockwave ground", 5, TextureFormat.RGBA8, 192, 64, 1, 1);
+313 groundView = var0.createTextureView(ground);
+322 scene = var0.createTexture(() -> "Sober shockwave scene", 5, TextureFormat.RGBA8, var1, var2, 1, 1);

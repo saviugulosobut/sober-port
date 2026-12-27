@@ -1,10 +1,10 @@
 package dusk.air;
 
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.textures.GpuTexture;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.textures.TextureFormat;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.GpuTexture;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.TextureFormat;
 import java.nio.ByteBuffer;
 import java.util.Arrays;
 import net.minecraft.client.world.ClientWorld;

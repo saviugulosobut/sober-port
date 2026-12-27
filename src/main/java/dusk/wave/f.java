@@ -1,28 +1,29 @@
 package dusk.wave;
 
-import com.mojang.blaze3d.buffers.GpuBuffer;
-import com.mojang.blaze3d.buffers.Std140Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Builder;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.platform.DepthTestFunction;
-import com.mojang.blaze3d.systems.CommandEncoder;
-import com.mojang.blaze3d.systems.GpuDevice;
-import com.mojang.blaze3d.systems.GpuQuery;
-import com.mojang.blaze3d.systems.RenderPass;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.gpu.GpuBuffer;
+import dev.sober.compat.gpu.Std140Builder;
+import dev.sober.compat.gpu.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline.Builder;
+import dev.sober.compat.gpu.RenderPipeline.Snippet;
+import dev.sober.compat.gpu.DepthTestFunction;
+import dev.sober.compat.gpu.CommandEncoder;
+import dev.sober.compat.gpu.GpuDevice;
+import dev.sober.compat.gpu.GpuQuery;
+import dev.sober.compat.gpu.RenderPass;
 import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTexture;
-import com.mojang.blaze3d.textures.GpuTextureView;
-import com.mojang.blaze3d.textures.TextureFormat;
-import com.mojang.blaze3d.vertex.VertexFormat.class_5596;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTexture;
+import dev.sober.compat.gpu.GpuTextureView;
+import dev.sober.compat.gpu.TextureFormat;
+import net.minecraft.client.render.VertexFormat.DrawMode;
 import dusk.Wave;
 import java.nio.ByteBuffer;
 import java.util.Locale;
 import java.util.OptionalInt;
 import java.util.OptionalLong;
-import net.minecraft.class_10789;
-import net.minecraft.class_12137;
+import dev.sober.compat.gpu.UniformType;
+import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.render.VertexFormats;
@@ -70,8 +71,8 @@ final class f {
          .withLocation(Wave.id("pipeline/" + var0))
          .withVertexShader(Wave.id("core/shockwave"))
          .withFragmentShader(Wave.id("core/shockwave"))
-         .withUniform("Fog", class_10789.field_60031)
-         .withUniform("SoberShockwave", class_10789.field_60031)
+         .withUniform("Fog", UniformType.UNIFORM_BUFFER)
+         .withUniform("SoberShockwave", UniformType.UNIFORM_BUFFER)
          .withSampler("DepthSampler")
          .withSampler("SceneSampler")
          .withSampler("GroundSampler");
@@ -83,7 +84,7 @@ final class f {
          .withDepthWrite(false)
          .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
          .withCull(false)
-         .withVertexFormat(VertexFormats.field_60033, class_5596.field_27379)
+         .withVertexFormat(null, DrawMode.TRIANGLES)
          .build();
    }
 
@@ -95,11 +96,11 @@ final class f {
 
    static void draw(MinecraftClient var0) {
       Framebuffer var1 = var0.getFramebuffer();
-      GpuTextureView var2 = var1.method_71639();
-      GpuTexture var3 = var1.method_30277();
-      GpuTextureView var4 = var1.method_71640();
+      GpuTextureView var2 = dev.sober.compat.gpu.Alvo.cor(var1);
+      GpuTexture var3 = dev.sober.compat.gpu.Alvo.texCor(var1);
+      GpuTextureView var4 = dev.sober.compat.gpu.Alvo.profundidade(var1);
       if (var2 != null && var3 != null && var4 != null && i.fog != null) {
-         GpuDevice var5 = RenderSystem.getDevice();
+         GpuDevice var5 = Sistema.getDevice();
          if (var5.precompilePipeline(PIPELINE).isValid()) {
             if (rectangle()) {
                ensure(var5, var1.textureWidth, var1.textureHeight);
@@ -122,7 +123,7 @@ final class f {
                   .putVec4(channel(var10.accent, 16), channel(var10.accent, 8), channel(var10.accent, 0), 0.0F)
                   .putVec4(rect[0], rect[1], rect[2], rect[3]);
                var6.writeToBuffer(uniforms.slice(), var11.get());
-               class_12137 var12 = RenderSystem.getSamplerCache().method_75294(FilterMode.NEAREST);
+               Amostrador var12 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
                GpuQuery var13 = timing ? beginTiming(var6) : null;
 
                try {
@@ -130,7 +131,7 @@ final class f {
 
                   try {
                      var14.setPipeline(var8);
-                     RenderSystem.bindDefaultUniforms(var14);
+                     Sistema.bindDefaultUniforms(var14);
                      var14.setUniform("Fog", i.fog);
                      var14.setUniform("SoberShockwave", uniforms);
                      var14.bindTexture("DepthSampler", var4, var12);

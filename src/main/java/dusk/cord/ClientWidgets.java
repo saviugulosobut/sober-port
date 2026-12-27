@@ -1,7 +1,7 @@
 package dusk.cord;
 
 import com.google.gson.JsonParser;
-import com.mojang.blaze3d.pipeline.RenderPipeline;
+import dev.sober.compat.gpu.RenderPipeline;
 import dev.sober.SoberClient;
 import dev.sober.module.Category;
 import dev.sober.module.Module;
