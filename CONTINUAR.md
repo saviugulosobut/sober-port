@@ -16,16 +16,21 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 
 Erros restantes: 1791 em 207 arquivos.
 
-## Pendente
-1. Pacote `dusk`: `air/g`, `air/u`, `light/s`, `wave/f`, `air/t`, `cord/Gfx`.
-2. Demais shaders (`reports/shaders.txt`), `ShaderOverlay`, `SdfText`.
-3. Movimento do jogador (`class_10185`), `MathHelper.sin/cos`, atalhos (`matchesKey/matchesMouse`), texto no `DrawContext`.
-4. Recursos inexistentes na 1.21.1 (lança, diálogos): recriar, não remover.
-5. Mixins, `fabric.mod.json` (versões e entrypoints), access widener.
-6. Testes no jogo.
+## Próximo passo: camada de GPU
+Vários arquivos (`dusk/air/g`, `light/Pipelines`, `cord/Shaders`, `cord/Liquid`, `util/ShaderOverlay`...) usam a API de GPU da 1.21.11. Em vez de reescrever um a um, criar em `dev/sober/compat/gpu` equivalentes sobre OpenGL (LWJGL):
+1. Levantar todos os métodos usados de `com.mojang.blaze3d.{pipeline,buffers,systems,textures}`, `RenderPipelines` (class_10799) e samplers (class_12137).
+2. `GpuTexture`, `GpuTextureView`, `GpuBuffer`, `GpuBufferSlice`, `Std140Builder`, sampler.
+3. `RenderPipeline` (builder, defines, blend, profundidade) com compilação GLSL, resolvendo `#moj_import` e os blocos uniformes.
+4. `GpuDevice`, `CommandEncoder`, `RenderPass`, `GpuQuery`, restaurando o estado do GL depois.
+5. Trocar os imports por script.
+
+## Depois
+- `SdfText`, texto no `DrawContext`, movimento do jogador (`class_10185`), `MathHelper.sin/cos`, atalhos.
+- Recursos inexistentes na 1.21.1 (lança, diálogos): recriar, não remover.
+- Mixins, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
 - `AFTER_ENTITIES` no lugar de `BEFORE_TRANSLUCENT`.
 - `VIEW_OFFSET_Z_LAYERING` nas linhas com profundidade do `Render3D`.
 - Ordem de desenho, filtro das texturas e shader das formas do menu.
-- `Backdrop` copia a tela na hora do primeiro uso: o vidro pode borrar também o HUD já desenhado.
+- O vidro do `Backdrop` pode borrar também o HUD já desenhado.
