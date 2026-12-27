@@ -1,66 +1,69 @@
 package dusk.airhooks;
 
-import dev.sober.compat.gpu.GpuBufferSlice;
+import dev.sober.compat.gpu.Sistema;
+import dev.sober.compat.quadro.Alvos;
+import dev.sober.compat.quadro.Quadro;
 import dusk.air.g;
 import dusk.air.t;
 import dusk.air.u;
-import net.minecraft.class_9909;
-import net.minecraft.class_9922;
-import net.minecraft.class_9960;
+import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.render.Camera;
+import net.minecraft.client.render.GameRenderer;
+import net.minecraft.client.render.LightmapTextureManager;
 import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.client.render.WorldRenderer;
 import org.joml.Matrix4f;
-import org.joml.Vector4f;
-import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
-import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
 @Mixin({WorldRenderer.class})
 public abstract class M1788 {
-   @Shadow
-   @Final
-   private class_9960 field_53081;
-
    @Inject(
-      method = {"method_22710"},
+      method = {"render"},
       at = {@At("HEAD")}
    )
    private void soberAir$weatherView(
-      class_9922 var1,
-      RenderTickCounter var2,
-      boolean var3,
-      Camera var4,
-      Matrix4f var5,
-      Matrix4f var6,
-      Matrix4f var7,
-      GpuBufferSlice var8,
-      Vector4f var9,
-      boolean var10,
-      CallbackInfo var11
+      RenderTickCounter contador,
+      boolean contorno,
+      Camera camera,
+      GameRenderer gameRenderer,
+      LightmapTextureManager luz,
+      Matrix4f posicao,
+      Matrix4f projecao,
+      CallbackInfo info
    ) {
-      t.capture(var5, var6);
-      g.capture(var5, var6);
-      u.capture(var5, var6);
+      t.capture(posicao, projecao);
+      g.capture(posicao, projecao);
+      u.capture(posicao, projecao);
    }
 
    @Inject(
-      method = {"method_62201"},
+      method = {"renderWeather"},
       at = {@At("HEAD")}
    )
-   private void soberAir$surfaces(class_9909 var1, GpuBufferSlice var2, CallbackInfo var3) {
-      t.addPass(var1, this.field_53081, var2);
-      g.addPass(var1, this.field_53081, var2);
+   private void soberAir$surfaces(LightmapTextureManager luz, float delta, double x, double y, double z, CallbackInfo info) {
+      Alvos alvos = new Alvos();
+      t.addPass(Quadro.IMEDIATO, alvos, Sistema.getShaderFog());
+      g.addPass(Quadro.IMEDIATO, alvos, Sistema.getShaderFog());
+      soberAir$religar();
    }
 
+   // RETURN: o renderWeather sai cedo quando nao esta chovendo
    @Inject(
-      method = {"method_62201"},
-      at = {@At("TAIL")}
+      method = {"renderWeather"},
+      at = {@At("RETURN")}
    )
-   private void soberAir$weather(class_9909 var1, GpuBufferSlice var2, CallbackInfo var3) {
-      u.addPass(var1, this.field_53081, var2);
+   private void soberAir$weather(LightmapTextureManager luz, float delta, double x, double y, double z, CallbackInfo info) {
+      u.addPass(Quadro.IMEDIATO, new Alvos(), Sistema.getShaderFog());
+      soberAir$religar();
+   }
+
+   private static void soberAir$religar() {
+      MinecraftClient mc = MinecraftClient.getInstance();
+      Framebuffer clima = mc.worldRenderer.getWeatherFramebuffer();
+      (clima != null ? clima : mc.getFramebuffer()).beginWrite(false);
    }
 }
