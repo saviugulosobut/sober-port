@@ -4,7 +4,7 @@ import re
 linhas = open('reports/compile.log', encoding='utf-8', errors='replace').read().splitlines()
 vistos = []
 for i, linha in enumerate(linhas):
-    if re.search(r'(Backdrop|Render3D|Smooth|GuiBatch|GuiQuads|compat/\w+)\.java:\d+: error', linha):
+    if re.search(r'(Backdrop|Render3D|Smooth|GuiBatch|GuiQuads|compat/[\w/]+)\.java:\d+: error', linha):
         texto = '\n'.join([linha[linha.index('src/'):]] + linhas[i + 1:i + 5])
         if texto not in vistos:
             vistos.append(texto)
