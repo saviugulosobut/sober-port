@@ -1,6 +1,9 @@
 src/main/resources/assets/sober/shaders/core/glass_entity.fsh
 src/main/resources/assets/sober/shaders/core/glass_entity.vsh
 src/main/resources/assets/sober/shaders/core/liquid_glass.fsh
+src/main/resources/assets/sober/shaders/core/liquid_glass.json
+src/main/resources/assets/sober/shaders/core/liquid_glass_dense.fsh
+src/main/resources/assets/sober/shaders/core/liquid_glass_dense.json
 src/main/resources/assets/sober/shaders/core/radiance.fsh
 src/main/resources/assets/sober/shaders/core/radiance_flood.fsh
 src/main/resources/assets/sober/shaders/core/radiance_mask.fsh
