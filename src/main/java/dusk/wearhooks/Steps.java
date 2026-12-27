@@ -15,6 +15,6 @@ abstract class Steps {
       at = {@At("TAIL")}
    )
    private void sober$step(class_10055 var1, CallbackInfo var2) {
-      Dance.pose((PlayerEntityModel)this, var1);
+      Dance.pose((PlayerEntityModel)(Object)this, var1);
    }
 }

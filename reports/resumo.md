@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 749 em 153 arquivos
+Erros: 679 em 133 arquivos
 
 ## Simbolos ausentes
 
@@ -113,22 +113,16 @@ Erros: 749 em 153 arquivos
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
-- 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
-- 4: incompatible types: Shine cannot be converted to ItemStack
-- 4: incompatible types: M1692 cannot be converted to Entity
 - 4: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
 - 4: incompatible types: Object cannot be converted to Card
 - 4: scissorStack has private access in DrawContext
-- 4: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
 - 4: incompatible types: Object cannot be converted to Setting
 - 4: incompatible types: Object cannot be converted to String[]
-- 4: incompatible types: ReachMixin cannot be converted to PlayerEntity
-- 4: incomparable types: PlayerAttackMixin and ClientPlayerEntity
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -140,13 +134,19 @@ Erros: 749 em 153 arquivos
 - 2: package net.minecraft.class_342 does not exist
 - 2: package net.minecraft.class_304 does not exist
 - 2: annotation value not of an allowable type
-- 2: incompatible types: VisualUpdate cannot be converted to MinecraftClient
 - 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
 - 2: incompatible types: Object cannot be converted to BakedQuad
 - 2: incompatible types: inference variable U has incompatible bounds
-- 2: incompatible types: LocalProfile cannot be converted to PlayerListEntry
-- 2: incomparable types: Outfit and ClientPlayerEntity
 - 2: x is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
+- 2: package l does not exist
+- 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
+- 2: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
+- 2: incompatible types: Object[] cannot be converted to float[][]
+- 2: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
+- 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
+- 2: incompatible types: ModelPart cannot be converted to M1605
+- 2: ScissorStack.pop() is defined in an inaccessible class or interface
+- 2: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
 
 ## Arquivos
 
@@ -175,9 +175,7 @@ Erros: 749 em 153 arquivos
 - 8: src/main/java/dev/sober/gui/PanelScreen.java
 - 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
-- 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 7: src/main/java/dev/sober/gui/OverlayCanvas.java
-- 7: src/main/java/dev/sober/modules/ClickTp.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
@@ -186,9 +184,9 @@ Erros: 749 em 153 arquivos
 - 5: src/main/java/dusk/festive/Bounds.java
 - 5: src/main/java/dusk/light/q.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
+- 5: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
-- 5: src/main/java/dusk/wavehooks/M1692.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
 - 5: src/main/java/dev/sober/gui/MenuKit.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
@@ -198,7 +196,6 @@ Erros: 749 em 153 arquivos
 - 4: src/main/java/dusk/cord/input/ClearRain.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
-- 4: src/main/java/dusk/wearhooks/Steps.java
 - 4: src/main/java/dev/sober/modules/Freecam.java
 - 4: src/main/java/dev/sober/modules/BoatNoclip.java
 - 4: src/main/java/dev/sober/combat/ItemUtils.java
@@ -208,16 +205,10 @@ Erros: 749 em 153 arquivos
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/feather/t.java
-- 4: src/main/java/dusk/mix/Shine.java
 - 4: src/main/java/dusk/cord/Gfx.java
-- 4: src/main/java/dusk/wearhooks/M1791.java
-- 4: src/main/java/dusk/wearhooks/M1423.java
-- 4: src/main/java/dev/sober/modules/Criticals.java
 - 4: src/main/java/dev/sober/modules/Product.java
 - 4: src/main/java/dev/sober/modules/ElytraFly.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
-- 4: src/main/java/dev/sober/mixin/feature/ReachMixin.java
-- 4: src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
 - 3: src/main/java/dev/sober/modules/Boatfly.java
@@ -226,13 +217,11 @@ Erros: 749 em 153 arquivos
 - 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
 - 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
 - 3: src/main/java/dusk/bridge/BaseFindingPort.java
-- 3: src/main/java/dusk/mix/LocalProfile.java
 - 3: src/main/java/dev/sober/modules/AutoTool.java
 - 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/cord/ClientWidgets.java
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
-- 3: src/main/java/dev/sober/modules/NoFall.java
-- 3: src/main/java/dev/sober/modules/KillAura.java
+- 3: src/main/java/dev/sober/modules/ClickTp.java
 - 3: src/main/java/dev/sober/setting/ItemSetting.java
 - 3: src/main/java/dev/sober/gui/GlassScreen.java
 - 2: src/main/java/dusk/Dance.java
@@ -244,19 +233,16 @@ Erros: 749 em 153 arquivos
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
+- 2: src/main/java/dusk/wearhooks/Steps.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
-- 2: src/main/java/dusk/optics/hooks/VisualUpdate.java
-- 2: src/main/java/dusk/mix/Outfit.java
-- 2: src/main/java/dusk/airhooks/FreshBlock.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
-- 2: src/main/java/dusk/impact/PearlHit.java
-- 2: src/main/java/dusk/impact/PearlGone.java
 - 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
-- 2: src/main/java/dusk/camhooks/EntityLookMixin.java
 - 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
+- 2: src/main/java/dusk/wearhooks/M1791.java
+- 2: src/main/java/dusk/wearhooks/M1423.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java
 - 2: src/main/java/dev/sober/util/GeodeClock.java
@@ -270,23 +256,15 @@ Erros: 749 em 153 arquivos
 - 2: src/main/java/dev/sober/gui/SdfText.java
 - 2: src/main/java/dev/sober/gui/CrispText.java
 - 2: src/main/java/dev/sober/render/TracerHud.java
-- 2: src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java
-- 2: src/main/java/dev/sober/mixin/EntityMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java
 - 2: src/main/java/dev/sober/mixin/feature/VelocityMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/EntityControlEntityMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/JesusEntityMixin.java
-- 2: src/main/java/dev/sober/mixin/feature/SpeedMixin.java
-- 2: src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java
-- 2: src/main/java/dev/sober/mixin/TickEventsMixin.java
 - 1: src/main/java/dev/sober/module/Category.java
+- 1: src/main/java/dusk/mix/LocalProfile.java
 - 1: src/main/java/dusk/StreamHud.java
 - 1: src/main/java/dusk/PlayerTools.java
 - 1: src/main/java/dusk/air/Format.java
 - 1: src/main/java/dusk/cord/input/ClearFog.java
 - 1: src/main/java/dusk/cord/input/HudClock.java
+- 1: src/main/java/dusk/wavehooks/M1692.java
 - 1: src/main/java/dusk/GlintFilter.java
 - 1: src/main/java/dusk/BeatsCard.java
 - 1: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
@@ -295,9 +273,11 @@ Erros: 749 em 153 arquivos
 - 1: src/main/java/dev/sober/modules/AutoSell.java
 - 1: src/main/java/dev/sober/modules/AutoShop.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
+- 1: src/main/java/dev/sober/modules/NoFall.java
 - 1: src/main/java/dev/sober/modules/SusChunks.java
 - 1: src/main/java/dev/sober/modules/AuctionHouse.java
 - 1: src/main/java/dev/sober/modules/RelogMethod.java
+- 1: src/main/java/dev/sober/modules/KillAura.java
 - 1: src/main/java/dev/sober/modules/AutoLog.java
 - 1: src/main/java/dev/sober/modules/FakePay.java
 - 1: src/main/java/dev/sober/gui/Avatars.java

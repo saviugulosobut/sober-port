@@ -17,7 +17,7 @@ abstract class Outfit {
       cancellable = true
    )
    private void sober$wear(CallbackInfoReturnable<SkinTextures> var1) {
-      if (this == MinecraftClient.getInstance().player) {
+      if ((Object)this == MinecraftClient.getInstance().player) {
          Username.equip(var1);
       }
    }

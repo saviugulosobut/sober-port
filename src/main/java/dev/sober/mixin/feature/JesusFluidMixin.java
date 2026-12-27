@@ -19,7 +19,7 @@ public abstract class JesusFluidMixin {
          return true;
       } else {
          Jesus jesus = Jesus.active;
-         return jesus != null && this == MinecraftClient.getInstance().player ? jesus.canWalkOnFluid(fluidState) : false;
+         return jesus != null && (Object)this == MinecraftClient.getInstance().player ? jesus.canWalkOnFluid(fluidState) : false;
       }
    }
 }

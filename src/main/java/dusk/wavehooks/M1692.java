@@ -23,7 +23,7 @@ public abstract class M1692 {
    )
    private void sober$shockwaveLand(double var1, boolean var3, BlockState var4, BlockPos var5, CallbackInfo var6) {
       if (Wave.SHOCKWAVE.enabled()) {
-         Entity var7 = (Entity)this;
+         Entity var7 = (Entity)(Object)this;
          i.onLand(var7, var7.field_6017);
       }
    }
@@ -34,7 +34,7 @@ public abstract class M1692 {
    )
    private void sober$shockwaveStep(BlockPos var1, BlockState var2, CallbackInfo var3) {
       if (Wave.SHOCKWAVE.enabled()) {
-         i.onStep((Entity)this);
+         i.onStep((Entity)(Object)this);
       }
    }
 }

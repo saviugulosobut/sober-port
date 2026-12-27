@@ -18,6 +18,6 @@ public abstract class SpeedMixin {
    )
    private Vec3d sober$speedMove(Vec3d movement, @Local(argsOnly = true) MovementType type) {
       Speed speed = Speed.active;
-      return speed != null && type == MovementType.SELF ? speed.onSelfMove((ClientPlayerEntity)this, movement) : movement;
+      return speed != null && type == MovementType.SELF ? speed.onSelfMove((ClientPlayerEntity)(Object)this, movement) : movement;
    }
 }

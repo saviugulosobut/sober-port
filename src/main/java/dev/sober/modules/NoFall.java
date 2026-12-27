@@ -20,7 +20,7 @@ public class NoFall extends Module {
          && !player.isOnGround()
          && player.field_6017 > 2.0
          && player.getVelocity().y < 0.0) {
-         player.networkHandler.sendPacket(new OnGroundOnly(true, player.horizontalCollision));
+         player.networkHandler.sendPacket(new OnGroundOnly(true));
       }
    }
 }

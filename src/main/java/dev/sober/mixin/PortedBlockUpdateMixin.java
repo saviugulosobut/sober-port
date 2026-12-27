@@ -16,7 +16,7 @@ public abstract class PortedBlockUpdateMixin {
       at = {@At("HEAD")}
    )
    private void sober$onBlockUpdate(BlockPos pos, BlockState state, int flags, CallbackInfo ci) {
-      BlockState var5 = ((ClientWorld)this).getBlockState(pos);
+      BlockState var5 = ((ClientWorld)(Object)this).getBlockState(pos);
       if (var5 != state) {
          BaseFindingPort.onBlockUpdate(pos.toImmutable(), var5, state);
       }

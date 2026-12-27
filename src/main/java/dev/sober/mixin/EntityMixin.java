@@ -17,7 +17,7 @@ public class EntityMixin {
       cancellable = true
    )
    private void sober$move(MovementType type, Vec3d movement, CallbackInfo ci) {
-      if (Boatfly.move((Entity)this, type)) {
+      if (Boatfly.move((Entity)(Object)this, type)) {
          ci.cancel();
       }
    }

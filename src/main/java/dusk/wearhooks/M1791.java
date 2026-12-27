@@ -15,7 +15,7 @@ public abstract class M1791 {
       at = {@At("TAIL")}
    )
    private void soberWear$wingsLayer(Context var1, boolean var2, CallbackInfo var3) {
-      PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
+      PlayerEntityRenderer var4 = (PlayerEntityRenderer)(Object)this;
       ((M1439)var4).soberWear$addLayer(new d(var4));
    }
 }

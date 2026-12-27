@@ -1,4 +1,4 @@
-194 erros no alvo; 1312 linhas de erro no log
+203 erros no alvo; 1244 linhas de erro no log
 
 
 
@@ -326,6 +326,12 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
+src/main/java/dusk/feather/t.java:48: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
+   private t.b action;
+            ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:33: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
+   private static w.a albedo;
+
 src/main/java/dusk/feather/w.java:33: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
    private static w.a albedo;
                    ^
@@ -335,8 +341,8 @@ src/main/java/dusk/feather/w.java:33: error: scoping construct cannot be annotat
 src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
    private static w.a glow;
                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
-      VisualTrio.tick((MinecraftClient)this);
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:180: error: cannot find symbol
+      float var4 = (Vector2f.method_76641(var0) - var2.getMinU()) / (var2.getMaxU() - var2.getMinU());
 
 src/main/java/dusk/air/Format.java:50: error: cannot find symbol
          if (VertexFormatElement.byId(var3) == null) {
@@ -391,6 +397,12 @@ src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
                                                  ^
   symbol:   method name()
   location: class GameProfile
+
+src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
+      return var0.toArray(new float[0][]);
+                         ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:105: error: cannot find symbol
+      return albedo == null ? null : albedo.method_71659();
 
 src/main/java/dusk/feather/w.java:105: error: cannot find symbol
       return albedo == null ? null : albedo.method_71659();
@@ -528,16 +540,4 @@ src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
             class_12075 state = new class_12075();
             ^
   symbol:   class class_12075
-  location: class ShaderOverlay
-
-src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-            class_12075 state = new class_12075();
-                                    ^
-  symbol:   class class_12075
-  location: class ShaderOverlay
-
-src/main/java/dev/sober/util/ShaderOverlay.java:95: error: cannot find symbol
-               projectionBuffer = new class_11286("sober overlay");
-                                      ^
-  symbol:   class class_11286
   location: class ShaderOverlay

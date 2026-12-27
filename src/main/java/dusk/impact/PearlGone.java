@@ -16,7 +16,7 @@ abstract class PearlGone {
       at = {@At("HEAD")}
    )
    private void sober$removed(int var1, RemovalReason var2, CallbackInfo var3) {
-      if (((ClientWorld)this).getEntityById(var1) instanceof EnderPearlEntity var4) {
+      if (((ClientWorld)(Object)this).getEntityById(var1) instanceof EnderPearlEntity var4) {
          Landing.hit(var4, var4.getX(), var4.getY(), var4.getZ(), true);
       }
    }

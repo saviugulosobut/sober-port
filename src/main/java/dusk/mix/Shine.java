@@ -24,7 +24,7 @@ abstract class Shine {
          int var2 = Dusk.mode(0);
          if (var2 >= 0) {
             var1.setReturnValue(
-               GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)this).getItem()).getPath().endsWith("_sword"), (ItemStack)this)
+               GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)(Object)this).getItem()).getPath().endsWith("_sword"), (ItemStack)(Object)this)
             );
          }
       }

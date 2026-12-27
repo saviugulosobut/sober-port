@@ -18,7 +18,7 @@ abstract class FreshBlock {
    )
    private void sober$fresh(BlockPos var1, BlockState var2, BlockState var3, int var4, CallbackInfo var5) {
       if (var2.getBlock() != var3.getBlock() && !var3.isAir()) {
-         Settling.placed((ClientWorld)this, var1.getX(), var1.getY(), var1.getZ());
+         Settling.placed((ClientWorld)(Object)this, var1.getX(), var1.getY(), var1.getZ());
       }
    }
 }

@@ -15,7 +15,7 @@ public abstract class ReachMixin {
       cancellable = true
    )
    private void sober$entityReach(CallbackInfoReturnable<Double> cir) {
-      double extra = Reach.entityExtra((PlayerEntity)this);
+      double extra = Reach.entityExtra((PlayerEntity)(Object)this);
       if (extra > 0.0) {
          cir.setReturnValue(cir.getReturnValueD() + extra);
       }
@@ -27,7 +27,7 @@ public abstract class ReachMixin {
       cancellable = true
    )
    private void sober$blockReach(CallbackInfoReturnable<Double> cir) {
-      double extra = Reach.blockExtra((PlayerEntity)this);
+      double extra = Reach.blockExtra((PlayerEntity)(Object)this);
       if (extra > 0.0) {
          cir.setReturnValue(cir.getReturnValueD() + extra);
       }

@@ -30,7 +30,7 @@ public abstract class JesusEntityMixin {
    @Unique
    private void sober$jesusMarkBubbleColumn() {
       Jesus jesus = Jesus.active;
-      if (jesus != null && this == MinecraftClient.getInstance().player) {
+      if (jesus != null && (Object)this == MinecraftClient.getInstance().player) {
          jesus.markInBubbleColumn();
       }
    }

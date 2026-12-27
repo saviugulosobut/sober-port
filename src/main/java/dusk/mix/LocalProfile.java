@@ -19,7 +19,7 @@ abstract class LocalProfile {
    )
    private void sober$profile(CallbackInfoReturnable<SkinTextures> var1) {
       ClientPlayerEntity var2 = MinecraftClient.getInstance().player;
-      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
+      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)(Object)this).getProfile().id())) {
          Username.equip(var1);
       }
    }

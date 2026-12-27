@@ -1155,9 +1155,6 @@ import net.minecraft.class_11228;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
    private static w.a glow;
                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
-      VisualTrio.tick((MinecraftClient)this);
-                                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:180: error: cannot find symbol
       float var4 = (Vector2f.method_76641(var0) - var2.getMinU()) / (var2.getMaxU() - var2.getMinU());
                             ^
@@ -1433,22 +1430,15 @@ import net.minecraft.class_11228;
   symbol:   method comp_1626()
   location: variable var7 of type SkinTextures
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
-      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
+      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)(Object)this).getProfile().id())) {
                                                ^
   symbol:   method id()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: incompatible types: LocalProfile cannot be converted to PlayerListEntry
-      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
-                                                                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Outfit.java:20: error: incomparable types: Outfit and ClientPlayerEntity
-      if (this == MinecraftClient.getInstance().player) {
-               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Shine.java:27: error: incompatible types: Shine cannot be converted to ItemStack
-               GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)this).getItem()).getPath().endsWith("_sword"), (ItemStack)this)
-                                                                                             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Shine.java:27: error: incompatible types: Shine cannot be converted to ItemStack
-               GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)this).getItem()).getPath().endsWith("_sword"), (ItemStack)this)
-                                                                                                                                                       ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
+      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)(Object)this).getProfile().id())) {
+                                                                                                        ^
+  symbol:   method id()
+  location: class GameProfile
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
          class_10017 var4 = (class_10017)var3.getReturnValue();
          ^
@@ -1527,9 +1517,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                 ^
   symbol:   method byId(int)
   location: class VertexFormatElement
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/FreshBlock.java:21: error: incompatible types: FreshBlock cannot be converted to ClientWorld
-         Settling.placed((ClientWorld)this, var1.getX(), var1.getY(), var1.getZ());
-                                      ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/SnowBlast.java:22: error: cannot find symbol
          Vec3d var3 = var1.comp_2883();
                           ^
@@ -1586,12 +1573,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   method name()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/impact/PearlHit.java:20: error: incompatible types: PearlHit cannot be converted to EnderPearlEntity
-      Landing.hit((EnderPearlEntity)this, var3.getX(), var3.getY(), var3.getZ(), false);
-                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/impact/PearlGone.java:19: error: incompatible types: PearlGone cannot be converted to ClientWorld
-      if (((ClientWorld)this).getEntityById(var1) instanceof EnderPearlEntity var4) {
-                        ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/KeyboardInputMixin.java:23: error: cannot find symbol
          this.field_54155 = var2.frozenInput();
              ^
@@ -1600,9 +1581,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
          this.field_55868 = Vec2f.ZERO;
              ^
   symbol: variable field_55868
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/EntityLookMixin.java:23: error: incomparable types: EntityLookMixin and ClientPlayerEntity
-      if (this == MinecraftClient.getInstance().player) {
-               ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
       s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
@@ -1692,34 +1670,19 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                          ^
   symbol:   method comp_4594()
   location: variable var1 of type ExplosionS2CPacket
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:26: error: incompatible types: M1692 cannot be converted to Entity
-         Entity var7 = (Entity)this;
-                               ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:27: error: cannot find symbol
          i.onLand(var7, var7.field_6017);
                             ^
   symbol:   variable field_6017
   location: variable var7 of type Entity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:37: error: incompatible types: M1692 cannot be converted to Entity
-         i.onStep((Entity)this);
-                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/GlintFilter.java:34: error: cannot find symbol
                || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
                                                    ^
   symbol:   method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
   location: variable var1 of type ItemStack
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:18: error: incompatible types: Steps cannot be converted to PlayerEntityModel
-      Dance.pose((PlayerEntityModel)this, var1);
-                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:18: error: incompatible types: M1791 cannot be converted to PlayerEntityRenderer
-      PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
-                                                        ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
       ((M1439)var4).soberWear$addLayer(new d(var4));
                                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:18: error: incompatible types: M1423 cannot be converted to PlayerEntityRenderer
-      PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
-                                                        ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
       ((M1439)var4).soberWear$addLayer(new x(var4));
                                              ^
@@ -2128,18 +2091,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                    ^
   symbol:   method method_63680()
   location: class Item
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Criticals.java:33: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-         player.networkHandler.sendPacket(new PositionAndOnGround(x, y + 0.0625, z, false, player.horizontalCollision));
-                                          ^
-  required: double,double,double,boolean
-  found:    double,double,double,boolean,boolean
-  reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Criticals.java:34: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-         player.networkHandler.sendPacket(new PositionAndOnGround(x, y, z, false, player.horizontalCollision));
-                                          ^
-  required: double,double,double,boolean
-  found:    double,double,double,boolean,boolean
-  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Boatfly.java:76: error: cannot find symbol
          return fly != null && fly.isActive() ? mc.player.getVehicle() instanceof class_10255 || fly.allVehicles.get() : false;
                                                                                   ^
@@ -2223,12 +2174,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                   ^
   symbol:   variable field_6017
   location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NoFall.java:23: error: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
-         player.networkHandler.sendPacket(new OnGroundOnly(true, player.horizontalCollision));
-                                          ^
-  required: boolean
-  found:    boolean,boolean
-  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:61: error: cannot find symbol
             if (crosshair.getType() == Type.ENTITY && player.interact(((EntityHitResult)crosshair).getEntity(), Hand.MAIN_HAND) != ActionResult.field_5811) {
                                                                                                                                                ^
@@ -2239,18 +2184,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                   ^
   symbol:   variable field_5811
   location: class ActionResult
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:98: error: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
-                  player.networkHandler.sendPacket(new OnGroundOnly(true, true));
-                                                   ^
-  required: boolean
-  found:    boolean,boolean
-  reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:101: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-               player.networkHandler.sendPacket(new PositionAndOnGround(newPos.x, newPos.y, newPos.z, true, true));
-                                                ^
-  required: double,double,double,boolean
-  found:    double,double,double,boolean,boolean
-  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:122: error: cannot find symbol
       EntityHitResult entityHit = ProjectileUtil.raycast(player, eye, end, searchBox, EntityPredicates.field_52443, reachSq);
                                                                                                       ^
@@ -2384,12 +2317,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                        ^
   symbol:   method name()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/KillAura.java:119: error: constructor LookAndOnGround in class LookAndOnGround cannot be applied to given types;
-      player.networkHandler.sendPacket(new LookAndOnGround(player.getYaw(), player.getPitch(), player.isOnGround(), player.horizontalCollision));
-                                       ^
-  required: float,float,boolean
-  found:    float,float,boolean,boolean
-  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:40: error: cannot find symbol
             if (noclip != null && entity instanceof class_10255 boat) {
                                                     ^
@@ -2945,15 +2872,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                               ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java:18: error: incompatible types: ClientPlayerEntityMixin cannot be converted to ClientPlayerEntity
-         ((ClientPlayerEntity)this).noClip = true;
-                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/EntityMixin.java:20: error: incompatible types: EntityMixin cannot be converted to Entity
-      if (Boatfly.move((Entity)this, type)) {
-                               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:21: error: incompatible types: SneakInputMixin cannot be converted to Input
-         Input input = (Input)this;
-                              ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
          class_10185 keys = input.field_54155;
          ^
@@ -2974,27 +2892,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                     ^
   symbol:   class class_10185
   location: class SneakInputMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:43: error: incomparable types: FlyEntityMixin and ClientPlayerEntity
-      return Fly.active != null && this == MinecraftClient.getInstance().player;
-                                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ReachMixin.java:18: error: incompatible types: ReachMixin cannot be converted to PlayerEntity
-      double extra = Reach.entityExtra((PlayerEntity)this);
-                                                     ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ReachMixin.java:30: error: incompatible types: ReachMixin cannot be converted to PlayerEntity
-      double extra = Reach.blockExtra((PlayerEntity)this);
-                                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java:22: error: incomparable types: JesusFluidMixin and ClientPlayerEntity
-         return jesus != null && this == MinecraftClient.getInstance().player ? jesus.canWalkOnFluid(fluidState) : false;
-                                      ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java:24: error: incomparable types: ElytraFlyMixin and ClientPlayerEntity
-         return this == player && mc.isOnThread() ? module.modifyFallFlying(player, original) : original;
-                     ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:22: error: incomparable types: PlayerAttackMixin and ClientPlayerEntity
-      if (this == MinecraftClient.getInstance().player) {
-               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:37: error: incomparable types: PlayerAttackMixin and ClientPlayerEntity
-         if (player != null && this == player) {
-                                    ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:18: error: cannot find symbol
          class_10255 boat = (class_10255)this;
          ^
@@ -3030,15 +2927,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                         ^
   symbol:   method comp_2884()
   location: variable packet of type ExplosionS2CPacket
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlEntityMixin.java:19: error: incompatible types: EntityControlEntityMixin cannot be converted to Entity
-      return !EntityControlVehicleHook.anyActive ? movement : EntityControlVehicleHook.onEntityMove((Entity)this, type, movement);
-                                                                                                            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusEntityMixin.java:33: error: incomparable types: JesusEntityMixin and ClientPlayerEntity
-      if (jesus != null && this == MinecraftClient.getInstance().player) {
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SpeedMixin.java:21: error: incompatible types: SpeedMixin cannot be converted to ClientPlayerEntity
-      return speed != null && type == MovementType.SELF ? speed.onSelfMove((ClientPlayerEntity)this, movement) : movement;
-                                                                                               ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
       class_12181 capture = ShaderOverlay.capture();
       ^
@@ -3054,12 +2942,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                          ^
   symbol:   variable field_60101
   location: class FogType
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java:19: error: incompatible types: PortedBlockUpdateMixin cannot be converted to ClientWorld
-      BlockState var5 = ((ClientWorld)this).getBlockState(pos);
-                                      ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/TickEventsMixin.java:32: error: incompatible types: TickEventsMixin cannot be converted to MinecraftClient
-      Addons.tick((MinecraftClient)this);
-                                   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
          class_10185 input = this.field_54155;
          ^
@@ -3083,10 +2965,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-656 errors
+622 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798408742798.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798409208627.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -3094,30 +2976,6 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Outfit.java:20: error: incomparable types: Outfit and ClientPlayerEntity
-        if (this == MinecraftClient.getInstance().player) {
-                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/EntityLookMixin.java:23: error: incomparable types: EntityLookMixin and ClientPlayerEntity
-        if (this == MinecraftClient.getInstance().player) {
-                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:43: error: incomparable types: FlyEntityMixin and ClientPlayerEntity
-        return Fly.active != null && this == MinecraftClient.getInstance().player;
-                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java:22: error: incomparable types: JesusFluidMixin and ClientPlayerEntity
-           return jesus != null && this == MinecraftClient.getInstance().player ? jesus.canWalkOnFluid(fluidState) : false;
-                                        ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java:24: error: incomparable types: ElytraFlyMixin and ClientPlayerEntity
-           return this == player && mc.isOnThread() ? module.modifyFallFlying(player, original) : original;
-                       ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:22: error: incomparable types: PlayerAttackMixin and ClientPlayerEntity
-        if (this == MinecraftClient.getInstance().player) {
-                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:37: error: incomparable types: PlayerAttackMixin and ClientPlayerEntity
-           if (player != null && this == player) {
-                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusEntityMixin.java:33: error: incomparable types: JesusEntityMixin and ClientPlayerEntity
-        if (jesus != null && this == MinecraftClient.getInstance().player) {
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/NvgCanvas.java:308: error: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
         this.texture = new NativeImageBackedTexture(() -> "sober " + this.label, this.image);
                        ^
@@ -3149,9 +3007,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
         this.context.scissorStack.pop();
                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
-        VisualTrio.tick((MinecraftClient)this);
-                                         ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:259: error: incompatible types: Object cannot be converted to BakedQuad
               for (BakedQuad var5 : var2) {
                                     ^
@@ -3163,48 +3018,15 @@ Execution failed for task ':compileJava'.
     where U,T are type-variables:
       U extends Object declared in method <U>completedFuture(U)
       T extends Object declared in method <T>empty()
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: incompatible types: LocalProfile cannot be converted to PlayerListEntry
-        if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
-                                                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Shine.java:27: error: incompatible types: Shine cannot be converted to ItemStack
-                 GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)this).getItem()).getPath().endsWith("_sword"), (ItemStack)this)
-                                                                                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Shine.java:27: error: incompatible types: Shine cannot be converted to ItemStack
-                 GlintFilter.allow(var2 == 0 || var2 == 1 && Registries.ITEM.getId(((ItemStack)this).getItem()).getPath().endsWith("_sword"), (ItemStack)this)
-                                                                                                                                                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/FreshBlock.java:21: error: incompatible types: FreshBlock cannot be converted to ClientWorld
-           Settling.placed((ClientWorld)this, var1.getX(), var1.getY(), var1.getZ());
-                                        ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
      private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/impact/PearlHit.java:20: error: incompatible types: PearlHit cannot be converted to EnderPearlEntity
-        Landing.hit((EnderPearlEntity)this, var3.getX(), var3.getY(), var3.getZ(), false);
-                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/impact/PearlGone.java:19: error: incompatible types: PearlGone cannot be converted to ClientWorld
-        if (((ClientWorld)this).getEntityById(var1) instanceof EnderPearlEntity var4) {
-                          ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
         return var0.toArray(new float[0][]);
                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:26: error: incompatible types: M1692 cannot be converted to Entity
-           Entity var7 = (Entity)this;
-                                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:37: error: incompatible types: M1692 cannot be converted to Entity
-           i.onStep((Entity)this);
-                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:18: error: incompatible types: Steps cannot be converted to PlayerEntityModel
-        Dance.pose((PlayerEntityModel)this, var1);
-                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:18: error: incompatible types: M1791 cannot be converted to PlayerEntityRenderer
-        PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
-                                                          ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
         ((M1439)var4).soberWear$addLayer(new d(var4));
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:18: error: incompatible types: M1423 cannot be converted to PlayerEntityRenderer
-        PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
-                                                          ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
         ((M1439)var4).soberWear$addLayer(new x(var4));
                                                ^
@@ -3301,33 +3123,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:340: error: incompatible types: Object cannot be converted to String
            for (String var16 : var8) {
                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerEntityMixin.java:18: error: incompatible types: ClientPlayerEntityMixin cannot be converted to ClientPlayerEntity
-           ((ClientPlayerEntity)this).noClip = true;
-                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/EntityMixin.java:20: error: incompatible types: EntityMixin cannot be converted to Entity
-        if (Boatfly.move((Entity)this, type)) {
-                                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:21: error: incompatible types: SneakInputMixin cannot be converted to Input
-           Input input = (Input)this;
-                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ReachMixin.java:18: error: incompatible types: ReachMixin cannot be converted to PlayerEntity
-        double extra = Reach.entityExtra((PlayerEntity)this);
-                                                       ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ReachMixin.java:30: error: incompatible types: ReachMixin cannot be converted to PlayerEntity
-        double extra = Reach.blockExtra((PlayerEntity)this);
-                                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlEntityMixin.java:19: error: incompatible types: EntityControlEntityMixin cannot be converted to Entity
-        return !EntityControlVehicleHook.anyActive ? movement : EntityControlVehicleHook.onEntityMove((Entity)this, type, movement);
-                                                                                                              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SpeedMixin.java:21: error: incompatible types: SpeedMixin cannot be converted to ClientPlayerEntity
-        return speed != null && type == MovementType.SELF ? speed.onSelfMove((ClientPlayerEntity)this, movement) : movement;
-                                                                                                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java:19: error: incompatible types: PortedBlockUpdateMixin cannot be converted to ClientWorld
-        BlockState var5 = ((ClientWorld)this).getBlockState(pos);
-                                        ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/TickEventsMixin.java:32: error: incompatible types: TickEventsMixin cannot be converted to MinecraftClient
-        Addons.tick((MinecraftClient)this);
-                                     ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: cannot find symbol
   public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                ^
@@ -3427,42 +3222,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1817: error: <null> cannot be dereferenced
                     boolean var13 = var12 != null && false && (Boolean)null.get();
                                                                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Criticals.java:33: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-           player.networkHandler.sendPacket(new PositionAndOnGround(x, y + 0.0625, z, false, player.horizontalCollision));
-                                            ^
-    required: double,double,double,boolean
-    found:    double,double,double,boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Criticals.java:34: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-           player.networkHandler.sendPacket(new PositionAndOnGround(x, y, z, false, player.horizontalCollision));
-                                            ^
-    required: double,double,double,boolean
-    found:    double,double,double,boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NoFall.java:23: error: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
-           player.networkHandler.sendPacket(new OnGroundOnly(true, player.horizontalCollision));
-                                            ^
-    required: boolean
-    found:    boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:98: error: constructor OnGroundOnly in class OnGroundOnly cannot be applied to given types;
-                    player.networkHandler.sendPacket(new OnGroundOnly(true, true));
-                                                     ^
-    required: boolean
-    found:    boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:101: error: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
-                 player.networkHandler.sendPacket(new PositionAndOnGround(newPos.x, newPos.y, newPos.z, true, true));
-                                                  ^
-    required: double,double,double,boolean
-    found:    double,double,double,boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/KillAura.java:119: error: constructor LookAndOnGround in class LookAndOnGround cannot be applied to given types;
-        player.networkHandler.sendPacket(new LookAndOnGround(player.getYaw(), player.getPitch(), player.isOnGround(), player.horizontalCollision));
-                                         ^
-    required: float,float,boolean
-    found:    float,float,boolean,boolean
-    reason: actual and formal argument lists differ in length
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1818: error: constructor ChatScreen in class ChatScreen cannot be applied to given types;
                     this.client.setScreen(new ChatScreen("", false));
                                           ^
@@ -3716,8 +3475,13 @@ Execution failed for task ':compileJava'.
     symbol:   method comp_1626()
     location: variable var7 of type SkinTextures
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
-        if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
+        if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)(Object)this).getProfile().id())) {
                                                  ^
+    symbol:   method id()
+    location: class GameProfile
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
+        if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)(Object)this).getProfile().id())) {
+                                                                                                          ^
     symbol:   method id()
     location: class GameProfile
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
@@ -6171,11 +5935,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  656 errors
+  622 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 25s
+BUILD FAILED in 34s
 1 actionable task: 1 executed

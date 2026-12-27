@@ -17,6 +17,6 @@ abstract class PearlHit {
    )
    private void sober$hit(HitResult var1, CallbackInfo var2) {
       Vec3d var3 = var1.getPos();
-      Landing.hit((EnderPearlEntity)this, var3.getX(), var3.getY(), var3.getZ(), false);
+      Landing.hit((EnderPearlEntity)(Object)this, var3.getX(), var3.getY(), var3.getZ(), false);
    }
 }

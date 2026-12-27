@@ -116,7 +116,7 @@ public class KillAura extends Module {
       float pitch = (float)(-Math.toDegrees(Math.atan2(dy, Math.sqrt(dx * dx + dz * dz))));
       player.setYaw(player.getYaw() + MathHelper.wrapDegrees(yaw - player.getYaw()));
       player.setPitch(MathHelper.clamp(pitch, -90.0F, 90.0F));
-      player.networkHandler.sendPacket(new LookAndOnGround(player.getYaw(), player.getPitch(), player.isOnGround(), player.horizontalCollision));
+      player.networkHandler.sendPacket(new LookAndOnGround(player.getYaw(), player.getPitch(), player.isOnGround()));
    }
 
    @Override

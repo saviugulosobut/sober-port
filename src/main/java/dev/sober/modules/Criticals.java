@@ -30,8 +30,8 @@ public class Criticals extends Module {
          double x = player.getX();
          double y = player.getY();
          double z = player.getZ();
-         player.networkHandler.sendPacket(new PositionAndOnGround(x, y + 0.0625, z, false, player.horizontalCollision));
-         player.networkHandler.sendPacket(new PositionAndOnGround(x, y, z, false, player.horizontalCollision));
+         player.networkHandler.sendPacket(new PositionAndOnGround(x, y + 0.0625, z, false));
+         player.networkHandler.sendPacket(new PositionAndOnGround(x, y, z, false));
       }
    }
 }

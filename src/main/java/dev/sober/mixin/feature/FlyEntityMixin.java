@@ -40,6 +40,6 @@ public abstract class FlyEntityMixin {
 
    @Unique
    private boolean sober$flyAffects() {
-      return Fly.active != null && this == MinecraftClient.getInstance().player;
+      return Fly.active != null && (Object)this == MinecraftClient.getInstance().player;
    }
 }

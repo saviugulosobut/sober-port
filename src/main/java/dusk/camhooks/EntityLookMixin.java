@@ -20,7 +20,7 @@ public abstract class EntityLookMixin {
       require = 0
    )
    private void sober$cameraLook(double var1, double var3, CallbackInfo var5) {
-      if (this == MinecraftClient.getInstance().player) {
+      if ((Object)this == MinecraftClient.getInstance().player) {
          Freecam var6 = (Freecam)Cameras.lookup(SoberClient.MODULES, Freecam.class);
          if (var6 != null && var6.isActive()) {
             var6.turn(var1, var3);

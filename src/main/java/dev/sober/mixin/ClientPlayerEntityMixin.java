@@ -15,7 +15,7 @@ public class ClientPlayerEntityMixin {
    )
    private void sober$phase(CallbackInfo ci) {
       if (Boatfly.phasing()) {
-         ((ClientPlayerEntity)this).noClip = true;
+         ((ClientPlayerEntity)(Object)this).noClip = true;
       }
    }
 }

@@ -29,7 +29,7 @@ public abstract class TickEventsMixin {
       require = 0
    )
    private void sober$tickEnd(CallbackInfo ci) {
-      Addons.tick((MinecraftClient)this);
+      Addons.tick((MinecraftClient)(Object)this);
       TickEvent.dispatchPost();
    }
 }

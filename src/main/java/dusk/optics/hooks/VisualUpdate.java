@@ -15,6 +15,6 @@ abstract class VisualUpdate {
       remap = false
    )
    private void sober$updateOptics(CallbackInfo var1) {
-      VisualTrio.tick((MinecraftClient)this);
+      VisualTrio.tick((MinecraftClient)(Object)this);
    }
 }

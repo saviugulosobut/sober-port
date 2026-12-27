@@ -19,7 +19,7 @@ public abstract class PlayerAttackMixin {
       at = {@At("HEAD")}
    )
    private void sober$onAttack(Entity target, CallbackInfo ci) {
-      if (this == MinecraftClient.getInstance().player) {
+      if ((Object)this == MinecraftClient.getInstance().player) {
          PlayerAttackEntityEvent.dispatch(target);
       }
    }
@@ -34,7 +34,7 @@ public abstract class PlayerAttackMixin {
          return original;
       } else {
          ClientPlayerEntity player = MinecraftClient.getInstance().player;
-         if (player != null && this == player) {
+         if (player != null && (Object)this == player) {
             float override = fly.getOffGroundSpeed(player);
             return override != -1.0F ? override : original;
          } else {

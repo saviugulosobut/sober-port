@@ -95,10 +95,10 @@ public final class ClickTp extends BusModule {
                }
 
                for (int i = 0; i < packetsRequired; i++) {
-                  player.networkHandler.sendPacket(new OnGroundOnly(true, true));
+                  player.networkHandler.sendPacket(new OnGroundOnly(true));
                }
 
-               player.networkHandler.sendPacket(new PositionAndOnGround(newPos.x, newPos.y, newPos.z, true, true));
+               player.networkHandler.sendPacket(new PositionAndOnGround(newPos.x, newPos.y, newPos.z, true));
                player.setPosition(newPos);
             }
          }

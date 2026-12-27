@@ -15,7 +15,7 @@ public abstract class M1423 {
       at = {@At("TAIL")}
    )
    private void soberWear$christmasHatLayer(Context var1, boolean var2, CallbackInfo var3) {
-      PlayerEntityRenderer var4 = (PlayerEntityRenderer)this;
+      PlayerEntityRenderer var4 = (PlayerEntityRenderer)(Object)this;
       ((M1439)var4).soberWear$addLayer(new x(var4));
    }
 }

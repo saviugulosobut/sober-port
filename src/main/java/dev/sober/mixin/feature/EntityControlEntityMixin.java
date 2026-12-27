@@ -16,6 +16,6 @@ public abstract class EntityControlEntityMixin {
       argsOnly = true
    )
    private Vec3d sober$entityControlVehicleMove(Vec3d movement, MovementType type) {
-      return !EntityControlVehicleHook.anyActive ? movement : EntityControlVehicleHook.onEntityMove((Entity)this, type, movement);
+      return !EntityControlVehicleHook.anyActive ? movement : EntityControlVehicleHook.onEntityMove((Entity)(Object)this, type, movement);
    }
 }

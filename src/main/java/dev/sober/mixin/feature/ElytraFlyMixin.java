@@ -21,7 +21,7 @@ public abstract class ElytraFlyMixin {
       } else {
          MinecraftClient mc = MinecraftClient.getInstance();
          ClientPlayerEntity player = mc.player;
-         return this == player && mc.isOnThread() ? module.modifyFallFlying(player, original) : original;
+         return (Object)this == player && mc.isOnThread() ? module.modifyFallFlying(player, original) : original;
       }
    }
 }
