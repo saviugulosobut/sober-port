@@ -1,12 +1,11 @@
 package dusk.cord.input;
 
 import dusk.toys.ToyRenderer;
-import net.minecraft.class_10042;
-import net.minecraft.class_10055;
-import net.minecraft.class_11659;
-import net.minecraft.class_12075;
+import net.minecraft.client.network.AbstractClientPlayerEntity;
+import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.render.entity.LivingEntityRenderer;
 import net.minecraft.client.util.math.MatrixStack;
+import net.minecraft.entity.LivingEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -15,12 +14,12 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin({LivingEntityRenderer.class})
 public abstract class ToyHook {
    @Inject(
-      method = {"method_4054(Lnet/minecraft/class_10042;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"},
+      method = {"render(Lnet/minecraft/entity/LivingEntity;FFLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V"},
       at = {@At("HEAD")},
       cancellable = true
    )
-   private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-      if (state instanceof class_10055 a && ToyRenderer.submit(a, pose, nodes)) {
+   private void sober$toy(LivingEntity entity, float yaw, float delta, MatrixStack pose, VertexConsumerProvider buffers, int light, CallbackInfo ci) {
+      if (entity instanceof AbstractClientPlayerEntity player && ToyRenderer.submit(player, delta, pose, buffers, light)) {
          ci.cancel();
       }
    }
