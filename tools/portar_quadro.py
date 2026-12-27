@@ -1,4 +1,4 @@
-# Troca os tipos do framegraph pelas classes de dev/sober/compat/quadro (pode rodar varias vezes)
+# Framegraph, atributos de ambiente e vetores da camera na 1.21.1 (pode rodar varias vezes)
 import pathlib
 import re
 
@@ -8,6 +8,17 @@ TIPOS = {
     'class_9925': 'Alca',
     'class_9960': 'Alvos',
 }
+ATRIBUTOS = {
+    'field_63742': 'neblina',
+    'field_63746': 'ceu',
+    'field_64340': 'anguloDoSol',
+    'field_64346': 'luzDoCeu',
+}
+CAMERA = {
+    'method_19335': 'getHorizontalPlane',
+    'method_19336': 'getVerticalPlane',
+    'method_35689': 'getDiagonalPlane',
+}
 
 for arq in pathlib.Path('src/main/java').rglob('*.java'):
     if 'dev/sober/compat' in arq.as_posix():
@@ -16,5 +27,18 @@ for arq in pathlib.Path('src/main/java').rglob('*.java'):
     for antigo, novo in TIPOS.items():
         f = f.replace(f'import net.minecraft.{antigo};', f'import dev.sober.compat.quadro.{novo};')
         f = re.sub(rf'\b{antigo}\b', novo, f)
+
+    for campo, nome in ATRIBUTOS.items():
+        f = re.sub(
+            rf'\b\w+\.method_75756\(\)\.method_75689\(class_12206\.{campo}, ',
+            f'dev.sober.compat.quadro.Ambiente.{nome}(',
+            f,
+        )
+    if not re.search(r'\bclass_12206\.', f):
+        f = f.replace('import net.minecraft.class_12206;\n', '')
+
+    for antigo, novo in CAMERA.items():
+        f = f.replace(f'.{antigo}()', f'.{novo}()')
+
     if f != original:
         arq.write_text(f, encoding='utf-8')
