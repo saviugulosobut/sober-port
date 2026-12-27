@@ -1,3 +1,5 @@
+src/main/resources/assets/sober/shaders/core/ceu.fsh
+src/main/resources/assets/sober/shaders/core/ceu.vsh
 src/main/resources/assets/sober/shaders/core/glass_entity.fsh
 src/main/resources/assets/sober/shaders/core/glass_entity.vsh
 src/main/resources/assets/sober/shaders/core/liquid_glass.fsh
