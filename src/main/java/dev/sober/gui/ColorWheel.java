@@ -1,7 +1,6 @@
 package dev.sober.gui;
 
 import dev.sober.render.Color;
-import net.minecraft.class_10799;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.texture.NativeImage;
 import net.minecraft.util.Identifier;

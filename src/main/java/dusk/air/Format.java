@@ -1,18 +1,18 @@
 package dusk.air;
 
-import com.mojang.blaze3d.vertex.VertexFormat;
-import com.mojang.blaze3d.vertex.VertexFormatElement;
-import com.mojang.blaze3d.vertex.VertexFormatElement.Type;
-import com.mojang.blaze3d.vertex.VertexFormatElement.Usage;
+import net.minecraft.client.render.VertexFormat;
+import net.minecraft.client.render.VertexFormatElement;
+import net.minecraft.client.render.VertexFormatElement.ComponentType;
+import net.minecraft.client.render.VertexFormatElement.Usage;
 
 public final class Format {
-   public static final VertexFormatElement POS_LOCAL = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement UV_SIZE = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement RADII = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement PARAMS = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement CLIP = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement EXTRA = allocate(Type.FLOAT, Usage.GENERIC, 4);
-   public static final VertexFormatElement COLOR2 = allocate(Type.UBYTE, Usage.COLOR, 4);
+   public static final VertexFormatElement POS_LOCAL = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement UV_SIZE = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement RADII = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement PARAMS = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement CLIP = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement EXTRA = allocate(ComponentType.FLOAT, Usage.GENERIC, 4);
+   public static final VertexFormatElement COLOR2 = allocate(ComponentType.UBYTE, Usage.COLOR, 4);
    public static final VertexFormat UI = VertexFormat.builder()
       .add("PosLocal", POS_LOCAL)
       .add("UvSize", UV_SIZE)
@@ -23,7 +23,7 @@ public final class Format {
       .add("Color", VertexFormatElement.COLOR)
       .add("Color2", COLOR2)
       .build();
-   public static final int VERTEX_SIZE = UI.getVertexSize();
+   public static final int VERTEX_SIZE = UI.getVertexSizeByte();
    public static final int QUAD_SIZE = VERTEX_SIZE * 4;
    public static final VertexFormat AMBIENCE = VertexFormat.builder()
       .add("Center", POS_LOCAL)
@@ -32,7 +32,7 @@ public final class Format {
       .add("Color", VertexFormatElement.COLOR)
       .add("Color2", COLOR2)
       .build();
-   public static final int AMBIENCE_VERTEX_SIZE = AMBIENCE.getVertexSize();
+   public static final int AMBIENCE_VERTEX_SIZE = AMBIENCE.getVertexSizeByte();
    public static final int OFF_POS_LOCAL = 0;
    public static final int OFF_UV_SIZE = 16;
    public static final int OFF_RADII = 32;
@@ -45,7 +45,7 @@ public final class Format {
    private Format() {
    }
 
-   private static VertexFormatElement allocate(Type var0, Usage var1, int var2) {
+   private static VertexFormatElement allocate(ComponentType var0, Usage var1, int var2) {
       for (int var3 = 31; var3 > 6; var3--) {
          if (VertexFormatElement.byId(var3) == null) {
             return VertexFormatElement.register(var3, 0, var0, var1, var2);

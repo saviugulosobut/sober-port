@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 1103 em 201 arquivos
+Erros: 1006 em 192 arquivos
 
 ## Simbolos ausentes
 
@@ -10,7 +10,6 @@ Erros: 1103 em 201 arquivos
 - 21: class class_10255
 - 21: method method_73189()
 - 19: method method_71156()
-- 18: class class_10799
 - 18: method method_67532()
 - 18: method method_15374(float)
 - 15: method method_15362(float)
@@ -22,23 +21,18 @@ Erros: 1103 em 201 arquivos
 - 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
 - 11: class class_11721
 - 10: class class_10192
-- 10: variable class_10799
 - 9: class class_9909
 - 9: method method_4873(PositionedSoundInstance)
 - 8: class class_9960
-- 8: class VertexFormatElement
 - 8: class class_12075
 - 8: variable field_54155
 - 7: class class_9925
 - 7: class class_9922
 - 7: variable class_12249
-- 7: variable Type
-- 7: variable Usage
 - 7: variable field_54197
 - 6: class class_9916
 - 6: class class_11473
 - 6: method method_73183()
-- 6: variable field_1575
 - 6: method method_70778(Vec3d)
 - 6: method method_19335()
 - 6: variable field_6017
@@ -60,11 +54,8 @@ Erros: 1103 em 201 arquivos
 - 4: class class_11785
 - 4: class class_11519
 - 4: method comp_1626()
-- 4: method method_68274(int)
-- 4: method method_31924()
-- 4: variable VertexFormatElement
+- 4: variable field_1575
 - 4: method name()
-- 4: method method_25293(RenderPipeline,Identifier,int,int,float,float,int,int,int,int,int,int,int)
 - 4: variable class_12180
 - 4: method method_63680()
 - 3: class class_12249
@@ -77,9 +68,6 @@ Erros: 1103 em 201 arquivos
 - 3: class class_12160
 - 3: method comp_1629()
 - 3: method id()
-- 3: method method_1234(int,int)
-- 3: method getVertexSize()
-- 3: method method_71659()
 - 3: method method_35689()
 - 3: method method_19336()
 - 3: variable field_56974
@@ -95,7 +83,6 @@ Erros: 1103 em 201 arquivos
 - 2: class class_12250
 - 2: class class_11246
 - 2: class class_12206
-- 2: class VertexFormat
 - 2: class class_10042
 - 2: class class_11279
 - 2: class class_10034
@@ -104,10 +91,23 @@ Erros: 1103 em 201 arquivos
 - 2: class class_11791
 - 2: class class_11792
 - 2: class class_11414
+- 2: class class_11426
+- 2: class class_11430
+- 2: class class_11432
+- 2: class class_11434
+- 2: class class_11435
+- 2: class class_11722
+- 2: class class_12175
+- 2: class class_12177
+- 2: class class_12178
+- 2: class class_9848
+- 2: class class_12179
+- 2: class class_12185
+- 2: class class_12181
 
 ## Mensagens
 
-- 853: cannot find symbol
+- 764: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
@@ -116,8 +116,6 @@ Erros: 1103 em 201 arquivos
 - 6: incompatible types: String cannot be converted to int
 - 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
-- 4: package com.mojang.blaze3d.vertex does not exist
-- 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -147,21 +145,21 @@ Erros: 1103 em 201 arquivos
 - 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
 - 2: incompatible types: Object cannot be converted to BakedQuad
 - 2: incompatible types: inference variable U has incompatible bounds
+- 2: incompatible types: LocalProfile cannot be converted to PlayerListEntry
+- 2: incomparable types: Outfit and ClientPlayerEntity
 
 ## Arquivos
 
 - 41: src/main/java/dusk/optics/VisualTrio.java
-- 40: src/main/java/dusk/air/Format.java
 - 40: src/main/java/dev/sober/modules/Dialogs.java
 - 39: src/main/java/dusk/light/w.java
-- 32: src/main/java/dev/sober/gui/DropdownScreen.java
-- 31: src/main/java/dusk/air/u.java
+- 31: src/main/java/dev/sober/gui/DropdownScreen.java
+- 28: src/main/java/dusk/air/u.java
 - 28: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 22: src/main/java/dusk/toys/ToyRenderer.java
 - 22: src/main/java/dev/sober/util/ShaderOverlay.java
 - 20: src/main/java/dusk/air/g.java
-- 18: src/main/java/dusk/Username.java
-- 17: src/main/java/dusk/cord/ClientWidgets.java
+- 17: src/main/java/dusk/Username.java
 - 16: src/main/java/dusk/Plates.java
 - 15: src/main/java/dusk/light/s.java
 - 15: src/main/java/dev/sober/gui/ScWidgets.java
@@ -170,17 +168,13 @@ Erros: 1103 em 201 arquivos
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
-- 11: src/main/java/dusk/Panorama.java
 - 11: src/main/java/dusk/feather/e.java
-- 11: src/main/java/dev/sober/gui/PanelScreen.java
 - 11: src/main/java/dev/sober/gui/BlockPickerScreen.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
+- 10: src/main/java/dev/sober/gui/PanelScreen.java
 - 9: src/main/java/dusk/air/t.java
-- 9: src/main/java/dusk/gifts/Packs.java
-- 9: src/main/java/dusk/light/q.java
-- 9: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 9: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 9: src/main/java/dev/sober/util/FoglessLines.java
 - 9: src/main/java/dev/sober/modules/ClickTp.java
@@ -189,12 +183,12 @@ Erros: 1103 em 201 arquivos
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dusk/cord/CordFinder.java
+- 8: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 8: src/main/java/dev/sober/combat/MaceBomberModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
 - 7: src/main/java/dusk/airhooks/M1788.java
-- 7: src/main/java/dev/sober/gui/MenuKit.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
-- 7: src/main/java/dusk/cord/Gfx.java
+- 7: src/main/java/dusk/cord/ClientWidgets.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
@@ -203,8 +197,10 @@ Erros: 1103 em 201 arquivos
 - 6: src/main/java/dev/sober/util/glyph/GlyphSwarm.java
 - 6: src/main/java/dev/sober/modules/RtpMethod.java
 - 6: src/main/java/dev/sober/modules/ElytraFly.java
+- 6: src/main/java/dev/sober/gui/MenuKit.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
+- 5: src/main/java/dusk/light/q.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
@@ -227,14 +223,12 @@ Erros: 1103 em 201 arquivos
 - 4: src/main/java/dev/sober/util/SeedCarvers.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/gui/RegionMap.java
-- 4: src/main/java/dev/sober/gui/CrispText.java
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/feather/t.java
 - 4: src/main/java/dusk/bridge/BaseFindingPort.java
-- 4: src/main/java/dusk/StreamGlass.java
 - 4: src/main/java/dusk/mix/Shine.java
-- 4: src/main/java/dusk/cord/Liquid.java
+- 4: src/main/java/dusk/cord/Gfx.java
 - 4: src/main/java/dusk/wearhooks/M1791.java
 - 4: src/main/java/dusk/wearhooks/M1423.java
 - 4: src/main/java/dev/sober/modules/NetheriteVisuals.java
@@ -247,15 +241,15 @@ Erros: 1103 em 201 arquivos
 - 4: src/main/java/dev/sober/mixin/feature/ReachMixin.java
 - 4: src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
-- 3: src/main/java/dusk/NvgCanvas.java
 - 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
 - 3: src/main/java/dev/sober/modules/Boatfly.java
 - 3: src/main/java/dev/sober/util/pvp/InputControl.java
 - 3: src/main/java/dev/sober/ClickGuiKey.java
 - 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
 - 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
+- 3: src/main/java/dusk/StreamGlass.java
 - 3: src/main/java/dusk/mix/LocalProfile.java
-- 3: src/main/java/dusk/cord/Shaders.java
+- 3: src/main/java/dusk/cord/Liquid.java
 - 3: src/main/java/dev/sober/modules/PlayerESP.java
 - 3: src/main/java/dev/sober/modules/NoFall.java
 - 3: src/main/java/dev/sober/modules/AuctionHouse.java
@@ -266,6 +260,7 @@ Erros: 1103 em 201 arquivos
 - 3: src/main/java/dev/sober/combat/AnchorMacroModule.java
 - 3: src/main/java/dev/sober/combat/TriggerBotModule.java
 - 3: src/main/java/dev/sober/gui/SdfText.java
+- 3: src/main/java/dev/sober/gui/CrispText.java
 - 3: src/main/java/dev/sober/render/TracerHud.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
@@ -276,7 +271,6 @@ Erros: 1103 em 201 arquivos
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
-- 2: src/main/java/dev/sober/gui/Avatars.java
 - 2: src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
@@ -287,6 +281,7 @@ Erros: 1103 em 201 arquivos
 - 2: src/main/java/dusk/air/o.java
 - 2: src/main/java/dusk/airhooks/FreshBlock.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
+- 2: src/main/java/dusk/cord/Shaders.java
 - 2: src/main/java/dusk/impact/PearlHit.java
 - 2: src/main/java/dusk/impact/PearlGone.java
 - 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
@@ -294,6 +289,7 @@ Erros: 1103 em 201 arquivos
 - 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/BeatsCard.java
+- 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
 - 2: src/main/java/dev/sober/modules/AdvancedFinder.java
 - 2: src/main/java/dev/sober/util/GeodeClock.java
@@ -313,22 +309,16 @@ Erros: 1103 em 201 arquivos
 - 2: src/main/java/dev/sober/mixin/feature/SpeedMixin.java
 - 2: src/main/java/dev/sober/mixin/PortedBlockUpdateMixin.java
 - 2: src/main/java/dev/sober/mixin/TickEventsMixin.java
-- 1: src/main/java/dev/sober/gui/SharpTexture.java
-- 1: src/main/java/dev/sober/gui/SkinTab.java
-- 1: src/main/java/dev/sober/gui/ExactImage.java
-- 1: src/main/java/dev/sober/gui/Icons.java
-- 1: src/main/java/dev/sober/gui/MonoKit.java
-- 1: src/main/java/dev/sober/gui/SoberScreen.java
-- 1: src/main/java/dev/sober/gui/ColorWheel.java
-- 1: src/main/java/dev/sober/gui/ModulePreview.java
 - 1: src/main/java/dev/sober/module/Category.java
 - 1: src/main/java/dusk/Landing.java
 - 1: src/main/java/dusk/bridge/Addons.java
 - 1: src/main/java/dusk/Wardrobe.java
 - 1: src/main/java/dusk/Choreo.java
+- 1: src/main/java/dusk/air/Format.java
 - 1: src/main/java/dusk/cord/input/ClearFog.java
 - 1: src/main/java/dusk/cord/input/PearlHook.java
 - 1: src/main/java/dusk/cord/input/HudClock.java
+- 1: src/main/java/dusk/gifts/Packs.java
 - 1: src/main/java/dusk/GlintFilter.java
 - 1: src/main/java/dusk/Cameras.java
 - 1: src/main/java/dev/sober/module/BusModule.java
@@ -347,6 +337,7 @@ Erros: 1103 em 201 arquivos
 - 1: src/main/java/dev/sober/combat/MaceSwapModule.java
 - 1: src/main/java/dev/sober/combat/InventoryUtils.java
 - 1: src/main/java/dev/sober/util/InvUtil.java
+- 1: src/main/java/dev/sober/gui/Avatars.java
 - 1: src/main/java/dev/sober/gui/ScreenStyle.java
 - 1: src/main/java/dev/sober/gui/WorldLabel.java
 - 1: src/main/java/dev/sober/gui/NamedPresets.java

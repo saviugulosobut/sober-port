@@ -7,7 +7,6 @@ import dusk.LiveGlint;
 import dusk.Username;
 import java.util.HashMap;
 import java.util.Map;
-import net.minecraft.class_10799;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.util.Identifier;
 

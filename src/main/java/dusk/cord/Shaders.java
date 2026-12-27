@@ -145,7 +145,7 @@ public final class Shaders extends Module implements ClientModInitializer {
             if (this.copy == null) {
                this.copy = new SimpleFramebuffer("Lumen scene", target.textureWidth, target.textureHeight, false);
             } else if (this.copy.textureWidth != target.textureWidth || this.copy.textureHeight != target.textureHeight) {
-               this.copy.method_1234(target.textureWidth, target.textureHeight);
+               this.copy.resize(target.textureWidth, target.textureHeight, false);
             }
 
             CommandEncoder encoder = device.createCommandEncoder();

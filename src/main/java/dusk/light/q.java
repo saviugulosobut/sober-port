@@ -96,7 +96,7 @@ final class q {
          if (!this.runs.isEmpty()) {
             GpuDevice var4 = Sistema.getDevice();
             CommandEncoder var5 = var4.createCommandEncoder();
-            int var6 = VertexFormats.POSITION_TEXTURE.getVertexSize();
+            int var6 = VertexFormats.POSITION_TEXTURE.getVertexSizeByte();
             this.ensureBuffer(var4, (long)this.vertices * var6);
             int var7 = 0;
 
@@ -106,7 +106,7 @@ final class q {
             }
 
             IndicesSequenciais var24 = Sistema.getSequentialBuffer(DrawMode.QUADS);
-            GpuBuffer var25 = var24.method_68274(var7 * 6);
+            GpuBuffer var25 = var24.getBuffer(var7 * 6);
             Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
             GpuBufferSlice[] var11 = new GpuBufferSlice[128];
             class_12337[] var12 = new class_12337[this.runs.size()];
@@ -115,7 +115,7 @@ final class q {
                q.e var14 = this.runs.get(var13);
                if (var11[var14.slot] == null) {
                   var11[var14.slot] = Sistema.getDynamicUniforms()
-                     .method_71106(var10, new Vector4f(var14.slot / 255.0F, 0.0F, 0.0F, 1.0F), new Vector3f(), new Matrix4f());
+                     .write(var10, new Vector4f(var14.slot / 255.0F, 0.0F, 0.0F, 1.0F), new Vector3f(), new Matrix4f());
                }
 
                var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
@@ -129,7 +129,7 @@ final class q {
                var26.setPipeline(Pipelines.RADIANCE_MASK);
                Sistema.bindDefaultUniforms(var26);
                var26.setVertexBuffer(0, this.vertexBuffer);
-               var26.setIndexBuffer(var25, var24.method_31924());
+               var26.setIndexBuffer(var25, var24.getIndexType());
 
                for (int var27 = 0; var27 < this.runs.size(); var27++) {
                   q.e var15 = this.runs.get(var27);

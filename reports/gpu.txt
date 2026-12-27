@@ -5,9 +5,9 @@
 18 RenderPass.close
 17 encadeado.withUniform
 14 RenderPass.setUniform
+11 FilterMode.LINEAR
 11 encadeado.getSamplerCache().method_75294
 11 GpuBuffer.slice
-10 FilterMode.LINEAR
 10 RenderPipeline.builder
 10 DepthTestFunction.NO_DEPTH_TEST
 10 encadeado.withLocation
@@ -80,7 +80,6 @@
 1 RenderSystem.setProjectionMatrix
 1 RenderSystem.restoreProjectionMatrix
 1 GpuBuffer.getBuffer
-1 class_10799.field_56875
 1 GpuTexture.getWidth
 1 GpuTexture.getHeight
 1 GpuTexture.getFormat
@@ -159,10 +158,6 @@
 1 Std140Builder.get
 == imports
 16 com.mojang.blaze3d.systems.RenderSystem
-1 com.mojang.blaze3d.vertex.VertexFormat
-1 com.mojang.blaze3d.vertex.VertexFormatElement
-1 com.mojang.blaze3d.vertex.VertexFormatElement.Type
-1 com.mojang.blaze3d.vertex.VertexFormatElement.Usage
 == arquivos (linhas com GPU)
 50 dusk/air/g.java
 41 dusk/wave/f.java
@@ -172,12 +167,11 @@
 23 dusk/cord/Gfx.java
 18 dusk/cord/Shaders.java
 18 dusk/light/j.java
-16 dusk/Panorama.java
 16 dusk/light/q.java
+15 dusk/Panorama.java
 14 dusk/feather/w.java
 13 dusk/StreamGlass.java
 13 dusk/cord/Liquid.java
 8 dev/sober/util/ShaderOverlay.java
-5 dev/sober/gui/CrispText.java
+4 dev/sober/gui/CrispText.java
 3 dev/sober/gui/Smooth.java
-0 dusk/air/Format.java

@@ -4,7 +4,6 @@ import dusk.cord.LobbyGlass;
 import dusk.toys.ToyRenderer;
 import dusk.toys.Wardrobe;
 import java.util.ArrayList;
-import net.minecraft.class_10799;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.util.Identifier;
 

@@ -892,7 +892,7 @@ public final class u {
                .get()
          );
          GpuBufferSlice var19 = Sistema.getDynamicUniforms()
-            .method_71106(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
+            .write(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
          if (afterLevel) {
             if (projection == null || projection.isClosed()) {
                projection = var6.createBuffer(() -> "Sober weather projection", 136, 64L);
@@ -905,7 +905,7 @@ public final class u {
          }
 
          IndicesSequenciais var11 = Sistema.getSequentialBuffer(DrawMode.QUADS);
-         GpuBuffer var12 = var11.method_68274(var2 * 6);
+         GpuBuffer var12 = var11.getBuffer(var2 * 6);
          RenderPass var13 = var8.createRenderPass(() -> "Sober custom weather", var4, OptionalInt.empty());
 
          try {
@@ -924,7 +924,7 @@ public final class u {
             var13.setUniform("SoberWeatherParticles", uniforms);
             var13.bindTexture("DepthSampler", var5, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
             var13.setVertexBuffer(0, vertexBuffer);
-            var13.setIndexBuffer(var12, var11.method_31924());
+            var13.setIndexBuffer(var12, var11.getIndexType());
             var13.drawIndexed(0, 0, var2 * 6, 1);
          } catch (Throwable var17) {
             if (var13 != null) {

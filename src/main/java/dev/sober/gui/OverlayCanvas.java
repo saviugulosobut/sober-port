@@ -3,7 +3,6 @@ package dev.sober.gui;
 import dev.sober.SoberClient;
 import dev.sober.module.HudOverlayProvider;
 import dev.sober.module.Module;
-import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;

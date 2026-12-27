@@ -38,7 +38,6 @@ import net.fabricmc.fabric.api.client.rendering.v1.HudRenderCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents;
 import net.fabricmc.fabric.api.client.rendering.v1.WorldRenderEvents.Last;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
@@ -785,13 +784,12 @@ public final class ClientWidgets implements ClientModInitializer {
       int alpha = w.alpha();
       this.liquid.draw(g, 0, width, h, alpha);
       if (alpha > 0) {
-         RenderPipeline pipe = class_10799.field_56883;
          Identifier tex = this.skin(88);
          int tint = alpha << 24 | 16777215;
          int cap = h / 2;
-         g.method_25293(pipe, tex, 0, 0, 0.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
-         g.method_25293(pipe, tex, cap, 0, 12.0F, 0.0F, width - 2 * cap, h, 64, 24, 88, 24, tint);
-         g.method_25293(pipe, tex, width - cap, 0, 76.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
+         dev.sober.compat.Desenho.textura(g, tex, 0, 0, 0.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
+         dev.sober.compat.Desenho.textura(g, tex, cap, 0, 12.0F, 0.0F, width - 2 * cap, h, 64, 24, 88, 24, tint);
+         dev.sober.compat.Desenho.textura(g, tex, width - cap, 0, 76.0F, 0.0F, cap, h, 12, 24, 88, 24, tint);
       }
 
       TextRenderer f = MinecraftClient.getInstance().textRenderer;
@@ -850,23 +848,22 @@ public final class ClientWidgets implements ClientModInitializer {
       if (this.keyboard.isActive()) {
          this.place(g, this.keyboard, 6, y, 210, 87, edit, mx, my);
          this.transform(g, this.keyboard);
-         RenderPipeline pipe = class_10799.field_56883;
          this.liquid.draw(g, 0, 210, 87, this.keyboard.alpha());
          int alpha = this.keyboard.alpha();
          if (alpha > 0) {
-            g.method_25291(pipe, this.skin(210), 0, 0, 0.0F, 0.0F, 210, 87, 210, 87, alpha << 24 | 16777215);
+            dev.sober.compat.Desenho.textura(g, this.skin(210), 0, 0, 0.0F, 0.0F, 210, 87, 210, 87, alpha << 24 | 16777215);
          }
 
-         g.method_25290(pipe, CAPS, 0, 0, 0.0F, 0.0F, 210, 87, 210, 87);
+         dev.sober.compat.Desenho.textura(g, CAPS, 0, 0, 0.0F, 0.0F, 210, 87, 210, 87);
          if (!edit) {
             for (KeyBed key : KeyBed.KEYS) {
                if (GLFW.glfwGetKey(mc.getWindow().getHandle(), key.code()) == 1) {
                   dev.sober.compat.Matriz2D.of(g).pushMatrix();
                   dev.sober.compat.Matriz2D.of(g).translate(key.x() - 3.0F, key.y() - 3.0F);
                   dev.sober.compat.Matriz2D.of(g).scale((key.width() + 6) / 17.0F, 1.0F);
-                  g.method_25290(pipe, GLOW, 0, 0, 0.0F, 0.0F, 17, 17, 17, 17);
+                  dev.sober.compat.Desenho.textura(g, GLOW, 0, 0, 0.0F, 0.0F, 17, 17, 17, 17);
                   dev.sober.compat.Matriz2D.of(g).popMatrix();
-                  g.method_25290(pipe, PRESSED, key.x(), key.y(), key.x(), key.y(), key.width(), 11, 210, 87);
+                  dev.sober.compat.Desenho.textura(g, PRESSED, key.x(), key.y(), key.x(), key.y(), key.width(), 11, 210, 87);
                }
             }
          }

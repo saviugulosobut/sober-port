@@ -1,5 +1,5 @@
 == dev/sober/gui/CrispText.java
-334 return Sistema.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
+333 return Sistema.getSamplerCache().method_75293(AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, false);
 == dev/sober/gui/Smooth.java
 58 RenderSystem.texParameter(3553, 10242, 33071);
 59 RenderSystem.texParameter(3553, 10243, 33071);
@@ -12,26 +12,26 @@
 103 RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
 122 RenderSystem.restoreProjectionMatrix();
 == dusk/Panorama.java
-33 static GpuBuffer mesh;
-34 static GpuBuffer quad;
-71 mesh.close();
-76 quad.close();
-90 static GpuBuffer build() {
-93 GpuBuffer var11;
-107 var11 = Sistema.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
-114 static GpuBuffer sprite() {
-117 GpuBuffer var4;
-141 GpuBuffer var10 = var8.method_68274(var9);
-142 GpuBufferSlice var11 = Sistema.getDynamicUniforms()
-144 RenderPass var12 = Sistema.getDevice()
-149 var12.setPipeline(class_10799.field_56875);
-151 var12.setUniform("DynamicTransforms", var11);
-152 var12.bindTexture("Sampler0", var7.method_71659(), var7.method_75484());
-153 var12.setVertexBuffer(0, var3 ? quad : mesh);
-154 var12.setIndexBuffer(var10, var8.method_31924());
-155 var12.drawIndexed(0, 0, var9, 1);
-159 var12.close();
-175 return new Matrix4f(RenderSystem.getModelViewMatrix());
+32 static GpuBuffer mesh;
+33 static GpuBuffer quad;
+70 mesh.close();
+75 quad.close();
+89 static GpuBuffer build() {
+92 GpuBuffer var11;
+106 var11 = Sistema.getDevice().createBuffer(() -> "Sober sky", 40, var10.getBuffer());
+113 static GpuBuffer sprite() {
+116 GpuBuffer var4;
+140 GpuBuffer var10 = var8.getBuffer(var9);
+141 GpuBufferSlice var11 = Sistema.getDynamicUniforms()
+143 RenderPass var12 = Sistema.getDevice()
+148 var12.setPipeline(dev.sober.compat.gpu.PipelineCeu.CEU);
+150 var12.setUniform("DynamicTransforms", var11);
+151 var12.bindTexture("Sampler0", dev.sober.compat.gpu.Alvo.textura(var7), dev.sober.compat.gpu.Amostrador.de(dev.sober.compat.gpu.FilterMode.LINEAR));
+152 var12.setVertexBuffer(0, var3 ? quad : mesh);
+153 var12.setIndexBuffer(var10, var8.getIndexType());
+154 var12.drawIndexed(0, 0, var9, 1);
+158 var12.close();
+174 return new Matrix4f(RenderSystem.getModelViewMatrix());
 == dusk/StreamGlass.java
 24 private RenderPipeline pipe;
 37 this.pipe = RenderPipeline.builder(new Snippet[0])
@@ -190,11 +190,11 @@
 890 .putVec4(var4.getWidth(0), var4.getHeight(0), time, flash)
 891 .putVec4(0.0F, 0.0F, 0.0F, 0.0F)
 894 GpuBufferSlice var19 = Sistema.getDynamicUniforms()
-895 .method_71106(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
+895 .write(afterLevel ? levelView : RenderSystem.getModelViewMatrix(), new Vector4f(1.0F), new Vector3f(), new Matrix4f());
 897 if (projection == null || projection.isClosed()) {
 898 projection = var6.createBuffer(() -> "Sober weather projection", 136, 64L);
 904 var8.writeToBuffer(projection.slice(), Std140Builder.intoBuffer(projectionStaging.clear()).putMat4f(levelProjection).get());
-908 GpuBuffer var12 = var11.method_68274(var2 * 6);
+908 GpuBuffer var12 = var11.getBuffer(var2 * 6);
 909 RenderPass var13 = var8.createRenderPass(() -> "Sober custom weather", var4, OptionalInt.empty());
 912 var13.setPipeline(var7);
 915 var13.setUniform("Projection", projection);
@@ -204,7 +204,7 @@
 924 var13.setUniform("SoberWeatherParticles", uniforms);
 925 var13.bindTexture("DepthSampler", var5, Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
 926 var13.setVertexBuffer(0, vertexBuffer);
-927 var13.setIndexBuffer(var12, var11.method_31924());
+927 var13.setIndexBuffer(var12, var11.getIndexType());
 928 var13.drawIndexed(0, 0, var2 * 6, 1);
 932 var13.close();
 1011 projection.close();
@@ -220,14 +220,14 @@
 64 public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
 65 draw(pipeline, builder, RenderSystem.getModelViewMatrix());
 68 public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
-71 GpuBufferSlice transforms = Sistema.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
+71 GpuBufferSlice transforms = Sistema.getDynamicUniforms().write(modelView, WHITE, ZERO, IDENTITY);
 75 GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-78 GpuBuffer indexBuffer = indices.method_68274(indexCount);
+78 GpuBuffer indexBuffer = indices.getBuffer(indexCount);
 80 RenderPass pass = Sistema.getDevice()
 85 pass.setPipeline(pipeline);
 87 pass.setUniform("DynamicTransforms", transforms);
 88 pass.setVertexBuffer(0, vertices);
-89 pass.setIndexBuffer(indexBuffer, indices.method_31924());
+89 pass.setIndexBuffer(indexBuffer, indices.getIndexType());
 90 pass.drawIndexed(0, 0, indexCount, 1);
 94 pass.close();
 == dusk/cord/Shaders.java
@@ -291,13 +291,13 @@
 85 var2.close();
 92 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
 104 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
-109 GpuBuffer var25 = var24.method_68274(var7 * 6);
+109 GpuBuffer var25 = var24.getBuffer(var7 * 6);
 110 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
 111 GpuBufferSlice[] var11 = new GpuBufferSlice[128];
 124 RenderPass var26 = var5.createRenderPass(
 129 var26.setPipeline(Pipelines.RADIANCE_MASK);
 131 var26.setVertexBuffer(0, this.vertexBuffer);
-132 var26.setIndexBuffer(var25, var24.method_31924());
+132 var26.setIndexBuffer(var25, var24.getIndexType());
 138 var26.setUniform("DynamicTransforms", var11[var15.slot]);
 139 var26.bindTexture("Sampler0", var16.comp_5226(), var16.comp_5227());
 140 var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);

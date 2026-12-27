@@ -13,7 +13,6 @@ import java.util.HashMap;
 import java.util.Map;
 import java.util.OptionalDouble;
 import java.util.OptionalInt;
-import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.render.BufferBuilder;
@@ -88,10 +87,10 @@ public final class Panorama {
    }
 
    static GpuBuffer build() {
-      VertexFormat var0 = VertexFormats.field_1575;
+      VertexFormat var0 = VertexFormats.POSITION_TEXTURE_COLOR;
 
       GpuBuffer var11;
-      try (BufferAllocator var1 = BufferAllocator.method_72201(32768 * var0.getVertexSize())) {
+      try (BufferAllocator var1 = new BufferAllocator(32768 * var0.getVertexSizeByte())) {
          BufferBuilder var2 = new BufferBuilder(var1, DrawMode.QUADS, var0);
 
          for (int var3 = 0; var3 < 64; var3++) {
@@ -112,10 +111,10 @@ public final class Panorama {
    }
 
    static GpuBuffer sprite() {
-      VertexFormat var0 = VertexFormats.field_1575;
+      VertexFormat var0 = VertexFormats.POSITION_TEXTURE_COLOR;
 
       GpuBuffer var4;
-      try (BufferAllocator var1 = BufferAllocator.method_72201(4 * var0.getVertexSize())) {
+      try (BufferAllocator var1 = new BufferAllocator(4 * var0.getVertexSizeByte())) {
          BufferBuilder var2 = new BufferBuilder(var1, DrawMode.QUADS, var0);
          var2.vertex(-1.0F, 1.0F, 0.0F).texture(0.0F, 0.0F).color(-1);
          var2.vertex(-1.0F, -1.0F, 0.0F).texture(0.0F, 1.0F).color(-1);
@@ -138,20 +137,20 @@ public final class Panorama {
          AbstractTexture var7 = var5.getTextureManager().getTexture(var4);
          IndicesSequenciais var8 = Sistema.getSequentialBuffer(DrawMode.QUADS);
          int var9 = var3 ? 6 : '쀀';
-         GpuBuffer var10 = var8.method_68274(var9);
+         GpuBuffer var10 = var8.getBuffer(var9);
          GpuBufferSlice var11 = Sistema.getDynamicUniforms()
-            .method_71106(var1, new Vector4f(SkyMotion.light(), SkyMotion.light(), SkyMotion.light(), var2), new Vector3f(), new Matrix4f());
+            .write(var1, new Vector4f(SkyMotion.light(), SkyMotion.light(), SkyMotion.light(), var2), new Vector3f(), new Matrix4f());
          RenderPass var12 = Sistema.getDevice()
             .createCommandEncoder()
             .createRenderPass(() -> "Sober sky layer", dev.sober.compat.gpu.Alvo.cor(var6), OptionalInt.empty(), dev.sober.compat.gpu.Alvo.profundidade(var6), OptionalDouble.empty());
 
          try {
-            var12.setPipeline(class_10799.field_56875);
+            var12.setPipeline(dev.sober.compat.gpu.PipelineCeu.CEU);
             Sistema.bindDefaultUniforms(var12);
             var12.setUniform("DynamicTransforms", var11);
-            var12.bindTexture("Sampler0", var7.method_71659(), var7.method_75484());
+            var12.bindTexture("Sampler0", dev.sober.compat.gpu.Alvo.textura(var7), dev.sober.compat.gpu.Amostrador.de(dev.sober.compat.gpu.FilterMode.LINEAR));
             var12.setVertexBuffer(0, var3 ? quad : mesh);
-            var12.setIndexBuffer(var10, var8.method_31924());
+            var12.setIndexBuffer(var10, var8.getIndexType());
             var12.drawIndexed(0, 0, var9, 1);
          } catch (Throwable var16) {
             if (var12 != null) {

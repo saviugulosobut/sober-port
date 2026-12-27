@@ -58,7 +58,7 @@ final class Liquid {
             if (this.copy == null) {
                this.copy = new SimpleFramebuffer("HUD refraction", target.textureWidth, target.textureHeight, false);
             } else if (this.copy.textureWidth != target.textureWidth || this.copy.textureHeight != target.textureHeight) {
-               this.copy.method_1234(target.textureWidth, target.textureHeight);
+               this.copy.resize(target.textureWidth, target.textureHeight, false);
             }
 
             gpu.createCommandEncoder()

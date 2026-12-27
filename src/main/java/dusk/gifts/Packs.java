@@ -4,7 +4,6 @@ import dev.sober.gui.MenuFace;
 import dusk.cord.LobbyGlass;
 import java.util.ArrayList;
 import java.util.Random;
-import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
@@ -124,7 +123,7 @@ public final class Packs {
       dev.sober.compat.Matriz2D.of(g).translate(x, y);
       dev.sober.compat.Matriz2D.of(g).scale(size / 96.0F, size / 96.0F);
       if (torn == 0) {
-         g.method_25290(class_10799.field_56883, box[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+         dev.sober.compat.Desenho.textura(g, box[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
          double phase = clock() * 2.9 + i * 2;
 
          for (int star = 0; star < 3; star++) {
@@ -137,12 +136,12 @@ public final class Packs {
             }
          }
       } else {
-         g.method_25290(class_10799.field_56883, open[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+         dev.sober.compat.Desenho.textura(g, open[i], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
 
          for (int k = 0; k < 16; k++) {
             int l = k * 6 - 48;
             if ((torn & 1 << k) == 0) {
-               g.method_25290(class_10799.field_56883, box[i], l, -48, k * 6.0F, 0.0F, 6, 96, 96, 96);
+               dev.sober.compat.Desenho.textura(g, box[i], l, -48, k * 6.0F, 0.0F, 6, 96, 96, 96);
             } else if (k > 0 && k < 15) {
                int edge = 13 + k * 7 % 12;
                float f = (float)((clock() - this.tears[k]) / 0.19);
@@ -152,7 +151,7 @@ public final class Packs {
                   dev.sober.compat.Matriz2D.of(g).translate((k < 8 ? -1 : 1) * f * 13.0F, -f * 18.0F);
                   dev.sober.compat.Matriz2D.of(g).rotate((k < 8 ? -1 : 1) * f * 0.7F);
                   dev.sober.compat.Matriz2D.of(g).scale(1.0F - f * 0.78F, 1.0F - f);
-                  g.method_25290(class_10799.field_56883, box[i], -3, -39, l + 48.0F, 0.0F, 6, edge + 48, 96, 96);
+                  dev.sober.compat.Desenho.textura(g, box[i], -3, -39, l + 48.0F, 0.0F, 6, edge + 48, 96, 96);
                   dev.sober.compat.Matriz2D.of(g).popMatrix();
                }
 
@@ -160,7 +159,7 @@ public final class Packs {
                   int ox = l + j * 2;
                   int oy = edge + (j == 1 ? -2 : 1);
                   g.fill(ox, oy, ox + 2, oy + 3, -4129);
-                  g.method_25290(class_10799.field_56883, box[i], ox, oy + 3, ox + 48.0F, oy + 51.0F, 2, 45 - oy, 96, 96);
+                  dev.sober.compat.Desenho.textura(g, box[i], ox, oy + 3, ox + 48.0F, oy + 51.0F, 2, 45 - oy, 96, 96);
                }
             }
          }
@@ -274,7 +273,7 @@ public final class Packs {
          dev.sober.compat.Matriz2D.of(g).translate(165.0F, 82.0F + 12.0F * rise);
          float z = 1.08F - 0.26F * rise;
          dev.sober.compat.Matriz2D.of(g).scale(z, z);
-         g.method_25290(class_10799.field_56883, open[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+         dev.sober.compat.Desenho.textura(g, open[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
          dev.sober.compat.Matriz2D.of(g).popMatrix();
          if (age < 0.8) {
             dev.sober.compat.Matriz2D.of(g).pushMatrix();
@@ -282,7 +281,7 @@ public final class Packs {
             dev.sober.compat.Matriz2D.of(g).rotate((float)(-age * 6.0));
             float q = (float)(1.08 * (1.0 - age / 0.8));
             dev.sober.compat.Matriz2D.of(g).scale(q, q);
-            g.method_25290(class_10799.field_56883, lids[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
+            dev.sober.compat.Desenho.textura(g, lids[win], -48, -48, 0.0F, 0.0F, 96, 96, 96, 96);
             dev.sober.compat.Matriz2D.of(g).popMatrix();
          }
 

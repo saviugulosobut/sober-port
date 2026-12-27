@@ -448,8 +448,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          case MOVEMENT -> "lock";
          default -> "sparkles";
       };
-      var1.method_25293(
-         MenuKit.ICON_PIPELINE, Identifier.of("sober", "textures/gui/" + var6 + ".png"), var3, var4, 0.0F, 0.0F, var5, var5, 128, 128, 128, 128, this.col(-1)
+      dev.sober.compat.Desenho.textura(var1, Identifier.of("sober", "textures/gui/" + var6 + ".png"), var3, var4, 0.0F, 0.0F, var5, var5, 128, 128, 128, 128, this.col(-1)
       );
    }
 

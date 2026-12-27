@@ -1,6 +1,5 @@
 package dev.sober.gui;
 
-import net.minecraft.class_10799;
 import net.minecraft.client.gui.DrawContext;
 
 public final class SoberScreen {

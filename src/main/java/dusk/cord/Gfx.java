@@ -68,14 +68,14 @@ public final class Gfx {
    public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
       BuiltBuffer mesh = builder.endNullable();
       if (mesh != null) {
-         GpuBufferSlice transforms = Sistema.getDynamicUniforms().method_71106(modelView, WHITE, ZERO, IDENTITY);
+         GpuBufferSlice transforms = Sistema.getDynamicUniforms().write(modelView, WHITE, ZERO, IDENTITY);
          BuiltBuffer var5 = mesh;
 
          try {
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
             IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
             int indexCount = mesh.getDrawParameters().indexCount();
-            GpuBuffer indexBuffer = indices.method_68274(indexCount);
+            GpuBuffer indexBuffer = indices.getBuffer(indexCount);
             Framebuffer target = MinecraftClient.getInstance().getFramebuffer();
             RenderPass pass = Sistema.getDevice()
                .createCommandEncoder()
@@ -86,7 +86,7 @@ public final class Gfx {
                Sistema.bindDefaultUniforms(pass);
                pass.setUniform("DynamicTransforms", transforms);
                pass.setVertexBuffer(0, vertices);
-               pass.setIndexBuffer(indexBuffer, indices.method_31924());
+               pass.setIndexBuffer(indexBuffer, indices.getIndexType());
                pass.drawIndexed(0, 0, indexCount, 1);
             } catch (Throwable var16) {
                if (pass != null) {

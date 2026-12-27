@@ -22,7 +22,6 @@ import java.util.Iterator;
 import java.util.List;
 import java.util.Map;
 import java.util.Map.Entry;
-import net.minecraft.class_10799;
 import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;

@@ -20,7 +20,6 @@ import java.util.Locale;
 import java.util.Map;
 import java.util.Map.Entry;
 import dev.sober.compat.gpu.UniformType;
-import net.minecraft.class_10799;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.gui.screen.Screen;
