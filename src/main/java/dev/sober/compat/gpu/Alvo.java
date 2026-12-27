@@ -1,10 +1,16 @@
 package dev.sober.compat.gpu;
 
 import net.minecraft.client.gl.Framebuffer;
+import net.minecraft.client.texture.AbstractTexture;
 
-/** Texturas de um Framebuffer da 1.21.1 no formato da camada nova. */
+/** Texturas do jogo na 1.21.1 no formato da camada nova. */
 public final class Alvo {
     private Alvo() {
+    }
+
+    /** Textura do jogo so para amostragem; o tamanho nao e usado. */
+    public static GpuTextureView textura(AbstractTexture t) {
+        return new GpuTextureView(GpuTexture.externa(t.getGlId(), 1, 1, TextureFormat.RGBA8));
     }
 
     public static GpuTexture texCor(Framebuffer f) {
