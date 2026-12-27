@@ -196,7 +196,7 @@ public final class u {
 
             Atmosphere var8 = Atmosphere.WEATHER;
             Camera var9 = var3.gameRenderer.getCamera();
-            Vec3d var10 = var9.method_71156();
+            Vec3d var10 = var9.getPos();
             if (initialized && var10.squaredDistanceTo(new Vec3d(camX, camY, camZ)) > range * range) {
                reset();
             }
@@ -285,8 +285,8 @@ public final class u {
    }
 
    private static void update(ClientWorld var0, int var1, float var2) {
-      float var3 = MathHelper.method_15362(time * 0.045F + 0.4F) * wind;
-      float var4 = MathHelper.method_15374(time * 0.036F + 1.3F) * wind;
+      float var3 = dev.sober.compat.Trig.cosseno(time * 0.045F + 0.4F) * wind;
+      float var4 = dev.sober.compat.Trig.seno(time * 0.036F + 1.3F) * wind;
 
       for (int var5 = 0; var5 < count; var5++) {
          u.r var6 = PARTICLES[var5];
@@ -301,8 +301,8 @@ public final class u {
             var6.age += var2;
             double var7 = var6.y;
             if (var6.kind == 1) {
-               var6.vx = var3 * 1.2F + MathHelper.method_15374(time * 1.6F + var6.seed * 24.0F) * 0.38F;
-               var6.vz = var4 * 1.2F + MathHelper.method_15362(time * 1.2F + var6.seed * 32.0F) * 0.32F;
+               var6.vx = var3 * 1.2F + dev.sober.compat.Trig.seno(time * 1.6F + var6.seed * 24.0F) * 0.38F;
+               var6.vz = var4 * 1.2F + dev.sober.compat.Trig.cosseno(time * 1.2F + var6.seed * 32.0F) * 0.32F;
                var6.vy = -(0.8F + var6.seed * 0.85F);
             } else {
                var6.vx = var3 * (var6.kind == 0 ? 2.1F : 1.3F);
@@ -355,8 +355,8 @@ public final class u {
       var0.seed = RANDOM.nextFloat();
       float var4 = RANDOM.nextFloat() * (float) (Math.PI * 2);
       float var5 = 1.3F + RANDOM.nextFloat() * Math.max(1.0F, range - 1.3F);
-      var0.x = camX + MathHelper.method_15362(var4) * var5;
-      var0.z = camZ + MathHelper.method_15374(var4) * var5;
+      var0.x = camX + dev.sober.compat.Trig.cosseno(var4) * var5;
+      var0.z = camZ + dev.sober.compat.Trig.seno(var4) * var5;
       var0.y = camY + (var3 ? -10.0F + RANDOM.nextFloat() * 25.0F : 12.0F + RANDOM.nextFloat() * 3.0F);
       float var6 = top(var0, var1);
       var0.alive = Float.isFinite(var6) && var0.y > var6 + 0.04;
@@ -601,17 +601,17 @@ public final class u {
          if (!(var12 <= 0.0F)) {
             float var13 = var4 * (1.0F - var8 / (var5 ? 0.95F : 0.35F));
             emit(
-               var1 + MathHelper.method_15362(var9) * var10 * var8,
+               var1 + dev.sober.compat.Trig.cosseno(var9) * var10 * var8,
                var2 + var12,
-               var3 + MathHelper.method_15374(var9) * var10 * var8,
+               var3 + dev.sober.compat.Trig.seno(var9) * var10 * var8,
                (var5 ? 0.018F : 0.01F) * size,
                var5 ? 5 : 0,
                var5 ? 0.027F : 0.018F,
                var0.seed,
                0.0F,
-               MathHelper.method_15362(var9) * var10,
+               dev.sober.compat.Trig.cosseno(var9) * var10,
                var11,
-               MathHelper.method_15374(var9) * var10,
+               dev.sober.compat.Trig.seno(var9) * var10,
                0.0F,
                var5 ? 1.0F : 0.73F,
                var5 ? 0.8F : 0.87F,
@@ -639,8 +639,8 @@ public final class u {
             float var5 = (float)Math.atan2(forwardZ, forwardX) + (devStrike ? 0.16F : (RANDOM.nextFloat() - 0.5F) * 1.6F);
             float var6 = devStrike ? 30.0F : 18.0F + RANDOM.nextFloat() * 25.0F;
             devStrike = false;
-            boltX = camX + MathHelper.method_15362(var5) * var6;
-            boltZ = camZ + MathHelper.method_15374(var5) * var6;
+            boltX = camX + dev.sober.compat.Trig.cosseno(var5) * var6;
+            boltZ = camZ + dev.sober.compat.Trig.seno(var5) * var6;
             float var7 = TERRAIN.height(var0, boltX, boltZ, time);
             if (Float.isFinite(var7)) {
                boltY = var7;
@@ -691,9 +691,9 @@ public final class u {
             int var16 = 3 + RANDOM.nextInt(4);
 
             for (int var17 = 0; var17 < var16; var17++) {
-               float var18 = var12 + MathHelper.method_15362(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
+               float var18 = var12 + dev.sober.compat.Trig.cosseno(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
                float var19 = var13 - 1.2F - RANDOM.nextFloat() * 1.5F;
-               float var20 = var14 + MathHelper.method_15374(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
+               float var20 = var14 + dev.sober.compat.Trig.seno(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
                segment(var12, var13, var14, var18, var19, var20, 0.045F * (1.0F - (float)var17 / var16) + 0.014F);
                var12 = var18;
                var13 = var19;

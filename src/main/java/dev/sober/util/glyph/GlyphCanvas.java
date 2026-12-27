@@ -41,7 +41,7 @@ public final class GlyphCanvas implements class_12175 {
    public void begin(Camera camera) {
       this.quads = 0;
       this.lines = 0;
-      Vec3d eye = camera.method_71156();
+      Vec3d eye = camera.getPos();
       this.camX = eye.x;
       this.camY = eye.y;
       this.camZ = eye.z;
@@ -241,8 +241,8 @@ public final class GlyphCanvas implements class_12175 {
 
    public void sprite(float[] shape, double x, double y, double z, float width, float height, float angle, float shiftU, float shiftV, int argb) {
       if (class_9848.method_61320(argb) >= 3) {
-         float cos = MathHelper.method_15362(angle);
-         float sin = MathHelper.method_15374(angle);
+         float cos = dev.sober.compat.Trig.cosseno(angle);
+         float sin = dev.sober.compat.Trig.seno(angle);
          double ux = (this.rightX * cos + this.upX * sin) * width;
          double uy = (this.rightY * cos + this.upY * sin) * width;
          double uz = (this.rightZ * cos + this.upZ * sin) * width;
@@ -254,8 +254,8 @@ public final class GlyphCanvas implements class_12175 {
    }
 
    public void flat(float[] shape, double x, double y, double z, float size, float angle, int argb) {
-      float cos = MathHelper.method_15362(angle) * size;
-      float sin = MathHelper.method_15374(angle) * size;
+      float cos = dev.sober.compat.Trig.cosseno(angle) * size;
+      float sin = dev.sober.compat.Trig.seno(angle) * size;
       double flip = this.camY >= y ? -1.0 : 1.0;
       this.shape(shape, x, y, z, cos, 0.0, flip * sin, -sin, 0.0, flip * cos, argb);
    }
@@ -264,13 +264,13 @@ public final class GlyphCanvas implements class_12175 {
       if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
          double flip = this.camY >= y ? -1.0 : 1.0;
          float step = (to - from) / segments;
-         float cosA = MathHelper.method_15362(from);
-         float sinA = MathHelper.method_15374(from);
+         float cosA = dev.sober.compat.Trig.cosseno(from);
+         float sinA = dev.sober.compat.Trig.seno(from);
 
          for (int i = 1; i <= segments; i++) {
             float angle = from + step * i;
-            float cosB = MathHelper.method_15362(angle);
-            float sinB = MathHelper.method_15374(angle);
+            float cosB = dev.sober.compat.Trig.cosseno(angle);
+            float sinB = dev.sober.compat.Trig.seno(angle);
             this.quad(
                x + cosA * inner,
                y,

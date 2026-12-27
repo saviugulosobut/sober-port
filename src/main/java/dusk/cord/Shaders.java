@@ -143,7 +143,7 @@ public final class Shaders extends Module implements ClientModInitializer {
             throw new IllegalStateException("Lumen compile failed");
          } else {
             if (this.copy == null) {
-               this.copy = new SimpleFramebuffer("Lumen scene", target.textureWidth, target.textureHeight, false);
+               this.copy = new SimpleFramebuffer(target.textureWidth, target.textureHeight, false, net.minecraft.client.MinecraftClient.IS_SYSTEM_MAC);
             } else if (this.copy.textureWidth != target.textureWidth || this.copy.textureHeight != target.textureHeight) {
                this.copy.resize(target.textureWidth, target.textureHeight, false);
             }

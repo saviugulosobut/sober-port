@@ -26,7 +26,7 @@ public final class FoglessLines {
 
    public static FoglessLines forFrame(float partialTick) {
       Camera camera = MinecraftClient.getInstance().gameRenderer.getCamera();
-      return new FoglessLines(camera.method_71156(), camera.method_19335(), pixelScale(partialTick));
+      return new FoglessLines(camera.getPos(), camera.method_19335(), pixelScale(partialTick));
    }
 
    public static double pixelScale(float partialTick) {

@@ -52,7 +52,7 @@ public final class ClickTp extends BusModule {
       ClientWorld level = mc.world;
       if (player != null && level != null && player.getInventory().getMainHandStack().getUseAction() == UseAction.NONE && mc.options.useKey.isPressed()) {
          Camera camera = mc.gameRenderer.getCamera();
-         Vec3d cameraPos = camera.method_71156();
+         Vec3d cameraPos = camera.getPos();
          Vec3d direction = Vec3d.fromPolar(camera.getPitch(), camera.getYaw());
          Freecam freecam = ModuleRegistry.get(Freecam.class);
          boolean freecamOn = freecam != null && freecam.isActive();

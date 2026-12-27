@@ -40,7 +40,7 @@ public final class MenuKit {
       .withSampler("Sampler0")
       .withBlend(BlendFunction.TRANSLUCENT)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
+      .withVertexFormat(VertexFormats.POSITION_TEXTURE_COLOR, DrawMode.QUADS)
       .build();
    static final int DARK = -15069650;
    static final int TEXT = -855051;

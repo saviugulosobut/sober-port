@@ -264,7 +264,7 @@ public final class s {
             int var26 = var24 * 16;
             float var15 = Math.max(0.6F, 0.35F * Math.max(var1.field_53329, var1.field_53330));
             float var16 = var1.field_53329 * 0.5F + var15;
-            Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
+            Vec3d var17 = var3.gameRenderer.getCamera().getPos();
             project(
                levelViewProjection,
                (float)(var1.field_53325 - var17.x),

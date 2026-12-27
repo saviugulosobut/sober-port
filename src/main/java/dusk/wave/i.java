@@ -247,7 +247,7 @@ public final class i {
          viewProj.set(var2).mul(var1);
          viewProj.invert(inverse);
          focal = var2.m11();
-         Vec3d var4 = var0.method_71156();
+         Vec3d var4 = var0.getPos();
          camX = var4.x;
          camY = var4.y;
          camZ = var4.z;

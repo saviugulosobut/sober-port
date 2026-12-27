@@ -90,7 +90,7 @@
 1 GpuBufferSlice.enabled
 1 GpuTextureView/TextureFormat.isPaused
 1 RenderPipeline.enabled
-1 GpuTextureView.method_71156
+1 GpuTextureView.getPos
 1 GpuTextureView.getSubmersionType
 1 GpuQuery.get
 1 CommandEncoder/GpuDevice.method_61911

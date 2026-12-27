@@ -216,7 +216,7 @@ public final class e {
 
    static void drawn(class_10055 var0, Matrix4f var1, l var2) {
       if (!i.drawing()) {
-         Vec3d var3 = MinecraftClient.getInstance().gameRenderer.getCamera().method_71156();
+         Vec3d var3 = MinecraftClient.getInstance().gameRenderer.getCamera().getPos();
 
          for (int var4 = 0; var4 < 4; var4++) {
             float[] var5 = var4 < 2 ? var2.tips : var2.shoulders;

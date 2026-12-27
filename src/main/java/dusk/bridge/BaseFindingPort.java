@@ -170,7 +170,7 @@ public final class BaseFindingPort implements ClientModInitializer {
                }
 
                Camera var8 = var0.gameRenderer.getCamera();
-               renderer.begin(var8.method_71156(), var8.getPitch(), var8.getYaw());
+               renderer.begin(var8.getPos(), var8.getPitch(), var8.getYaw());
 
                for (Module var4 : PORTED) {
                   if (var4.isActive()) {

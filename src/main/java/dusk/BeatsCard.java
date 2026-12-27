@@ -366,7 +366,7 @@ final class BeatsCard {
          if (var10 != null && !((String)var10.getValue()).isBlank()) {
             Camera var11 = var1.gameRenderer.getCamera();
             double var12 = Math.toRadians(var11.getYaw());
-            Vec3d var14 = var11.method_71156()
+            Vec3d var14 = var11.getPos()
                .add(-80.0 * Math.sin(var12), 80.0 * Math.tan(Math.toRadians(StreamHud.player.elevation.get().intValue())), 80.0 * Math.cos(var12));
             Vec3d var15 = var1.gameRenderer.method_70778(var14);
             if (var15.getZ() >= -1.0 && var15.getZ() < 1.0 && Math.abs(var15.getY()) < 1.0) {

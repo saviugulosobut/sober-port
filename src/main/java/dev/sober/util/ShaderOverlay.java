@@ -87,7 +87,7 @@ public final class ShaderOverlay {
          if (!standard.method_76659() || !onTop.method_76659()) {
             class_12075 state = new class_12075();
             state.field_63079 = camera.isReady();
-            state.field_63078 = camera.method_71156();
+            state.field_63078 = camera.getPos();
             state.field_63077 = camera.getBlockPos();
             state.field_63081 = new Quaternionf(camera.getRotation());
             MinecraftClient mc = MinecraftClient.getInstance();

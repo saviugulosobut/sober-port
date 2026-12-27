@@ -117,7 +117,7 @@ public final class t {
                            staging = MemoryUtil.memAlloc(128);
                         }
 
-                        Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
+                        Vec3d var8x = var3.gameRenderer.getCamera().getPos();
                         ByteBuffer var9x = Std140Builder.intoBuffer(staging.clear())
                            .putMat4f(inverse)
                            .putVec4(var5.getWidth(0), var5.getHeight(0), time, u.flash())

@@ -5,7 +5,6 @@
 59 RenderSystem.texParameter(3553, 10243, 33071);
 == dev/sober/util/ShaderOverlay.java
 77 public static void render(Camera camera, Matrix4f viewRotation, Matrix4f projection, GpuBufferSlice fog, GpuBufferSlice onTopFog) {
-90 state.field_63078 = camera.method_71156();
 100 Matrix4fStack modelView = RenderSystem.getModelViewStack();
 101 GpuBufferSlice previousFog = Sistema.getShaderFog();
 102 RenderSystem.backupProjectionMatrix();
@@ -59,7 +58,7 @@
 187 public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
 193 if (var3.isPaused()) {
 216 boolean var9 = var7 != null && var8.enabled() && var8.ground.enabled();
-225 Vec3d var13 = var12.method_71156();
+225 Vec3d var13 = var12.getPos();
 227 if (var12.getSubmersionType() == CameraSubmersionType.NONE) {
 233 class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
 234 var1.field_53091 = var14.method_61933(var1.field_53091);
@@ -146,7 +145,6 @@
 109 GpuDevice var7x = Sistema.getDevice();
 110 if (!var7x.precompilePipeline(PIPELINE).isValid()) {
 116 uniforms = var7x.createBuffer(() -> "Sober weather sky", 136, 128L);
-120 Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
 121 ByteBuffer var9x = Std140Builder.intoBuffer(staging.clear())
 123 .putVec4(var5.getWidth(0), var5.getHeight(0), time, u.flash())
 124 .putVec4(rain, snow, fire, storm)
@@ -164,7 +162,6 @@
 == dusk/air/u.java
 102 private static GpuBuffer vertexBuffer;
 109 private static GpuBuffer projection;
-199 Vec3d var10 = var9.method_71156();
 212 fade = approach(fade, var8.enabled() ? 1.0F : 0.0F, var7 / 1.2F);
 213 if (fade == 0.0F && !var8.enabled()) {
 222 lit = var4.getDimension().hasSkyLight()
@@ -317,7 +314,6 @@
 242 if (var0 instanceof LivingEntity var11 && var11.isDead()) {
 248 if (var2.health.enabled() && var0 instanceof LivingEntity var13 && var13.getMaxHealth() > 0.0F) {
 249 float var14 = Math.clamp(var13.getHealth() / var13.getMaxHealth(), 0.0F, 1.0F);
-267 Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
 282 var1.setData(MARK, new s.k(frame, var24));
 313 s.k var2 = (s.k)var0.getData(MARK);
 331 s.h var4 = (s.h)TRACKS.get(var0.getId());

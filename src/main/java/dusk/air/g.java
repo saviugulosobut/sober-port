@@ -222,7 +222,7 @@ public final class g {
          drawn = 0;
          if (var7 != null && !(rain + snow + fire < 0.002F)) {
             Camera var12 = var3.gameRenderer.getCamera();
-            Vec3d var13 = var12.method_71156();
+            Vec3d var13 = var12.getPos();
             MAP.scan(var7, MathHelper.floor(var13.x) >> 4, MathHelper.floor(var13.z) >> 4, var3.options.getClampedViewDistance(), var6);
             if (var12.getSubmersionType() == CameraSubmersionType.NONE) {
                light(var7, var12);
@@ -270,9 +270,9 @@ public final class g {
 
          float var8 = (Float)var1.method_75756().method_75689(class_12206.field_64340, var2) * (float) (Math.PI / 180.0);
          daylight = MathHelper.clamp((Float)var1.method_75756().method_75689(class_12206.field_64346, var2), 0.0F, 1.0F);
-         float var9 = MathHelper.method_15362(var8);
+         float var9 = dev.sober.compat.Trig.cosseno(var8);
          float var10 = (1.0F - var3 * 0.9F) * (1.0F - var0.getRainGradient(var2) * 0.85F);
-         sunX = -MathHelper.method_15374(var8);
+         sunX = -dev.sober.compat.Trig.seno(var8);
          sunY = var9;
          sunZ = 0.0F;
          if (var9 > -0.08F) {

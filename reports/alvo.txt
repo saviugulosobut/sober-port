@@ -1,4 +1,4 @@
-362 erros no alvo; 1830 linhas de erro no log
+304 erros no alvo; 1712 linhas de erro no log
 
 
 
@@ -458,24 +458,6 @@ src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotat
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
       VisualTrio.tick((MinecraftClient)this);
 
-src/main/java/dusk/StreamGlass.java:48: error: cannot find symbol
-                  .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                                 ^
-  symbol:   variable field_1575
-  location: class VertexFormats
-
-src/main/java/dusk/StreamGlass.java:59: error: incompatible types: String cannot be converted to int
-               this.copy = new SimpleFramebuffer("Spotify glass", target.textureWidth, target.textureHeight, false);
-                                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
-      if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
-
-src/main/java/dusk/air/g.java:225: error: cannot find symbol
-            Vec3d var13 = var12.method_71156();
-                               ^
-  symbol:   method method_71156()
-  location: variable var12 of type Camera
-
 src/main/java/dusk/air/g.java:233: error: cannot find symbol
                   class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
                   ^
@@ -536,8 +518,26 @@ src/main/java/dusk/air/g.java:272: error: cannot find symbol
   symbol:   method method_75756()
   location: variable var1 of type Camera
 
-src/main/java/dusk/air/g.java:273: error: cannot find symbol
-         float var9 = MathHelper.method_15362(var8);
+src/main/java/dusk/air/Format.java:50: error: cannot find symbol
+         if (VertexFormatElement.byId(var3) == null) {
                                 ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
+  symbol:   method byId(int)
+  location: class VertexFormatElement
+
+src/main/java/dusk/air/o.java:98: error: cannot find symbol
+                     var0.getSoundManager().method_4873(var12);
+                                           ^
+  symbol:   method method_4873(r)
+  location: class SoundManager
+
+src/main/java/dusk/air/o.java:198: error: cannot find symbol
+         var0.getSoundManager().method_4873(var3);
+                               ^
+  symbol:   method method_4873(r)
+  location: class SoundManager
+
+src/main/java/dusk/air/u.java:207: error: cannot find symbol
+            Vector3fc var11 = var9.method_19335();
+                                  ^
+  symbol:   method method_19335()
+  location: variable var9 of type Camera

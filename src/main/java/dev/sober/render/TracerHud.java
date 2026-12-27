@@ -24,7 +24,7 @@ public final class TracerHud {
       MinecraftClient var1 = MinecraftClient.getInstance();
       if (!TARGETS.isEmpty() && var1.player != null) {
          Camera var2 = var1.gameRenderer.getCamera();
-         Vec3d var3 = var2.method_71156();
+         Vec3d var3 = var2.getPos();
          Vec3d var4 = Vec3d.fromPolar(var2.getPitch(), var2.getYaw());
          float var5 = var0.getScaledWindowWidth();
          float var6 = var0.getScaledWindowHeight();

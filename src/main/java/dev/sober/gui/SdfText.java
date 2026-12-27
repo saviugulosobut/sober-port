@@ -20,7 +20,7 @@ public final class SdfText {
       .withSampler("Sampler0")
       .withBlend(BlendFunction.TRANSLUCENT)
       .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
-      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
+      .withVertexFormat(VertexFormats.POSITION_TEXTURE_COLOR, DrawMode.QUADS)
       .build();
    private static final Identifier ATLAS = Identifier.of("sober", "textures/font/xuong_regular_sdf.png");
    private static final GuiBatch BATCH = new GuiBatch();

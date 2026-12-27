@@ -36,7 +36,7 @@ final class StreamGlass {
             if (this.pipe == null) {
                this.pipe = RenderPipeline.builder(new Snippet[0])
                   .withLocation(Identifier.of("sobercord", "liquid"))
-                  .withVertexShader("core/position_tex_color")
+                  .withVertexShader("sober:core/gpu_position_tex_color")
                   .withFragmentShader(Identifier.of("sobercord", "core/liquid"))
                   .withUniform("DynamicTransforms", UniformType.UNIFORM_BUFFER)
                   .withUniform("Projection", UniformType.UNIFORM_BUFFER)
@@ -45,7 +45,7 @@ final class StreamGlass {
                   .withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST)
                   .withDepthWrite(false)
                   .withCull(false)
-                  .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
+                  .withVertexFormat(VertexFormats.POSITION_TEXTURE_COLOR, DrawMode.QUADS)
                   .build();
             }
 
@@ -56,7 +56,7 @@ final class StreamGlass {
 
             Framebuffer target = MinecraftClient.getInstance().getFramebuffer();
             if (this.copy == null) {
-               this.copy = new SimpleFramebuffer("Spotify glass", target.textureWidth, target.textureHeight, false);
+               this.copy = new SimpleFramebuffer(target.textureWidth, target.textureHeight, false, net.minecraft.client.MinecraftClient.IS_SYSTEM_MAC);
             } else if (this.copy.textureWidth != target.textureWidth || this.copy.textureHeight != target.textureHeight) {
                this.copy.resize(target.textureWidth, target.textureHeight, false);
             }

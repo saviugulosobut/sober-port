@@ -164,7 +164,7 @@ public final class Plates extends Module {
 
    void frame(DrawContext var1, float var2, MinecraftClient var3) {
       Camera var4 = var3.gameRenderer.getCamera();
-      Vec3d var5 = var4.method_71156();
+      Vec3d var5 = var4.getPos();
       int var6 = var1.getScaledWindowWidth();
       int var7 = var1.getScaledWindowHeight();
       long var8 = System.nanoTime();

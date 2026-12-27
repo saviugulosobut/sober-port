@@ -37,7 +37,7 @@ public final class TracerEngine {
             Matrix4f inverse = viewProjection.invert(mobile ? mobileInverse : new Matrix4f());
             Vector4f centre = inverse.transform(mobile ? mobileCentre.set(0.0F, 0.0F, 0.0F, 1.0F) : new Vector4f(0.0F, 0.0F, 0.0F, 1.0F));
             Vector4f eye = inverse.transform(mobile ? mobileEye.set(0.0F, 0.0F, -1.0F, 0.0F) : new Vector4f(0.0F, 0.0F, -1.0F, 0.0F));
-            cameraPos = camera.method_71156();
+            cameraPos = camera.getPos();
             origin = cameraPos.add(centre.x / centre.w, centre.y / centre.w, centre.z / centre.w);
             Vec3d eyePos = cameraPos.add(eye.x / eye.w, eye.y / eye.w, eye.z / eye.w);
             Vector3fc forward = (mobile ? mobileForward : new Vector3f())
@@ -90,11 +90,11 @@ public final class TracerEngine {
 
    public static boolean isInFront(Camera camera, Vec3d target) {
       if (MobilePerformance.active()) {
-         Vec3d position = camera.method_71156();
+         Vec3d position = camera.getPos();
          Vector3fc fwd = camera.method_19335();
          return (target.x - position.x) * fwd.x() + (target.y - position.y) * fwd.y() + (target.z - position.z) * fwd.z() > 0.05;
       } else {
-         Vec3d delta = target.subtract(camera.method_71156());
+         Vec3d delta = target.subtract(camera.getPos());
          Vector3fc fwd = camera.method_19335();
          return delta.x * fwd.x() + delta.y * fwd.y() + delta.z * fwd.z() > 0.05;
       }

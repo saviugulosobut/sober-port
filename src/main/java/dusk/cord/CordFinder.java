@@ -425,7 +425,7 @@ public final class CordFinder extends Module implements ClientModInitializer {
    private void draw() {
       if (this.target != null && client().world == this.world && client().player == this.rider) {
          Camera cam = client().gameRenderer.getCamera();
-         Vec3d camera = cam.method_71156();
+         Vec3d camera = cam.getPos();
          Vec3d base = this.target.subtract(camera);
          int rgb = this.color.get().packed() & 16777215;
          int ice = this.color.get().lerp(Color.WHITE, 0.72).packed() & 16777215;

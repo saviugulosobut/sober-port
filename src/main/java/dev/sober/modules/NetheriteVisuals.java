@@ -96,9 +96,9 @@ final class NetheriteVisuals {
                x,
                y,
                z,
-               MathHelper.method_15362(angle) * speed,
+               dev.sober.compat.Trig.cosseno(angle) * speed,
                1.2F + this.random.nextFloat() * 1.5F,
-               MathHelper.method_15374(angle) * speed,
+               dev.sober.compat.Trig.seno(angle) * speed,
                0.8F,
                0.09F,
                angle,
@@ -129,7 +129,7 @@ final class NetheriteVisuals {
       this.pixel = FoglessLines.pixelScale(partialTick);
       int accent = GlyphTint.alpha(options.near(), 1.0F);
       int light = GlyphTint.lift(accent, 0.55F);
-      float pulse = 0.5F + 0.5F * MathHelper.method_15374((float)(now % 1400000000L) / 1.4E9F * (float) (Math.PI * 2));
+      float pulse = 0.5F + 0.5F * dev.sober.compat.Trig.seno((float)(now % 1400000000L) / 1.4E9F * (float) (Math.PI * 2));
       this.labels.clear();
       this.drawRevealed(eye, revealed, options, accent, light, pulse);
       this.drawWaves(now, accent, light);

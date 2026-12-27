@@ -1544,11 +1544,6 @@ import net.minecraft.class_11228;
                          ^
   symbol:   method method_73189()
   location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/i.java:250: error: cannot find symbol
-         Vec3d var4 = var0.method_71156();
-                          ^
-  symbol:   method method_71156()
-  location: variable var0 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/Addons.java:224: error: cannot find symbol
                   if (var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4)) {
                                                             ^
@@ -1569,11 +1564,6 @@ import net.minecraft.class_11228;
                        ^
   symbol:   method setEnabledSilently(boolean)
   location: variable var0x of type Object
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:173: error: cannot find symbol
-               renderer.begin(var8.method_71156(), var8.getPitch(), var8.getYaw());
-                                  ^
-  symbol:   method method_71156()
-  location: variable var8 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:90: error: cannot find symbol
          ApiServices var6 = var5.method_73361();
                                 ^
@@ -1662,14 +1652,6 @@ import net.minecraft.class_11228;
                                      ^
   symbol:   method method_4873(PositionedSoundInstance)
   location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:48: error: cannot find symbol
-                  .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                                 ^
-  symbol:   variable field_1575
-  location: class VertexFormats
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:59: error: incompatible types: String cannot be converted to int
-               this.copy = new SimpleFramebuffer("Spotify glass", target.textureWidth, target.textureHeight, false);
-                                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: cannot find symbol
       if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
                                                ^
@@ -1717,11 +1699,6 @@ import net.minecraft.class_11228;
              ^
   symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
   location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:180: error: cannot find symbol
-               Vec3d var25 = var22.method_71156()
-                                  ^
-  symbol:   method method_71156()
-  location: variable var22 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
                Vec3d var26 = var1.gameRenderer.method_70778(var25);
                                               ^
@@ -1805,11 +1782,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                  ^
   symbol:   method method_61496(int)
   location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:225: error: cannot find symbol
-            Vec3d var13 = var12.method_71156();
-                               ^
-  symbol:   method method_71156()
-  location: variable var12 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:233: error: cannot find symbol
                   class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
                   ^
@@ -1860,16 +1832,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                 ^
   symbol:   method method_75756()
   location: variable var1 of type Camera
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:273: error: cannot find symbol
-         float var9 = MathHelper.method_15362(var8);
-                                ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:275: error: cannot find symbol
-         sunX = -MathHelper.method_15374(var8);
-                           ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/Format.java:50: error: cannot find symbol
          if (VertexFormatElement.byId(var3) == null) {
                                 ^
@@ -1885,11 +1847,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                ^
   symbol:   method method_4873(r)
   location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:199: error: cannot find symbol
-            Vec3d var10 = var9.method_71156();
-                              ^
-  symbol:   method method_71156()
-  location: variable var9 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:207: error: cannot find symbol
             Vector3fc var11 = var9.method_19335();
                                   ^
@@ -1920,76 +1877,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                      ^
   symbol:   class class_9925
   location: class u
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:288: error: cannot find symbol
-      float var3 = MathHelper.method_15362(time * 0.045F + 0.4F) * wind;
-                             ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:289: error: cannot find symbol
-      float var4 = MathHelper.method_15374(time * 0.036F + 1.3F) * wind;
-                             ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:304: error: cannot find symbol
-               var6.vx = var3 * 1.2F + MathHelper.method_15374(time * 1.6F + var6.seed * 24.0F) * 0.38F;
-                                                 ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:305: error: cannot find symbol
-               var6.vz = var4 * 1.2F + MathHelper.method_15362(time * 1.2F + var6.seed * 32.0F) * 0.32F;
-                                                 ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:358: error: cannot find symbol
-      var0.x = camX + MathHelper.method_15362(var4) * var5;
-                                ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:359: error: cannot find symbol
-      var0.z = camZ + MathHelper.method_15374(var4) * var5;
-                                ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:604: error: cannot find symbol
-               var1 + MathHelper.method_15362(var9) * var10 * var8,
-                                ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:606: error: cannot find symbol
-               var3 + MathHelper.method_15374(var9) * var10 * var8,
-                                ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:612: error: cannot find symbol
-               MathHelper.method_15362(var9) * var10,
-                         ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:614: error: cannot find symbol
-               MathHelper.method_15374(var9) * var10,
-                         ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:642: error: cannot find symbol
-            boltX = camX + MathHelper.method_15362(var5) * var6;
-                                     ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:643: error: cannot find symbol
-            boltZ = camZ + MathHelper.method_15374(var5) * var6;
-                                     ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:694: error: cannot find symbol
-               float var18 = var12 + MathHelper.method_15362(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
-                                               ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:696: error: cannot find symbol
-               float var20 = var14 + MathHelper.method_15374(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
-                                               ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/t.java:96: error: cannot find symbol
                class_9916 var10 = var0.method_61911("soberair_weather_atmosphere");
                ^
@@ -2000,11 +1887,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                ^
   symbol:   class class_9925
   location: class t
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/t.java:120: error: cannot find symbol
-                        Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
-                                                                   ^
-  symbol:   method method_71156()
-  location: class Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/FreshBlock.java:21: error: incompatible types: FreshBlock cannot be converted to ClientWorld
          Settling.placed((ClientWorld)this, var1.getX(), var1.getY(), var1.getZ());
                                       ^
@@ -2061,9 +1943,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                               ^
   symbol:   method method_19336()
   location: variable camera of type Camera
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:146: error: incompatible types: String cannot be converted to int
-               this.copy = new SimpleFramebuffer("Lumen scene", target.textureWidth, target.textureHeight, false);
-                                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearFog.java:22: error: cannot find symbol
          var1.setReturnValue(CameraSubmersionType.field_60563);
                                                  ^
@@ -2084,14 +1963,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                            ^
   symbol:   method comp_3219()
   location: variable packet of type WorldTimeUpdateS2CPacket
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:48: error: cannot find symbol
-                  .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                                 ^
-  symbol:   variable field_1575
-  location: class VertexFormats
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:59: error: incompatible types: String cannot be converted to int
-               this.copy = new SimpleFramebuffer("HUD refraction", target.textureWidth, target.textureHeight, false);
-                                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
    private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                            ^
@@ -2145,11 +2016,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                    ^
   symbol:   method method_61496(int)
   location: variable inventory of type PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:428: error: cannot find symbol
-         Vec3d camera = cam.method_71156();
-                           ^
-  symbol:   method method_71156()
-  location: variable cam of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
             Vector3fc l = cam.method_35689();
                              ^
@@ -2220,11 +2086,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                                      ^
   symbol:   variable field_54197
   location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:219: error: cannot find symbol
-         Vec3d var3 = MinecraftClient.getInstance().gameRenderer.getCamera().method_71156();
-                                                                            ^
-  symbol:   method method_71156()
-  location: class Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
                          ^
@@ -2392,11 +2253,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                           ^
   symbol:   class class_10055
   location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:167: error: cannot find symbol
-      Vec3d var5 = var4.method_71156();
-                       ^
-  symbol:   method method_71156()
-  location: variable var4 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:186: error: cannot find symbol
                var10.sort(Comparator.comparingDouble(var0 -> -var0.dist));
                                                                   ^
@@ -2463,11 +2319,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                            ^
   symbol:   variable class_10185
   location: class Freecam
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:369: error: cannot find symbol
-            Vec3d var14 = var11.method_71156()
-                               ^
-  symbol:   method method_71156()
-  location: variable var11 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
             Vec3d var15 = var1.gameRenderer.method_70778(var14);
                                            ^
@@ -2485,11 +2336,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                        ^
   symbol:   variable RenderStateDataKey
   location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:267: error: cannot find symbol
-            Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
-                                                       ^
-  symbol:   method method_71156()
-  location: class Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
       M1605 var3 = (M1605)var0;
                           ^
@@ -2718,26 +2564,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                 ^
   symbol:   method method_26216()
   location: variable state of type BlockState
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:99: error: cannot find symbol
-               MathHelper.method_15362(angle) * speed,
-                         ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:101: error: cannot find symbol
-               MathHelper.method_15374(angle) * speed,
-                         ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:112: error: cannot find symbol
       MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
                                                      ^
   symbol:   method method_4873(PositionedSoundInstance)
   location: class SoundManager
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:132: error: cannot find symbol
-      float pulse = 0.5F + 0.5F * MathHelper.method_15374((float)(now % 1400000000L) / 1.4E9F * (float) (Math.PI * 2));
-                                            ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: scissorStack has private access in DrawContext
       this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
                   ^
@@ -2757,11 +2588,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                      ^
   symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
   location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:44: error: cannot find symbol
-      Vec3d eye = camera.method_71156();
-                        ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:48: error: cannot find symbol
       Vector3fc left = camera.method_35689();
                              ^
@@ -2807,51 +2633,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
           ^
   symbol:   variable class_9848
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:244: error: cannot find symbol
-         float cos = MathHelper.method_15362(angle);
-                               ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:245: error: cannot find symbol
-         float sin = MathHelper.method_15374(angle);
-                               ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:257: error: cannot find symbol
-      float cos = MathHelper.method_15362(angle) * size;
-                            ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:258: error: cannot find symbol
-      float sin = MathHelper.method_15374(angle) * size;
-                            ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:264: error: cannot find symbol
       if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
                                                ^
   symbol:   variable class_9848
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:267: error: cannot find symbol
-         float cosA = MathHelper.method_15362(from);
-                                ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:268: error: cannot find symbol
-         float sinA = MathHelper.method_15374(from);
-                                ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:272: error: cannot find symbol
-            float cosB = MathHelper.method_15362(angle);
-                                   ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:273: error: cannot find symbol
-            float sinB = MathHelper.method_15374(angle);
-                                   ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:305: error: cannot find symbol
          int color = faded ? class_9848.method_75601(this.quadColor[i], opacity) : this.quadColor[i];
                              ^
@@ -2862,36 +2648,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                              ^
   symbol:   variable class_9848
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:127: error: cannot find symbol
-                     this.vx[i] = this.vx[i] + MathHelper.method_15374(a * 2.3F + this.seed[i] * 6.0F) * 0.35F * dt;
-                                                         ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:128: error: cannot find symbol
-                     this.vz[i] = this.vz[i] + MathHelper.method_15362(a * 1.9F + this.seed[i] * 6.0F) * 0.35F * dt;
-                                                         ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:134: error: cannot find symbol
-                     float cos = MathHelper.method_15362(turn);
-                                           ^
-  symbol:   method method_15362(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:135: error: cannot find symbol
-                     float sin = MathHelper.method_15374(turn);
-                                           ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:186: error: cannot find symbol
-                     squash = 0.72F + 0.28F * Math.abs(MathHelper.method_15374(this.age[i] * 15.0F + this.seed[i] * 9.0F));
-                                                                 ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:194: error: cannot find symbol
-                     fade *= 0.75F + 0.25F * MathHelper.method_15374(this.age[i] * 23.0F + this.seed[i] * 12.0F);
-                                                       ^
-  symbol:   method method_15374(float)
-  location: class MathHelper
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:150: error: cannot find symbol
       if (!this.swapBackOnLanding.get() || !player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
                                                                                                                     ^
@@ -3118,11 +2874,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   required: boolean
   found:    boolean,boolean
   reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:55: error: cannot find symbol
-         Vec3d cameraPos = camera.method_71156();
-                                 ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:61: error: cannot find symbol
             if (crosshair.getType() == Type.ENTITY && player.interact(((EntityHitResult)crosshair).getEntity(), Hand.MAIN_HAND) != ActionResult.field_5811) {
                                                                                                                                                ^
@@ -3643,13 +3394,8 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   symbol:   variable field_6017
   location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:29: error: cannot find symbol
-      return new FoglessLines(camera.method_71156(), camera.method_19335(), pixelScale(partialTick));
-                                    ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:29: error: cannot find symbol
-      return new FoglessLines(camera.method_71156(), camera.method_19335(), pixelScale(partialTick));
-                                                           ^
+      return new FoglessLines(camera.getPos(), camera.method_19335(), pixelScale(partialTick));
+                                                     ^
   symbol:   method method_19335()
   location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:64: error: cannot find symbol
@@ -3775,11 +3521,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                     ^
   symbol:   class class_12075
   location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:90: error: cannot find symbol
-            state.field_63078 = camera.method_71156();
-                                      ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:95: error: cannot find symbol
                projectionBuffer = new class_11286("sober overlay");
                                       ^
@@ -3800,25 +3541,10 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                  ^
   symbol:   method method_61496(int)
   location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:40: error: cannot find symbol
-            cameraPos = camera.method_71156();
-                              ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:93: error: cannot find symbol
-         Vec3d position = camera.method_71156();
-                                ^
-  symbol:   method method_71156()
-  location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:94: error: cannot find symbol
          Vector3fc fwd = camera.method_19335();
                                ^
   symbol:   method method_19335()
-  location: variable camera of type Camera
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:97: error: cannot find symbol
-         Vec3d delta = target.subtract(camera.method_71156());
-                                             ^
-  symbol:   method method_71156()
   location: variable camera of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:98: error: cannot find symbol
          Vector3fc fwd = camera.method_19335();
@@ -4132,11 +3858,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
       (actual and formal argument lists differ in length)
     constructor NativeImageBackedTexture.NativeImageBackedTexture(int,int,boolean) is not applicable
       (actual and formal argument lists differ in length)
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:23: error: cannot find symbol
-      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                     ^
-  symbol:   variable field_1575
-  location: class VertexFormats
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
          var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
@@ -4181,11 +3902,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
              ^
   symbol:   method method_25303(TextRenderer,String,int,int,int)
   location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:43: error: cannot find symbol
-      .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                     ^
-  symbol:   variable field_1575
-  location: class VertexFormats
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:327: error: incompatible types: Object cannot be converted to String
          for (String var11 : var8) {
                              ^
@@ -4219,11 +3935,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                       ^
   symbol:   method method_15987(Window,int)
   location: class InputUtil
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:27: error: cannot find symbol
-         Vec3d var3 = var2.method_71156();
-                          ^
-  symbol:   method method_71156()
-  location: variable var2 of type Camera
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
                Vec3d var18 = var1.gameRenderer.method_70778(var11);
                                               ^
@@ -4372,10 +4083,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-915 errors
+856 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798369056480.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798369386609.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -4452,9 +4163,6 @@ Execution failed for task ':compileJava'.
     where U,T are type-variables:
       U extends Object declared in method <U>completedFuture(U)
       T extends Object declared in method <T>empty()
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:59: error: incompatible types: String cannot be converted to int
-                 this.copy = new SimpleFramebuffer("Spotify glass", target.textureWidth, target.textureHeight, false);
-                                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/LocalProfile.java:22: error: incompatible types: LocalProfile cannot be converted to PlayerListEntry
         if (var2 != null && var2.getGameProfile().id().equals(((PlayerListEntry)this).getProfile().id())) {
                                                                                 ^
@@ -4467,12 +4175,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/FreshBlock.java:21: error: incompatible types: FreshBlock cannot be converted to ClientWorld
            Settling.placed((ClientWorld)this, var1.getX(), var1.getY(), var1.getZ());
                                         ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Shaders.java:146: error: incompatible types: String cannot be converted to int
-                 this.copy = new SimpleFramebuffer("Lumen scene", target.textureWidth, target.textureHeight, false);
-                                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:59: error: incompatible types: String cannot be converted to int
-                 this.copy = new SimpleFramebuffer("HUD refraction", target.textureWidth, target.textureHeight, false);
-                                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
      private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                              ^
@@ -4943,11 +4645,6 @@ Execution failed for task ':compileJava'.
                            ^
     symbol:   method method_73189()
     location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wave/i.java:250: error: cannot find symbol
-           Vec3d var4 = var0.method_71156();
-                            ^
-    symbol:   method method_71156()
-    location: variable var0 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/Addons.java:224: error: cannot find symbol
                     if (var4 >= 32 && var4 <= 348 && InputUtil.method_15987(var0.getWindow(), var4)) {
                                                               ^
@@ -4968,11 +4665,6 @@ Execution failed for task ':compileJava'.
                          ^
     symbol:   method setEnabledSilently(boolean)
     location: variable var0x of type Object
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/bridge/BaseFindingPort.java:173: error: cannot find symbol
-                 renderer.begin(var8.method_71156(), var8.getPitch(), var8.getYaw());
-                                    ^
-    symbol:   method method_71156()
-    location: variable var8 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:90: error: cannot find symbol
            ApiServices var6 = var5.method_73361();
                                   ^
@@ -5063,11 +4755,6 @@ Execution failed for task ':compileJava'.
                ^
     symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
     location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:180: error: cannot find symbol
-                 Vec3d var25 = var22.method_71156()
-                                    ^
-    symbol:   method method_71156()
-    location: variable var22 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
                  Vec3d var26 = var1.gameRenderer.method_70778(var25);
                                                 ^
@@ -5123,11 +4810,6 @@ Execution failed for task ':compileJava'.
                                    ^
     symbol:   method method_61496(int)
     location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:225: error: cannot find symbol
-              Vec3d var13 = var12.method_71156();
-                                 ^
-    symbol:   method method_71156()
-    location: variable var12 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:251: error: cannot find symbol
         rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
                          ^
@@ -5148,16 +4830,6 @@ Execution failed for task ':compileJava'.
                                                   ^
     symbol:   method method_75756()
     location: variable var1 of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:273: error: cannot find symbol
-           float var9 = MathHelper.method_15362(var8);
-                                  ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/g.java:275: error: cannot find symbol
-           sunX = -MathHelper.method_15374(var8);
-                             ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/Format.java:50: error: cannot find symbol
            if (VertexFormatElement.byId(var3) == null) {
                                   ^
@@ -5173,11 +4845,6 @@ Execution failed for task ':compileJava'.
                                  ^
     symbol:   method method_4873(r)
     location: class SoundManager
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:199: error: cannot find symbol
-              Vec3d var10 = var9.method_71156();
-                                ^
-    symbol:   method method_71156()
-    location: variable var9 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:207: error: cannot find symbol
               Vector3fc var11 = var9.method_19335();
                                     ^
@@ -5188,81 +4855,6 @@ Execution failed for task ':compileJava'.
                                                                 ^
     symbol:   method method_75756()
     location: variable var9 of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:288: error: cannot find symbol
-        float var3 = MathHelper.method_15362(time * 0.045F + 0.4F) * wind;
-                               ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:289: error: cannot find symbol
-        float var4 = MathHelper.method_15374(time * 0.036F + 1.3F) * wind;
-                               ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:304: error: cannot find symbol
-                 var6.vx = var3 * 1.2F + MathHelper.method_15374(time * 1.6F + var6.seed * 24.0F) * 0.38F;
-                                                   ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:305: error: cannot find symbol
-                 var6.vz = var4 * 1.2F + MathHelper.method_15362(time * 1.2F + var6.seed * 32.0F) * 0.32F;
-                                                   ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:358: error: cannot find symbol
-        var0.x = camX + MathHelper.method_15362(var4) * var5;
-                                  ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:359: error: cannot find symbol
-        var0.z = camZ + MathHelper.method_15374(var4) * var5;
-                                  ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:604: error: cannot find symbol
-                 var1 + MathHelper.method_15362(var9) * var10 * var8,
-                                  ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:606: error: cannot find symbol
-                 var3 + MathHelper.method_15374(var9) * var10 * var8,
-                                  ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:612: error: cannot find symbol
-                 MathHelper.method_15362(var9) * var10,
-                           ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:614: error: cannot find symbol
-                 MathHelper.method_15374(var9) * var10,
-                           ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:642: error: cannot find symbol
-              boltX = camX + MathHelper.method_15362(var5) * var6;
-                                       ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:643: error: cannot find symbol
-              boltZ = camZ + MathHelper.method_15374(var5) * var6;
-                                       ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:694: error: cannot find symbol
-                 float var18 = var12 + MathHelper.method_15362(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
-                                                 ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/u.java:696: error: cannot find symbol
-                 float var20 = var14 + MathHelper.method_15374(var15) * (1.2F + RANDOM.nextFloat() * 1.3F);
-                                                 ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/t.java:120: error: cannot find symbol
-                          Vec3d var8x = var3.gameRenderer.getCamera().method_71156();
-                                                                     ^
-    symbol:   method method_71156()
-    location: class Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/SnowBlast.java:22: error: cannot find symbol
            Vec3d var3 = var1.comp_2883();
                             ^
@@ -5358,11 +4950,6 @@ Execution failed for task ':compileJava'.
                                                      ^
     symbol:   method method_61496(int)
     location: variable inventory of type PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:428: error: cannot find symbol
-           Vec3d camera = cam.method_71156();
-                             ^
-    symbol:   method method_71156()
-    location: variable cam of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
               Vector3fc l = cam.method_35689();
                                ^
@@ -5378,11 +4965,6 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_63512()
     location: variable var9 of type PlayerEntityModel
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:219: error: cannot find symbol
-           Vec3d var3 = MinecraftClient.getInstance().gameRenderer.getCamera().method_71156();
-                                                                              ^
-    symbol:   method method_71156()
-    location: class Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:105: error: cannot find symbol
         return albedo == null ? null : albedo.method_71659();
                                              ^
@@ -5443,11 +5025,6 @@ Execution failed for task ':compileJava'.
                                                      ^
     symbol:   method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
     location: variable var1 of type ItemStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:167: error: cannot find symbol
-        Vec3d var5 = var4.method_71156();
-                         ^
-    symbol:   method method_71156()
-    location: variable var4 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:204: error: cannot find symbol
                        Vec3d var20 = var3.gameRenderer.method_70778(var17);
                                                       ^
@@ -5488,21 +5065,11 @@ Execution failed for task ':compileJava'.
                                                                    ^
     symbol:   method method_15987(Window,int)
     location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:369: error: cannot find symbol
-              Vec3d var14 = var11.method_71156()
-                                 ^
-    symbol:   method method_71156()
-    location: variable var11 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
               Vec3d var15 = var1.gameRenderer.method_70778(var14);
                                              ^
     symbol:   method method_70778(Vec3d)
     location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:267: error: cannot find symbol
-              Vec3d var17 = var3.gameRenderer.getCamera().method_71156();
-                                                         ^
-    symbol:   method method_71156()
-    location: class Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                  Vector3fc var8 = var6.method_76648(var7);
                                       ^
@@ -5593,26 +5160,11 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_26216()
     location: variable state of type BlockState
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:99: error: cannot find symbol
-                 MathHelper.method_15362(angle) * speed,
-                           ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:101: error: cannot find symbol
-                 MathHelper.method_15374(angle) * speed,
-                           ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:112: error: cannot find symbol
         MinecraftClient.getInstance().getSoundManager().method_4873(PositionedSoundInstance.master(SoundEvents.BLOCK_AMETHYST_BLOCK_CHIME, 1.3F, 0.9F));
                                                        ^
     symbol:   method method_4873(PositionedSoundInstance)
     location: class SoundManager
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NetheriteVisuals.java:132: error: cannot find symbol
-        float pulse = 0.5F + 0.5F * MathHelper.method_15374((float)(now % 1400000000L) / 1.4E9F * (float) (Math.PI * 2));
-                                              ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: cannot find symbol
         this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
                                                                                             ^
@@ -5623,11 +5175,6 @@ Execution failed for task ':compileJava'.
                        ^
     symbol:   method method_51433(TextRenderer,String,int,int,int,boolean)
     location: variable context of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:44: error: cannot find symbol
-        Vec3d eye = camera.method_71156();
-                          ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:48: error: cannot find symbol
         Vector3fc left = camera.method_35689();
                                ^
@@ -5643,76 +5190,6 @@ Execution failed for task ':compileJava'.
                                   ^
     symbol:   method method_19335()
     location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:244: error: cannot find symbol
-           float cos = MathHelper.method_15362(angle);
-                                 ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:245: error: cannot find symbol
-           float sin = MathHelper.method_15374(angle);
-                                 ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:257: error: cannot find symbol
-        float cos = MathHelper.method_15362(angle) * size;
-                              ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:258: error: cannot find symbol
-        float sin = MathHelper.method_15374(angle) * size;
-                              ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:267: error: cannot find symbol
-           float cosA = MathHelper.method_15362(from);
-                                  ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:268: error: cannot find symbol
-           float sinA = MathHelper.method_15374(from);
-                                  ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:272: error: cannot find symbol
-              float cosB = MathHelper.method_15362(angle);
-                                     ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:273: error: cannot find symbol
-              float sinB = MathHelper.method_15374(angle);
-                                     ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:127: error: cannot find symbol
-                       this.vx[i] = this.vx[i] + MathHelper.method_15374(a * 2.3F + this.seed[i] * 6.0F) * 0.35F * dt;
-                                                           ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:128: error: cannot find symbol
-                       this.vz[i] = this.vz[i] + MathHelper.method_15362(a * 1.9F + this.seed[i] * 6.0F) * 0.35F * dt;
-                                                           ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:134: error: cannot find symbol
-                       float cos = MathHelper.method_15362(turn);
-                                             ^
-    symbol:   method method_15362(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:135: error: cannot find symbol
-                       float sin = MathHelper.method_15374(turn);
-                                             ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:186: error: cannot find symbol
-                       squash = 0.72F + 0.28F * Math.abs(MathHelper.method_15374(this.age[i] * 15.0F + this.seed[i] * 9.0F));
-                                                                   ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphSwarm.java:194: error: cannot find symbol
-                       fade *= 0.75F + 0.25F * MathHelper.method_15374(this.age[i] * 23.0F + this.seed[i] * 12.0F);
-                                                         ^
-    symbol:   method method_15374(float)
-    location: class MathHelper
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:265: error: cannot find symbol
         return !player.method_68878() && EnchantmentHelper.hasAnyEnchantmentsWith(stack, EnchantmentEffectComponentTypes.PREVENT_ARMOR_CHANGE);
                       ^
@@ -5858,11 +5335,6 @@ Execution failed for task ':compileJava'.
                                                                        ^
     symbol:   method method_67532()
     location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:55: error: cannot find symbol
-           Vec3d cameraPos = camera.method_71156();
-                                   ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ClickTp.java:92: error: cannot find symbol
                  int packetsRequired = (int)Math.ceil(player.method_73189().distanceTo(newPos) / 10.0) - 1;
                                                             ^
@@ -6151,13 +5623,8 @@ Execution failed for task ':compileJava'.
     symbol:   method method_73189()
     location: variable target of type PlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:29: error: cannot find symbol
-        return new FoglessLines(camera.method_71156(), camera.method_19335(), pixelScale(partialTick));
-                                      ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:29: error: cannot find symbol
-        return new FoglessLines(camera.method_71156(), camera.method_19335(), pixelScale(partialTick));
-                                                             ^
+        return new FoglessLines(camera.getPos(), camera.method_19335(), pixelScale(partialTick));
+                                                       ^
     symbol:   method method_19335()
     location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:132: error: cannot find symbol
@@ -6170,11 +5637,6 @@ Execution failed for task ':compileJava'.
                                                                                                    ^
     symbol:   method method_30976()
     location: class GenerationSettings
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:90: error: cannot find symbol
-              state.field_63078 = camera.method_71156();
-                                        ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
                     Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
                                                                                                     ^
@@ -6185,25 +5647,10 @@ Execution failed for task ':compileJava'.
                                    ^
     symbol:   method method_61496(int)
     location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:40: error: cannot find symbol
-              cameraPos = camera.method_71156();
-                                ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:93: error: cannot find symbol
-           Vec3d position = camera.method_71156();
-                                  ^
-    symbol:   method method_71156()
-    location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:94: error: cannot find symbol
            Vector3fc fwd = camera.method_19335();
                                  ^
     symbol:   method method_19335()
-    location: variable camera of type Camera
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:97: error: cannot find symbol
-           Vec3d delta = target.subtract(camera.method_71156());
-                                               ^
-    symbol:   method method_71156()
     location: variable camera of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/TracerEngine.java:98: error: cannot find symbol
            Vector3fc fwd = camera.method_19335();
@@ -6410,11 +5857,6 @@ Execution failed for task ':compileJava'.
                         ^
     symbol:   method method_15987(Window,int)
     location: class InputUtil
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:27: error: cannot find symbol
-           Vec3d var3 = var2.method_71156();
-                            ^
-    symbol:   method method_71156()
-    location: variable var2 of type Camera
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
                  Vec3d var18 = var1.gameRenderer.method_70778(var11);
                                                 ^
@@ -7668,11 +7110,6 @@ Execution failed for task ':compileJava'.
                                               ^
     symbol:   variable class_7920
     location: class Username
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamGlass.java:48: error: cannot find symbol
-                    .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                                   ^
-    symbol:   variable field_1575
-    location: class VertexFormats
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
            class_10017 var4 = (class_10017)var3.getReturnValue();
            ^
@@ -7798,11 +7235,6 @@ Execution failed for task ':compileJava'.
                              ^
     symbol:   class class_10055
     location: class ToyHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Liquid.java:48: error: cannot find symbol
-                    .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                                   ^
-    symbol:   variable field_1575
-    location: class VertexFormats
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -8543,21 +7975,11 @@ Execution failed for task ':compileJava'.
                                                                           ^
     symbol:   class class_11721
     location: class RegionMap
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:23: error: cannot find symbol
-        .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                       ^
-    symbol:   variable field_1575
-    location: class VertexFormats
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:524: error: cannot find symbol
            var2.sort(Comparator.comparing(var0x -> var0x.name.toLowerCase(Locale.ROOT)));
                                                         ^
     symbol:   variable name
     location: variable var0x of type Object
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:43: error: cannot find symbol
-        .withVertexFormat(VertexFormats.field_1575, DrawMode.QUADS)
-                                       ^
-    symbol:   variable field_1575
-    location: class VertexFormats
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:23: error: cannot find symbol
            new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
                                                                   ^
@@ -8749,11 +8171,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  915 errors
+  856 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 33s
+BUILD FAILED in 35s
 1 actionable task: 1 executed
