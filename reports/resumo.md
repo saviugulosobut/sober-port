@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 835 em 161 arquivos
+Erros: 804 em 159 arquivos
 
 ## Simbolos ausentes
 
@@ -12,21 +12,17 @@ Erros: 835 em 161 arquivos
 - 12: class class_10017
 - 11: class class_11721
 - 10: class class_10192
-- 9: class class_9909
-- 8: class class_9960
 - 8: class class_12075
 - 8: variable field_54155
-- 7: class class_9925
-- 7: class class_9922
 - 7: variable class_12249
 - 7: variable field_54197
-- 6: class class_9916
 - 6: class class_11473
 - 6: method method_70778(Vec3d)
 - 6: method method_19335()
 - 6: variable field_6017
 - 6: method method_1417(TeclaInput)
 - 6: method method_1433(CliqueInput)
+- 5: class class_9922
 - 5: class class_11419
 - 5: variable field_54196
 - 5: variable class_12206
@@ -104,10 +100,14 @@ Erros: 835 em 161 arquivos
 - 2: method comp_5240()
 - 2: method comp_5239()
 - 2: method comp_5238()
+- 2: method method_63512()
+- 2: method method_68878()
+- 2: method method_46747(RegistryKey<Enchantment>)
+- 2: method comp_2883()
 
 ## Mensagens
 
-- 599: cannot find symbol
+- 568: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
@@ -158,9 +158,7 @@ Erros: 835 em 161 arquivos
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 19: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 17: src/main/java/dusk/Username.java
-- 17: src/main/java/dusk/air/g.java
 - 14: src/main/java/dusk/light/s.java
-- 13: src/main/java/dusk/air/u.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 13: src/main/java/dusk/feather/w.java
 - 13: src/main/java/dev/sober/gui/ScWidgets.java
@@ -171,7 +169,7 @@ Erros: 835 em 161 arquivos
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dusk/feather/e.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 8: src/main/java/dusk/air/t.java
+- 9: src/main/java/dusk/air/g.java
 - 8: src/main/java/dusk/cord/input/ToyHook.java
 - 8: src/main/java/dev/sober/util/FoglessLines.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
@@ -179,7 +177,6 @@ Erros: 835 em 161 arquivos
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 8: src/main/java/dev/sober/gui/SettingsPane.java
 - 8: src/main/java/dev/sober/gui/PanelScreen.java
-- 7: src/main/java/dusk/airhooks/M1788.java
 - 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 7: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 7: src/main/java/dev/sober/gui/OverlayCanvas.java
@@ -191,6 +188,7 @@ Erros: 835 em 161 arquivos
 - 6: src/main/java/dusk/cord/FieldKit.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
+- 5: src/main/java/dusk/air/u.java
 - 5: src/main/java/dusk/light/q.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java

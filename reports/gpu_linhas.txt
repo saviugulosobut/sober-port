@@ -55,12 +55,12 @@
 169 focal = var1.m11();
 173 if (afterLevel && var2.enabled() && var2.ground.enabled()) {
 180 GpuBufferSlice var1 = waitingFog;
-187 public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
+187 public static void addPass(Quadro var0, Alvos var1, GpuBufferSlice var2) {
 193 if (var3.isPaused()) {
 216 boolean var9 = var7 != null && var8.enabled() && var8.ground.enabled();
 225 Vec3d var13 = var12.getPos();
 227 if (var12.getSubmersionType() == CameraSubmersionType.NONE) {
-233 class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
+233 Passo var14 = var0.method_61911("soberair_weather_surfaces");
 234 var1.field_53091 = var14.method_61933(var1.field_53091);
 236 var14.method_61929(() -> draw((Framebuffer)var15.get(), var2, var13, null));
 248 float var2 = var1.getLastTickDelta();
@@ -137,7 +137,7 @@
 563 uniforms.close();
 == dusk/air/t.java
 43 .withBlend(BlendFunction.TRANSLUCENT_PREMULTIPLIED_ALPHA)
-96 class_9916 var10 = var0.method_61911("soberair_weather_atmosphere");
+96 Passo var10 = var0.method_61911("soberair_weather_atmosphere");
 97 var1.field_53091 = var10.method_61933(var1.field_53091);
 99 var10.method_61929(
 103 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4x);
@@ -166,7 +166,7 @@
 213 if (fade == 0.0F && !var8.enabled()) {
 222 lit = var4.getDimension().hasSkyLight()
 223 ? 0.3F + 0.7F * MathHelper.clamp((Float)var9.method_75756().method_75689(class_12206.field_64346, var9.getLastTickDelta()), 0.0F, 1.0F)
-261 class_9916 var21 = var0.method_61911("soberair_weather_particles");
+261 Passo var21 = var0.method_61911("soberair_weather_particles");
 264 var1.field_53094 = var21.method_61933(var1.field_53094);
 268 var1.field_53091 = var21.method_61933(var1.field_53091);
 274 var21.method_61929(() -> {

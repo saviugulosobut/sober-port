@@ -19,10 +19,10 @@ import dusk.Atmosphere;
 import java.nio.ByteBuffer;
 import java.util.OptionalInt;
 import dev.sober.compat.gpu.UniformType;
-import net.minecraft.class_9909;
-import net.minecraft.class_9916;
-import net.minecraft.class_9925;
-import net.minecraft.class_9960;
+import dev.sober.compat.quadro.Quadro;
+import dev.sober.compat.quadro.Passo;
+import dev.sober.compat.quadro.Alca;
+import dev.sober.compat.quadro.Alvos;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
@@ -65,7 +65,7 @@ public final class t {
       inverse.set(var1).mul(var0).invert();
    }
 
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
+   public static void addPass(Quadro var0, Alvos var1, GpuBufferSlice var2) {
       if (true && true) {
          MinecraftClient var3 = MinecraftClient.getInstance();
          long var4 = System.nanoTime();
@@ -93,9 +93,9 @@ public final class t {
             fire = fire + ((var8 && var7.mode.is("Fire") ? 1 : 0) - fire) * var9;
             storm = storm + ((var8 && var7.mode.is("Rain") && var7.storm.enabled() ? 1 : 0) - storm) * var9;
             if (!(rain + snow + fire < 0.001)) {
-               class_9916 var10 = var0.method_61911("soberair_weather_atmosphere");
+               Passo var10 = var0.method_61911("soberair_weather_atmosphere");
                var1.field_53091 = var10.method_61933(var1.field_53091);
-               class_9925 var11 = var1.field_53091;
+               Alca var11 = var1.field_53091;
                var10.method_61929(
                   () -> {
                      try {

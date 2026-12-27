@@ -1,4 +1,4 @@
-280 erros no alvo; 1484 linhas de erro no log
+232 erros no alvo; 1422 linhas de erro no log
 
 
 
@@ -8,119 +8,11 @@ import net.minecraft.class_12206;
   symbol:   class class_12206
   location: package net.minecraft
 
-src/main/java/dusk/air/g.java:29: error: cannot find symbol
-import net.minecraft.class_9909;
-                    ^
-  symbol:   class class_9909
-  location: package net.minecraft
-
-src/main/java/dusk/air/g.java:30: error: cannot find symbol
-import net.minecraft.class_9916;
-                    ^
-  symbol:   class class_9916
-  location: package net.minecraft
-
-src/main/java/dusk/air/g.java:31: error: cannot find symbol
-import net.minecraft.class_9925;
-                    ^
-  symbol:   class class_9925
-  location: package net.minecraft
-
-src/main/java/dusk/air/g.java:32: error: cannot find symbol
-import net.minecraft.class_9960;
-                    ^
-  symbol:   class class_9960
-  location: package net.minecraft
-
-src/main/java/dusk/air/g.java:187: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                              ^
-  symbol:   class class_9909
-  location: class g
-
-src/main/java/dusk/air/g.java:187: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                                               ^
-  symbol:   class class_9960
-  location: class g
-
 src/main/java/dusk/air/u.java:21: error: cannot find symbol
 import net.minecraft.class_12206;
                     ^
   symbol:   class class_12206
   location: package net.minecraft
-
-src/main/java/dusk/air/u.java:22: error: cannot find symbol
-import net.minecraft.class_9909;
-                    ^
-  symbol:   class class_9909
-  location: package net.minecraft
-
-src/main/java/dusk/air/u.java:23: error: cannot find symbol
-import net.minecraft.class_9916;
-                    ^
-  symbol:   class class_9916
-  location: package net.minecraft
-
-src/main/java/dusk/air/u.java:24: error: cannot find symbol
-import net.minecraft.class_9925;
-                    ^
-  symbol:   class class_9925
-  location: package net.minecraft
-
-src/main/java/dusk/air/u.java:25: error: cannot find symbol
-import net.minecraft.class_9960;
-                    ^
-  symbol:   class class_9960
-  location: package net.minecraft
-
-src/main/java/dusk/air/u.java:180: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                              ^
-  symbol:   class class_9909
-  location: class u
-
-src/main/java/dusk/air/u.java:180: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                                               ^
-  symbol:   class class_9960
-  location: class u
-
-src/main/java/dusk/air/t.java:22: error: cannot find symbol
-import net.minecraft.class_9909;
-                    ^
-  symbol:   class class_9909
-  location: package net.minecraft
-
-src/main/java/dusk/air/t.java:23: error: cannot find symbol
-import net.minecraft.class_9916;
-                    ^
-  symbol:   class class_9916
-  location: package net.minecraft
-
-src/main/java/dusk/air/t.java:24: error: cannot find symbol
-import net.minecraft.class_9925;
-                    ^
-  symbol:   class class_9925
-  location: package net.minecraft
-
-src/main/java/dusk/air/t.java:25: error: cannot find symbol
-import net.minecraft.class_9960;
-                    ^
-  symbol:   class class_9960
-  location: package net.minecraft
-
-src/main/java/dusk/air/t.java:68: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                              ^
-  symbol:   class class_9909
-  location: class t
-
-src/main/java/dusk/air/t.java:68: error: cannot find symbol
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
-                                               ^
-  symbol:   class class_9960
-  location: class t
 
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
@@ -458,18 +350,6 @@ src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotat
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/VisualUpdate.java:18: error: incompatible types: VisualUpdate cannot be converted to MinecraftClient
       VisualTrio.tick((MinecraftClient)this);
 
-src/main/java/dusk/air/g.java:233: error: cannot find symbol
-                  class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
-                  ^
-  symbol:   class class_9916
-  location: class g
-
-src/main/java/dusk/air/g.java:235: error: cannot find symbol
-                  class_9925 var15 = var1.field_53091;
-                  ^
-  symbol:   class class_9925
-  location: class g
-
 src/main/java/dusk/air/g.java:251: error: cannot find symbol
       rgb((Integer)var1.method_75756().method_75689(class_12206.field_63742, var2), horizon);
                                                     ^
@@ -541,3 +421,123 @@ src/main/java/dusk/air/u.java:223: error: cannot find symbol
                                                               ^
   symbol:   method method_75756()
   location: variable var9 of type Camera
+
+src/main/java/dusk/air/u.java:265: error: cannot find symbol
+                        var21.method_61928(var1.field_53091);
+                             ^
+  symbol:   method method_61928(Alca)
+  location: variable var21 of type Passo
+
+src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
+         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
+                                        ^
+  symbol:   variable field_1576
+  location: class VertexFormats
+
+src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
+      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.field_1576);
+                                                                                 ^
+  symbol:   variable field_1576
+  location: class VertexFormats
+
+src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
+            GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+                                                           ^
+  symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
+  location: class VertexFormat
+
+src/main/java/dusk/cord/Gfx.java:76: error: cannot find symbol
+            IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
+                                                                                             ^
+  symbol:   method comp_752()
+  location: class DrawParameters
+
+src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
+                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+                                                       ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
+                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+
+src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
+                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+                                                                                                         ^
+  symbol:   variable l
+  location: class FieldKit
+
+src/main/java/dusk/cord/FieldKit.java:423: error: cannot find symbol
+            forward = vector(camera.method_19335());
+                                   ^
+  symbol:   method method_19335()
+  location: variable camera of type Camera
+
+src/main/java/dusk/cord/FieldKit.java:424: error: cannot find symbol
+            left = vector(camera.method_35689());
+                                ^
+  symbol:   method method_35689()
+  location: variable camera of type Camera
+
+src/main/java/dusk/cord/FieldKit.java:425: error: cannot find symbol
+            up = vector(camera.method_19336());
+                              ^
+  symbol:   method method_19336()
+  location: variable camera of type Camera
+
+src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
+   private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
+                                                                           ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
+                  String name = info.getProfile().name();
+
+src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
+                  String name = info.getProfile().name();
+                                                 ^
+  symbol:   method name()
+  location: class GameProfile
+
+src/main/java/dusk/cord/CordFinder.java:489: error: cannot find symbol
+            Vector3fc l = cam.method_35689();
+                             ^
+  symbol:   method method_35689()
+  location: variable cam of type Camera
+
+src/main/java/dusk/cord/CordFinder.java:490: error: cannot find symbol
+            Vector3fc u = cam.method_19336();
+                             ^
+  symbol:   method method_19336()
+  location: variable cam of type Camera
+
+src/main/java/dusk/feather/w.java:105: error: cannot find symbol
+      return albedo == null ? null : albedo.method_71659();
+                                           ^
+  symbol:   method method_71659()
+  location: variable albedo of type a
+
+src/main/java/dusk/feather/w.java:110: error: cannot find symbol
+      return glow == null ? null : glow.method_71659();
+                                       ^
+  symbol:   method method_71659()
+  location: variable glow of type a
+
+src/main/java/dusk/feather/w.java:163: error: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
+   private static final class a extends AbstractTexture {
+                        ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:166: error: cannot find symbol
+         this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
+
+src/main/java/dusk/feather/w.java:166: error: cannot find symbol
+         this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
+             ^
+  symbol: variable field_56974
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
+
+src/main/java/dusk/feather/w.java:167: error: cannot find symbol
+         this.field_60597 = var4.createTextureView(this.field_56974);
+             ^
+  symbol: variable field_60597
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
+
+src/main/java/dusk/feather/w.java:167: error: cannot find symbol
+         this.field_60597 = var4.createTextureView(this.field_56974);
+                                                       ^
+  symbol: variable field_56974
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:168: error: cannot find symbol

@@ -26,10 +26,10 @@ import java.util.OptionalLong;
 import dev.sober.compat.gpu.UniformType;
 import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.class_12206;
-import net.minecraft.class_9909;
-import net.minecraft.class_9916;
-import net.minecraft.class_9925;
-import net.minecraft.class_9960;
+import dev.sober.compat.quadro.Quadro;
+import dev.sober.compat.quadro.Passo;
+import dev.sober.compat.quadro.Alca;
+import dev.sober.compat.quadro.Alvos;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
@@ -184,7 +184,7 @@ public final class g {
       }
    }
 
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
+   public static void addPass(Quadro var0, Alvos var1, GpuBufferSlice var2) {
       if (true) {
          MinecraftClient var3 = MinecraftClient.getInstance();
          long var4 = System.nanoTime();
@@ -230,9 +230,9 @@ public final class g {
                   waitingAt = var13;
                   waitingFog = var2;
                } else {
-                  class_9916 var14 = var0.method_61911("soberair_weather_surfaces");
+                  Passo var14 = var0.method_61911("soberair_weather_surfaces");
                   var1.field_53091 = var14.method_61933(var1.field_53091);
-                  class_9925 var15 = var1.field_53091;
+                  Alca var15 = var1.field_53091;
                   var14.method_61929(() -> draw((Framebuffer)var15.get(), var2, var13, null));
                }
             }

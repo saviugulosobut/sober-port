@@ -19,10 +19,10 @@ import java.util.Arrays;
 import java.util.OptionalInt;
 import java.util.Random;
 import net.minecraft.class_12206;
-import net.minecraft.class_9909;
-import net.minecraft.class_9916;
-import net.minecraft.class_9925;
-import net.minecraft.class_9960;
+import dev.sober.compat.quadro.Quadro;
+import dev.sober.compat.quadro.Passo;
+import dev.sober.compat.quadro.Alca;
+import dev.sober.compat.quadro.Alvos;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
@@ -177,7 +177,7 @@ public final class u {
       }
    }
 
-   public static void addPass(class_9909 var0, class_9960 var1, GpuBufferSlice var2) {
+   public static void addPass(Quadro var0, Alvos var1, GpuBufferSlice var2) {
       if (true) {
          MinecraftClient var3 = MinecraftClient.getInstance();
          ClientWorld var4 = var3.world;
@@ -258,8 +258,8 @@ public final class u {
                         return;
                      }
 
-                     class_9916 var21 = var0.method_61911("soberair_weather_particles");
-                     class_9925 var16;
+                     Passo var21 = var0.method_61911("soberair_weather_particles");
+                     Alca var16;
                      if (var1.field_53094 != null) {
                         var1.field_53094 = var21.method_61933(var1.field_53094);
                         var21.method_61928(var1.field_53091);
@@ -269,7 +269,7 @@ public final class u {
                         var16 = var1.field_53091;
                      }
 
-                     class_9925 var17 = var1.field_53091;
+                     Alca var17 = var1.field_53091;
                      int var18 = quads;
                      var21.method_61929(() -> {
                         Sistema.setShaderFog(var2);
