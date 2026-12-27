@@ -14,14 +14,15 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`
 - Shaders `sdf_shape` e `liquid_glass`
 - Camada de GPU partes 1 e 2, e `tools/portar_gpu.py`
-- `portar_api.py`: trig, câmera, resize, `getPos`, `getWorld`, `drawText`, `play`, hotbar (`selectedSlot`), `isKeyPressed`
+- `portar_api.py`: trocas mecânicas (trig, câmera, entidade, texto, som, hotbar, teclado)
+- Clima (`dusk/air` g, t, u): framegraph imediato e atributos de ambiente em `dev/sober/compat/quadro`, `M1788` religado no `renderWeather`, `tools/portar_quadro.py`
 
-Erros: 835 em 161 arquivos (antes 944 em 188).
+Erros: 779 em 155 arquivos (antes 835 em 161).
 
 ## Próximo passo
-1. Framegraph e estados de render que não existem na 1.21.1 (`class_9909`, `class_9960`, `class_10055`, `class_11659`): ligar o desenho direto nos eventos de mundo e reescrever os renderers. Atinge `dusk/air`, `dusk/light`, `ShaderOverlay`, `VisualTrio`.
+1. Estados de render que não existem na 1.21.1 (`class_10055`, `class_11659`, `class_10017`): reescrever os renderers de `dusk/light`, `ShaderOverlay`, `VisualTrio`, `ToyRenderer`.
 2. Movimento do jogador (`class_10185`, 23 erros) e `class_9848` (vira `ColorHelper.Argb`, conferir os métodos usados).
-3. `VertexFormatElement.byId` em `dusk/air/Format.java`.
+3. `VertexFormatElement.byId` em `dusk/air/Format.java`; vértices em `dusk/cord/Gfx.java`.
 
 ## Depois
 - `SdfText`, texto no `DrawContext`, atalhos.
@@ -29,6 +30,8 @@ Erros: 835 em 161 arquivos (antes 944 em 188).
 - Mixins, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
+- `M1788`: o javac não valida alvos de mixin (`render`, `renderWeather`).
+- Clima: posição no frame, leitura da profundidade do próprio alvo, modo Fabulous, cores e sol.
 - `AFTER_ENTITIES` no lugar de `BEFORE_TRANSLUCENT`.
 - `VIEW_OFFSET_Z_LAYERING` nas linhas com profundidade do `Render3D`.
 - Ordem de desenho, filtro das texturas e shader das formas do menu.
