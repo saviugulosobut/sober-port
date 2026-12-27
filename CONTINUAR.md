@@ -12,17 +12,17 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Matriz 2D, teclado e mouse (`dev/sober/compat`)
 - `Render3D`, eventos de desenho no mundo e HUD
 - `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`
-- Shaders `sdf_shape` e `liquid_glass` (duas variantes)
+- Shaders `sdf_shape` e `liquid_glass`
+- Camada de GPU parte 1 (`compat/gpu`): `GpuTexture`, `GpuTextureView`, `GpuBuffer`, `GpuBufferSlice`, `Std140Builder`, `Amostrador`, `GpuQuery`, enums. Ainda não ligada a nenhum arquivo.
 
-Erros restantes: 1791 em 207 arquivos.
+Erros: sem mudança desde o Backdrop (1791 em 207 arquivos).
 
-## Próximo passo: camada de GPU
-Vários arquivos (`dusk/air/g`, `light/Pipelines`, `cord/Shaders`, `cord/Liquid`, `util/ShaderOverlay`...) usam a API de GPU da 1.21.11. Em vez de reescrever um a um, criar em `dev/sober/compat/gpu` equivalentes sobre OpenGL (LWJGL):
-1. Levantar todos os métodos usados de `com.mojang.blaze3d.{pipeline,buffers,systems,textures}`, `RenderPipelines` (class_10799) e samplers (class_12137).
-2. `GpuTexture`, `GpuTextureView`, `GpuBuffer`, `GpuBufferSlice`, `Std140Builder`, sampler.
-3. `RenderPipeline` (builder, defines, blend, profundidade) com compilação GLSL, resolvendo `#moj_import` e os blocos uniformes.
-4. `GpuDevice`, `CommandEncoder`, `RenderPass`, `GpuQuery`, restaurando o estado do GL depois.
-5. Trocar os imports por script.
+## Próximo passo: camada de GPU parte 2
+Uso completo em `reports/gpu.txt`.
+1. `RenderPipeline` (builder, Snippet, defines, blend, profundidade) e `DepthTestFunction`, `BlendFunction`.
+2. Compilação GLSL: resolver `#moj_import` (Fog, DynamicTransforms, Projection), blocos uniformes e samplers. Ler os shaders em `reports/shaders.txt`.
+3. `GpuDevice`, `CommandEncoder`, `RenderPass`, restaurando o estado do GL.
+4. Script que troca os imports (`class_12137` -> `Amostrador`, `class_10799` -> pipelines).
 
 ## Depois
 - `SdfText`, texto no `DrawContext`, movimento do jogador (`class_10185`), `MathHelper.sin/cos`, atalhos.
