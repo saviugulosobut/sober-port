@@ -2486,61 +2486,6 @@ import net.minecraft.class_10799;
                     ^
   symbol:   class class_10799
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:3: error: package com.mojang.blaze3d.pipeline does not exist
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:4: error: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-                                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:5: error: cannot find symbol
-import com.mojang.blaze3d.systems.RenderPass;
-                                 ^
-  symbol:   class RenderPass
-  location: package com.mojang.blaze3d.systems
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:7: error: package com.mojang.blaze3d.textures does not exist
-import com.mojang.blaze3d.textures.FilterMode;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:8: error: package com.mojang.blaze3d.textures does not exist
-import com.mojang.blaze3d.textures.GpuTexture;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:9: error: package com.mojang.blaze3d.textures does not exist
-import com.mojang.blaze3d.textures.GpuTextureView;
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:12: error: cannot find symbol
-import net.minecraft.class_10799;
-                    ^
-  symbol:   class class_10799
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-   private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-   private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                        ^
-  symbol:   class RenderPipeline
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:197: error: cannot find symbol
-   private static void blit(GpuTextureView var0, GpuTextureView var1) {
-                            ^
-  symbol:   class GpuTextureView
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:197: error: cannot find symbol
-   private static void blit(GpuTextureView var0, GpuTextureView var1) {
-                                                 ^
-  symbol:   class GpuTextureView
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:454: error: cannot find symbol
-      void use(GpuTexture var1, GpuTextureView var2) {
-               ^
-  symbol:   class GpuTexture
-  location: class Texture
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:454: error: cannot find symbol
-      void use(GpuTexture var1, GpuTextureView var2) {
-                                ^
-  symbol:   class GpuTextureView
-  location: class Texture
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:15: error: cannot find symbol
 import net.minecraft.class_10799;
                     ^
@@ -7171,245 +7116,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                  ^
   symbol:   method comp_1626()
   location: variable var1 of type SkinTextures
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-   private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                          ^
-  symbol:   class Snippet
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-   private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                    ^
-  symbol:   variable class_10799
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-   private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                               ^
-  symbol:   variable RenderPipeline
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-   private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                ^
-  symbol:   class Snippet
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-   private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                          ^
-  symbol:   variable class_10799
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-   private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                     ^
-  symbol:   variable RenderPipeline
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:110: error: cannot find symbol
-         if (var1 != null && var1.method_71639() != null) {
-                                 ^
-  symbol:   method method_71639()
-  location: variable var1 of type Framebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:111: error: cannot find symbol
-            GpuTextureView var2 = var1.method_71639();
-            ^
-  symbol:   class GpuTextureView
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:111: error: cannot find symbol
-            GpuTextureView var2 = var1.method_71639();
-                                      ^
-  symbol:   method method_71639()
-  location: variable var1 of type Framebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:116: error: cannot find symbol
-               blit(var2, down[var3].method_71639());
-                                    ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:117: error: cannot find symbol
-               var2 = down[var3].method_71639();
-                                ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:125: error: cannot find symbol
-               blit(var2, up[var11].method_71639());
-                                   ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:126: error: cannot find symbol
-               var2 = up[var11].method_71639();
-                               ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:132: error: cannot find symbol
-               texture.use(var10.method_30277(), var10.method_71639());
-                                ^
-  symbol:   method method_30277()
-  location: variable var10 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:132: error: cannot find symbol
-               texture.use(var10.method_30277(), var10.method_71639());
-                                                      ^
-  symbol:   method method_71639()
-  location: variable var10 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:136: error: cannot find symbol
-            texture.use(var10.method_30277(), var10.method_71639());
-                             ^
-  symbol:   method method_30277()
-  location: variable var10 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:136: error: cannot find symbol
-            texture.use(var10.method_30277(), var10.method_71639());
-                                                   ^
-  symbol:   method method_71639()
-  location: variable var10 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:137: error: cannot find symbol
-            GpuTextureView var12 = down[1].method_71639();
-            ^
-  symbol:   class GpuTextureView
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:137: error: cannot find symbol
-            GpuTextureView var12 = down[1].method_71639();
-                                          ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:144: error: cannot find symbol
-               blit(var12, heavy[var6].method_71639());
-                                      ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:145: error: cannot find symbol
-               var12 = heavy[var6].method_71639();
-                                  ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:150: error: cannot find symbol
-               heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                        ^
-  symbol:   method method_30277()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:150: error: cannot find symbol
-               heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                                                 ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:154: error: cannot find symbol
-            heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                     ^
-  symbol:   method method_30277()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:154: error: cannot find symbol
-            heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                                              ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:155: error: cannot find symbol
-            GpuTextureView var14 = down[1].method_71639();
-            ^
-  symbol:   class GpuTextureView
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:155: error: cannot find symbol
-            GpuTextureView var14 = down[1].method_71639();
-                                          ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:162: error: cannot find symbol
-               blit(var14, frost[var8].method_71639());
-                                      ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:163: error: cannot find symbol
-               var14 = frost[var8].method_71639();
-                                  ^
-  symbol:   method method_71639()
-  location: class SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:169: error: cannot find symbol
-               frostTexture.use(var15.method_30277(), var15.method_71639());
-                                     ^
-  symbol:   method method_30277()
-  location: variable var15 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:169: error: cannot find symbol
-               frostTexture.use(var15.method_30277(), var15.method_71639());
-                                                           ^
-  symbol:   method method_71639()
-  location: variable var15 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:173: error: cannot find symbol
-            frostTexture.use(var15.method_30277(), var15.method_71639());
-                                  ^
-  symbol:   method method_30277()
-  location: variable var15 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:173: error: cannot find symbol
-            frostTexture.use(var15.method_30277(), var15.method_71639());
-                                                        ^
-  symbol:   method method_71639()
-  location: variable var15 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:187: error: incompatible types: String cannot be converted to int
-         return new SimpleFramebuffer(var1, var2, var3, false);
-                                      ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:190: error: cannot find symbol
-            var0.method_1234(var2, var3);
-                ^
-  symbol:   method method_1234(int,int)
-  location: variable var0 of type SimpleFramebuffer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:198: error: cannot find symbol
-      RenderPass var2 = RenderSystem.getDevice().createCommandEncoder().createRenderPass(() -> "Sober backdrop", var1, OptionalInt.empty());
-      ^
-  symbol:   class RenderPass
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:198: error: cannot find symbol
-      RenderPass var2 = RenderSystem.getDevice().createCommandEncoder().createRenderPass(() -> "Sober backdrop", var1, OptionalInt.empty());
-                                    ^
-  symbol:   method getDevice()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:201: error: cannot find symbol
-         var2.setPipeline(class_10799.field_57928);
-                          ^
-  symbol:   variable class_10799
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:203: error: cannot find symbol
-         var2.bindTexture("InSampler", var0, RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-                                                                                         ^
-  symbol:   variable FilterMode
-  location: class Backdrop
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:203: error: cannot find symbol
-         var2.bindTexture("InSampler", var0, RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-                                                         ^
-  symbol:   method getSamplerCache()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:225: error: cannot find symbol
-            glassState = RenderSystem.getDevice().precompilePipeline(GLASS).isValid() && RenderSystem.getDevice().precompilePipeline(GLASS_DENSE).isValid()
-                                     ^
-  symbol:   method getDevice()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:225: error: cannot find symbol
-            glassState = RenderSystem.getDevice().precompilePipeline(GLASS).isValid() && RenderSystem.getDevice().precompilePipeline(GLASS_DENSE).isValid()
-                                                                                                     ^
-  symbol:   method getDevice()
-  location: class RenderSystem
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:264: error: method submitTextured in class GuiBatch cannot be applied to given types;
-               var20.submitTextured(var0, var9 ? GLASS_DENSE : GLASS, ID, var11 << 24 | var8 & 16777215);
-                    ^
-  required: DrawContext,Identifier,int
-  found:    DrawContext,var9 ? GLA[...]GLASS,Identifier,int
-  reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:453: error: Texture is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
-   private static final class Texture extends AbstractTexture {
-                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:455: error: cannot find symbol
-         this.field_56974 = var1;
-             ^
-  symbol: variable field_56974
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:456: error: cannot find symbol
-         this.field_60597 = var2;
-             ^
-  symbol: variable field_60597
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-         this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-             ^
-  symbol: variable field_63613
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-         this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-                                                                        ^
-  symbol:   variable FilterMode
-  location: class Texture
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-         this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-                                        ^
-  symbol:   method getSamplerCache()
-  location: class RenderSystem
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:468: error: incompatible types: Object cannot be converted to Tab
       for (PanelScreen.Tab var9 : var4) {
                                   ^
@@ -7882,10 +7588,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-1,666 errors
+1,604 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798361032193.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798361573773.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -8051,9 +7757,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:405: error: incompatible types: Object cannot be converted to Setting
               for (Setting var47 : var13) {
                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:187: error: incompatible types: String cannot be converted to int
-           return new SimpleFramebuffer(var1, var2, var3, false);
-                                        ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:468: error: incompatible types: Object cannot be converted to Tab
         for (PanelScreen.Tab var9 : var4) {
                                     ^
@@ -8227,18 +7930,6 @@ Execution failed for task ':compileJava'.
               var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
                                       ^
     symbol: variable field_56974
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:455: error: cannot find symbol
-           this.field_56974 = var1;
-               ^
-    symbol: variable field_56974
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:456: error: cannot find symbol
-           this.field_60597 = var2;
-               ^
-    symbol: variable field_60597
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-           this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-               ^
-    symbol: variable field_63613
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
            class_10185 input = this.field_54155;
                                    ^
@@ -8285,12 +7976,6 @@ Execution failed for task ':compileJava'.
                                          ^
     required: float,float,boolean
     found:    float,float,boolean,boolean
-    reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:264: error: method submitTextured in class GuiBatch cannot be applied to given types;
-                 var20.submitTextured(var0, var9 ? GLASS_DENSE : GLASS, ID, var11 << 24 | var8 & 16777215);
-                      ^
-    required: DrawContext,Identifier,int
-    found:    DrawContext,var9 ? GLA[...]GLASS,Identifier,int
     reason: actual and formal argument lists differ in length
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1819: error: constructor ChatScreen in class ChatScreen cannot be applied to given types;
                     this.client.setScreen(new ChatScreen("", false));
@@ -10205,156 +9890,6 @@ Execution failed for task ':compileJava'.
                                    ^
     symbol:   method comp_1626()
     location: variable var1 of type SkinTextures
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:110: error: cannot find symbol
-           if (var1 != null && var1.method_71639() != null) {
-                                   ^
-    symbol:   method method_71639()
-    location: variable var1 of type Framebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:111: error: cannot find symbol
-              GpuTextureView var2 = var1.method_71639();
-                                        ^
-    symbol:   method method_71639()
-    location: variable var1 of type Framebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:116: error: cannot find symbol
-                 blit(var2, down[var3].method_71639());
-                                      ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:117: error: cannot find symbol
-                 var2 = down[var3].method_71639();
-                                  ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:125: error: cannot find symbol
-                 blit(var2, up[var11].method_71639());
-                                     ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:126: error: cannot find symbol
-                 var2 = up[var11].method_71639();
-                                 ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:132: error: cannot find symbol
-                 texture.use(var10.method_30277(), var10.method_71639());
-                                  ^
-    symbol:   method method_30277()
-    location: variable var10 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:132: error: cannot find symbol
-                 texture.use(var10.method_30277(), var10.method_71639());
-                                                        ^
-    symbol:   method method_71639()
-    location: variable var10 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:136: error: cannot find symbol
-              texture.use(var10.method_30277(), var10.method_71639());
-                               ^
-    symbol:   method method_30277()
-    location: variable var10 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:136: error: cannot find symbol
-              texture.use(var10.method_30277(), var10.method_71639());
-                                                     ^
-    symbol:   method method_71639()
-    location: variable var10 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:137: error: cannot find symbol
-              GpuTextureView var12 = down[1].method_71639();
-                                            ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:144: error: cannot find symbol
-                 blit(var12, heavy[var6].method_71639());
-                                        ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:145: error: cannot find symbol
-                 var12 = heavy[var6].method_71639();
-                                    ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:150: error: cannot find symbol
-                 heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                          ^
-    symbol:   method method_30277()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:150: error: cannot find symbol
-                 heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                                                   ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:154: error: cannot find symbol
-              heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                       ^
-    symbol:   method method_30277()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:154: error: cannot find symbol
-              heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-                                                                ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:155: error: cannot find symbol
-              GpuTextureView var14 = down[1].method_71639();
-                                            ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:162: error: cannot find symbol
-                 blit(var14, frost[var8].method_71639());
-                                        ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:163: error: cannot find symbol
-                 var14 = frost[var8].method_71639();
-                                    ^
-    symbol:   method method_71639()
-    location: class SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:169: error: cannot find symbol
-                 frostTexture.use(var15.method_30277(), var15.method_71639());
-                                       ^
-    symbol:   method method_30277()
-    location: variable var15 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:169: error: cannot find symbol
-                 frostTexture.use(var15.method_30277(), var15.method_71639());
-                                                             ^
-    symbol:   method method_71639()
-    location: variable var15 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:173: error: cannot find symbol
-              frostTexture.use(var15.method_30277(), var15.method_71639());
-                                    ^
-    symbol:   method method_30277()
-    location: variable var15 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:173: error: cannot find symbol
-              frostTexture.use(var15.method_30277(), var15.method_71639());
-                                                          ^
-    symbol:   method method_71639()
-    location: variable var15 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:190: error: cannot find symbol
-              var0.method_1234(var2, var3);
-                  ^
-    symbol:   method method_1234(int,int)
-    location: variable var0 of type SimpleFramebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:198: error: cannot find symbol
-        RenderPass var2 = RenderSystem.getDevice().createCommandEncoder().createRenderPass(() -> "Sober backdrop", var1, OptionalInt.empty());
-                                      ^
-    symbol:   method getDevice()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:203: error: cannot find symbol
-           var2.bindTexture("InSampler", var0, RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-                                                           ^
-    symbol:   method getSamplerCache()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:225: error: cannot find symbol
-              glassState = RenderSystem.getDevice().precompilePipeline(GLASS).isValid() && RenderSystem.getDevice().precompilePipeline(GLASS_DENSE).isValid()
-                                       ^
-    symbol:   method getDevice()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:225: error: cannot find symbol
-              glassState = RenderSystem.getDevice().precompilePipeline(GLASS).isValid() && RenderSystem.getDevice().precompilePipeline(GLASS_DENSE).isValid()
-                                                                                                       ^
-    symbol:   method getDevice()
-    location: class RenderSystem
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-           this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-                                          ^
-    symbol:   method getSamplerCache()
-    location: class RenderSystem
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:1064: error: cannot find symbol
         boolean var9 = InputUtil.method_15987(this.client.getWindow(), 341) || InputUtil.method_15987(this.client.getWindow(), 345);
                                 ^
@@ -12598,46 +12133,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_10799
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:5: error: cannot find symbol
-  import com.mojang.blaze3d.systems.RenderPass;
-                                   ^
-    symbol:   class RenderPass
-    location: package com.mojang.blaze3d.systems
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:12: error: cannot find symbol
-  import net.minecraft.class_10799;
-                      ^
-    symbol:   class class_10799
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-     private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-     private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                          ^
-    symbol:   class RenderPipeline
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:197: error: cannot find symbol
-     private static void blit(GpuTextureView var0, GpuTextureView var1) {
-                              ^
-    symbol:   class GpuTextureView
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:197: error: cannot find symbol
-     private static void blit(GpuTextureView var0, GpuTextureView var1) {
-                                                   ^
-    symbol:   class GpuTextureView
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:454: error: cannot find symbol
-        void use(GpuTexture var1, GpuTextureView var2) {
-                 ^
-    symbol:   class GpuTexture
-    location: class Texture
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:454: error: cannot find symbol
-        void use(GpuTexture var1, GpuTextureView var2) {
-                                  ^
-    symbol:   class GpuTextureView
-    location: class Texture
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:15: error: cannot find symbol
   import net.minecraft.class_10799;
                       ^
@@ -15038,71 +14533,6 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   variable class_11719
     location: class Theme
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-     private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                            ^
-    symbol:   class Snippet
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-     private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                      ^
-    symbol:   variable class_10799
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:33: error: cannot find symbol
-     private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                 ^
-    symbol:   variable RenderPipeline
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-     private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                  ^
-    symbol:   class Snippet
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-     private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                                                            ^
-    symbol:   variable class_10799
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:37: error: cannot find symbol
-     private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-                                                       ^
-    symbol:   variable RenderPipeline
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:111: error: cannot find symbol
-              GpuTextureView var2 = var1.method_71639();
-              ^
-    symbol:   class GpuTextureView
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:137: error: cannot find symbol
-              GpuTextureView var12 = down[1].method_71639();
-              ^
-    symbol:   class GpuTextureView
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:155: error: cannot find symbol
-              GpuTextureView var14 = down[1].method_71639();
-              ^
-    symbol:   class GpuTextureView
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:198: error: cannot find symbol
-        RenderPass var2 = RenderSystem.getDevice().createCommandEncoder().createRenderPass(() -> "Sober backdrop", var1, OptionalInt.empty());
-        ^
-    symbol:   class RenderPass
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:201: error: cannot find symbol
-           var2.setPipeline(class_10799.field_57928);
-                            ^
-    symbol:   variable class_10799
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:203: error: cannot find symbol
-           var2.bindTexture("InSampler", var0, RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-                                                                                           ^
-    symbol:   variable FilterMode
-    location: class Backdrop
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:457: error: cannot find symbol
-           this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
-                                                                          ^
-    symbol:   variable FilterMode
-    location: class Texture
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:33: error: cannot find symbol
      private static final Style TEXT_FONT = Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "geist_text")));
                                                                          ^
@@ -15308,9 +14738,6 @@ Execution failed for task ':compileJava'.
                ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:162: error: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
      private static final class a extends AbstractTexture {
-                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:453: error: Texture is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
-     private static final class Texture extends AbstractTexture {
                           ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/t.java:40: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
      private t.v beat;
@@ -15680,21 +15107,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:7: error: package net.minecraft.class_342 does not exist
   import net.minecraft.class_342.class_11734;
                                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:3: error: package com.mojang.blaze3d.pipeline does not exist
-  import com.mojang.blaze3d.pipeline.RenderPipeline;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:4: error: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
-  import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-                                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:7: error: package com.mojang.blaze3d.textures does not exist
-  import com.mojang.blaze3d.textures.FilterMode;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:8: error: package com.mojang.blaze3d.textures does not exist
-  import com.mojang.blaze3d.textures.GpuTexture;
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Backdrop.java:9: error: package com.mojang.blaze3d.textures does not exist
-  import com.mojang.blaze3d.textures.GpuTextureView;
-                                    ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:3: error: package net.minecraft.class_11719 does not exist
   import net.minecraft.class_11719.class_11721;
                                   ^
@@ -15769,11 +15181,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  1,666 errors
+  1,604 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 34s
+BUILD FAILED in 25s
 1 actionable task: 1 executed

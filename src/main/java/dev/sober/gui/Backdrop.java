@@ -1,15 +1,8 @@
 package dev.sober.gui;
 
-import com.mojang.blaze3d.pipeline.RenderPipeline;
-import com.mojang.blaze3d.pipeline.RenderPipeline.Snippet;
-import com.mojang.blaze3d.systems.RenderPass;
-import com.mojang.blaze3d.systems.RenderSystem;
-import com.mojang.blaze3d.textures.FilterMode;
-import com.mojang.blaze3d.textures.GpuTexture;
-import com.mojang.blaze3d.textures.GpuTextureView;
 import dev.sober.SoberClient;
-import java.util.OptionalInt;
-import net.minecraft.class_10799;
+import dev.sober.compat.Copia;
+import dev.sober.compat.Sombreadores;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
 import net.minecraft.client.gl.SimpleFramebuffer;
@@ -30,16 +23,6 @@ public final class Backdrop {
    private static final float LENS = 0.94F;
    private static final int DOWN_STEPS = 2;
    private static final int UP_STEPS = 1;
-   private static final RenderPipeline GLASS = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/liquid_glass"))
-      .withFragmentShader(Identifier.of("sober", "core/liquid_glass"))
-      .build();
-   private static final RenderPipeline GLASS_DENSE = RenderPipeline.builder(new Snippet[]{class_10799.field_56864})
-      .withLocation(Identifier.of("sober", "pipeline/liquid_glass_dense"))
-      .withFragmentShader(Identifier.of("sober", "core/liquid_glass"))
-      .withShaderDefine("YS_DENSE")
-      .build();
-   private static int glassState;
    private static final SimpleFramebuffer[] down = new SimpleFramebuffer[2];
    private static final SimpleFramebuffer[] up = new SimpleFramebuffer[1];
    private static final GuiBatch BATCH = new GuiBatch();
@@ -107,70 +90,68 @@ public final class Backdrop {
    private static boolean chain(MinecraftClient var0) {
       try {
          Framebuffer var1 = var0.getFramebuffer();
-         if (var1 != null && var1.method_71639() != null) {
-            GpuTextureView var2 = var1.method_71639();
+         if (var1 != null && var1.getColorAttachment() > 0) {
+            int var2 = var1.getColorAttachment();
 
             for (int var3 = 0; var3 < 2; var3++) {
                int var4 = var3 + 1;
-               down[var3] = sized(down[var3], "Sober backdrop down " + var4, Math.max(1, var1.textureWidth >> var4), Math.max(1, var1.textureHeight >> var4));
-               blit(var2, down[var3].method_71639());
-               var2 = down[var3].method_71639();
+               down[var3] = Copia.ajustar(down[var3], Math.max(1, var1.textureWidth >> var4), Math.max(1, var1.textureHeight >> var4));
+               Copia.desenhar(var2, down[var3]);
+               var2 = down[var3].getColorAttachment();
             }
 
             SimpleFramebuffer var10 = down[1];
 
             for (int var11 = 0; var11 < 1; var11++) {
                int var5 = 1 - var11;
-               up[var11] = sized(up[var11], "Sober backdrop up " + var5, Math.max(1, var1.textureWidth >> var5), Math.max(1, var1.textureHeight >> var5));
-               blit(var2, up[var11].method_71639());
-               var2 = up[var11].method_71639();
+               up[var11] = Copia.ajustar(up[var11], Math.max(1, var1.textureWidth >> var5), Math.max(1, var1.textureHeight >> var5));
+               Copia.desenhar(var2, up[var11]);
+               var2 = up[var11].getColorAttachment();
                var10 = up[var11];
             }
 
             if (texture == null) {
                texture = new Backdrop.Texture();
-               texture.use(var10.method_30277(), var10.method_71639());
+               texture.use(var10.getColorAttachment());
                var0.getTextureManager().registerTexture(ID, texture);
             }
 
-            texture.use(var10.method_30277(), var10.method_71639());
-            GpuTextureView var12 = down[1].method_71639();
+            texture.use(var10.getColorAttachment());
+            int var12 = down[1].getColorAttachment();
             int[] var13 = new int[]{3, 4, 3, 2};
 
             for (int var6 = 0; var6 < 4; var6++) {
-               heavy[var6] = sized(
-                  heavy[var6], "Sober backdrop heavy " + var6, Math.max(1, var1.textureWidth >> var13[var6]), Math.max(1, var1.textureHeight >> var13[var6])
+               heavy[var6] = Copia.ajustar(heavy[var6], Math.max(1, var1.textureWidth >> var13[var6]), Math.max(1, var1.textureHeight >> var13[var6])
                );
-               blit(var12, heavy[var6].method_71639());
-               var12 = heavy[var6].method_71639();
+               Copia.desenhar(var12, heavy[var6]);
+               var12 = heavy[var6].getColorAttachment();
             }
 
             if (heavyTexture == null) {
                heavyTexture = new Backdrop.Texture();
-               heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
+               heavyTexture.use(heavy[3].getColorAttachment());
                var0.getTextureManager().registerTexture(ID_HEAVY, heavyTexture);
             }
 
-            heavyTexture.use(heavy[3].method_30277(), heavy[3].method_71639());
-            GpuTextureView var14 = down[1].method_71639();
+            heavyTexture.use(heavy[3].getColorAttachment());
+            int var14 = down[1].getColorAttachment();
             int[] var7 = new int[]{3, 4, 5, 6, 6, 5, 4, 3, 2};
 
             for (int var8 = 0; var8 < var7.length; var8++) {
-               frost[var8] = sized(
-                  frost[var8], "Sober backdrop frost " + var8, Math.max(1, var1.textureWidth >> var7[var8]), Math.max(1, var1.textureHeight >> var7[var8])
+               frost[var8] = Copia.ajustar(frost[var8], Math.max(1, var1.textureWidth >> var7[var8]), Math.max(1, var1.textureHeight >> var7[var8])
                );
-               blit(var14, frost[var8].method_71639());
-               var14 = frost[var8].method_71639();
+               Copia.desenhar(var14, frost[var8]);
+               var14 = frost[var8].getColorAttachment();
             }
 
             SimpleFramebuffer var15 = frost[var7.length - 1];
             if (frostTexture == null) {
                frostTexture = new Backdrop.Texture();
-               frostTexture.use(var15.method_30277(), var15.method_71639());
+               frostTexture.use(var15.getColorAttachment());
                var0.getTextureManager().registerTexture(ID_FROST, frostTexture);
             }
 
-            frostTexture.use(var15.method_30277(), var15.method_71639());
+            frostTexture.use(var15.getColorAttachment());
             return true;
          } else {
             return false;
@@ -182,59 +163,8 @@ public final class Backdrop {
       }
    }
 
-   private static SimpleFramebuffer sized(SimpleFramebuffer var0, String var1, int var2, int var3) {
-      if (var0 == null) {
-         return new SimpleFramebuffer(var1, var2, var3, false);
-      } else {
-         if (var0.textureWidth != var2 || var0.textureHeight != var3) {
-            var0.method_1234(var2, var3);
-         }
-
-         return var0;
-      }
-   }
-
-   private static void blit(GpuTextureView var0, GpuTextureView var1) {
-      RenderPass var2 = RenderSystem.getDevice().createCommandEncoder().createRenderPass(() -> "Sober backdrop", var1, OptionalInt.empty());
-
-      try {
-         var2.setPipeline(class_10799.field_57928);
-         RenderSystem.bindDefaultUniforms(var2);
-         var2.bindTexture("InSampler", var0, RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR));
-         var2.draw(0, 3);
-      } catch (Throwable var6) {
-         if (var2 != null) {
-            try {
-               var2.close();
-            } catch (Throwable var5) {
-               var6.addSuppressed(var5);
-            }
-         }
-
-         throw var6;
-      }
-
-      if (var2 != null) {
-         var2.close();
-      }
-   }
-
    private static boolean glassReady() {
-      if (glassState == 0) {
-         try {
-            glassState = RenderSystem.getDevice().precompilePipeline(GLASS).isValid() && RenderSystem.getDevice().precompilePipeline(GLASS_DENSE).isValid()
-               ? 1
-               : -1;
-         } catch (RuntimeException var1) {
-            glassState = -1;
-         }
-
-         if (glassState < 0) {
-            SoberClient.LOG.warn("Liquid Glass shader is not available, using the classic glass");
-         }
-      }
-
-      return glassState > 0;
+      return Sombreadores.vidro() != null && Sombreadores.vidroDenso() != null;
    }
 
    public static boolean glass(DrawContext var0, int var1, int var2, int var3, int var4, int var5, float var6, float var7, int var8) {
@@ -261,7 +191,7 @@ public final class Backdrop {
                float var19 = (float)Math.floor(Math.min(1000.0F, Math.max(1.0F, var7 * var17 * 2.5F)));
                GuiBatch var20 = BATCH.reset();
                var20.quad(var1, var2, var1 + var3, var2 + var4, var18 * 4.0F + 1.5F, var19 * 4.0F + 1.5F, var18 * 4.0F + 2.5F, var19 * 4.0F + 2.5F);
-               var20.submitTextured(var0, var9 ? GLASS_DENSE : GLASS, ID, var11 << 24 | var8 & 16777215);
+               var20.submitShader(var0, var9 ? Sombreadores::vidroDenso : Sombreadores::vidro, ID, var11 << 24 | var8 & 16777215);
                return true;
             }
          }
@@ -451,10 +381,23 @@ public final class Backdrop {
    }
 
    private static final class Texture extends AbstractTexture {
-      void use(GpuTexture var1, GpuTextureView var2) {
-         this.field_56974 = var1;
-         this.field_60597 = var2;
-         this.field_63613 = RenderSystem.getSamplerCache().method_75294(FilterMode.LINEAR);
+      private int attachment;
+
+      void use(int id) {
+         this.attachment = id;
+      }
+
+      @Override
+      public int getGlId() {
+         return this.attachment;
+      }
+
+      @Override
+      public void load(net.minecraft.resource.ResourceManager manager) {
+      }
+
+      @Override
+      public void clearGlId() {
       }
 
       @Override

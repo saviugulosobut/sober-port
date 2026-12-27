@@ -53,26 +53,30 @@ final class GuiBatch {
    }
 
    void submitColored(DrawContext context, int color) {
-      this.submit(context, null, color, false);
+      this.submit(context, null, color, null);
    }
 
    void submitTextured(DrawContext context, Identifier texture, int color) {
-      this.submit(context, texture, color, false);
+      this.submit(context, texture, color, null);
    }
 
    void submitSdf(DrawContext context, Identifier texture, int color) {
-      this.submit(context, texture, color, true);
+      this.submit(context, texture, color, Sombreadores::sdf);
    }
 
-   private void submit(DrawContext context, Identifier texture, int color, boolean sdf) {
+   void submitShader(DrawContext context, java.util.function.Supplier<net.minecraft.client.gl.ShaderProgram> shader, Identifier texture, int color) {
+      this.submit(context, texture, color, shader);
+   }
+
+   private void submit(DrawContext context, Identifier texture, int color, java.util.function.Supplier<net.minecraft.client.gl.ShaderProgram> shader) {
       if (this.count == 0) {
          return;
       }
 
       Matrix4f m = context.getMatrices().peek().getPositionMatrix();
       BufferBuilder b = texture == null ? Gui2D.iniciarCor(context) : Gui2D.iniciarTextura(context, texture);
-      if (sdf) {
-         com.mojang.blaze3d.systems.RenderSystem.setShader(Sombreadores::sdf);
+      if (shader != null) {
+         com.mojang.blaze3d.systems.RenderSystem.setShader(shader);
       }
 
       for (int i = 0; i < this.count; i++) {

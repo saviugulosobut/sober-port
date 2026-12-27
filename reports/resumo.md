@@ -1,39 +1,37 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 1859 em 208 arquivos
+Erros: 1791 em 207 arquivos
 
 ## Simbolos ausentes
 
-- 41: class RenderPipeline
-- 39: class GpuTextureView
+- 39: class RenderPipeline
 - 35: class class_10055
+- 34: class GpuTextureView
 - 34: variable class_10789
 - 31: class GpuDevice
-- 29: method method_71639()
 - 25: class GpuBufferSlice
 - 24: class CommandEncoder
 - 23: class class_11659
 - 23: class class_10185
 - 23: variable class_5596
-- 22: method getDevice()
-- 21: class RenderPass
 - 21: class GpuBuffer
 - 21: class class_10255
 - 21: method method_73189()
-- 19: class class_10799
+- 20: method getDevice()
+- 19: class RenderPass
 - 19: method method_71156()
-- 18: class Snippet
-- 18: variable RenderPipeline
+- 18: class class_10799
 - 18: method method_67532()
 - 18: method method_15374(float)
+- 16: class Snippet
+- 16: variable RenderPipeline
 - 16: variable DepthTestFunction
-- 16: variable FilterMode
 - 15: class class_12137
-- 15: method getSamplerCache()
 - 15: method method_15362(float)
+- 14: variable FilterMode
 - 14: method method_61496(int)
 - 14: variable class_9848
-- 13: variable class_10799
+- 13: method getSamplerCache()
 - 12: class GpuQuery
 - 12: class class_10017
 - 12: method method_15987(Window,int)
@@ -42,11 +40,12 @@ Erros: 1859 em 208 arquivos
 - 12: method method_51439(TextRenderer,Text,int,int,int,boolean)
 - 11: class DepthTestFunction
 - 11: class class_10789
-- 11: class GpuTexture
 - 11: class class_11721
+- 11: method method_71639()
+- 10: class GpuTexture
 - 10: class class_10192
-- 10: method method_30277()
 - 10: method method_71640()
+- 10: variable class_10799
 - 9: class class_9909
 - 9: variable TextureFormat
 - 9: method method_4873(PositionedSoundInstance)
@@ -87,14 +86,13 @@ Erros: 1859 em 208 arquivos
 - 4: class class_9976
 - 4: class class_11785
 - 4: class class_11519
+- 4: method method_30277()
 - 4: method comp_1626()
-- 4: method method_1234(int,int)
 - 4: method method_68274(int)
 - 4: method getDynamicUniforms()
 - 4: method method_31924()
 - 4: variable VertexFormatElement
 - 4: method name()
-- 4: variable field_56974
 - 4: variable class_12180
 - 4: method method_63680()
 - 3: class class_12249
@@ -104,22 +102,24 @@ Erros: 1859 em 208 arquivos
 - 3: class class_11522
 - 3: class class_12180
 - 3: class class_11286
+- 3: class class_12160
+- 3: class Builder
 
 ## Mensagens
 
-- 1375: cannot find symbol
-- 70: package com.mojang.blaze3d.textures does not exist
+- 1323: cannot find symbol
+- 64: package com.mojang.blaze3d.textures does not exist
 - 52: package com.mojang.blaze3d.buffers does not exist
-- 48: package com.mojang.blaze3d.pipeline does not exist
-- 30: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
+- 46: package com.mojang.blaze3d.pipeline does not exist
+- 28: package com.mojang.blaze3d.pipeline.RenderPipeline does not exist
 - 28: package com.mojang.blaze3d.vertex.VertexFormat does not exist
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-- 8: incompatible types: String cannot be converted to int
 - 6: package com.mojang.blaze3d.vertex does not exist
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
+- 6: incompatible types: String cannot be converted to int
 - 6: constructor PositionAndOnGround in class PositionAndOnGround cannot be applied to given types;
 - 6: incompatible types: Object cannot be converted to Tab
 - 4: package com.mojang.blaze3d.vertex.VertexFormatElement does not exist
@@ -153,7 +153,6 @@ Erros: 1859 em 208 arquivos
 - 117: src/main/java/dusk/air/g.java
 - 73: src/main/java/dusk/air/u.java
 - 69: src/main/java/dusk/light/s.java
-- 68: src/main/java/dev/sober/gui/Backdrop.java
 - 67: src/main/java/dusk/wave/f.java
 - 54: src/main/java/dusk/air/t.java
 - 50: src/main/java/dusk/cord/Gfx.java
