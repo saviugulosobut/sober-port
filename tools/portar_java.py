@@ -20,6 +20,27 @@ def pacotes(f):
     return f
 
 
+def lacos():
+    """Laco `for` em que o descompilador perdeu o tipo da colecao (lido de reports/tipos.txt)."""
+    relatorio = pathlib.Path('reports/tipos.txt')
+    if not relatorio.exists():
+        return
+    linhas = relatorio.read_text(encoding='utf-8').splitlines()
+    for i, linha in enumerate(linhas[:-1]):
+        erro = re.match(r'(src/\S+?\.java):\d+: error: incompatible types: Object cannot be converted to', linha)
+        if not erro:
+            continue
+        codigo = linhas[i + 1].strip()
+        laco = re.fullmatch(r'for \(([\w.\[\]]+) (\w+) : (.+)\) \{', codigo)
+        arq = pathlib.Path(erro.group(1))
+        if not laco or '(Iterable)' in codigo or not arq.exists():
+            continue
+        tipo, nome, colecao = laco.groups()
+        novo = f'for ({tipo} {nome} : (Iterable<{tipo}>)(Iterable){colecao}) {{'
+        f = arq.read_text(encoding='utf-8')
+        arq.write_text(f.replace(codigo, novo), encoding='utf-8')
+
+
 for arq in pathlib.Path('src/main/java').rglob('*.java'):
     if 'dev/sober/compat' in arq.as_posix():
         continue
@@ -34,3 +55,5 @@ for arq in pathlib.Path('src/main/java').rglob('*.java'):
         f = re.sub(r' (==|!=) this\b(?!\.)', r' \1 (Object)this', f)
     if f != original:
         arq.write_text(f, encoding='utf-8')
+
+lacos()
