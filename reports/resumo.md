@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 679 em 133 arquivos
+Erros: 633 em 132 arquivos
 
 ## Simbolos ausentes
 
@@ -108,21 +108,15 @@ Erros: 679 em 133 arquivos
 ## Mensagens
 
 - 513: cannot find symbol
-- 16: incompatible types: Object cannot be converted to Module
-- 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
-- 6: incompatible types: Object cannot be converted to Tab
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
 - 4: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-- 4: incompatible types: Object cannot be converted to Card
 - 4: scissorStack has private access in DrawContext
-- 4: incompatible types: Object cannot be converted to Setting
-- 4: incompatible types: Object cannot be converted to String[]
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -135,7 +129,6 @@ Erros: 679 em 133 arquivos
 - 2: package net.minecraft.class_304 does not exist
 - 2: annotation value not of an allowable type
 - 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
-- 2: incompatible types: Object cannot be converted to BakedQuad
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: x is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
 - 2: package l does not exist
@@ -146,33 +139,37 @@ Erros: 679 em 133 arquivos
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
 - 2: incompatible types: ModelPart cannot be converted to M1605
 - 2: ScissorStack.pop() is defined in an inaccessible class or interface
+- 2: incompatible types: Object cannot be converted to String
 - 2: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
+- 2: incompatible types: Targeting cannot be converted to PlayerEntity
+- 2: incompatible types: Standing cannot be converted to PlayerEntity
+- 2: no suitable method found for create(WrapperLookup,RegistryKey<ChunkGeneratorSettings>,long)
+- 2: incompatible types: CAP#1 cannot be converted to Setting
+- 2: bad operand types for binary operator '*'
+- 2: package class_11719 does not exist
 
 ## Arquivos
 
-- 41: src/main/java/dusk/optics/VisualTrio.java
 - 40: src/main/java/dev/sober/modules/Dialogs.java
+- 39: src/main/java/dusk/optics/VisualTrio.java
 - 39: src/main/java/dusk/light/w.java
-- 28: src/main/java/dev/sober/gui/DropdownScreen.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 17: src/main/java/dusk/Username.java
 - 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
+- 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
 - 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 13: src/main/java/dusk/feather/w.java
-- 13: src/main/java/dev/sober/gui/ScWidgets.java
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
-- 11: src/main/java/dusk/Plates.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dusk/feather/e.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
-- 8: src/main/java/dev/sober/gui/SettingsPane.java
-- 8: src/main/java/dev/sober/gui/PanelScreen.java
+- 7: src/main/java/dusk/Plates.java
 - 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 7: src/main/java/dev/sober/gui/OverlayCanvas.java
@@ -188,7 +185,6 @@ Erros: 679 em 133 arquivos
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
-- 5: src/main/java/dev/sober/gui/MenuKit.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
 - 4: src/main/java/dusk/festive/r.java
@@ -209,6 +205,7 @@ Erros: 679 em 133 arquivos
 - 4: src/main/java/dev/sober/modules/Product.java
 - 4: src/main/java/dev/sober/modules/ElytraFly.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
+- 4: src/main/java/dev/sober/gui/SettingsPane.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
 - 3: src/main/java/dev/sober/modules/Boatfly.java
@@ -223,7 +220,7 @@ Erros: 679 em 133 arquivos
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
 - 3: src/main/java/dev/sober/modules/ClickTp.java
 - 3: src/main/java/dev/sober/setting/ItemSetting.java
-- 3: src/main/java/dev/sober/gui/GlassScreen.java
+- 3: src/main/java/dev/sober/gui/ScWidgets.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -280,6 +277,8 @@ Erros: 679 em 133 arquivos
 - 1: src/main/java/dev/sober/modules/KillAura.java
 - 1: src/main/java/dev/sober/modules/AutoLog.java
 - 1: src/main/java/dev/sober/modules/FakePay.java
+- 1: src/main/java/dev/sober/gui/GlassScreen.java
 - 1: src/main/java/dev/sober/gui/Avatars.java
 - 1: src/main/java/dev/sober/gui/WorldLabel.java
 - 1: src/main/java/dev/sober/gui/NamedPresets.java
+- 1: src/main/java/dev/sober/gui/MenuKit.java

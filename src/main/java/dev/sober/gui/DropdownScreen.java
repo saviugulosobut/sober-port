@@ -791,7 +791,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       List var5 = this.all(var2.category);
       int var6 = 0;
 
-      for (Module var8 : var5) {
+      for (Module var8 : (Iterable<Module>)(Iterable)var5) {
          boolean var9 = this.matches(var8);
          if (var9) {
             var6++;
@@ -814,7 +814,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       float var34 = this.anim("open", var2.category, !var2.collapsed);
       float var35 = 0.0F;
 
-      for (Module var38 : var5) {
+      for (Module var38 : (Iterable<Module>)(Iterable)var5) {
          var35 += this.rowHeight(var38);
       }
 
@@ -871,7 +871,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          float var22 = this.sinceOpen() - var2.category.ordinal() * 0.075F - 0.22F;
          int var23 = 0;
 
-         for (Module var25 : var5) {
+         for (Module var25 : (Iterable<Module>)(Iterable)var5) {
             float var26 = this.rowHeight(var25);
             if (!(var26 < 0.5F)) {
                int var27 = Math.max(var19, Math.round(var21));
@@ -1643,7 +1643,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          List var10 = this.wrap(this.tooltip, 190);
          int var11 = 0;
 
-         for (String var13 : var10) {
+         for (String var13 : (Iterable<String>)(Iterable)var10) {
             var11 = Math.max(var11, this.textWidth(var13));
          }
 
@@ -1657,7 +1657,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          this.rect(var1, var20, var14, var11 + 14, var19, 6, -266263510);
          int var16 = var14 + 7;
 
-         for (String var18 : var10) {
+         for (String var18 : (Iterable<String>)(Iterable)var10) {
             this.text(var1, var18, var20 + 7, var16, -2301722);
             var16 += 11;
          }
@@ -2283,7 +2283,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       float var9 = layoutLeft(var0.size());
       int var11 = 0;
 
-      for (Category var5 : var0) {
+      for (Category var5 : (Iterable<Category>)(Iterable)var0) {
          DropdownScreen.Panel var6 = new DropdownScreen.Panel(var5, var9 + var11++ * 178, 76.0F);
          PANELS.put(var5, var6);
          ORDER.add(var6);

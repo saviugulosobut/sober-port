@@ -1183,9 +1183,6 @@ import net.minecraft.class_11228;
                                                 ^
   symbol:   class class_10889
   location: class Flame
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:259: error: incompatible types: Object cannot be converted to BakedQuad
-            for (BakedQuad var5 : var2) {
-                                  ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:274: error: cannot find symbol
          Sprite var2 = var1.comp_3724();
                            ^
@@ -1696,17 +1693,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                   ^
   symbol:   variable dist
   location: variable var0 of type Object
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:188: error: incompatible types: Object cannot be converted to Card
-               for (Plates.Card var32 : var10) {
-                                        ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:204: error: cannot find symbol
                      Vec3d var20 = var3.gameRenderer.method_70778(var17);
                                                     ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:250: error: incompatible types: Object cannot be converted to Card
-               for (Plates.Card var30 : var10) {
-                                        ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:306: error: cannot find symbol
       Text var16 = this.yes("below_name") && var2 instanceof AbstractClientPlayerEntity var17 ? var17.method_74193() : null;
                                                                                                      ^
@@ -2635,9 +2626,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                     ^
   symbol:   method method_4495()
   location: variable var1 of type Window
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:403: error: incompatible types: Object cannot be converted to Module
-         for (Module var11 : var8) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Fonts.java:7: error: cannot find symbol
    public static final class_11721 VANILLA = new class_11721(Identifier.of("sober", "vanilla"));
                                                  ^
@@ -2673,12 +2661,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                           ^
   where CAP#1 is a fresh type-variable:
     CAP#1 extends Object from capture of ?
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:314: error: incompatible types: Object cannot be converted to Setting
-            for (Setting var24 : var13) {
-                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:405: error: incompatible types: Object cannot be converted to Setting
-            for (Setting var47 : var13) {
-                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:624: error: bad operand types for binary operator '*'
          float var31 = var5 * (0.56F - (var2 instanceof StringSetting | var2 instanceof ItemSetting) * 0.11F);
                                                                                                      ^
@@ -2697,18 +2679,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                  ^
   symbol:   method comp_1626()
   location: variable var1 of type SkinTextures
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:467: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var9 : var4) {
-                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:477: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var14 : var4) {
-                                   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:504: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var29 : var4) {
-                                   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:612: error: incompatible types: Object cannot be converted to Module
-      for (Module var10 : var7) {
-                          ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:33: error: cannot find symbol
    private static final Style TEXT_FONT = Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "geist_text")));
                                                                        ^
@@ -2749,26 +2719,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                 ^
   symbol:   method method_71048()
   location: variable context of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:794: error: incompatible types: Object cannot be converted to Module
-      for (Module var8 : var5) {
-                         ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:817: error: incompatible types: Object cannot be converted to Module
-      for (Module var38 : var5) {
-                          ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:874: error: incompatible types: Object cannot be converted to Module
-         for (Module var25 : var5) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1327: error: cannot find symbol
             this.skin = this.client.getSkinProvider().method_73544(this.client.getGameProfile(), false);
                                                      ^
   symbol:   method method_73544(GameProfile,boolean)
   location: class PlayerSkinProvider
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1646: error: incompatible types: Object cannot be converted to String
-         for (String var13 : var10) {
-                             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1660: error: incompatible types: Object cannot be converted to String
-         for (String var18 : var10) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1817: error: <null> cannot be dereferenced
                   boolean var13 = var12 != null && false && (Boolean)null.get();
                                                                          ^
@@ -2790,9 +2745,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2281: error: bad operand type Object for unary operator '-'
       var0.sort(Comparator.<Category>comparingInt(var1 -> -var7.getOrDefault(var1, 0)).thenComparing(var0x -> var0x.title));
                                                           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2286: error: incompatible types: Object cannot be converted to Category
-      for (Category var5 : var0) {
-                           ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/WorldLabel.java:20: error: cannot find symbol
          Vec3d ndc = mc.gameRenderer.method_70778(world);
                                     ^
@@ -2811,18 +2763,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   required: DrawContext,Identifier,int
   found:    DrawContext,RenderPipeline,Identifier,int
   reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:348: error: incompatible types: Object cannot be converted to Module
-            for (Module var9 : var15) {
-                               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:381: error: incompatible types: Object cannot be converted to String[]
-            for (String[] var8 : var4) {
-                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:425: error: incompatible types: Object cannot be converted to Module
-            for (Module var31 : var23) {
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:465: error: incompatible types: Object cannot be converted to String[]
-            for (String[] var11 : var7) {
-                                  ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:524: error: cannot find symbol
          var2.sort(Comparator.comparing(var0x -> var0x.name.toLowerCase(Locale.ROOT)));
                                                       ^
@@ -2831,20 +2771,11 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
          var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:567: error: incompatible types: Object cannot be converted to StatusEffectInstance
-            for (StatusEffectInstance var4 : var2) {
-                                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/NamedPresets.java:26: error: cannot find symbol
          var1.method_25303(var8, var2, 0, 0, var6 | 0xFF000000);
              ^
   symbol:   method method_25303(TextRenderer,String,int,int,int)
   location: variable var1 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:327: error: incompatible types: Object cannot be converted to String
-         for (String var11 : var8) {
-                             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:340: error: incompatible types: Object cannot be converted to String
-         for (String var16 : var8) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
          var0.method_71278();
              ^
@@ -2965,10 +2896,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-622 errors
+599 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798409208627.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798409522847.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -3007,9 +2938,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
         this.context.scissorStack.pop();
                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:259: error: incompatible types: Object cannot be converted to BakedQuad
-              for (BakedQuad var5 : var2) {
-                                    ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:104: error: incompatible types: inference variable U has incompatible bounds
               .thenComposeAsync(
                                ^
@@ -3030,12 +2958,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
         ((M1439)var4).soberWear$addLayer(new x(var4));
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:188: error: incompatible types: Object cannot be converted to Card
-                 for (Plates.Card var32 : var10) {
-                                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:250: error: incompatible types: Object cannot be converted to Card
-                 for (Plates.Card var30 : var10) {
-                                          ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
                             ^
@@ -3051,78 +2973,18 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Standing.java:21: error: incompatible types: Standing cannot be converted to PlayerEntity
         if (this instanceof PlayerEntity p && p.getWorld().isClient() && !p.isMainPlayer() && Combat.standing()) {
             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/GlassScreen.java:403: error: incompatible types: Object cannot be converted to Module
-           for (Module var11 : var8) {
-                               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:236: error: incompatible types: CAP#1 cannot be converted to Setting
            for (Setting var3 : MenuFace.rows(this.module)) {
                                             ^
     where CAP#1 is a fresh type-variable:
       CAP#1 extends Object from capture of ?
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:314: error: incompatible types: Object cannot be converted to Setting
-              for (Setting var24 : var13) {
-                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SettingsPane.java:405: error: incompatible types: Object cannot be converted to Setting
-              for (Setting var47 : var13) {
-                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:467: error: incompatible types: Object cannot be converted to Tab
-        for (PanelScreen.Tab var9 : var4) {
-                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:477: error: incompatible types: Object cannot be converted to Tab
-        for (PanelScreen.Tab var14 : var4) {
-                                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:504: error: incompatible types: Object cannot be converted to Tab
-        for (PanelScreen.Tab var29 : var4) {
-                                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/PanelScreen.java:612: error: incompatible types: Object cannot be converted to Module
-        for (Module var10 : var7) {
-                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:794: error: incompatible types: Object cannot be converted to Module
-        for (Module var8 : var5) {
-                           ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:817: error: incompatible types: Object cannot be converted to Module
-        for (Module var38 : var5) {
-                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:874: error: incompatible types: Object cannot be converted to Module
-           for (Module var25 : var5) {
-                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1646: error: incompatible types: Object cannot be converted to String
-           for (String var13 : var10) {
-                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1660: error: incompatible types: Object cannot be converted to String
-           for (String var18 : var10) {
-                               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2278: error: incompatible types: invalid method reference
            var7.merge(var10.category, 1, Integer::sum);
                                          ^
       incompatible types: Object cannot be converted to int
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:2286: error: incompatible types: Object cannot be converted to Category
-        for (Category var5 : var0) {
-                             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:348: error: incompatible types: Object cannot be converted to Module
-              for (Module var9 : var15) {
-                                 ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:381: error: incompatible types: Object cannot be converted to String[]
-              for (String[] var8 : var4) {
-                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:425: error: incompatible types: Object cannot be converted to Module
-              for (Module var31 : var23) {
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:465: error: incompatible types: Object cannot be converted to String[]
-              for (String[] var11 : var7) {
-                                    ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
            var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:567: error: incompatible types: Object cannot be converted to StatusEffectInstance
-              for (StatusEffectInstance var4 : var2) {
-                                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:327: error: incompatible types: Object cannot be converted to String
-           for (String var11 : var8) {
-                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:340: error: incompatible types: Object cannot be converted to String
-           for (String var16 : var8) {
-                               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: cannot find symbol
   public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                ^
@@ -5935,11 +5797,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  622 errors
+  599 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 34s
+BUILD FAILED in 32s
 1 actionable task: 1 executed

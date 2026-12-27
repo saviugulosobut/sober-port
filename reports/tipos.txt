@@ -46,21 +46,12 @@ src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot fi
 src/main/java/dev/sober/mixin/KeyboardInputMixin.java:4: error: cannot find symbol
 import net.minecraft.class_10185;
                     ^
-src/main/java/dusk/optics/VisualTrio.java:259: error: incompatible types: Object cannot be converted to BakedQuad
-            for (BakedQuad var5 : var2) {
-                                  ^
 src/main/java/dusk/Username.java:104: error: incompatible types: inference variable U has incompatible bounds
             .thenComposeAsync(
                              ^
 src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
                          ^
-src/main/java/dusk/Plates.java:188: error: incompatible types: Object cannot be converted to Card
-               for (Plates.Card var32 : var10) {
-                                        ^
-src/main/java/dusk/Plates.java:250: error: incompatible types: Object cannot be converted to Card
-               for (Plates.Card var30 : var10) {
-                                        ^
 src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
    private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
                                                    ^
@@ -124,72 +115,9 @@ src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100:
 src/main/java/dev/sober/util/pvp/InputControl.java:76: error: cannot find symbol
          : new class_10185(forward, back, left, right, up, keys.comp_3164(), sprint);
                ^
-src/main/java/dev/sober/gui/GlassScreen.java:403: error: incompatible types: Object cannot be converted to Module
-         for (Module var11 : var8) {
-                             ^
-src/main/java/dev/sober/gui/SettingsPane.java:314: error: incompatible types: Object cannot be converted to Setting
-            for (Setting var24 : var13) {
-                                 ^
-src/main/java/dev/sober/gui/SettingsPane.java:405: error: incompatible types: Object cannot be converted to Setting
-            for (Setting var47 : var13) {
-                                 ^
-src/main/java/dev/sober/gui/PanelScreen.java:467: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var9 : var4) {
-                                  ^
-src/main/java/dev/sober/gui/PanelScreen.java:477: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var14 : var4) {
-                                   ^
-src/main/java/dev/sober/gui/PanelScreen.java:504: error: incompatible types: Object cannot be converted to Tab
-      for (PanelScreen.Tab var29 : var4) {
-                                   ^
-src/main/java/dev/sober/gui/PanelScreen.java:612: error: incompatible types: Object cannot be converted to Module
-      for (Module var10 : var7) {
-                          ^
-src/main/java/dev/sober/gui/DropdownScreen.java:794: error: incompatible types: Object cannot be converted to Module
-      for (Module var8 : var5) {
-                         ^
-src/main/java/dev/sober/gui/DropdownScreen.java:817: error: incompatible types: Object cannot be converted to Module
-      for (Module var38 : var5) {
-                          ^
-src/main/java/dev/sober/gui/DropdownScreen.java:874: error: incompatible types: Object cannot be converted to Module
-         for (Module var25 : var5) {
-                             ^
-src/main/java/dev/sober/gui/DropdownScreen.java:1646: error: incompatible types: Object cannot be converted to String
-         for (String var13 : var10) {
-                             ^
-src/main/java/dev/sober/gui/DropdownScreen.java:1660: error: incompatible types: Object cannot be converted to String
-         for (String var18 : var10) {
-                             ^
-src/main/java/dev/sober/gui/DropdownScreen.java:2281: error: bad operand type Object for unary operator '-'
-      var0.sort(Comparator.<Category>comparingInt(var1 -> -var7.getOrDefault(var1, 0)).thenComparing(var0x -> var0x.title));
-                                                          ^
-src/main/java/dev/sober/gui/DropdownScreen.java:2286: error: incompatible types: Object cannot be converted to Category
-      for (Category var5 : var0) {
-                           ^
-src/main/java/dev/sober/gui/ScWidgets.java:348: error: incompatible types: Object cannot be converted to Module
-            for (Module var9 : var15) {
-                               ^
-src/main/java/dev/sober/gui/ScWidgets.java:381: error: incompatible types: Object cannot be converted to String[]
-            for (String[] var8 : var4) {
-                                 ^
-src/main/java/dev/sober/gui/ScWidgets.java:425: error: incompatible types: Object cannot be converted to Module
-            for (Module var31 : var23) {
-                                ^
-src/main/java/dev/sober/gui/ScWidgets.java:465: error: incompatible types: Object cannot be converted to String[]
-            for (String[] var11 : var7) {
-                                  ^
 src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
          var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                  ^
-src/main/java/dev/sober/gui/ScWidgets.java:567: error: incompatible types: Object cannot be converted to StatusEffectInstance
-            for (StatusEffectInstance var4 : var2) {
-                                             ^
-src/main/java/dev/sober/gui/MenuKit.java:327: error: incompatible types: Object cannot be converted to String
-         for (String var11 : var8) {
-                             ^
-src/main/java/dev/sober/gui/MenuKit.java:340: error: incompatible types: Object cannot be converted to String
-         for (String var16 : var8) {
-                             ^
 src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
          class_10185 keys = input.field_54155;
          ^
@@ -220,9 +148,6 @@ src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find sym
 src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
         this.context.scissorStack.pop();
                                  ^
-src/main/java/dusk/optics/VisualTrio.java:259: error: incompatible types: Object cannot be converted to BakedQuad
-              for (BakedQuad var5 : var2) {
-                                    ^
 src/main/java/dusk/Username.java:104: error: incompatible types: inference variable U has incompatible bounds
               .thenComposeAsync(
                                ^
@@ -232,9 +157,84 @@ src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<O
 src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
         return var0.toArray(new float[0][]);
                            ^
-src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-        ((M1439)var4).soberWear$addLayer(new x(var4));
-                                               ^
-src/main/java/dusk/Plates.java:188: error: incompatible types: Object cannot be converted to Card
-                 for (Plates.Card var32 : var10) {
-                                          ^
+src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
+        M1605 var3 = (M1605)var0;
+                            ^
+src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
+           String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
+                                                                                                         ^
+src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
+           var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
+                                                                   ^
+src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
+           class_10185 input = this.field_54155;
+                                   ^
+src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
+           this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
+               ^
+src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
+           if (options.forwardKey.method_1417(key)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:78: error: cannot find symbol
+              || options.backKey.method_1417(key)
+                                ^
+src/main/java/dev/sober/modules/AutoWalk.java:79: error: cannot find symbol
+              || options.leftKey.method_1417(key)
+                                ^
+src/main/java/dev/sober/modules/AutoWalk.java:80: error: cannot find symbol
+              || options.rightKey.method_1417(key)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:81: error: cannot find symbol
+              || options.sneakKey.method_1417(key)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:82: error: cannot find symbol
+              || options.jumpKey.method_1417(key)) {
+                                ^
+src/main/java/dev/sober/modules/AutoWalk.java:92: error: cannot find symbol
+           if (options.forwardKey.method_1433(click)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:93: error: cannot find symbol
+              || options.backKey.method_1433(click)
+                                ^
+src/main/java/dev/sober/modules/AutoWalk.java:94: error: cannot find symbol
+              || options.leftKey.method_1433(click)
+                                ^
+src/main/java/dev/sober/modules/AutoWalk.java:95: error: cannot find symbol
+              || options.rightKey.method_1433(click)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:96: error: cannot find symbol
+              || options.sneakKey.method_1433(click)
+                                 ^
+src/main/java/dev/sober/modules/AutoWalk.java:97: error: cannot find symbol
+              || options.jumpKey.method_1433(click)) {
+                                ^
+src/main/java/dev/sober/modules/Freecam.java:9: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^
+src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
+     private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
+                          ^
+src/main/java/dev/sober/modules/Freecam.java:164: error: cannot find symbol
+     public class_10185 frozenInput() {
+            ^
+src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:4: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^
+src/main/java/dev/sober/modules/ElytraSwap.java:20: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^
+src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:9: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^
+src/main/java/dev/sober/util/pvp/InputControl.java:4: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^
+src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
+     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
+                                                                ^
+src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
+     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
+                   ^
+src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:3: error: cannot find symbol
+  import net.minecraft.class_10185;
+                      ^

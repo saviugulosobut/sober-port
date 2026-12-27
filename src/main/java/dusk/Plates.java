@@ -185,7 +185,7 @@ public final class Plates extends Module {
             if (!var13.hasNext()) {
                var10.sort(Comparator.comparingDouble(var0 -> -var0.dist));
 
-               for (Plates.Card var32 : var10) {
+               for (Plates.Card var32 : (Iterable<Plates.Card>)(Iterable)var10) {
                   float var33 = this.num("size") * 0.01F * (1.0F - this.num("shrink") * 0.01F * (float)Math.min(1.0, var32.dist / 80.0));
                   this.paint(var1, var32.entity, var32.name(), var32.x, var32.y, Math.max(0.32F, var33), var32.alpha, false);
                }
@@ -247,7 +247,7 @@ public final class Plates extends Module {
             if (this.yes("piles")) {
                Plates.Card var34 = null;
 
-               for (Plates.Card var30 : var10) {
+               for (Plates.Card var30 : (Iterable<Plates.Card>)(Iterable)var10) {
                   if (!var30.pile.isEmpty() && var30.pos.squaredDistanceTo(var17) < 1.6 && var30.alpha == var27) {
                      var34 = var30;
                      break;

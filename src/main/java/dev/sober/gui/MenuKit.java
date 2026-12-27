@@ -324,7 +324,7 @@ public final class MenuKit {
          List var8 = wrap(var1, 190.0F, 0.72F, false);
          float var9 = 0.0F;
 
-         for (String var11 : var8) {
+         for (String var11 : (Iterable<String>)(Iterable)var8) {
             var9 = Math.max(var9, width(var11, 0.72F, false));
          }
 
@@ -337,7 +337,7 @@ public final class MenuKit {
          Smooth.rim(var0, var12, var13, var17, var18, 9, var6);
          float var14 = var13 + 5;
 
-         for (String var16 : var8) {
+         for (String var16 : (Iterable<String>)(Iterable)var8) {
             text(var0, var16, var12 + 7, var14, 0.72F, alpha(var7 ? -14935010 : -1644308, var6), false);
             var14 += 10.0F;
          }

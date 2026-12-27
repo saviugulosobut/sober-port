@@ -464,7 +464,7 @@ public final class PanelScreen extends Screen {
       float var6 = this.wy + 13;
       float var7 = 0.0F;
 
-      for (PanelScreen.Tab var9 : var4) {
+      for (PanelScreen.Tab var9 : (Iterable<PanelScreen.Tab>)(Iterable)var4) {
          var7 += width(var9.label, "inter-bold.ttf", 7.0F);
       }
 
@@ -474,7 +474,7 @@ public final class PanelScreen extends Screen {
       float var11 = var5 + 3.0F;
       float var12 = 0.0F;
 
-      for (PanelScreen.Tab var14 : var4) {
+      for (PanelScreen.Tab var14 : (Iterable<PanelScreen.Tab>)(Iterable)var4) {
          float var15 = width(var14.label, "inter-bold.ttf", 7.0F) + var23;
          if (var14 == tab) {
             var11 = var5 + var10 - 3.0F;
@@ -501,7 +501,7 @@ public final class PanelScreen extends Screen {
 
       float var25 = var5 + 3.0F;
 
-      for (PanelScreen.Tab var29 : var4) {
+      for (PanelScreen.Tab var29 : (Iterable<PanelScreen.Tab>)(Iterable)var4) {
          float var16 = width(var29.label, "inter-bold.ttf", 7.0F) + var23;
          boolean var17 = var2 >= var25 && var2 < var25 + var16 && var3 >= var6 && var3 < var6 + 24.0F;
          float var18 = this.anim("tabOn", var29, var29 == tab, 8.0F);
@@ -609,7 +609,7 @@ public final class PanelScreen extends Screen {
       List var7 = this.modules();
       int var8 = 0;
 
-      for (Module var10 : var7) {
+      for (Module var10 : (Iterable<Module>)(Iterable)var7) {
          if (var10.isActive()) {
             var8++;
          }

@@ -400,7 +400,7 @@ public final class GlassScreen extends Screen {
          List var8 = this.modules();
          int var9 = 0;
 
-         for (Module var11 : var8) {
+         for (Module var11 : (Iterable<Module>)(Iterable)var8) {
             if (var11.isActive()) {
                var9++;
             }

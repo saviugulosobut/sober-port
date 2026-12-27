@@ -256,7 +256,7 @@ public final class VisualTrio implements ClientModInitializer {
          } else {
             ArrayList var3 = new ArrayList(var2.size());
 
-            for (BakedQuad var5 : var2) {
+            for (BakedQuad var5 : (Iterable<BakedQuad>)(Iterable)var2) {
                var3.add(this.shape.quad(var5));
             }
 

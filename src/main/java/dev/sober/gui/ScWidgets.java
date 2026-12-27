@@ -345,7 +345,7 @@ public final class ScWidgets {
             float var17 = 0.0F;
             float var19 = 0.0F;
 
-            for (Module var9 : var15) {
+            for (Module var9 : (Iterable<Module>)(Iterable)var15) {
                float var10 = ease(SLIDE.get(var9));
                var17 = Math.max(var17, rowWidth(var9, var12.info.get()) * var10);
                var19 += 11.0F * var10;
@@ -378,7 +378,7 @@ public final class ScWidgets {
             float var5 = 0.0F;
             float var6 = 0.0F;
 
-            for (String[] var8 : var4) {
+            for (String[] var8 : (Iterable<String[]>)(Iterable)var4) {
                var5 = Math.max(var5, width(var8[0], "geist-medium.ttf", 6.6F, 0.0F));
                var6 = Math.max(var6, width(var8[1], "robotomono-medium.ttf", 6.3F, 0.0F));
             }
@@ -422,7 +422,7 @@ public final class ScWidgets {
             boolean var25 = var19.info.get();
             float var27 = 5.0F;
 
-            for (Module var31 : var23) {
+            for (Module var31 : (Iterable<Module>)(Iterable)var23) {
                float var13 = ease(SLIDE.get(var31));
                int var14 = Math.round(255.0F * var13);
                float var15 = rowWidth(var31, var25);
@@ -462,7 +462,7 @@ public final class ScWidgets {
             boolean var8 = System.currentTimeMillis() / 400L % 2L == 0L;
             float var9 = 5.0F;
 
-            for (String[] var11 : var7) {
+            for (String[] var11 : (Iterable<String[]>)(Iterable)var7) {
                shadowed(var1, var11[0], "geist-medium.ttf", 6.0F, var9 + 6.6F, 6.6F, 0.0F, -1);
                float var12 = width(var11[1], "robotomono-medium.ttf", 6.3F, 0.0F);
                shadowed(var1, var11[1], "robotomono-medium.ttf", var4 - 6 - var12, var9 + 6.6F, 6.3F, 0.0F, var11[2].equals("1") && var8 ? -5656643 : -1775634);
@@ -564,7 +564,7 @@ public final class ScWidgets {
          if (var2 == null) {
             return var1;
          } else {
-            for (StatusEffectInstance var4 : var2) {
+            for (StatusEffectInstance var4 : (Iterable<StatusEffectInstance>)(Iterable)var2) {
                String var5 = effectName(var4);
                int var6 = var4.getAmplifier();
                if (var6 > 0) {

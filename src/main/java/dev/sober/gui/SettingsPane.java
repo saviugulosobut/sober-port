@@ -311,7 +311,7 @@ final class SettingsPane {
             String var21 = null;
             float var22 = -1.0F;
 
-            for (Setting var24 : var13) {
+            for (Setting var24 : (Iterable<Setting>)(Iterable)var13) {
                if (var14 && !var24.getGroup().equals(var21)) {
                   var21 = var24.getGroup();
                   var20 += 18.0F;
@@ -402,7 +402,7 @@ final class SettingsPane {
 
             var21 = null;
 
-            for (Setting var47 : var13) {
+            for (Setting var47 : (Iterable<Setting>)(Iterable)var13) {
                if (var14 && !var47.getGroup().equals(var21)) {
                   var21 = var47.getGroup();
                   if (var37 + 18.0F >= var3 && var37 <= var3 + var5) {
