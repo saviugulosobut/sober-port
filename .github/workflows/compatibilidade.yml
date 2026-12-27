@@ -50,6 +50,7 @@ jobs:
           python3 tools/portar_api.py
           python3 tools/portar_quadro.py
           python3 tools/portar_java.py
+          python3 tools/portar_teclas.py
           python3 tools/usos_gpu.py
       - name: Compilar (erros sao esperados)
         run: |

@@ -2,29 +2,40 @@ package dev.sober.mixin.feature;
 
 import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import dev.sober.modules.Sneak;
-import net.minecraft.class_10185;
 import net.minecraft.client.network.ClientPlayerEntity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin({ClientPlayerEntity.class})
 public abstract class SneakPlayerMixin {
+   // a pe: o agachar vai para o servidor como comando
    @ModifyExpressionValue(
-      method = {"method_5773"},
+      method = {"sendMovementPackets"},
+      at = {@At(
+         value = "INVOKE",
+         target = "Lnet/minecraft/client/network/ClientPlayerEntity;isSneaking()Z"
+      )}
+   )
+   private boolean sober$packetSneak(boolean original) {
+      return soberSneak(original);
+   }
+
+   // montado: vai dentro do PlayerInputC2SPacket
+   @ModifyExpressionValue(
+      method = {"tick"},
       at = {@At(
          value = "FIELD",
-         target = "Lnet/minecraft/class_744;field_54155:Lnet/minecraft/class_10185;",
+         target = "Lnet/minecraft/client/input/Input;sneaking:Z",
          opcode = 180
       )},
-      require = 3,
-      allow = 3
+      require = 0
    )
-   private class_10185 sober$packetSneak(class_10185 original) {
+   private boolean sober$vehicleSneak(boolean original) {
+      return soberSneak(original);
+   }
+
+   private static boolean soberSneak(boolean original) {
       Sneak sneak = Sneak.active;
-      return sneak != null && !original.comp_3164() && sneak.doPacket()
-         ? new class_10185(
-            original.comp_3159(), original.comp_3160(), original.comp_3161(), original.comp_3162(), original.comp_3163(), true, original.comp_3165()
-         )
-         : original;
+      return original || sneak != null && sneak.doPacket();
    }
 }
