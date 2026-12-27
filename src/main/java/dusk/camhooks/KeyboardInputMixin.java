@@ -14,13 +14,13 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin({KeyboardInput.class})
 public abstract class KeyboardInputMixin extends Input {
    @Inject(
-      method = {"method_3129"},
+      method = {"tick"},
       at = {@At("TAIL")}
    )
    private void sober$freezePlayer(CallbackInfo var1) {
       Freecam var2 = (Freecam)Cameras.lookup(SoberClient.MODULES, Freecam.class);
       if (var2.isActive()) {
-         this.field_54155 = var2.frozenInput();
+         dev.sober.compat.Teclas.aplicar(this, var2.frozenInput());
          this.field_55868 = Vec2f.ZERO;
       }
    }

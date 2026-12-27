@@ -154,7 +154,7 @@ public final class e {
 
    private static boolean covered(ItemStack var0) {
       class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-      return var1 != null && var1.comp_3174() == EquipmentSlot.CHEST && !var0.isOf(Items.ELYTRA) && !var0.contains(DataComponentTypes.field_54197);
+      return var1 != null && var1.comp_3174() == EquipmentSlot.CHEST && !var0.isOf(Items.ELYTRA) && !var0.isOf(net.minecraft.item.Items.ELYTRA);
    }
 
    static void emitSurface(l var0, Entry var1, VertexConsumer var2, int var3, int var4) {

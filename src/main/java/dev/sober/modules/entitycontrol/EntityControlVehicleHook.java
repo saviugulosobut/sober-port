@@ -6,7 +6,7 @@ import dev.sober.modules.EntityControl;
 import dev.sober.modules.EntitySpeed;
 import dev.sober.modules.Freecam;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.minecraft.class_10185;
+import dev.sober.compat.Teclas;
 import net.minecraft.class_10255;
 import net.minecraft.block.AbstractBlock.AbstractBlockState;
 import net.minecraft.client.MinecraftClient;
@@ -97,7 +97,7 @@ public final class EntityControlVehicleHook {
       float yaw = player.getYaw();
       Vec3d forward = Vec3d.fromPolar(0.0F, yaw);
       Vec3d right = Vec3d.fromPolar(0.0F, yaw + 90.0F);
-      class_10185 input = player.input.field_54155;
+      Teclas input = dev.sober.compat.Teclas.de(player.input);
       double velX = 0.0;
       double velZ = 0.0;
       boolean longitudinal = false;

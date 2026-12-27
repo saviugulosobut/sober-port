@@ -6,13 +6,13 @@ import dev.sober.setting.BoolSetting;
 import dev.sober.setting.IntSetting;
 import dev.sober.setting.Setting;
 import dusk.Cameras;
-import net.minecraft.class_10185;
+import dev.sober.compat.Teclas;
 import net.minecraft.client.option.Perspective;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 
 public class Freecam extends Module {
-   private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
+   private static final Teclas SNEAKING = new Teclas(false, false, false, false, false, true, false);
    private final Setting<Integer> speed = this.add(
       new IntSetting("Speed", "Flying speed in blocks per second. Use the mouse wheel to change it while active.", 20, 1, 200)
    );
@@ -161,8 +161,8 @@ public class Freecam extends Module {
       }
    }
 
-   public class_10185 frozenInput() {
-      return this.sneak.get() ? SNEAKING : class_10185.field_54098;
+   public Teclas frozenInput() {
+      return this.sneak.get() ? SNEAKING : dev.sober.compat.Teclas.VAZIO;
    }
 
    public boolean showsHands() {

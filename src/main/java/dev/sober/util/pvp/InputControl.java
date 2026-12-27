@@ -1,7 +1,7 @@
 package dev.sober.util.pvp;
 
 import dev.sober.modules.Sprint;
-import net.minecraft.class_10185;
+import dev.sober.compat.Teclas;
 import net.minecraft.client.network.ClientPlayerEntity;
 
 public final class InputControl {
@@ -31,7 +31,7 @@ public final class InputControl {
       idle = true;
    }
 
-   public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
+   public static Teclas shape(ClientPlayerEntity player, Teclas keys) {
       boolean forward = keys.comp_3159();
       boolean back = keys.comp_3160();
       boolean left = keys.comp_3161();
@@ -73,6 +73,6 @@ public final class InputControl {
             && up == keys.comp_3163()
             && sprint == keys.comp_3165()
          ? keys
-         : new class_10185(forward, back, left, right, up, keys.comp_3164(), sprint);
+         : new Teclas(forward, back, left, right, up, keys.comp_3164(), sprint);
    }
 }

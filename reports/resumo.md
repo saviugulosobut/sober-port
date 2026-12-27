@@ -1,19 +1,16 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 633 em 132 arquivos
+Erros: 591 em 125 arquivos
 
 ## Simbolos ausentes
 
 - 30: class class_10055
-- 23: class class_10185
 - 21: class class_10255
 - 19: class class_11659
 - 14: variable class_9848
 - 12: class class_10017
 - 11: class class_11721
 - 10: class class_10192
-- 8: variable field_54155
-- 7: variable field_54197
 - 6: class class_12075
 - 6: class class_11473
 - 6: method method_70778(Vec3d)
@@ -93,21 +90,24 @@ Erros: 633 em 132 arquivos
 - 2: method comp_5239()
 - 2: method comp_5238()
 - 2: method method_63512()
-- 2: method method_68878()
 - 2: method method_46747(RegistryKey<Enchantment>)
 - 2: method comp_2883()
 - 2: method comp_4594()
 - 2: variable field_1576
 - 2: method method_71659()
 - 2: method method_26216()
-- 2: method method_63624(ItemStack,EquipmentSlot)
 - 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
 - 2: method method_61414(float)
 - 2: variable field_5811
+- 2: variable field_12525
+- 2: method method_67533()
+- 2: variable class_12179
+- 2: method method_71278()
+- 1: class class_10725
 
 ## Mensagens
 
-- 513: cannot find symbol
+- 471: cannot find symbol
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
@@ -158,32 +158,29 @@ Erros: 633 em 132 arquivos
 - 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
-- 13: src/main/java/dev/sober/modules/ElytraSwap.java
 - 13: src/main/java/dusk/feather/w.java
 - 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
-- 10: src/main/java/dusk/feather/e.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
+- 9: src/main/java/dusk/feather/e.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 7: src/main/java/dusk/Plates.java
-- 7: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 7: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
+- 6: src/main/java/dev/sober/modules/ElytraSwap.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
-- 6: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/festive/Bounds.java
 - 5: src/main/java/dusk/light/q.java
+- 5: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
-- 5: src/main/java/dev/sober/mixin/feature/SneakInputMixin.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
-- 5: src/main/java/dev/sober/mixin/KeyboardInputMixin.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
@@ -192,7 +189,6 @@ Erros: 633 em 132 arquivos
 - 4: src/main/java/dusk/cord/input/ClearRain.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
-- 4: src/main/java/dev/sober/modules/Freecam.java
 - 4: src/main/java/dev/sober/modules/BoatNoclip.java
 - 4: src/main/java/dev/sober/combat/ItemUtils.java
 - 4: src/main/java/dev/sober/util/SeedCarvers.java
@@ -203,18 +199,14 @@ Erros: 633 em 132 arquivos
 - 4: src/main/java/dusk/feather/t.java
 - 4: src/main/java/dusk/cord/Gfx.java
 - 4: src/main/java/dev/sober/modules/Product.java
-- 4: src/main/java/dev/sober/modules/ElytraFly.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
 - 4: src/main/java/dev/sober/gui/SettingsPane.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
-- 3: src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java
 - 3: src/main/java/dev/sober/modules/Boatfly.java
-- 3: src/main/java/dev/sober/util/pvp/InputControl.java
+- 3: src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java
 - 3: src/main/java/dev/sober/ClickGuiKey.java
 - 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
-- 3: src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java
 - 3: src/main/java/dusk/bridge/BaseFindingPort.java
-- 3: src/main/java/dev/sober/modules/AutoTool.java
 - 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/cord/ClientWidgets.java
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
@@ -231,17 +223,17 @@ Erros: 633 em 132 arquivos
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
 - 2: src/main/java/dusk/wearhooks/Steps.java
-- 2: src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
+- 2: src/main/java/dev/sober/modules/AutoTool.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
-- 2: src/main/java/dusk/camhooks/KeyboardInputMixin.java
 - 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/wearhooks/M1791.java
 - 2: src/main/java/dusk/wearhooks/M1423.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java
+- 2: src/main/java/dev/sober/modules/ElytraFly.java
 - 2: src/main/java/dev/sober/util/GeodeClock.java
 - 2: src/main/java/dev/sober/setting/BlockListSetting.java
 - 2: src/main/java/dev/sober/combat/mix/Targeting.java
@@ -261,6 +253,7 @@ Erros: 633 em 132 arquivos
 - 1: src/main/java/dusk/air/Format.java
 - 1: src/main/java/dusk/cord/input/ClearFog.java
 - 1: src/main/java/dusk/cord/input/HudClock.java
+- 1: src/main/java/dusk/camhooks/KeyboardInputMixin.java
 - 1: src/main/java/dusk/wavehooks/M1692.java
 - 1: src/main/java/dusk/GlintFilter.java
 - 1: src/main/java/dusk/BeatsCard.java

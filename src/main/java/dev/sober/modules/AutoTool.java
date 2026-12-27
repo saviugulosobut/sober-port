@@ -43,7 +43,7 @@ public class AutoTool extends Module {
             && mc.currentScreen == null
             && mc.crosshairTarget != null
             && mc.crosshairTarget.getType() == Type.BLOCK;
-         if (var1 && !mc.player.method_68878()) {
+         if (var1 && !mc.player.isCreative()) {
             BlockState var2 = mc.world.getBlockState(((BlockHitResult)mc.crosshairTarget).getBlockPos());
             if (!var2.isAir()) {
                int var3 = mc.player.getInventory().selectedSlot;

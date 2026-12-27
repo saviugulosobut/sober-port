@@ -1,7 +1,7 @@
 package dev.sober.modules.speed;
 
 import dev.sober.modules.Speed;
-import net.minecraft.class_10185;
+import dev.sober.compat.Teclas;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
@@ -33,7 +33,7 @@ public final class VanillaSpeedMode extends SpeedMode {
       float yaw = player.getYaw();
       Vec3d forward = Vec3d.fromPolar(0.0F, yaw);
       Vec3d right = Vec3d.fromPolar(0.0F, yaw + 90.0F);
-      class_10185 keys = player.input.field_54155;
+      Teclas keys = dev.sober.compat.Teclas.de(player.input);
       double velX = 0.0;
       double velZ = 0.0;
       boolean a = false;

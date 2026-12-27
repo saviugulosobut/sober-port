@@ -143,7 +143,7 @@ public final class ElytraFlyInventory {
       if (player != null) {
          ItemStack current = player.getEquippedStack(EquipmentSlot.CHEST);
          class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-         if (current.contains(DataComponentTypes.field_54197)) {
+         if (current.isOf(net.minecraft.item.Items.ELYTRA)) {
             equipChestplate(player);
          } else if (equippable != null && equippable.comp_3174().getEntitySlotId() == EquipmentSlot.CHEST.getEntitySlotId()) {
             equipElytra(player);
@@ -178,7 +178,7 @@ public final class ElytraFlyInventory {
       DefaultedList<ItemStack> items = player.getInventory().method_67533();
 
       for (int i = 0; i < items.size(); i++) {
-         if (items.get(i).contains(DataComponentTypes.field_54197)) {
+         if (items.get(i).isOf(net.minecraft.item.Items.ELYTRA)) {
             equip(player, i);
             break;
          }

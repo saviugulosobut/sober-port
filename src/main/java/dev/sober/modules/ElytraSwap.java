@@ -17,7 +17,7 @@ import dev.sober.setting.lite.BooleanSetting;
 import dev.sober.setting.lite.KeySetting;
 import dev.sober.setting.lite.NumberSetting;
 import dev.sober.util.pvp.InputControl;
-import net.minecraft.class_10185;
+import dev.sober.compat.Teclas;
 import net.minecraft.class_10192;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
@@ -142,12 +142,12 @@ public final class ElytraSwap extends BusModule {
       } else if (player.isUsingItem()) {
          return "you kept using an item";
       } else {
-         return ((ClientPlayerStateAccessor)player).sober$lastSentInput().comp_3164() ? "you kept sneaking" : null;
+         return dev.sober.compat.Teclas.de(player.input).comp_3164() ? "you kept sneaking" : null;
       }
    }
 
    private void followFlight(MinecraftClient mc, ClientPlayerEntity player) {
-      if (!this.swapBackOnLanding.get() || !player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
+      if (!this.swapBackOnLanding.get() || !player.getEquippedStack(EquipmentSlot.CHEST).isOf(net.minecraft.item.Items.ELYTRA)) {
          this.disarm();
       } else if (player.isFallFlying()) {
          this.glided = true;
@@ -188,7 +188,7 @@ public final class ElytraSwap extends BusModule {
          if (isBound(player, worn)) {
             ModuleChat.send(this, ModuleChat.body().danger("Can't swap").text(", your chest piece has ").name("Curse of Binding"));
             return true;
-         } else if (worn.contains(DataComponentTypes.field_54197)) {
+         } else if (worn.isOf(net.minecraft.item.Items.ELYTRA)) {
             int chestplate = this.chestplateToEquip(player);
             if (chestplate == -1) {
                ModuleChat.send(this, ModuleChat.body().danger("Can't swap").text(", no ").name("chestplate").text(" in your inventory"));
@@ -262,7 +262,7 @@ public final class ElytraSwap extends BusModule {
    }
 
    private static boolean isBound(ClientPlayerEntity player, ItemStack stack) {
-      return !player.method_68878() && EnchantmentHelper.hasAnyEnchantmentsWith(stack, EnchantmentEffectComponentTypes.PREVENT_ARMOR_CHANGE);
+      return !player.isCreative() && EnchantmentHelper.hasAnyEnchantmentsWith(stack, EnchantmentEffectComponentTypes.PREVENT_ARMOR_CHANGE);
    }
 
    private static int findElytra(ClientPlayerEntity player) {
@@ -272,7 +272,7 @@ public final class ElytraSwap extends BusModule {
 
       for (int index : SOURCE_INDICES) {
          ItemStack stack = inventory.getStack(index);
-         if (LivingEntity.method_63624(stack, EquipmentSlot.CHEST) && !isBound(player, stack)) {
+         if ((stack.isOf(net.minecraft.item.Items.ELYTRA) && net.minecraft.item.ElytraItem.isUsable(stack)) && !isBound(player, stack)) {
             int left = durabilityLeft(stack);
             if (left > bestLeft) {
                best = index;
@@ -307,7 +307,7 @@ public final class ElytraSwap extends BusModule {
    }
 
    private static boolean isChestplate(ItemStack stack) {
-      if (!stack.isEmpty() && !stack.contains(DataComponentTypes.field_54197)) {
+      if (!stack.isEmpty() && !stack.isOf(net.minecraft.item.Items.ELYTRA)) {
          class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
          return equippable != null && equippable.comp_3174() == EquipmentSlot.CHEST;
       } else {
@@ -341,7 +341,7 @@ public final class ElytraSwap extends BusModule {
 
    private static boolean clickSafe(ClientPlayerEntity player) {
       ClientPlayerStateAccessor sent = (ClientPlayerStateAccessor)player;
-      class_10185 input = sent.sober$lastSentInput();
+      Teclas input = dev.sober.compat.Teclas.de(player.input);
       return !sent.sober$wasSprinting()
          && !input.comp_3159()
          && !input.comp_3160()

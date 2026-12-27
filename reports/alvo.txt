@@ -1,6 +1,12 @@
-198 erros no alvo; 1198 linhas de erro no log
+199 erros no alvo; 1108 linhas de erro no log
 
 
+
+src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
+import net.minecraft.class_11719.class_11721;
+                                ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
+import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
 
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
@@ -534,10 +540,4 @@ src/main/java/dev/sober/util/ShaderOverlay.java:83: error: cannot find symbol
          for (class_12186 instance : COLLECTOR.method_75558()) {
               ^
   symbol:   class class_12186
-  location: class ShaderOverlay
-
-src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-            class_12075 state = new class_12075();
-            ^
-  symbol:   class class_12075
   location: class ShaderOverlay

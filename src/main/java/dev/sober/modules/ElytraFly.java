@@ -284,7 +284,7 @@ public final class ElytraFly extends BusModule {
       MinecraftClient mc = MinecraftClient.getInstance();
       ClientPlayerEntity player = mc.player;
       ElytraFlightMode mode = this.currentMode;
-      if (player != null && mc.world != null && mode != null && player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
+      if (player != null && mc.world != null && mode != null && player.getEquippedStack(EquipmentSlot.CHEST).isOf(net.minecraft.item.Items.ELYTRA)) {
          mode.autoTakeoff();
          boolean bounce = this.modeType == ElytraFlightModes.Bounce;
          if (player.isFallFlying()) {
@@ -341,7 +341,7 @@ public final class ElytraFly extends BusModule {
             }
          }
 
-         if (this.autoHover.get() && player.input.field_54155.comp_3164() && !isFreecamActive() && player.isFallFlying() && !bounce) {
+         if (this.autoHover.get() && dev.sober.compat.Teclas.de(player.input).comp_3164() && !isFreecamActive() && player.isFallFlying() && !bounce) {
             BlockPos below = player.getBlockPos().down();
             BlockState underState = mc.world.getBlockState(below);
             BlockState under2State = mc.world.getBlockState(below.down());

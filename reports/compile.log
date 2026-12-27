@@ -455,21 +455,6 @@ import net.minecraft.class_11659;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
 import net.minecraft.class_11719.class_11721;
                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:9: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-   private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                        ^
-  symbol:   class class_10185
-  location: class Freecam
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:164: error: cannot find symbol
-   public class_10185 frozenInput() {
-          ^
-  symbol:   class class_10185
-  location: class Freecam
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
                                                   ^
@@ -752,11 +737,6 @@ import net.minecraft.class_11521.class_11522;
                   ^
   symbol:   class class_11522
   location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
 import net.minecraft.class_12175;
                     ^
@@ -791,11 +771,6 @@ public final class GlyphCanvas implements class_12175 {
                             ^
   symbol:   class class_12177
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:20: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:21: error: cannot find symbol
 import net.minecraft.class_10192;
                     ^
@@ -835,11 +810,6 @@ import net.minecraft.class_10192;
 import net.minecraft.class_10255;
                     ^
   symbol:   class class_10255
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:9: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
   location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:10: error: cannot find symbol
 import net.minecraft.class_10255;
@@ -890,21 +860,6 @@ import net.minecraft.class_11897;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
 import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
                                                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-   public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                                                              ^
-  symbol:   class class_10185
-  location: class InputControl
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-   public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                 ^
-  symbol:   class class_10185
-  location: class InputControl
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:3: error: cannot find symbol
 import net.minecraft.class_9848;
                     ^
@@ -1023,41 +978,11 @@ import net.minecraft.class_11719.class_11721;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:5: error: package net.minecraft.class_304 does not exist
 import net.minecraft.class_304.class_11900;
                               ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:3: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:14: error: cannot find symbol
-   class_10185 sober$lastSentInput();
-   ^
-  symbol:   class class_10185
-  location: interface ClientPlayerStateAccessor
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:5: error: cannot find symbol
 import net.minecraft.class_10255;
                     ^
   symbol:   class class_10255
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:5: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-   private class_10185 sober$packetSneak(class_10185 original) {
-                                         ^
-  symbol:   class class_10185
-  location: class SneakPlayerMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-   private class_10185 sober$packetSneak(class_10185 original) {
-           ^
-  symbol:   class class_10185
-  location: class SneakPlayerMixin
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:5: error: cannot find symbol
 import net.minecraft.class_10255;
                     ^
@@ -1081,11 +1006,6 @@ import net.minecraft.class_11473;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
 import net.minecraft.class_12180.class_12181;
                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-  symbol:   class class_10185
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
 import net.minecraft.class_11228;
                     ^
@@ -1494,11 +1414,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                               ^
   symbol:   method id()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:46: error: cannot find symbol
-         if (var1 && !mc.player.method_68878()) {
-                               ^
-  symbol:   method method_68878()
-  location: variable player of type ClientPlayerEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:88: error: cannot find symbol
             int var6 = EnchantmentHelper.getLevel(var5.method_46747(Enchantments.EFFICIENCY), var1);
                                                       ^
@@ -1570,10 +1485,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   method name()
   location: class GameProfile
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/KeyboardInputMixin.java:23: error: cannot find symbol
-         this.field_54155 = var2.frozenInput();
-             ^
-  symbol: variable field_54155
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/KeyboardInputMixin.java:24: error: cannot find symbol
          this.field_55868 = Vec2f.ZERO;
              ^
@@ -1615,11 +1526,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
       class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
                                                                           ^
   symbol:   variable field_54196
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:157: error: cannot find symbol
-      return var1 != null && var1.comp_3174() == EquipmentSlot.CHEST && !var0.isOf(Items.ELYTRA) && !var0.contains(DataComponentTypes.field_54197);
-                                                                                                                                     ^
-  symbol:   variable field_54197
   location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
@@ -1713,16 +1619,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                ^
   symbol:   method method_44443(DrawContext,SkinTextures,int,int,int,int)
   location: class PlayerSkinDrawer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-   private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                                                   ^
-  symbol:   class class_10185
-  location: class Freecam
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:165: error: cannot find symbol
-      return this.sneak.get() ? SNEAKING : class_10185.field_54098;
-                                           ^
-  symbol:   variable class_10185
-  location: class Freecam
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
             Vec3d var15 = var1.gameRenderer.method_70778(var14);
                                            ^
@@ -1938,16 +1834,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                    ^
   symbol:   method method_61966()
   location: class MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-      class_10185 keys = player.input.field_54155;
-      ^
-  symbol:   class class_10185
-  location: class VanillaSpeedMode
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-      class_10185 keys = player.input.field_54155;
-                                     ^
-  symbol:   variable field_54155
-  location: variable input of type Input
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:404: error: cannot find symbol
          ? state.method_26216() && state.getHardness(world, pos) > 0.0F
                 ^
@@ -2012,31 +1898,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                              ^
   symbol:   variable class_9848
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:150: error: cannot find symbol
-      if (!this.swapBackOnLanding.get() || !player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
-                                                                                                                    ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:191: error: cannot find symbol
-         } else if (worn.contains(DataComponentTypes.field_54197)) {
-                                                    ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:265: error: cannot find symbol
-      return !player.method_68878() && EnchantmentHelper.hasAnyEnchantmentsWith(stack, EnchantmentEffectComponentTypes.PREVENT_ARMOR_CHANGE);
-                    ^
-  symbol:   method method_68878()
-  location: variable player of type ClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:275: error: cannot find symbol
-         if (LivingEntity.method_63624(stack, EquipmentSlot.CHEST) && !isBound(player, stack)) {
-                         ^
-  symbol:   method method_63624(ItemStack,EquipmentSlot)
-  location: class LivingEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:310: error: cannot find symbol
-      if (!stack.isEmpty() && !stack.contains(DataComponentTypes.field_54197)) {
-                                                                ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
          class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
          ^
@@ -2067,11 +1928,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                     ^
   symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
   location: variable modifiers of type AttributeModifiersComponent
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:344: error: cannot find symbol
-      class_10185 input = sent.sober$lastSentInput();
-      ^
-  symbol:   class class_10185
-  location: class ElytraSwap
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ServerText.java:182: error: cannot find symbol
       for (Text line : ((LoreComponent)stack.method_58695(DataComponentTypes.LORE, LoreComponent.DEFAULT)).lines()) {
                                             ^
@@ -2125,16 +1981,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                          ^
   symbol:   method method_70987()
   location: variable vehicle of type Entity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:287: error: cannot find symbol
-      if (player != null && mc.world != null && mode != null && player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
-                                                                                                                                        ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:344: error: cannot find symbol
-         if (this.autoHover.get() && player.input.field_54155.comp_3164() && !isFreecamActive() && player.isFallFlying() && !bounce) {
-                                                 ^
-  symbol:   variable field_54155
-  location: variable input of type Input
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:352: error: cannot find symbol
                player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
                                                       ^
@@ -2248,11 +2094,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                       ^
   symbol:   variable field_54196
   location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:146: error: cannot find symbol
-         if (current.contains(DataComponentTypes.field_54197)) {
-                                                ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:157: error: cannot find symbol
       DefaultedList<ItemStack> items = player.getInventory().method_67533();
                                                             ^
@@ -2263,11 +2104,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                             ^
   symbol:   method method_67533()
   location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:181: error: cannot find symbol
-         if (items.get(i).contains(DataComponentTypes.field_54197)) {
-                                                     ^
-  symbol:   variable field_54197
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:65: error: cannot find symbol
       if (entity instanceof class_10255) {
                             ^
@@ -2313,16 +2149,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                     ^
   symbol:   class class_10255
   location: class EntityControlVehicleHook
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-      class_10185 input = player.input.field_54155;
-      ^
-  symbol:   class class_10185
-  location: class EntityControlVehicleHook
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-      class_10185 input = player.input.field_54155;
-                                      ^
-  symbol:   variable field_54155
-  location: variable input of type Input
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/StaffLive.java:275: error: cannot find symbol
                            .withHoverEvent(new class_10613(Text.literal(stream.link())))
                                                ^
@@ -2504,11 +2330,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
          if (df instanceof Wrapping w) {
                            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:76: error: cannot find symbol
-         : new class_10185(forward, back, left, right, up, keys.comp_3164(), sprint);
-               ^
-  symbol:   class class_10185
-  location: class InputControl
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:24: error: cannot find symbol
       this.primary = class_9848.method_61334(manual ? manualMain : accent);
                      ^
@@ -2803,26 +2624,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                               ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-         class_10185 keys = input.field_54155;
-         ^
-  symbol:   class class_10185
-  location: class SneakInputMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-         class_10185 keys = input.field_54155;
-                                 ^
-  symbol:   variable field_54155
-  location: variable input of type Input
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-            input.field_54155 = new class_10185(
-                 ^
-  symbol:   variable field_54155
-  location: variable input of type Input
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-            input.field_54155 = new class_10185(
-                                    ^
-  symbol:   class class_10185
-  location: class SneakInputMixin
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:18: error: cannot find symbol
          class_10255 boat = (class_10255)this;
          ^
@@ -2833,11 +2634,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                              ^
   symbol:   class class_10255
   location: class BoatNoclipMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:25: error: cannot find symbol
-         ? new class_10185(
-               ^
-  symbol:   class class_10185
-  location: class SneakPlayerMixin
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:20: error: cannot find symbol
       return original && !EntityControlVehicleHook.locksBoatTurning((class_10255)this);
                                                                      ^
@@ -2873,33 +2669,15 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                                                                                          ^
   symbol:   variable field_60101
   location: class FogType
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-         class_10185 input = this.field_54155;
-         ^
-  symbol:   class class_10185
-  location: class KeyboardInputMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-         class_10185 input = this.field_54155;
-                                 ^
-  symbol: variable field_54155
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-         this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-             ^
-  symbol: variable field_54155
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-         this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-                                ^
-  symbol:   class class_10185
-  location: class KeyboardInputMixin
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-599 errors
+554 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798409522847.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798410587036.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -3045,10 +2823,6 @@ Execution failed for task ':compileJava'.
   @Mixin({class_11473.class})
           ^
     symbol: class class_11473
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/KeyboardInputMixin.java:23: error: cannot find symbol
-           this.field_54155 = var2.frozenInput();
-               ^
-    symbol: variable field_54155
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/KeyboardInputMixin.java:24: error: cannot find symbol
            this.field_55868 = Vec2f.ZERO;
                ^
@@ -3073,14 +2847,6 @@ Execution failed for task ':compileJava'.
               var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
                                       ^
     symbol: variable field_56974
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-           class_10185 input = this.field_54155;
-                                   ^
-    symbol: variable field_54155
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-           this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-               ^
-    symbol: variable field_54155
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1817: error: <null> cannot be dereferenced
                     boolean var13 = var12 != null && false && (Boolean)null.get();
                                                                            ^
@@ -3361,11 +3127,6 @@ Execution failed for task ':compileJava'.
                                                 ^
     symbol:   method id()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:46: error: cannot find symbol
-           if (var1 && !mc.player.method_68878()) {
-                                 ^
-    symbol:   method method_68878()
-    location: variable player of type ClientPlayerEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoTool.java:88: error: cannot find symbol
               int var6 = EnchantmentHelper.getLevel(var5.method_46747(Enchantments.EFFICIENCY), var1);
                                                         ^
@@ -3541,16 +3302,6 @@ Execution failed for task ':compileJava'.
                                                                                             ^
     symbol:   method method_65185(Matriz2D)
     location: class ScreenRect
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:265: error: cannot find symbol
-        return !player.method_68878() && EnchantmentHelper.hasAnyEnchantmentsWith(stack, EnchantmentEffectComponentTypes.PREVENT_ARMOR_CHANGE);
-                      ^
-    symbol:   method method_68878()
-    location: variable player of type ClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:275: error: cannot find symbol
-           if (LivingEntity.method_63624(stack, EquipmentSlot.CHEST) && !isBound(player, stack)) {
-                           ^
-    symbol:   method method_63624(ItemStack,EquipmentSlot)
-    location: class LivingEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:319: error: cannot find symbol
         AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.method_58695(
                                                                                   ^
@@ -4261,21 +4012,6 @@ Execution failed for task ':compileJava'.
                                                                                        ^
     symbol:   class class_10034
     location: class M1790
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:9: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-     private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                          ^
-    symbol:   class class_10185
-    location: class Freecam
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:164: error: cannot find symbol
-     public class_10185 frozenInput() {
-            ^
-    symbol:   class class_10185
-    location: class Freecam
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
   import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
                                                     ^
@@ -4521,11 +4257,6 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_11522
     location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
   import net.minecraft.class_12175;
                       ^
@@ -4556,11 +4287,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_12177
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:20: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:21: error: cannot find symbol
   import net.minecraft.class_10192;
                       ^
@@ -4600,11 +4326,6 @@ Execution failed for task ':compileJava'.
   import net.minecraft.class_10255;
                       ^
     symbol:   class class_10255
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:9: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
     location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:10: error: cannot find symbol
   import net.minecraft.class_10255;
@@ -4646,21 +4367,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_11897
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                                                                ^
-    symbol:   class class_10185
-    location: class InputControl
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                   ^
-    symbol:   class class_10185
-    location: class InputControl
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:3: error: cannot find symbol
   import net.minecraft.class_9848;
                       ^
@@ -4761,41 +4467,11 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_11734
     location: class Theme
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:3: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:14: error: cannot find symbol
-     class_10185 sober$lastSentInput();
-     ^
-    symbol:   class class_10185
-    location: interface ClientPlayerStateAccessor
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:5: error: cannot find symbol
   import net.minecraft.class_10255;
                       ^
     symbol:   class class_10255
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:5: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-     private class_10185 sober$packetSneak(class_10185 original) {
-                                           ^
-    symbol:   class class_10185
-    location: class SneakPlayerMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-     private class_10185 sober$packetSneak(class_10185 original) {
-             ^
-    symbol:   class class_10185
-    location: class SneakPlayerMixin
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:5: error: cannot find symbol
   import net.minecraft.class_10255;
                       ^
@@ -4816,11 +4492,6 @@ Execution failed for task ':compileJava'.
      ^
     symbol:   class class_11419
     location: interface DialogScreenAccessor
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-    symbol:   class class_10185
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
   import net.minecraft.class_11228;
                       ^
@@ -4941,11 +4612,6 @@ Execution failed for task ':compileJava'.
                                                                             ^
     symbol:   variable field_54196
     location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:157: error: cannot find symbol
-        return var1 != null && var1.comp_3174() == EquipmentSlot.CHEST && !var0.isOf(Items.ELYTRA) && !var0.contains(DataComponentTypes.field_54197);
-                                                                                                                                       ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:27: error: cannot find symbol
            i.onLand(var7, var7.field_6017);
                               ^
@@ -4966,16 +4632,6 @@ Execution failed for task ':compileJava'.
                                                                           ^
     symbol:   class class_11721
     location: class Plates
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-     private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                                                     ^
-    symbol:   class class_10185
-    location: class Freecam
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Freecam.java:165: error: cannot find symbol
-        return this.sneak.get() ? SNEAKING : class_10185.field_54098;
-                                             ^
-    symbol:   variable class_10185
-    location: class Freecam
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
      private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                          ^
@@ -5106,16 +4762,6 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_11522
     location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-        class_10185 keys = player.input.field_54155;
-        ^
-    symbol:   class class_10185
-    location: class VanillaSpeedMode
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-        class_10185 keys = player.input.field_54155;
-                                       ^
-    symbol:   variable field_54155
-    location: variable input of type Input
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
            class_12178 properties = class_12180.method_75553(this);
            ^
@@ -5161,21 +4807,6 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   variable class_9848
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:150: error: cannot find symbol
-        if (!this.swapBackOnLanding.get() || !player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
-                                                                                                                      ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:191: error: cannot find symbol
-           } else if (worn.contains(DataComponentTypes.field_54197)) {
-                                                      ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:310: error: cannot find symbol
-        if (!stack.isEmpty() && !stack.contains(DataComponentTypes.field_54197)) {
-                                                                  ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
            class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
            ^
@@ -5191,11 +4822,6 @@ Execution failed for task ':compileJava'.
                                                                                       ^
     symbol:   variable field_54196
     location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:344: error: cannot find symbol
-        class_10185 input = sent.sober$lastSentInput();
-        ^
-    symbol:   class class_10185
-    location: class ElytraSwap
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Boatfly.java:76: error: cannot find symbol
            return fly != null && fly.isActive() ? mc.player.getVehicle() instanceof class_10255 || fly.allVehicles.get() : false;
                                                                                     ^
@@ -5206,16 +4832,6 @@ Execution failed for task ':compileJava'.
                                           ^
     symbol:   class class_10255
     location: class Boatfly
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:287: error: cannot find symbol
-        if (player != null && mc.world != null && mode != null && player.getEquippedStack(EquipmentSlot.CHEST).contains(DataComponentTypes.field_54197)) {
-                                                                                                                                          ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraFly.java:344: error: cannot find symbol
-           if (this.autoHover.get() && player.input.field_54155.comp_3164() && !isFreecamActive() && player.isFallFlying() && !bounce) {
-                                                   ^
-    symbol:   variable field_54155
-    location: variable input of type Input
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/NoFall.java:21: error: cannot find symbol
            && player.field_6017 > 2.0
                     ^
@@ -5286,16 +4902,6 @@ Execution failed for task ':compileJava'.
                                                                                         ^
     symbol:   variable field_54196
     location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:146: error: cannot find symbol
-           if (current.contains(DataComponentTypes.field_54197)) {
-                                                  ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:181: error: cannot find symbol
-           if (items.get(i).contains(DataComponentTypes.field_54197)) {
-                                                       ^
-    symbol:   variable field_54197
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:65: error: cannot find symbol
         if (entity instanceof class_10255) {
                               ^
@@ -5326,16 +4932,6 @@ Execution failed for task ':compileJava'.
                                                       ^
     symbol:   class class_10255
     location: class EntityControlVehicleHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-        class_10185 input = player.input.field_54155;
-        ^
-    symbol:   class class_10185
-    location: class EntityControlVehicleHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-        class_10185 input = player.input.field_54155;
-                                        ^
-    symbol:   variable field_54155
-    location: variable input of type Input
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/StaffLive.java:275: error: cannot find symbol
                              .withHoverEvent(new class_10613(Text.literal(stream.link())))
                                                  ^
@@ -5451,11 +5047,6 @@ Execution failed for task ':compileJava'.
                                                                                        ^
     symbol:   variable class_11897
     location: class SeedCarvers
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/pvp/InputControl.java:76: error: cannot find symbol
-           : new class_10185(forward, back, left, right, up, keys.comp_3164(), sprint);
-                 ^
-    symbol:   class class_10185
-    location: class InputControl
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:24: error: cannot find symbol
         this.primary = class_9848.method_61334(manual ? manualMain : accent);
                        ^
@@ -5611,26 +5202,6 @@ Execution failed for task ':compileJava'.
                                                                   ^
     symbol:   variable class_11900
     location: class ClickGuiKey
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-           class_10185 keys = input.field_54155;
-           ^
-    symbol:   class class_10185
-    location: class SneakInputMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-           class_10185 keys = input.field_54155;
-                                   ^
-    symbol:   variable field_54155
-    location: variable input of type Input
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-              input.field_54155 = new class_10185(
-                   ^
-    symbol:   variable field_54155
-    location: variable input of type Input
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-              input.field_54155 = new class_10185(
-                                      ^
-    symbol:   class class_10185
-    location: class SneakInputMixin
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:18: error: cannot find symbol
            class_10255 boat = (class_10255)this;
            ^
@@ -5641,11 +5212,6 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   class class_10255
     location: class BoatNoclipMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:25: error: cannot find symbol
-           ? new class_10185(
-                 ^
-    symbol:   class class_10185
-    location: class SneakPlayerMixin
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:20: error: cannot find symbol
         return original && !EntityControlVehicleHook.locksBoatTurning((class_10255)this);
                                                                        ^
@@ -5666,16 +5232,6 @@ Execution failed for task ':compileJava'.
                                                                                                                            ^
     symbol:   variable field_60101
     location: class FogType
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-           class_10185 input = this.field_54155;
-           ^
-    symbol:   class class_10185
-    location: class KeyboardInputMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-           this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-                                  ^
-    symbol:   class class_10185
-    location: class KeyboardInputMixin
   Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
         at = {@At(
@@ -5797,11 +5353,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  599 errors
+  554 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 32s
+BUILD FAILED in 26s
 1 actionable task: 1 executed

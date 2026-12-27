@@ -1,63 +1,9 @@
-src/main/java/dev/sober/modules/Freecam.java:9: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-   private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                        ^
-src/main/java/dev/sober/modules/Freecam.java:164: error: cannot find symbol
-   public class_10185 frozenInput() {
-          ^
-src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/modules/ElytraSwap.java:20: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:9: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/util/pvp/InputControl.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-   public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                                                              ^
-src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-   public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                 ^
-src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:3: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:14: error: cannot find symbol
-   class_10185 sober$lastSentInput();
-   ^
-src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:5: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
-src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-   private class_10185 sober$packetSneak(class_10185 original) {
-                                         ^
-src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:22: error: cannot find symbol
-   private class_10185 sober$packetSneak(class_10185 original) {
-           ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:4: error: cannot find symbol
-import net.minecraft.class_10185;
-                    ^
 src/main/java/dusk/Username.java:104: error: incompatible types: inference variable U has incompatible bounds
             .thenComposeAsync(
                              ^
 src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
                          ^
-src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-   private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                                                   ^
-src/main/java/dev/sober/modules/Freecam.java:165: error: cannot find symbol
-      return this.sneak.get() ? SNEAKING : class_10185.field_54098;
-                                           ^
 src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
          if (options.forwardKey.method_1417(key)
                                ^
@@ -94,57 +40,12 @@ src/main/java/dev/sober/modules/AutoWalk.java:96: error: cannot find symbol
 src/main/java/dev/sober/modules/AutoWalk.java:97: error: cannot find symbol
             || options.jumpKey.method_1433(click)) {
                               ^
-src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-      class_10185 keys = player.input.field_54155;
-      ^
-src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:36: error: cannot find symbol
-      class_10185 keys = player.input.field_54155;
-                                     ^
-src/main/java/dev/sober/modules/ElytraSwap.java:344: error: cannot find symbol
-      class_10185 input = sent.sober$lastSentInput();
-      ^
 src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
          String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
                                                                                                        ^
-src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-      class_10185 input = player.input.field_54155;
-      ^
-src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:100: error: cannot find symbol
-      class_10185 input = player.input.field_54155;
-                                      ^
-src/main/java/dev/sober/util/pvp/InputControl.java:76: error: cannot find symbol
-         : new class_10185(forward, back, left, right, up, keys.comp_3164(), sprint);
-               ^
 src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
          var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                  ^
-src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-         class_10185 keys = input.field_54155;
-         ^
-src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:22: error: cannot find symbol
-         class_10185 keys = input.field_54155;
-                                 ^
-src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-            input.field_54155 = new class_10185(
-                 ^
-src/main/java/dev/sober/mixin/feature/SneakInputMixin.java:24: error: cannot find symbol
-            input.field_54155 = new class_10185(
-                                    ^
-src/main/java/dev/sober/mixin/feature/SneakPlayerMixin.java:25: error: cannot find symbol
-         ? new class_10185(
-               ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-         class_10185 input = this.field_54155;
-         ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-         class_10185 input = this.field_54155;
-                                 ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-         this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-             ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-         this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-                                ^
 src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
         this.context.scissorStack.pop();
                                  ^
@@ -166,12 +67,6 @@ src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Obj
 src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
            var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                    ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:20: error: cannot find symbol
-           class_10185 input = this.field_54155;
-                                   ^
-src/main/java/dev/sober/mixin/KeyboardInputMixin.java:21: error: cannot find symbol
-           this.field_54155 = new class_10185(input.comp_3159(), input.comp_3160(), input.comp_3161(), input.comp_3162(), false, Boatfly.exitPressed(), false);
-               ^
 src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
            if (options.forwardKey.method_1417(key)
                                  ^
@@ -208,33 +103,3 @@ src/main/java/dev/sober/modules/AutoWalk.java:96: error: cannot find symbol
 src/main/java/dev/sober/modules/AutoWalk.java:97: error: cannot find symbol
               || options.jumpKey.method_1433(click)) {
                                 ^
-src/main/java/dev/sober/modules/Freecam.java:9: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-src/main/java/dev/sober/modules/Freecam.java:15: error: cannot find symbol
-     private static final class_10185 SNEAKING = new class_10185(false, false, false, false, false, true, false);
-                          ^
-src/main/java/dev/sober/modules/Freecam.java:164: error: cannot find symbol
-     public class_10185 frozenInput() {
-            ^
-src/main/java/dev/sober/modules/speed/VanillaSpeedMode.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-src/main/java/dev/sober/modules/ElytraSwap.java:20: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-src/main/java/dev/sober/modules/entitycontrol/EntityControlVehicleHook.java:9: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-src/main/java/dev/sober/util/pvp/InputControl.java:4: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
-src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                                                                ^
-src/main/java/dev/sober/util/pvp/InputControl.java:34: error: cannot find symbol
-     public static class_10185 shape(ClientPlayerEntity player, class_10185 keys) {
-                   ^
-src/main/java/dev/sober/mixin/ClientPlayerStateAccessor.java:3: error: cannot find symbol
-  import net.minecraft.class_10185;
-                      ^
