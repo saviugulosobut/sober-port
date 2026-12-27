@@ -1,21 +1,20 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 779 em 155 arquivos
+Erros: 749 em 153 arquivos
 
 ## Simbolos ausentes
 
-- 35: class class_10055
-- 23: class class_11659
+- 30: class class_10055
 - 23: class class_10185
 - 21: class class_10255
+- 19: class class_11659
 - 14: variable class_9848
 - 12: class class_10017
 - 11: class class_11721
 - 10: class class_10192
-- 8: class class_12075
 - 8: variable field_54155
-- 7: variable class_12249
 - 7: variable field_54197
+- 6: class class_12075
 - 6: class class_11473
 - 6: method method_70778(Vec3d)
 - 6: variable field_6017
@@ -36,10 +35,10 @@ Erros: 779 em 155 arquivos
 - 4: class class_11785
 - 4: class class_11519
 - 4: method comp_1626()
+- 4: variable class_12249
 - 4: method name()
 - 4: variable class_12180
 - 4: method method_63680()
-- 3: class class_12249
 - 3: class class_11424
 - 3: class class_11437
 - 3: class class_11444
@@ -50,7 +49,6 @@ Erros: 779 em 155 arquivos
 - 3: method comp_1629()
 - 3: method id()
 - 3: variable field_56974
-- 3: method method_22907(Quaternionf)
 - 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
 - 3: class class_12337
 - 3: method method_61966()
@@ -60,7 +58,7 @@ Erros: 779 em 155 arquivos
 - 2: class class_9975
 - 2: class class_12250
 - 2: class class_11246
-- 2: class class_10042
+- 2: class class_12249
 - 2: class class_11279
 - 2: class class_10034
 - 2: class RenderStateDataKey
@@ -104,10 +102,12 @@ Erros: 779 em 155 arquivos
 - 2: method method_26216()
 - 2: method method_63624(ItemStack,EquipmentSlot)
 - 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
+- 2: method method_61414(float)
+- 2: variable field_5811
 
 ## Mensagens
 
-- 543: cannot find symbol
+- 513: cannot find symbol
 - 16: incompatible types: Object cannot be converted to Module
 - 10: incompatible types: Object cannot be converted to String
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
@@ -154,7 +154,6 @@ Erros: 779 em 155 arquivos
 - 40: src/main/java/dev/sober/modules/Dialogs.java
 - 39: src/main/java/dusk/light/w.java
 - 28: src/main/java/dev/sober/gui/DropdownScreen.java
-- 22: src/main/java/dusk/toys/ToyRenderer.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 17: src/main/java/dusk/Username.java
 - 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
@@ -169,7 +168,6 @@ Erros: 779 em 155 arquivos
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dusk/feather/e.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 8: src/main/java/dusk/cord/input/ToyHook.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java

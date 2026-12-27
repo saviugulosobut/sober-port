@@ -225,41 +225,6 @@ import net.minecraft.class_9976;
                                                                  ^
   symbol:   class class_12077
   location: class ClearRain
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:4: error: cannot find symbol
-import net.minecraft.class_10042;
-                    ^
-  symbol:   class class_10042
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:5: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:6: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:7: error: cannot find symbol
-import net.minecraft.class_12075;
-                    ^
-  symbol:   class class_12075
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-   private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                          ^
-  symbol:   class class_10042
-  location: class ToyHook
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-   private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                                                               ^
-  symbol:   class class_11659
-  location: class ToyHook
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-   private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                                                                                  ^
-  symbol:   class class_12075
-  location: class ToyHook
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -452,36 +417,6 @@ import net.minecraft.class_11540;
                             ^
   symbol:   class class_11540
   location: class LiveGlint
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:3: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:4: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:5: error: cannot find symbol
-import net.minecraft.class_12249;
-                    ^
-  symbol:   class class_12249
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:66: error: cannot find symbol
-   public static boolean submit(class_10055 a, MatrixStack stack, class_11659 nodes) {
-                                ^
-  symbol:   class class_10055
-  location: class ToyRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:66: error: cannot find symbol
-   public static boolean submit(class_10055 a, MatrixStack stack, class_11659 nodes) {
-                                                                  ^
-  symbol:   class class_11659
-  location: class ToyRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:167: error: cannot find symbol
-   private static final class Preview extends class_10055 {
-                                              ^
-  symbol:   class class_10055
-  location: class ToyRenderer
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:4: error: cannot find symbol
 import net.minecraft.class_10055;
                     ^
@@ -1638,11 +1573,6 @@ public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                  ^
   symbol:   variable field_60563
   location: class CameraSubmersionType
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:23: error: cannot find symbol
-      if (state instanceof class_10055 a && ToyRenderer.submit(a, pose, nodes)) {
-                           ^
-  symbol:   class class_10055
-  location: class ToyHook
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/HudClock.java:18: error: cannot find symbol
       ClientWidgets.timeSample(this, packet.comp_3219());
                                            ^
@@ -1773,86 +1703,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:37: error: incompatible types: M1692 cannot be converted to Entity
          i.onStep((Entity)this);
                           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:37: error: cannot find symbol
-         a.field_58171 = EntityType.PLAYER;
-          ^
-  symbol:   variable field_58171
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:38: error: cannot find symbol
-         a.field_53520 = DefaultSkinHelper.method_62620();
-          ^
-  symbol:   variable field_53520
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:38: error: cannot find symbol
-         a.field_53520 = DefaultSkinHelper.method_62620();
-                                          ^
-  symbol:   method method_62620()
-  location: class DefaultSkinHelper
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:40: error: cannot find symbol
-         a.field_53446 = 180.0F + angle;
-          ^
-  symbol:   variable field_53446
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:42: error: cannot find symbol
-         a.field_53328 = t * 20.0F;
-          ^
-  symbol:   variable field_53328
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:43: error: cannot find symbol
-         a.field_53450 = t * 10.0F;
-          ^
-  symbol:   variable field_53450
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:44: error: cannot find symbol
-         a.field_53451 = mode == 1 ? 0.86F : 0.0F;
-          ^
-  symbol:   variable field_53451
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:46: error: cannot find symbol
-         a.field_61820 = 15728880;
-          ^
-  symbol:   variable field_61820
-  location: variable a of type Preview
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:52: error: cannot find symbol
-         g.method_70856(
-          ^
-  symbol:   method method_70856(Preview,float,Vector3f,Quaternionf,Quaternionf,int,int,int,int)
-  location: variable g of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:96: error: cannot find symbol
-            nodes.method_73483(stack, class_12249.method_75994(WHITE), (pose, out) -> Stage.draw(pose, out, Wardrobe.colors[toy], jump, time, size / radius));
-                                      ^
-  symbol:   variable class_12249
-  location: class ToyRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:97: error: cannot find symbol
-            nodes.method_73483(stack, class_12249.method_76002(WHITE), (pose, out) -> Stage.glow(pose, out, time));
-                                      ^
-  symbol:   variable class_12249
-  location: class ToyRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:102: error: cannot find symbol
-         stack.method_22907(new Quaternionf().rotateY((float)Math.toRadians(-a.field_53446)));
-              ^
-  symbol:   method method_22907(Quaternionf)
-  location: variable stack of type MatrixStack
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:105: error: cannot find symbol
-            stack.method_22907(new Quaternionf().rotateX(1.45F));
-                 ^
-  symbol:   method method_22907(Quaternionf)
-  location: variable stack of type MatrixStack
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:114: error: cannot find symbol
-            stack, class_12249.method_75994(WHITE), (pose, out) -> Toys.draw(new ToyRenderer(pose, out, light, preview != null), toy, time, phase, walk, jump)
-                   ^
-  symbol:   variable class_12249
-  location: class ToyRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:127: error: cannot find symbol
-      this.poses.peek().method_66521(root);
-                       ^
-  symbol:   method method_66521(Entry)
-  location: class Entry
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:134: error: cannot find symbol
-      this.poses.method_22907(new Quaternionf().rotationYXZ(yaw, pitch, roll));
-                ^
-  symbol:   method method_22907(Quaternionf)
-  location: variable poses of type MatrixStack
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/GlintFilter.java:34: error: cannot find symbol
                || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
                                                    ^
@@ -3233,10 +3083,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-686 errors
+656 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798372118739.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798408742798.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -3960,36 +3810,6 @@ Execution failed for task ':compileJava'.
                                            ^
     symbol:   method comp_4594()
     location: variable var1 of type ExplosionS2CPacket
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:38: error: cannot find symbol
-           a.field_53520 = DefaultSkinHelper.method_62620();
-                                            ^
-    symbol:   method method_62620()
-    location: class DefaultSkinHelper
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:52: error: cannot find symbol
-           g.method_70856(
-            ^
-    symbol:   method method_70856(Preview,float,Vector3f,Quaternionf,Quaternionf,int,int,int,int)
-    location: variable g of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:102: error: cannot find symbol
-           stack.method_22907(new Quaternionf().rotateY((float)Math.toRadians(-a.field_53446)));
-                ^
-    symbol:   method method_22907(Quaternionf)
-    location: variable stack of type MatrixStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:105: error: cannot find symbol
-              stack.method_22907(new Quaternionf().rotateX(1.45F));
-                   ^
-    symbol:   method method_22907(Quaternionf)
-    location: variable stack of type MatrixStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:127: error: cannot find symbol
-        this.poses.peek().method_66521(root);
-                         ^
-    symbol:   method method_66521(Entry)
-    location: class Entry
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:134: error: cannot find symbol
-        this.poses.method_22907(new Quaternionf().rotationYXZ(yaw, pitch, roll));
-                  ^
-    symbol:   method method_22907(Quaternionf)
-    location: variable poses of type MatrixStack
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/GlintFilter.java:34: error: cannot find symbol
                  || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
                                                      ^
@@ -4595,41 +4415,6 @@ Execution failed for task ':compileJava'.
                                                                    ^
     symbol:   class class_12077
     location: class ClearRain
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:4: error: cannot find symbol
-  import net.minecraft.class_10042;
-                      ^
-    symbol:   class class_10042
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:5: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:6: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:7: error: cannot find symbol
-  import net.minecraft.class_12075;
-                      ^
-    symbol:   class class_12075
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-     private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                            ^
-    symbol:   class class_10042
-    location: class ToyHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-     private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                                                                 ^
-    symbol:   class class_11659
-    location: class ToyHook
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:22: error: cannot find symbol
-     private void sober$toy(class_10042 state, MatrixStack pose, class_11659 nodes, class_12075 camera, CallbackInfo ci) {
-                                                                                    ^
-    symbol:   class class_12075
-    location: class ToyHook
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -4815,36 +4600,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_11540
     location: class LiveGlint
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:3: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:4: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:5: error: cannot find symbol
-  import net.minecraft.class_12249;
-                      ^
-    symbol:   class class_12249
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:66: error: cannot find symbol
-     public static boolean submit(class_10055 a, MatrixStack stack, class_11659 nodes) {
-                                  ^
-    symbol:   class class_10055
-    location: class ToyRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:66: error: cannot find symbol
-     public static boolean submit(class_10055 a, MatrixStack stack, class_11659 nodes) {
-                                                                    ^
-    symbol:   class class_11659
-    location: class ToyRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:167: error: cannot find symbol
-     private static final class Preview extends class_10055 {
-                                                ^
-    symbol:   class class_10055
-    location: class ToyRenderer
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:4: error: cannot find symbol
   import net.minecraft.class_10055;
                       ^
@@ -5530,11 +5285,6 @@ Execution failed for task ':compileJava'.
                                                    ^
     symbol:   variable field_60563
     location: class CameraSubmersionType
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ToyHook.java:23: error: cannot find symbol
-        if (state instanceof class_10055 a && ToyRenderer.submit(a, pose, nodes)) {
-                             ^
-    symbol:   class class_10055
-    location: class ToyHook
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -5575,56 +5325,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   variable field_6017
     location: variable var7 of type Entity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:37: error: cannot find symbol
-           a.field_58171 = EntityType.PLAYER;
-            ^
-    symbol:   variable field_58171
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:38: error: cannot find symbol
-           a.field_53520 = DefaultSkinHelper.method_62620();
-            ^
-    symbol:   variable field_53520
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:40: error: cannot find symbol
-           a.field_53446 = 180.0F + angle;
-            ^
-    symbol:   variable field_53446
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:42: error: cannot find symbol
-           a.field_53328 = t * 20.0F;
-            ^
-    symbol:   variable field_53328
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:43: error: cannot find symbol
-           a.field_53450 = t * 10.0F;
-            ^
-    symbol:   variable field_53450
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:44: error: cannot find symbol
-           a.field_53451 = mode == 1 ? 0.86F : 0.0F;
-            ^
-    symbol:   variable field_53451
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:46: error: cannot find symbol
-           a.field_61820 = 15728880;
-            ^
-    symbol:   variable field_61820
-    location: variable a of type Preview
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:96: error: cannot find symbol
-              nodes.method_73483(stack, class_12249.method_75994(WHITE), (pose, out) -> Stage.draw(pose, out, Wardrobe.colors[toy], jump, time, size / radius));
-                                        ^
-    symbol:   variable class_12249
-    location: class ToyRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:97: error: cannot find symbol
-              nodes.method_73483(stack, class_12249.method_76002(WHITE), (pose, out) -> Stage.glow(pose, out, time));
-                                        ^
-    symbol:   variable class_12249
-    location: class ToyRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/toys/ToyRenderer.java:114: error: cannot find symbol
-              stack, class_12249.method_75994(WHITE), (pose, out) -> Toys.draw(new ToyRenderer(pose, out, light, preview != null), toy, time, phase, walk, jump)
-                     ^
-    symbol:   variable class_12249
-    location: class ToyRenderer
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:22: error: cannot find symbol
         if (var4 instanceof class_10055 var8 && e.hidesElytra(var8)) {
                             ^
@@ -6471,11 +6171,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  686 errors
+  656 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 34s
+BUILD FAILED in 25s
 1 actionable task: 1 executed
