@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 241 em 42 arquivos
+Erros: 240 em 41 arquivos
 
 ## Simbolos ausentes
 
@@ -71,7 +71,6 @@ Erros: 241 em 42 arquivos
 - 1: method method_63512()
 - 1: method method_76648(int)
 - 1: variable class_11522
-- 1: method method_70987()
 - 1: variable field_63390
 - 1: variable field_63389
 - 1: variable field_63387
@@ -92,7 +91,7 @@ Erros: 241 em 42 arquivos
 
 ## Mensagens
 
-- 203: cannot find symbol
+- 202: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -150,6 +149,5 @@ Erros: 241 em 42 arquivos
 - 2: src/main/java/dusk/Plates.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
 - 1: src/main/java/dusk/cord/Gfx.java
-- 1: src/main/java/dev/sober/modules/EntitySpeed.java
 - 1: src/main/java/dev/sober/gui/UiSounds.java
 - 1: src/main/java/dev/sober/gui/DropdownScreen.java

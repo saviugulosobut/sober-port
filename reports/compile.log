@@ -946,11 +946,6 @@ import net.minecraft.class_11228;
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
-      return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
-                                                                         ^
-  symbol:   method method_70987()
-  location: variable vehicle of type Entity
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:15: error: cannot find symbol
       Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
            ^
@@ -1119,10 +1114,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-230 errors
+229 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798482571144.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798482992851.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -1264,11 +1259,6 @@ Execution failed for task ':compileJava'.
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
-        return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
-                                                                           ^
-    symbol:   method method_70987()
-    location: variable vehicle of type Entity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:132: error: cannot find symbol
         CarvingMask mask = chunk.method_28510();
                                 ^
@@ -2243,11 +2233,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  230 errors
+  229 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 25s
+BUILD FAILED in 15s
 1 actionable task: 1 executed
