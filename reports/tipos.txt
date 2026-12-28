@@ -1,9 +1,1 @@
-src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
-            .thenComposeAsync(
-                             ^
-src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
-        at = {@At(
-             ^
-src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
-              .thenComposeAsync(
-                               ^
+

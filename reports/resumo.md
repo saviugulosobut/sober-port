@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 173 em 31 arquivos
+Erros: 166 em 30 arquivos
 
 ## Simbolos ausentes
 
@@ -21,7 +21,6 @@ Erros: 173 em 31 arquivos
 - 3: class class_11286
 - 3: class class_12160
 - 3: class class_12337
-- 2: class NameAndId
 - 2: class class_10442
 - 2: class class_9975
 - 2: class class_12250
@@ -45,19 +44,16 @@ Erros: 173 em 31 arquivos
 - 1: class class_10018
 - 1: class class_11947
 - 1: class class_10366
-- 1: method method_73361()
-- 1: method findProfileByName(String)
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
 - 1: class class_12186
 - 1: variable class_10366
-- 1: method method_30278()
 - 1: variable field_60101
 
 ## Mensagens
 
-- 141: cannot find symbol
+- 136: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -68,18 +64,16 @@ Erros: 173 em 31 arquivos
 - 2: package net.minecraft.class_11683 does not exist
 - 2: package net.minecraft.class_12185 does not exist
 - 2: annotation value not of an allowable type
-- 2: incompatible types: inference variable U has incompatible bounds
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
 
 - 35: src/main/java/dusk/light/w.java
-- 21: src/main/java/dev/sober/util/ShaderOverlay.java
+- 20: src/main/java/dev/sober/util/ShaderOverlay.java
 - 11: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
-- 6: src/main/java/dusk/Username.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/light/q.java

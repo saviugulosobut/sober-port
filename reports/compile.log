@@ -16,11 +16,6 @@ import net.minecraft.class_10055;
                                                    ^
   symbol:   class class_10055
   location: class Dance
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:5: error: cannot find symbol
-import com.mojang.authlib.yggdrasil.response.NameAndId;
-                                            ^
-  symbol:   class NameAndId
-  location: package com.mojang.authlib.yggdrasil.response
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
 import net.minecraft.class_12247;
                     ^
@@ -605,29 +600,6 @@ import net.minecraft.class_11228;
 @Mixin({class_9976.class})
         ^
   symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:89: error: cannot find symbol
-         ApiServices var6 = var5.method_73361();
-                                ^
-  symbol:   method method_73361()
-  location: variable var5 of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:91: error: cannot find symbol
-               Optional var2x = var6.profileRepository().findProfileByName(var4);
-                                                        ^
-  symbol:   method findProfileByName(String)
-  location: interface GameProfileRepository
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:95: error: cannot find symbol
-                  ProfileResult var3x = var6.sessionService().fetchProfile(((NameAndId)var2x.get()).id(), true);
-                                                                             ^
-  symbol:   class NameAndId
-  location: class Username
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
-            .thenComposeAsync(
-                             ^
-    equality constraints: SkinTextures
-    lower bounds: Optional<T>
-  where U,T are type-variables:
-    U extends Object declared in method <U>completedFuture(U)
-    T extends Object declared in method <T>empty()
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
          class_10017 var4 = (class_10017)var3.getReturnValue();
          ^
@@ -776,11 +748,6 @@ import net.minecraft.class_11228;
                                                                                         ^
   symbol:   variable class_10366
   location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
-                  Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                                                                                                  ^
-  symbol:   method method_30278()
-  location: class Framebuffer
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
          var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
@@ -801,10 +768,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-165 errors
+159 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798484893897.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485016525.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -815,14 +782,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
         at = {@At(
              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
-              .thenComposeAsync(
-                               ^
-      equality constraints: SkinTextures
-      lower bounds: Optional<T>
-    where U,T are type-variables:
-      U extends Object declared in method <U>completedFuture(U)
-      T extends Object declared in method <T>empty()
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
@@ -903,16 +862,6 @@ Execution failed for task ':compileJava'.
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
     reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:89: error: cannot find symbol
-           ApiServices var6 = var5.method_73361();
-                                  ^
-    symbol:   method method_73361()
-    location: variable var5 of type MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:91: error: cannot find symbol
-                 Optional var2x = var6.profileRepository().findProfileByName(var4);
-                                                          ^
-    symbol:   method findProfileByName(String)
-    location: interface GameProfileRepository
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
            s.measure(var1.method_63512(), var2, this.bounds());
                          ^
@@ -923,11 +872,6 @@ Execution failed for task ':compileJava'.
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
-                    Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                                                                                                    ^
-    symbol:   method method_30278()
-    location: class Framebuffer
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:37: error: wrong number of type arguments; required 1
      private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
                                                    ^
@@ -941,11 +885,6 @@ Execution failed for task ':compileJava'.
                                                      ^
     symbol:   class class_10055
     location: class Dance
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:5: error: cannot find symbol
-  import com.mojang.authlib.yggdrasil.response.NameAndId;
-                                              ^
-    symbol:   class NameAndId
-    location: package com.mojang.authlib.yggdrasil.response
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
   import net.minecraft.class_12247;
                       ^
@@ -1451,11 +1390,6 @@ Execution failed for task ':compileJava'.
      ^
     symbol:   class class_11228
     location: interface GameRendererAccessor
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:95: error: cannot find symbol
-                    ProfileResult var3x = var6.sessionService().fetchProfile(((NameAndId)var2x.get()).id(), true);
-                                                                               ^
-    symbol:   class NameAndId
-    location: class Username
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
            class_10017 var4 = (class_10017)var3.getReturnValue();
            ^
@@ -1607,11 +1541,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  165 errors
+  159 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 19s
+BUILD FAILED in 16s
 1 actionable task: 1 executed

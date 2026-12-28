@@ -1,4 +1,4 @@
-144 erros no alvo; 330 linhas de erro no log
+143 erros no alvo; 318 linhas de erro no log
 
 
 
@@ -428,17 +428,17 @@ src/main/java/dev/sober/util/ShaderOverlay.java:103: error: cannot find symbol
   symbol:   variable class_10366
   location: class ShaderOverlay
 
-src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
-                  Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                                                                                                  ^
-  symbol:   method method_30278()
-  location: class Framebuffer
-
 src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
          var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
   required: DrawContext,Identifier,int
   found:    DrawContext,RenderPipeline,Identifier,int
+
+src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
+        at = {@At(
+             ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
+  final class w implements class_11659 {
 
 src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
@@ -518,12 +518,6 @@ src/main/java/dusk/light/s.java:1015: error: cannot find symbol
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
 
-src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
-                    Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                                                                                                    ^
-    symbol:   method method_30278()
-    location: class Framebuffer
-
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
   import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
                                                     ^
@@ -541,3 +535,9 @@ src/main/java/dusk/light/s.java:26: error: cannot find symbol
                       ^
     symbol:   class class_11659
     location: package net.minecraft
+
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                          ^
+    symbol:   class RenderStateDataKey
+    location: class s
