@@ -6,11 +6,6 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
-import net.minecraft.class_10442;
-                    ^
-  symbol:   class class_10442
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -264,10 +259,6 @@ final class w implements class_11659 {
                             ^
   symbol:   class class_11947
   location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
-@Mixin({class_10442.class})
-        ^
-  symbol: class class_10442
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
       s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
@@ -312,10 +303,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-64 errors
+62 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798487673542.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798488656900.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -327,10 +318,6 @@ Execution failed for task ':compileJava'.
   final class w implements class_11659 {
                            ^
     symbol: class class_11659
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
-  @Mixin({class_10442.class})
-          ^
-    symbol: class class_10442
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
@@ -369,11 +356,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:37: error: wrong number of type arguments; required 1
      private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
-  import net.minecraft.class_10442;
-                      ^
-    symbol:   class class_10442
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -629,11 +611,11 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_12337
     location: class q
-  64 errors
+  62 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 15s
+BUILD FAILED in 21s
 1 actionable task: 1 executed

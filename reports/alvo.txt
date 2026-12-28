@@ -1,4 +1,4 @@
-94 erros no alvo; 128 linhas de erro no log
+94 erros no alvo; 124 linhas de erro no log
 
 
 
@@ -288,7 +288,7 @@ src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
     symbol: class class_11659
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
+  Note: Some input files use unchecked or unsafe operations.
 
 src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
   import net.minecraft.class_12247.class_12337;
