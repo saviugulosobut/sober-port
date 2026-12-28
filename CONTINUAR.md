@@ -12,7 +12,8 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 
 ## Correções (uma por uma)
 1. `Items` (`portar_lote8.py`): totem e pérola trocam o modelo em `ItemRenderer.getModel`; modelos registrados em `Entry`. 69 -> 67 erros (confirmado).
-2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído).
+2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído). 67 -> 60 erros (confirmado).
+3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector (conferir o relatório).
 
 ## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
@@ -21,7 +22,8 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. `w`, `s`, `M1670`, `M1671` (brilho sem o submit collector).
+1. Ler `reports/resumo.md`: erros novos podem aparecer depois que os atuais somem.
+2. Conferir os alvos de mixin em `reports/mixins.md` (`M1674` mira um método da 1.21.11 e ficou sem uso).
 
 ## Depois
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
@@ -30,6 +32,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 ## A conferir no jogo
 - Modelos de totem e pérola (todos os estilos).
 - Máscara do brilho: recorte pela textura (itens, mobs).
+- Brilho em mobs, drops, braço e item na mão; efeitos de tela (fogo) podem ficar por baixo do brilho.
 - `M1672`, `M1673`, `M1695` (brilho e onda de choque) e `Speed` (velocidade do encantamento): alvos de mixin novos. O acessor `getGuiRenderer`, sem uso, saiu (não existe na 1.21.1).
 - Modo leve (celular fraco): menu `Standard`, `Background Blur` e `Shimmer` desligados (`lookVersion` 7); dá para religar no menu.
 - `ClearRain`, `M1786` (chuva e neve) e `PlateEntity` (esconder nomes): alvos de mixin novos.
