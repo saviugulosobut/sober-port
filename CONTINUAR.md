@@ -14,7 +14,8 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 1. `Items` (`portar_lote8.py`): totem e pérola trocam o modelo em `ItemRenderer.getModel`; modelos registrados em `Entry`. 69 -> 67 erros (confirmado).
 2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído). 67 -> 60 erros (confirmado).
 3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector. Os 60 erros de javac sumiram (confirmado); apareceram 25 erros de accessors, que antes estavam escondidos.
-4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double` (conferir o relatório).
+4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double`. Sobrou 1 erro (confirmado).
+5. `GlassAccess` (`portar_lote12.py`): o vidro de `StreamGlass` e `Liquid` é desenhado por `compat/Vidro` (conferir o relatório).
 
 ## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
@@ -23,14 +24,15 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. `GlassAccess` (`method_70847`, usado por `StreamGlass` e `Liquid`): não existe na 1.21.1; recriar o desenho do vidro com o `RenderPass` de `compat/gpu` (ver `q.draw`).
-2. Alvos de mixin em `reports/mixins.md` e `method = {"method_XXXX"}` (`M1674` mira a 1.21.11 e ficou sem uso).
+1. Alvos de mixin que o compilador só avisa (`warning:` no `compile.log`) e que quebram ao abrir o jogo: `reports/mixins.md`, `method = {"method_XXXX"}` e `M1674` (mira a 1.21.11 e ficou sem uso).
+2. `fabric.mod.json` (ainda pede 1.21.11?), access widener e gerar o .jar (`gradle build`).
 
 ## Depois
-- `fabric.mod.json`, access widener, testes no jogo.
+- Testes no jogo.
 - Lanças (`SpearSwapModule`): não existem na 1.21.1, decidir com o dono.
 
 ## A conferir no jogo
+- Vidro dos cartões (`Vidro`): posição, orientação da imagem e recorte.
 - Modelos de totem e pérola (todos os estilos).
 - Máscara do brilho: recorte pela textura (itens, mobs).
 - Brilho em mobs, drops, braço e item na mão; efeitos de tela (fogo) podem ficar por baixo do brilho.
