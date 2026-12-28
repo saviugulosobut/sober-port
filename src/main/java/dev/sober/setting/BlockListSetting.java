@@ -92,7 +92,7 @@ public class BlockListSetting extends Setting<Set<Block>> {
                Identifier var6 = Identifier.tryParse((String)var5.getKey());
                if (var6 != null && Registries.BLOCK.containsId(var6)) {
                   try {
-                     this.colors.put((Block)Registries.BLOCK.method_63535(var6), Integer.parseInt(((JsonElement)var5.getValue()).getAsString(), 16) & 16777215);
+                     this.colors.put((Block)Registries.BLOCK.get(var6), Integer.parseInt(((JsonElement)var5.getValue()).getAsString(), 16) & 16777215);
                   } catch (NumberFormatException var8) {
                   }
                }
@@ -106,7 +106,7 @@ public class BlockListSetting extends Setting<Set<Block>> {
          for (JsonElement var11 : var2) {
             Identifier var12 = Identifier.tryParse(var11.getAsString());
             if (var12 != null && Registries.BLOCK.containsId(var12)) {
-               var9.add((Block)Registries.BLOCK.method_63535(var12));
+               var9.add((Block)Registries.BLOCK.get(var12));
             }
          }
 

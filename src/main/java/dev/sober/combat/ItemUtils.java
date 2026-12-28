@@ -17,7 +17,7 @@ public final class ItemUtils {
    }
 
    private static ItemEnchantmentsComponent enchantments(ItemStack stack) {
-      return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.method_58694(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
+      return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.get(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
    }
 
    public static boolean hasEnchantment(ItemStack stack, RegistryKey<Enchantment> key) {

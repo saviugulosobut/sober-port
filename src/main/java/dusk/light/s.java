@@ -485,7 +485,7 @@ public final class s {
    }
 
    private static void measure(ModelPart var0, MatrixStack var1, float[] var2) {
-      M1605 var3 = (M1605)var0;
+      M1605 var3 = (M1605)(Object)var0;
       if (var0.visible) {
          var1.push();
          var0.rotate(var1);

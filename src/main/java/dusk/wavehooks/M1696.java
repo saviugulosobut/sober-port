@@ -17,7 +17,7 @@ public abstract class M1696 {
    )
    private void sober$shockwaveBlast(ExplosionS2CPacket var1, CallbackInfo var2) {
       if (Wave.SHOCKWAVE.enabled()) {
-         i.onBlast(var1.comp_2883(), var1.comp_4594());
+         i.onBlast(new net.minecraft.util.math.Vec3d(var1.getX(), var1.getY(), var1.getZ()), var1.getRadius());
       }
    }
 }

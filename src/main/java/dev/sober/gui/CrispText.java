@@ -326,7 +326,7 @@ public final class CrispText {
 
    private static final class Texture extends NativeImageBackedTexture {
       Texture(Identifier var1, NativeImage var2) {
-         super(var1::toString, var2);
+         super(var2);
       }
 
       public Amostrador method_75484() {

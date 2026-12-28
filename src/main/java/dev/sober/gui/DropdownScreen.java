@@ -736,7 +736,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          for (DropdownScreen.Panel var14 : new ArrayList<>(ORDER)) {
             this.clampPanel(var14);
             if (!var12) {
-               context.method_71048();
+               context.draw();
             }
 
             var12 = false;
@@ -754,16 +754,16 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
             this.alpha = var20;
          }
 
-         context.method_71048();
+         context.draw();
          this.drawTopBar(context, var9, var10);
          this.drawBottomBar(context, var9, var10);
          this.drawConfigPopup(context, var9, var10);
          var8.popMatrix();
-         context.method_71048();
+         context.draw();
          this.drawScalePreview(context);
-         context.method_71048();
+         context.draw();
          Notifications.render(context, true);
-         context.method_71048();
+         context.draw();
          this.drawTooltip(context, mouseX, mouseY);
       }
 
@@ -1814,7 +1814,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
                case LAYOUT:
                   UiSounds.click();
                   Module var12 = SoberClient.MODULES.get(Module.class);
-                  boolean var13 = var12 != null && false && (Boolean)null.get();
+                  boolean var13 = false;
                   this.client.setScreen(new ChatScreen("", false));
                   Notifications.push(
                      "HUD",
@@ -2275,10 +2275,10 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       EnumMap var7 = new EnumMap<>(Category.class);
 
       for (Module var10 : SoberClient.MODULES.all()) {
-         var7.merge(var10.category, 1, Integer::sum);
+         ((java.util.Map<Category, Integer>)var7).merge(var10.category, 1, Integer::sum);
       }
 
-      var0.sort(Comparator.<Category>comparingInt(var1 -> -var7.getOrDefault(var1, 0)).thenComparing(var0x -> var0x.title));
+      var0.sort(Comparator.<Category>comparingInt(var1 -> -(Integer)var7.getOrDefault(var1, 0)).thenComparing(var0x -> var0x.title));
       var0.add(Category.CONFIG);
       float var9 = layoutLeft(var0.size());
       int var11 = 0;

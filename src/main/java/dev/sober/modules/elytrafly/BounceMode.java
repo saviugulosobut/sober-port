@@ -90,7 +90,7 @@ public final class BounceMode extends ElytraFlightMode {
       this.rubberbanded = true;
       ClientPlayerEntity player = this.mc.player;
       if (player != null) {
-         player.method_66281();
+         player.startFallFlying();
       }
    }
 
@@ -112,7 +112,7 @@ public final class BounceMode extends ElytraFlightMode {
 
    public static boolean checkConditions(ClientPlayerEntity player) {
       BlockState blockState = player.getBlockStateAtPos();
-      boolean isClimbing = blockState.isIn(BlockTags.CLIMBABLE) && !blockState.isIn(BlockTags.field_63247);
+      boolean isClimbing = blockState.isIn(BlockTags.CLIMBABLE) && true;
       return !player.getAbilities().flying
          && !player.hasVehicle()
          && !isClimbing
@@ -121,8 +121,8 @@ public final class BounceMode extends ElytraFlightMode {
    }
 
    private static boolean startGliding(ClientPlayerEntity player) {
-      for (EquipmentSlot equipmentSlot : EquipmentSlot.field_54086) {
-         if (LivingEntity.method_63624(player.getEquippedStack(equipmentSlot), equipmentSlot)) {
+      for (EquipmentSlot equipmentSlot : EquipmentSlot.values()) {
+         if ((equipmentSlot == EquipmentSlot.CHEST && player.getEquippedStack(equipmentSlot).isOf(net.minecraft.item.Items.ELYTRA) && net.minecraft.item.ElytraItem.isUsable(player.getEquippedStack(equipmentSlot)))) {
             MinecraftClient.getInstance().submitAndJoin(player::startFallFlying);
             return true;
          }

@@ -31,7 +31,7 @@ public class ItemSetting extends Setting<Item> {
       } else {
          Identifier var3 = Identifier.tryParse(var2.contains(":") ? var2 : "minecraft:" + var2);
          if (var3 != null && Registries.ITEM.containsId(var3)) {
-            Item var4 = (Item)Registries.ITEM.method_63535(var3);
+            Item var4 = (Item)Registries.ITEM.get(var3);
             if (var4 == Items.AIR && !var2.endsWith("air")) {
                return false;
             } else if (!this.filter.test(var4)) {
@@ -56,7 +56,7 @@ public class ItemSetting extends Setting<Item> {
 
    @Override
    public String display() {
-      return this.value.method_63680().getString();
+      return this.value.getName().getString();
    }
 
    @Override
@@ -69,7 +69,7 @@ public class ItemSetting extends Setting<Item> {
       if (var1.isJsonPrimitive()) {
          Identifier var2 = Identifier.tryParse(var1.getAsString());
          if (var2 != null && Registries.ITEM.containsId(var2)) {
-            Item var3 = (Item)Registries.ITEM.method_63535(var2);
+            Item var3 = (Item)Registries.ITEM.get(var2);
             if (this.filter.test(var3)) {
                this.value = var3;
             }

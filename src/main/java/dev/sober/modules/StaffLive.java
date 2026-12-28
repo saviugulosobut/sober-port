@@ -31,8 +31,6 @@ import java.util.concurrent.TimeUnit;
 import java.util.function.Supplier;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
-import net.minecraft.class_2558.class_10608;
-import net.minecraft.class_2568.class_10613;
 import net.minecraft.text.MutableText;
 import net.minecraft.text.Text;
 import net.minecraft.util.Formatting;
@@ -271,8 +269,8 @@ public class StaffLive extends Module implements Status {
                      .styled(
                         style -> style.withColor(Formatting.AQUA)
                            .withUnderline(true)
-                           .withClickEvent(new class_10608(URI.create(stream.link())))
-                           .withHoverEvent(new class_10613(Text.literal(stream.link())))
+                           .withClickEvent(new net.minecraft.text.ClickEvent(net.minecraft.text.ClickEvent.Action.OPEN_URL, stream.link()))
+                           .withHoverEvent(new net.minecraft.text.HoverEvent(net.minecraft.text.HoverEvent.Action.SHOW_TEXT, Text.literal(stream.link())))
                      );
                   MutableText message = Text.literal("[Staff Live] ")
                      .formatted(Formatting.LIGHT_PURPLE)

@@ -179,7 +179,7 @@ final class ServerText {
    static List<String> lore(ItemStack stack) {
       List<String> out = new ArrayList<>();
 
-      for (Text line : ((LoreComponent)stack.method_58695(DataComponentTypes.LORE, LoreComponent.DEFAULT)).lines()) {
+      for (Text line : ((LoreComponent)stack.getOrDefault(DataComponentTypes.LORE, LoreComponent.DEFAULT)).lines()) {
          out.add(line.getString());
       }
 

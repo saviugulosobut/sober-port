@@ -20,7 +20,7 @@ public final class Avatars {
    }
 
    public static void draw(DrawContext var0, SkinTextures var1, int var2, int var3, int var4) {
-      Identifier var5 = face(var1.comp_1626().comp_3627());
+      Identifier var5 = face(var1.texture());
       if (var5 == null) {
          PlayerSkinDrawer.draw(var0, var1, var2, var3, var4);
       } else {

@@ -315,7 +315,7 @@ public final class ElytraSwap extends BusModule {
    }
 
    private static double armorScore(ItemStack stack) {
-      AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.method_58695(
+      AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.getOrDefault(
          DataComponentTypes.ATTRIBUTE_MODIFIERS, AttributeModifiersComponent.DEFAULT
       );
       return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)

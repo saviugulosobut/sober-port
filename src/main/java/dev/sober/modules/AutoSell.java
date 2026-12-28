@@ -72,7 +72,7 @@ public class AutoSell extends Module {
          if (this.mode.get() == AutoSell.Mode.Sell) {
             DonutUtils.command("sell");
          } else {
-            String name = this.item.get() == Items.BONE ? "Bones" : this.item.get().method_63680().getString();
+            String name = this.item.get() == Items.BONE ? "Bones" : this.item.get().getName().getString();
             if (!this.targetPlayer.get().isBlank()) {
                name = name + " " + this.targetPlayer.get().trim();
             }

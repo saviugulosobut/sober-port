@@ -305,7 +305,7 @@ final class NvgCanvas {
       }
 
       this.image = new NativeImage(var1, var2, false);
-      this.texture = new NativeImageBackedTexture(() -> "sober " + this.label, this.image);
+      this.texture = new NativeImageBackedTexture(this.image);
       this.id = Identifier.of("soberbeats", "canvas/" + this.label + "_" + serial++);
       var3.getTextureManager().registerTexture(this.id, this.texture);
       this.texW = var1;

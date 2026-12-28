@@ -9,7 +9,6 @@ import java.util.Optional;
 import java.util.Properties;
 import java.util.concurrent.CompletableFuture;
 import java.util.concurrent.TimeUnit;
-import net.minecraft.class_7920;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.util.DefaultSkinHelper;
@@ -145,8 +144,8 @@ public final class Username extends StringSetting {
          resume();
          if (skin != null) {
             SkinTextures var1 = (SkinTextures)var0.getReturnValue();
-            if (var1.comp_1626() != skin.comp_1626() || var1.comp_1629() != skin.comp_1629()) {
-               var0.setReturnValue(new SkinTextures(skin.comp_1626(), var1.comp_1627(), var1.comp_1628(), skin.comp_1629(), var1.secure() && skin.secure()));
+            if (var1.texture() != skin.texture() || var1.model() != skin.model()) {
+               var0.setReturnValue(new SkinTextures(skin.texture(), skin.textureUrl(), var1.capeTexture(), var1.elytraTexture(), skin.model(), var1.secure() && skin.secure()));
             }
          }
       }
@@ -158,7 +157,7 @@ public final class Username extends StringSetting {
          SkinTextures var7 = skin;
          if (var7 == null) {
             MinecraftClient var8 = MinecraftClient.getInstance();
-            var7 = var8.player != null ? var8.player.getSkinTextures() : DefaultSkinHelper.getSkinTextures(var8.getGameProfile().id());
+            var7 = var8.player != null ? var8.player.getSkinTextures() : DefaultSkinHelper.getSkinTextures(var8.getGameProfile().getId());
          }
 
          int var19 = (int)Math.min(var5 / 36.0F, var4 / 20.0F);
@@ -169,7 +168,7 @@ public final class Username extends StringSetting {
             int var10 = Math.round(var3 + var5 / 2.0F) - 16 * var19;
             int var11 = Math.clamp((long)Math.round(var6 * 255.0F), 0, 255);
             var0.fill(Math.round(var2), Math.round(var3), Math.round(var2 + var4), Math.round(var3 + var5), var11 * 4 / 5 << 24 | 1383469);
-            int var12 = var7.comp_1629() == class_7920.field_41122 ? 3 : 4;
+            int var12 = var7.model() == SkinTextures.Model.SLIM ? 3 : 4;
             int[][] var13 = new int[][]{
                {-4, 0, 8, 8, 8, 8, 40, 8},
                {-4, 8, 8, 12, 20, 20, 20, 36},
@@ -181,7 +180,7 @@ public final class Username extends StringSetting {
 
             for (int[] var17 : var13) {
                for (byte var18 = 4; var18 <= 6; var18 += 2) {
-                  dev.sober.compat.Gui2D.textura(var0, var7.comp_1626().comp_3627(),
+                  dev.sober.compat.Gui2D.textura(var0, var7.texture(),
                      var9 + var17[0] * var19,
                      var10 + var17[1] * var19,
                      var17[var18],

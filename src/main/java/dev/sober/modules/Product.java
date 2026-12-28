@@ -58,7 +58,7 @@ record Product(
 
          Identifier id = Identifier.tryParse(text);
          if (id != null && Registries.ITEM.containsId(id)) {
-            Item item = (Item)Registries.ITEM.method_63535(id);
+            Item item = (Item)Registries.ITEM.get(id);
             return item == Items.AIR ? null : item;
          } else {
             return null;

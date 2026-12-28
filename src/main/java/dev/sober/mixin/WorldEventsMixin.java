@@ -38,7 +38,7 @@ public abstract class WorldEventsMixin {
       class_12181 capture = ShaderOverlay.capture();
 
       try {
-         Render3DEvent.dispatch(MinecraftClient.getInstance().method_61966().getTickDelta(false), frustum);
+         Render3DEvent.dispatch(MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(false), frustum);
       } catch (Throwable var8) {
          if (capture != null) {
             try {

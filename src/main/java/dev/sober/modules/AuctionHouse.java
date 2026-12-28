@@ -438,7 +438,7 @@ final class AuctionHouse {
 
    private AuctionHouse.Listing listFrom(AuctionHouse.Stock stock, int hotbar) {
       Product product = stock.product;
-      this.worker.run(() -> Gui.player().getInventory().method_61496(hotbar));
+      this.worker.run(() -> Gui.player().getInventory().selectedSlot = hotbar);
       this.worker.ticks(2);
       int before = this.worker.call(() -> Gui.player().getInventory().getStack(hotbar).getCount());
       long mark = System.currentTimeMillis();

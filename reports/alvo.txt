@@ -1,9 +1,9 @@
-174 erros no alvo; 812 linhas de erro no log
+168 erros no alvo; 564 linhas de erro no log
 
 
 
 src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
-import net.minecraft.class_11719.class_11721;
+import net.minecraft.class_11719.Identifier;
                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
@@ -338,6 +338,12 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
+src/main/java/dev/sober/modules/AutoTool.java:93: error: incompatible types: Object cannot be converted to RegistryEntry<Enchantment>
+            if (this.preferSilk.get() && EnchantmentHelper.getLevel(var5.getEntry(Enchantments.SILK_TOUCH).orElseThrow(), var1) > 0) {
+                                                                                                                      ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
+         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
+
 src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
          .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
                                         ^
@@ -374,29 +380,11 @@ src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
   symbol:   variable l
   location: class FieldKit
 
-src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
-   private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
-                                                                           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
-                  String name = info.getProfile().name();
-
-src/main/java/dusk/cord/ClientWidgets.java:196: error: cannot find symbol
-                  String name = info.getProfile().name();
-                                                 ^
-  symbol:   method name()
-  location: class GameProfile
-
 src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                        ^
   symbol:   variable RenderStateDataKey
   location: class s
-
-src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
-      M1605 var3 = (M1605)var0;
-                          ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
-               Vector3fc var8 = var6.method_76648(var7);
 
 src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                Vector3fc var8 = var6.method_76648(var7);
@@ -518,26 +506,38 @@ src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
   symbol:   method method_71278()
   location: variable var0 of type DrawContext
 
-src/main/java/dev/sober/gui/CrispText.java:329: error: no suitable constructor found for NativeImageBackedTexture(var1::toString,NativeImage)
-         super(var1::toString, var2);
-         ^
-    constructor NativeImageBackedTexture.NativeImageBackedTexture(NativeImage) is not applicable
-      (actual and formal argument lists differ in length)
+src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:32: error: incompatible types: EntityControlBoatMixin cannot be converted to BoatEntity
+        return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)this);
+                                                                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
+  final class w implements class_11659 {
 
-src/main/java/dev/sober/gui/CrispText.java:329: error: no suitable constructor found for NativeImageBackedTexture(var1::toString,NativeImage)
-           super(var1::toString, var2);
-           ^
-      constructor NativeImageBackedTexture.NativeImageBackedTexture(NativeImage) is not applicable
-        (actual and formal argument lists differ in length)
+src/main/java/dusk/light/w.java:35: error: cannot find symbol
+  final class w implements class_11659 {
+                           ^
+    symbol: class class_11659
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
 
-src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
-     private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
-                                                                             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
-        M1605 var3 = (M1605)var0;
+src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
+           var5.submitTextured(var0, PIPELINE, ATLAS, var4);
+               ^
+    required: DrawContext,Identifier,int
+    found:    DrawContext,RenderPipeline,Identifier,int
 
-src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
-        M1605 var3 = (M1605)var0;
-                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:112: error: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
-                 List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
+src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
+              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+                                                             ^
+    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
+    location: class VertexFormat
+
+src/main/java/dusk/cord/Gfx.java:76: error: cannot find symbol
+              IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
+                                                                                               ^
+    symbol:   method comp_752()
+    location: class DrawParameters
+
+src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+                 Vector3fc var8 = var6.method_76648(var7);
+                                      ^
+    symbol:   method method_76648(int)
+    location: variable var6 of type BakedQuad

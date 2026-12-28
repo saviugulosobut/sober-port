@@ -33,7 +33,7 @@ final class CardTexture {
       }
 
       Identifier id = Identifier.of("sober", "spotify/cover_" + counter++);
-      MinecraftClient.getInstance().getTextureManager().registerTexture(id, new NativeImageBackedTexture(() -> "sober spotify cover", image));
+      MinecraftClient.getInstance().getTextureManager().registerTexture(id, new NativeImageBackedTexture(image));
       return new CardTexture(id);
    }
 

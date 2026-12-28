@@ -58,7 +58,7 @@ public final class ClickTp extends BusModule {
          boolean freecamOn = freecam != null && freecam.isActive();
          HitResult crosshair = freecamOn ? pickFromCamera(player, level, cameraPos, direction) : mc.crosshairTarget;
          if (crosshair != null) {
-            if (crosshair.getType() == Type.ENTITY && player.interact(((EntityHitResult)crosshair).getEntity(), Hand.MAIN_HAND) != ActionResult.field_5811) {
+            if (crosshair.getType() == Type.ENTITY && player.interact(((EntityHitResult)crosshair).getEntity(), Hand.MAIN_HAND) != ActionResult.PASS) {
                return;
             }
 
@@ -80,7 +80,7 @@ public final class ClickTp extends BusModule {
 
             BlockPos pos = hit.getBlockPos();
             Direction side = hit.getSide();
-            if (level.getBlockState(pos).onUse(level, player, hit) == ActionResult.field_5811) {
+            if (level.getBlockState(pos).onUse(level, player, hit) == ActionResult.PASS) {
                BlockState state = level.getBlockState(pos);
                VoxelShape shape = state.getCollisionShape(level, pos);
                if (shape.isEmpty()) {
@@ -119,7 +119,7 @@ public final class ClickTp extends BusModule {
 
       Vec3d end = eye.add(dir.multiply(reach));
       Box searchBox = new Box(eye, end).expand(1.0);
-      EntityHitResult entityHit = ProjectileUtil.raycast(player, eye, end, searchBox, EntityPredicates.field_52443, reachSq);
+      EntityHitResult entityHit = ProjectileUtil.raycast(player, eye, end, searchBox, net.minecraft.entity.Entity::canHit, reachSq);
       if (entityHit != null && entityHit.getPos().squaredDistanceTo(eye) < blockDistSq) {
          return entityHit.getPos().isInRange(eye, entityRange) ? entityHit : null;
       } else {

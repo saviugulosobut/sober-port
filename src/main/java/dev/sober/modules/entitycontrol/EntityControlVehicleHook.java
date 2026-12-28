@@ -7,7 +7,7 @@ import dev.sober.modules.EntitySpeed;
 import dev.sober.modules.Freecam;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
 import dev.sober.compat.Teclas;
-import net.minecraft.class_10255;
+import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.block.AbstractBlock.AbstractBlockState;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
@@ -37,7 +37,7 @@ public final class EntityControlVehicleHook {
          if (player != null && player.getVehicle() == entity && entity.getControllingPassenger() == player) {
             Vec3d velocity = entity.getVelocity();
             BoatNoclip noclip = BoatNoclip.active;
-            if (noclip != null && entity instanceof class_10255 boat) {
+            if (noclip != null && entity instanceof BoatEntity boat) {
                Vec3d result = noclip.boatMovement(boat, player);
                entity.setYaw(player.getYaw());
                if (movement == velocity) {
@@ -82,7 +82,7 @@ public final class EntityControlVehicleHook {
       }
    }
 
-   public static boolean locksBoatTurning(class_10255 boat) {
+   public static boolean locksBoatTurning(BoatEntity boat) {
       if (!anyActive || !boat.getWorld().isClient()) {
          return false;
       } else if (BoatNoclip.active != null) {

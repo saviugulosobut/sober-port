@@ -108,7 +108,7 @@ public final class SeedWorld {
                   Reference<MultiNoiseBiomeSourceParameterList> params = lookup.getWrapperOrThrow(RegistryKeys.MULTI_NOISE_BIOME_SOURCE_PARAMETER_LIST)
                      .getOrThrow(MultiNoiseBiomeSourceParameterLists.OVERWORLD);
                   NoiseChunkGenerator gen = new NoiseChunkGenerator(MultiNoiseBiomeSource.create(params), settings);
-                  NoiseConfig noise = NoiseConfig.create(lookup, ChunkGeneratorSettings.OVERWORLD, next);
+                  NoiseConfig noise = NoiseConfig.create(lookup.createRegistryLookup(), ChunkGeneratorSettings.OVERWORLD, next);
                   if (seed == next) {
                      registries = lookup;
                      config = noise;

@@ -18,7 +18,7 @@ abstract class Standing {
       cancellable = true
    )
    private void sober$static(EntityPose pose, CallbackInfoReturnable<EntityDimensions> ci) {
-      if (this instanceof PlayerEntity p && p.getWorld().isClient() && !p.isMainPlayer() && Combat.standing()) {
+      if ((Object)this instanceof PlayerEntity p && p.getWorld().isClient() && !p.isMainPlayer() && Combat.standing()) {
          ci.setReturnValue(EntityDimensions.changing(0.6F, 1.8F).withEyeHeight(1.62F));
       }
    }

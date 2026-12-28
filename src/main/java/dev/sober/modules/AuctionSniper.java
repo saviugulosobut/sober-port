@@ -123,7 +123,7 @@ public class AuctionSniper extends Module {
             this.handleConfirm(container);
          }
       } else {
-         StringBuilder query = new StringBuilder(this.item.get().method_63680().getString());
+         StringBuilder query = new StringBuilder(this.item.get().getName().getString());
 
          for (Identifier id : enchantmentIds(this.enchantments.get())) {
             query.append(' ').append(id.getPath().replace('_', ' '));
@@ -323,8 +323,8 @@ public class AuctionSniper extends Module {
    }
 
    private static boolean hasEnchantment(ItemStack stack, Identifier id) {
-      ItemEnchantmentsComponent enchants = (ItemEnchantmentsComponent)stack.method_58695(DataComponentTypes.ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT);
-      ItemEnchantmentsComponent stored = (ItemEnchantmentsComponent)stack.method_58695(
+      ItemEnchantmentsComponent enchants = (ItemEnchantmentsComponent)stack.getOrDefault(DataComponentTypes.ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT);
+      ItemEnchantmentsComponent stored = (ItemEnchantmentsComponent)stack.getOrDefault(
          DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT
       );
       return enchants.getEnchantments().stream().anyMatch(e -> e.matchesId(id)) || stored.getEnchantments().stream().anyMatch(e -> e.matchesId(id));

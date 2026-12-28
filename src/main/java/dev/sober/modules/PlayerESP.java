@@ -87,7 +87,7 @@ public class PlayerESP extends Module {
          for (UUID id : this.present) {
             if (!now.contains(id)) {
                PlayerListEntry entry = mc.getNetworkHandler() == null ? null : mc.getNetworkHandler().getPlayerListEntry(id);
-               this.info("%s left your render distance.", new Object[]{entry != null ? entry.getProfile().name() : "A player"});
+               this.info("%s left your render distance.", new Object[]{entry != null ? entry.getProfile().getName() : "A player"});
             }
          }
       }
@@ -98,7 +98,7 @@ public class PlayerESP extends Module {
 
    @Override
    public void onRender(Render3D renderer) {
-      float delta = mc.method_61966().getTickDelta(true);
+      float delta = mc.getRenderTickCounter().getTickDelta(true);
       renderer.setDepthTest(!this.throughWalls.get());
 
       for (PlayerEntity player : mc.world.getPlayers()) {

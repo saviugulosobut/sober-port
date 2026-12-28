@@ -144,7 +144,7 @@ public final class GlassScreen extends Screen {
 
    private void layout() {
       Window var1 = this.client.getWindow();
-      float var2 = (float)Math.max(1.0, (double)var1.method_4495());
+      float var2 = (float)Math.max(1.0, (double)var1.getScaleFactor());
       float var3 = var1.getFramebufferHeight() / 360.0F * 0.92F;
       this.z = Math.max(0.25F, var3 / var2);
       this.vw = this.width / this.z;

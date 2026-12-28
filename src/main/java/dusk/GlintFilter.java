@@ -31,7 +31,7 @@ public final class GlintFilter {
          && (
             !only
                || var1.hasEnchantments()
-               || !((ItemEnchantmentsComponent)var1.method_58695(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
+               || !((ItemEnchantmentsComponent)var1.getOrDefault(DataComponentTypes.STORED_ENCHANTMENTS, ItemEnchantmentsComponent.DEFAULT)).isEmpty()
          );
    }
 }

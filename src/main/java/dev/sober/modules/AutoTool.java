@@ -85,12 +85,12 @@ public class AutoTool extends Module {
             }
 
             Registry var5 = mc.world.getRegistryManager().get(RegistryKeys.ENCHANTMENT);
-            int var6 = EnchantmentHelper.getLevel(var5.method_46747(Enchantments.EFFICIENCY), var1);
+            int var6 = EnchantmentHelper.getLevel(var5.getEntry(Enchantments.EFFICIENCY).orElseThrow(), var1);
             if (var6 > 0) {
                var3 += var6 * var6 + 1;
             }
 
-            if (this.preferSilk.get() && EnchantmentHelper.getLevel(var5.method_46747(Enchantments.SILK_TOUCH), var1) > 0) {
+            if (this.preferSilk.get() && EnchantmentHelper.getLevel(var5.getEntry(Enchantments.SILK_TOUCH).orElseThrow(), var1) > 0) {
                var3 += 0.5;
             }
 

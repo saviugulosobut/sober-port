@@ -1,6 +1,6 @@
 package dev.sober.gui;
 
-import net.minecraft.class_11719.class_11721;
+import net.minecraft.class_11719.Identifier;
 import net.minecraft.text.Style;
 import net.minecraft.util.Identifier;
 
@@ -30,8 +30,8 @@ public final class RegionMap {
    private static final int BORDER = -13750733;
    private static final int GUARD = -1946157056;
    private static final int ARROW_OUTLINE = -1728053248;
-   private static final Style TEXT_FONT = Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "geist_text")));
-   private static final Style LABEL_FONT = Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "geist_label")));
+   private static final Style TEXT_FONT = Style.EMPTY.withFont(Identifier.of("sober", "geist_text"));
+   private static final Style LABEL_FONT = Style.EMPTY.withFont(Identifier.of("sober", "geist_label"));
    private static final int[][] LAYOUT = new int[][]{
       {82, 5},
       {100, 3},

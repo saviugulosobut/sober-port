@@ -19,7 +19,7 @@ abstract class ClearFog {
    private void soberClear(CallbackInfoReturnable<CameraSubmersionType> var1) {
       CameraSubmersionType var2 = (CameraSubmersionType)var1.getReturnValue();
       if (var2 == CameraSubmersionType.WATER && ClearView.on() || var2 == CameraSubmersionType.LAVA && ClearView.lava()) {
-         var1.setReturnValue(CameraSubmersionType.field_60563);
+         var1.setReturnValue(CameraSubmersionType.NONE);
       }
    }
 }

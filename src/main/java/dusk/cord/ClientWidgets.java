@@ -87,7 +87,7 @@ public final class ClientWidgets implements ClientModInitializer {
    private final ClientWidgets.Clicks cps = new ClientWidgets.Clicks();
    private final ClientWidgets.Keyboard keyboard = new ClientWidgets.Keyboard();
    private final ClientWidgets.Creamy creamy = new ClientWidgets.Creamy();
-   private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
+   private final List<ClientWidgets.Widget> widgets = (List<ClientWidgets.Widget>)(List<?>)ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
    private static final Identifier CAPS = texture("caps");
    private static final Identifier GLOW = texture("halo");
    private static final Identifier PRESSED = texture("pressed");
@@ -193,7 +193,7 @@ public final class ClientWidgets implements ClientModInitializer {
                List<String> search = Arrays.asList(this.hud.names.get().toLowerCase(Locale.ROOT).split("[, ]+"));
 
                for (PlayerListEntry info : mc.getNetworkHandler().getPlayerList()) {
-                  String name = info.getProfile().name();
+                  String name = info.getProfile().getName();
                   if (search.contains(name.toLowerCase(Locale.ROOT))) {
                      found.add(name);
                   }

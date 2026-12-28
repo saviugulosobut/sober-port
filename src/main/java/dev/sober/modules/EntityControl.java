@@ -5,7 +5,7 @@ import dev.sober.module.BusModule;
 import dev.sober.module.ModuleCategory;
 import dev.sober.modules.entitycontrol.EntityControlVehicleHook;
 import dev.sober.setting.lite.BooleanSetting;
-import net.minecraft.class_10255;
+import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
 import net.minecraft.network.packet.s2c.play.VehicleMoveS2CPacket;
@@ -62,7 +62,7 @@ public final class EntityControl extends BusModule {
    }
 
    private boolean isTarget(Entity entity) {
-      if (entity instanceof class_10255) {
+      if (entity instanceof BoatEntity) {
          return this.boats.get();
       } else {
          EntityType<?> type = entity.getType();
@@ -72,14 +72,14 @@ public final class EntityControl extends BusModule {
             || type == EntityType.SKELETON_HORSE
             || type == EntityType.ZOMBIE_HORSE) {
             return this.horses.get();
-         } else if (type == EntityType.CAMEL || type == EntityType.field_64132) {
+         } else if (type == EntityType.CAMEL) {
             return this.camels.get();
          } else if (type == EntityType.PIG) {
             return this.pigs.get();
          } else if (type == EntityType.STRIDER) {
             return this.striders.get();
-         } else if (type != EntityType.field_63289 && type != EntityType.field_63290) {
-            return type == EntityType.field_59668 ? this.happyGhasts.get() : false;
+         } else if (true) {
+            return false;
          } else {
             return this.nautiluses.get();
          }

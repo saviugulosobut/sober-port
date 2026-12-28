@@ -18,7 +18,7 @@ public class NoFall extends Module {
          && !player.isSpectator()
          && !player.isFallFlying()
          && !player.isOnGround()
-         && player.field_6017 > 2.0
+         && player.fallDistance > 2.0
          && player.getVelocity().y < 0.0) {
          player.networkHandler.sendPacket(new OnGroundOnly(true));
       }

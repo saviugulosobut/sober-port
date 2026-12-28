@@ -70,7 +70,7 @@ public final class UiSounds {
          var3.getSoundManager()
             .play(
                new PositionedSoundInstance(
-                  var5, SoundCategory.field_61058, var2 * var4, var1, SoundInstance.createRandom(), false, 0, AttenuationType.NONE, 0.0, 0.0, 0.0, true
+                  var5, SoundCategory.MASTER, var2 * var4, var1, SoundInstance.createRandom(), false, 0, AttenuationType.NONE, 0.0, 0.0, 0.0, true
                )
             );
       }

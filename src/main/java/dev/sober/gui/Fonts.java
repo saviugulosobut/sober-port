@@ -1,11 +1,11 @@
 package dev.sober.gui;
 
-import net.minecraft.class_11719.class_11721;
+import net.minecraft.class_11719.Identifier;
 import net.minecraft.util.Identifier;
 
 public final class Fonts {
-   public static final class_11721 VANILLA = new class_11721(Identifier.of("sober", "vanilla"));
-   public static final class_11721 UNIFONT = new class_11721(Identifier.ofVanilla("uniform"));
+   public static final Identifier VANILLA = Identifier.of("sober", "vanilla");
+   public static final Identifier UNIFONT = Identifier.ofVanilla("uniform");
 
    private Fonts() {
    }
@@ -32,8 +32,8 @@ public final class Fonts {
       private final float scale;
       private final String key;
       private final String[] files;
-      private final class_11721[] weights = new class_11721[Fonts.Weight.values().length];
-      private final class_11721[] large = new class_11721[Fonts.Weight.values().length];
+      private final Identifier[] weights = new Identifier[Fonts.Weight.values().length];
+      private final Identifier[] large = new Identifier[Fonts.Weight.values().length];
 
       private Family(String var3, float var4, String var5, String... var6) {
          this.title = var3;
@@ -42,8 +42,8 @@ public final class Fonts {
          this.files = var6;
          if (var5 != null) {
             for (int var7 = 0; var7 < this.weights.length; var7++) {
-               this.weights[var7] = new class_11721(Identifier.of("sober", var5 + "_" + var6[var7]));
-               this.large[var7] = new class_11721(Identifier.of("sober", var5 + "_" + var6[var7] + "_hd"));
+               this.weights[var7] = Identifier.of("sober", var5 + "_" + var6[var7]);
+               this.large[var7] = Identifier.of("sober", var5 + "_" + var6[var7] + "_hd");
             }
          }
       }
@@ -52,7 +52,7 @@ public final class Fonts {
          return this.scale;
       }
 
-      public class_11721 large(Fonts.Weight var1) {
+      public Identifier large(Fonts.Weight var1) {
          return this.large[var1.ordinal()];
       }
 
@@ -64,7 +64,7 @@ public final class Fonts {
          return this.custom() && !this.weights[0].equals(this.weights[this.weights.length - 1]);
       }
 
-      public class_11721 font(Fonts.Weight var1) {
+      public Identifier font(Fonts.Weight var1) {
          return this.weights[var1.ordinal()];
       }
 

@@ -41,7 +41,7 @@ public final class PlayerTools {
    public static Text label(PlayerListEntry var0, Text var1) {
       if (roles.isActive() && var1 != null) {
          ClientPlayerEntity var2 = MinecraftClient.getInstance().player;
-         if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
+         if (var2 != null && var0.getProfile().getId().equals(var2.getUuid())) {
             PlayerTools.Rank var3 = roles.rank.get();
 
             int var4 = switch (var3) {

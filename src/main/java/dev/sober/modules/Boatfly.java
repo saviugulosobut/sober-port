@@ -7,7 +7,7 @@ import dev.sober.setting.BoolSetting;
 import dev.sober.setting.IntSetting;
 import dev.sober.setting.KeySetting;
 import dev.sober.setting.Setting;
-import net.minecraft.class_10255;
+import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.MovementType;
 import net.minecraft.util.math.Vec3d;
@@ -73,7 +73,7 @@ public class Boatfly extends Module {
    public static boolean controlling() {
       if (mc.player != null && mc.player.getVehicle() != null) {
          Boatfly fly = instance();
-         return fly != null && fly.isActive() ? mc.player.getVehicle() instanceof class_10255 || fly.allVehicles.get() : false;
+         return fly != null && fly.isActive() ? mc.player.getVehicle() instanceof BoatEntity || fly.allVehicles.get() : false;
       } else {
          return false;
       }
@@ -89,7 +89,7 @@ public class Boatfly extends Module {
          Boatfly fly = instance();
          if (fly == null || !fly.isActive()) {
             return false;
-         } else if (!(entity instanceof class_10255) && !fly.allVehicles.get()) {
+         } else if (!(entity instanceof BoatEntity) && !fly.allVehicles.get()) {
             return false;
          } else {
             double vertical = 0.0;

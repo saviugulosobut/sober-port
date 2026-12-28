@@ -20,7 +20,7 @@ public final class ClickGuiKey {
 
    public static void register() {
       binding = KeyBindingHelper.registerKeyBinding(
-         new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, class_11900.method_74698(Identifier.of("sober", "main")))
+         new KeyBinding("key.sober.clickgui", Type.KEYSYM, 344, "key.category.sober.main")
       );
    }
 

@@ -95,7 +95,7 @@ public class KillAura extends Module {
    private boolean wanted(LivingEntity entity) {
       if (entity != mc.player && entity.isAlive() && !entity.isSpectator() && !(entity instanceof ArmorStandEntity)) {
          return entity instanceof PlayerEntity player
-            ? this.players.get() && (!this.friends.get() || !FriendStore.getInstance().isFriend(player.getGameProfile().name()))
+            ? this.players.get() && (!this.friends.get() || !FriendStore.getInstance().isFriend(player.getGameProfile().getName()))
             : entity instanceof Monster ? this.mobs.get() : this.animals.get();
       } else {
          return false;

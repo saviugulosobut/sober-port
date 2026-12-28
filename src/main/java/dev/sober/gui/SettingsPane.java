@@ -233,7 +233,7 @@ final class SettingsPane {
       if (this.module == null) {
          return var1;
       } else {
-         for (Setting var3 : MenuFace.rows(this.module)) {
+         for (Setting var3 : (Iterable<Setting>)(Iterable<?>)MenuFace.rows(this.module)) {
             if (var3.isVisible()) {
                var1.add(var3);
             }
@@ -621,7 +621,7 @@ final class SettingsPane {
 
          this.hit(SettingsPane.Kind.SETTING, var3 - 4, var4, var5 + 8, var28, var2, 0);
       } else {
-         float var31 = var5 * (0.56F - (var2 instanceof StringSetting | var2 instanceof ItemSetting) * 0.11F);
+         float var31 = var5 * (0.56F - ((var2 instanceof StringSetting | var2 instanceof ItemSetting) ? 0.11F : 0.0F));
          this.text(var1, MenuKit.fit(var2.name, var31, 0.8F, true), var3, var4 + 7.0F, 0.8F, this.pal.text(), true);
          if (var2 instanceof BoolSetting var32) {
             float var36 = this.anim("bool", var2, var32.get(), 15.0F);

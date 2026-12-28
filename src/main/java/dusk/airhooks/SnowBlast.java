@@ -19,8 +19,8 @@ abstract class SnowBlast {
    )
    private void sober$powder(ExplosionS2CPacket var1, CallbackInfo var2) {
       if (!VisualTrio.clear()) {
-         Vec3d var3 = var1.comp_2883();
-         Powder.blast(var3.x, var3.y, var3.z, var1.comp_4594());
+         Vec3d var3 = new net.minecraft.util.math.Vec3d(var1.getX(), var1.getY(), var1.getZ());
+         Powder.blast(var3.x, var3.y, var3.z, var1.getRadius());
       }
    }
 }

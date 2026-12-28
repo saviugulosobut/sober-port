@@ -163,10 +163,10 @@ public final class Theme {
    private static Style styleFor(Fonts.Family var0, Fonts.Weight var1) {
       return switch (var0) {
          case Minecraft -> var1.ordinal() >= Fonts.Weight.Bold.ordinal()
-            ? Style.EMPTY.method_27704(Fonts.VANILLA).withBold(true)
-            : Style.EMPTY.method_27704(Fonts.VANILLA);
-         case Unifont -> Style.EMPTY.method_27704(Fonts.UNIFONT);
-         default -> Style.EMPTY.method_27704(var0.font(var1));
+            ? Style.EMPTY.withFont(Fonts.VANILLA).withBold(true)
+            : Style.EMPTY.withFont(Fonts.VANILLA);
+         case Unifont -> Style.EMPTY.withFont(Fonts.UNIFONT);
+         default -> Style.EMPTY.withFont(var0.font(var1));
       };
    }
 
@@ -208,7 +208,7 @@ public final class Theme {
    }
 
    public static Style crispStyle() {
-      return Style.EMPTY.method_27704(cleanFamily().large(Fonts.Weight.Medium));
+      return Style.EMPTY.withFont(cleanFamily().large(Fonts.Weight.Medium));
    }
 
    public static class_11734 fieldFormatter() {
@@ -262,7 +262,7 @@ public final class Theme {
    public static Text large(String var0) {
       gui().font.get();
       Fonts.Family var1 = Fonts.Family.Xuong;
-      return (Text)(!var1.custom() ? bold(var0) : Text.literal(var0).setStyle(Style.EMPTY.method_27704(var1.large(gui().fontWeight.get().heavier()))));
+      return (Text)(!var1.custom() ? bold(var0) : Text.literal(var0).setStyle(Style.EMPTY.withFont(var1.large(gui().fontWeight.get().heavier()))));
    }
 
    public static String label(String var0) {

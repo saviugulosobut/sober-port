@@ -109,7 +109,7 @@ public final class SeedGeodes {
                RegistryEntry<PlacedFeature> f = SeedWorld.registries()
                   .getWrapperOrThrow(RegistryKeys.PLACED_FEATURE)
                   .getOrThrow(UndergroundPlacedFeatures.AMETHYST_GEODE);
-               List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
+               List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)(Object)SeedWorld.generator()).sober$indexedFeatures().get();
                int step = Feature.LOCAL_MODIFICATIONS.ordinal();
                index = lists.get(step).indexMapping().applyAsInt(f.value());
                feature = f;

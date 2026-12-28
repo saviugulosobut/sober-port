@@ -164,7 +164,7 @@ public class AutoShop extends Module {
                this.pickOrder(container);
          }
       } else {
-         DonutUtils.command("order " + this.item.get().method_63680().getString());
+         DonutUtils.command("order " + this.item.get().getName().getString());
          this.wait = 20;
       }
    }

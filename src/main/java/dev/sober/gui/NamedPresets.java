@@ -23,7 +23,7 @@ final class NamedPresets {
       try {
          var9.translate(var3 + var11, var4 - 0.25F);
          var9.scale(0.9F, 0.9F);
-         var1.method_25303(var8, var2, 0, 0, var6 | 0xFF000000);
+         var1.drawTextWithShadow(var8, var2, 0, 0, var6 | 0xFF000000);
       } finally {
          var9.popMatrix();
       }

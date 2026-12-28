@@ -7,7 +7,7 @@ import dev.sober.module.ModuleCategory;
 import dev.sober.setting.lite.BooleanSetting;
 import dev.sober.setting.lite.ModeSetting;
 import dev.sober.setting.lite.NumberSetting;
-import net.minecraft.class_10255;
+import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.client.MinecraftClient;
@@ -93,7 +93,7 @@ public final class Jesus extends BusModule {
                }
             } else if (!moving.isTouchingWater() && !moving.isInLava()) {
                BlockState below = mc.world.getBlockState(moving.getBlockPos().down());
-               boolean waterlogged = (Boolean)below.method_61767(Properties.WATERLOGGED, false);
+               boolean waterlogged = below.getOrEmpty(Properties.WATERLOGGED).orElse(false);
                if (this.ascending == 0) {
                   setVelocityY(moving, 0.11);
                } else if (this.ascending == 1 && (below.isOf(Blocks.WATER) || below.isOf(Blocks.LAVA) || waterlogged)) {
@@ -117,7 +117,7 @@ public final class Jesus extends BusModule {
    private boolean waterShouldBeSolid(ClientPlayerEntity player) {
       if (player.isSpectator() || player.getAbilities().flying) {
          return false;
-      } else if (player.getVehicle() instanceof class_10255) {
+      } else if (player.getVehicle() instanceof BoatEntity) {
          return false;
       } else if (Fly.active != null) {
          return false;
@@ -126,7 +126,7 @@ public final class Jesus extends BusModule {
       } else if (this.dipOnSneakWater.get() && MinecraftClient.getInstance().options.sneakKey.isPressed()) {
          return false;
       } else {
-         return this.dipOnFallWater.get() && player.field_6017 > this.dipFallHeightWater.getInt() ? false : this.waterMode.is("Solid");
+         return this.dipOnFallWater.get() && player.fallDistance > this.dipFallHeightWater.getInt() ? false : this.waterMode.is("Solid");
       }
    }
 
@@ -140,7 +140,7 @@ public final class Jesus extends BusModule {
       } else if (this.dipOnSneakLava.get() && MinecraftClient.getInstance().options.sneakKey.isPressed()) {
          return false;
       } else {
-         return this.dipOnFallLava.get() && player.field_6017 > this.dipFallHeightLava.getInt() ? false : this.lavaMode.is("Solid");
+         return this.dipOnFallLava.get() && player.fallDistance > this.dipFallHeightLava.getInt() ? false : this.lavaMode.is("Solid");
       }
    }
 

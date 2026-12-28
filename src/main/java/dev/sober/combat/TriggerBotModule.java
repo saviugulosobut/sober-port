@@ -76,7 +76,7 @@ public final class TriggerBotModule extends SoberModule {
                         return;
                      }
 
-                     if (!mc.player.isOnGround() && mc.player.field_6017 <= 0.0) {
+                     if (!mc.player.isOnGround() && mc.player.fallDistance <= 0.0) {
                         return;
                      }
                   }
@@ -87,7 +87,7 @@ public final class TriggerBotModule extends SoberModule {
                         if (var5 instanceof PlayerEntity || var5 instanceof ZombieEntity || this.allEntities.get()) {
                            if (!(var5 instanceof PlayerEntity player && this.skip(player))) {
                               if (!(var5 instanceof PlayerEntity playerx && this.checkShield.get() && playerx.isBlocking() && !this.behindShield(playerx))) {
-                                 if (!this.onlyCrit.get() || !(mc.player.field_6017 <= 0.0)) {
+                                 if (!this.onlyCrit.get() || !(mc.player.fallDistance <= 0.0)) {
                                     mc.interactionManager.attackEntity(mc.player, var5);
                                     mc.player.swingHand(Hand.MAIN_HAND);
                                     this.cooldown = this.hitDelay.sampleInt();

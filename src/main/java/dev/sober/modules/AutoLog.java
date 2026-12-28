@@ -39,7 +39,7 @@ public class AutoLog extends Module {
          } else if (this.range.get() > 0) {
             PlayerEntity near = this.nearest();
             if (near != null) {
-               reason = near.getGameProfile().name() + " came within " + Math.round(near.distanceTo(mc.player)) + " blocks.";
+               reason = near.getGameProfile().getName() + " came within " + Math.round(near.distanceTo(mc.player)) + " blocks.";
             }
          }
 

@@ -7,7 +7,7 @@ import dev.sober.module.ModuleCategory;
 import dev.sober.module.ModuleRegistry;
 import dev.sober.modules.entitycontrol.EntityControlVehicleHook;
 import dev.sober.setting.lite.NumberSetting;
-import net.minecraft.class_10255;
+import net.minecraft.entity.vehicle.BoatEntity;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.ShapeContext;
 import net.minecraft.client.MinecraftClient;
@@ -28,7 +28,7 @@ public final class BoatNoclip extends BusModule {
    );
    private final NumberSetting verticalSpeed = this.addSetting("vertical-speed", new NumberSetting("Vertical Speed", 6.0F, 0.0F, 20.0F).step(0.5F));
    private final NumberSetting fallSpeed = this.addSetting("fall-speed", new NumberSetting("Fall Speed", 0.0F, 0.0F, 10.0F).step(0.1F));
-   private class_10255 noclipBoat;
+   private BoatEntity noclipBoat;
 
    public BoatNoclip() {
       super("boat-noclip", "Boat Noclip", "Fly your boat through blocks and entities.", ModuleCategory.MOVEMENT);
@@ -68,7 +68,7 @@ public final class BoatNoclip extends BusModule {
       this.noclipBoat = null;
    }
 
-   public Vec3d boatMovement(class_10255 boat, ClientPlayerEntity player) {
+   public Vec3d boatMovement(BoatEntity boat, ClientPlayerEntity player) {
       if (this.noclipBoat != boat) {
          this.releaseBoat();
          this.noclipBoat = boat;
@@ -92,7 +92,7 @@ public final class BoatNoclip extends BusModule {
       return new Vec3d(horizontal.x, velY, horizontal.z);
    }
 
-   private static boolean isInsideBlock(class_10255 boat, ClientPlayerEntity player) {
+   private static boolean isInsideBlock(BoatEntity boat, ClientPlayerEntity player) {
       ClientWorld world = MinecraftClient.getInstance().world;
       if (world == null) {
          return false;

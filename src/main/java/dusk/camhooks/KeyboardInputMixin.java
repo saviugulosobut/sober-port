@@ -21,7 +21,8 @@ public abstract class KeyboardInputMixin extends Input {
       Freecam var2 = (Freecam)Cameras.lookup(SoberClient.MODULES, Freecam.class);
       if (var2.isActive()) {
          dev.sober.compat.Teclas.aplicar(this, var2.frozenInput());
-         this.field_55868 = Vec2f.ZERO;
+         ((net.minecraft.client.input.Input)(Object)this).movementForward = 0.0F;
+      ((net.minecraft.client.input.Input)(Object)this).movementSideways = 0.0F;
       }
    }
 }

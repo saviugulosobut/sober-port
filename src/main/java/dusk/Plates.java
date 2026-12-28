@@ -17,7 +17,7 @@ import java.util.Map;
 import java.util.Properties;
 import java.util.WeakHashMap;
 import java.util.Map.Entry;
-import net.minecraft.class_11719.class_11721;
+import net.minecraft.class_11719.Identifier;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
@@ -312,7 +312,7 @@ public final class Plates extends Module {
 
       MutableText var19 = Text.literal(var3);
       if (this.val("font") == Plates.Font.Sober) {
-         var19.setStyle(net.minecraft.text.Style.EMPTY.method_27704(new class_11721(Identifier.of("sober", "inter_bold"))));
+         var19.setStyle(net.minecraft.text.Style.EMPTY.withFont(Identifier.of("sober", "inter_bold")));
       }
 
       int var20 = var9.getWidth(var19);

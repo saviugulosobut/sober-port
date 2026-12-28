@@ -60,7 +60,7 @@ public final class StrafeSpeedMode extends SpeedMode {
       Vec2f input = player.input.getMovementInput();
       float forward = Math.signum(input.y);
       float side = Math.signum(input.x);
-      float yaw = player.method_61415(MinecraftClient.getInstance().method_61966().getTickDelta(true));
+      float yaw = player.method_61415(MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(true));
       if (forward == 0.0F && side == 0.0F) {
          return new double[2];
       } else {

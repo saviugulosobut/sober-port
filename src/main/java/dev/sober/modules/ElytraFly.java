@@ -349,12 +349,12 @@ public final class ElytraFly extends BusModule {
             boolean under2Collidable = ((BlockCollisionAccessor)under2State.getBlock()).sober$elytraFlyHasCollision() || !under2State.getFluidState().isEmpty();
             if (!underCollidable && under2Collidable) {
                setMovement(player, aliased, event, event.x, -0.1F, event.z);
-               player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
+               player.setPitch(MathHelper.clamp(player.getPitch(0.0F), -50.0F, 20.0F));
             }
 
             if (underCollidable) {
                setMovement(player, aliased, event, event.x, -0.03F, event.z);
-               player.setPitch(MathHelper.clamp(player.method_61414(0.0F), -50.0F, 20.0F));
+               player.setPitch(MathHelper.clamp(player.getPitch(0.0F), -50.0F, 20.0F));
                if (player.getPos().y <= below.getY() + 1.34F) {
                   setMovement(player, aliased, event, event.x, 0.0, event.z);
                   player.setSneaking(false);

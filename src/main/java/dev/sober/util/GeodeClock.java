@@ -46,8 +46,8 @@ public final class GeodeClock {
    }
 
    private static long parentChunk(SeedGeodes.Geode g, LongOpenHashSet budding, BlockState s, int x, int y, int z) {
-      if (s.contains(Properties.field_12525)) {
-         Direction d = s.get(Properties.field_12525);
+      if (s.contains(Properties.FACING)) {
+         Direction d = s.get(Properties.FACING);
          long b = BlockPos.asLong(x - d.getOffsetX(), y - d.getOffsetY(), z - d.getOffsetZ());
          if (budding.contains(b)) {
             return ChunkPos.toLong(BlockPos.unpackLongX(b) >> 4, BlockPos.unpackLongZ(b) >> 4);
