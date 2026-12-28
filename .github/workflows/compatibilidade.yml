@@ -52,6 +52,7 @@ jobs:
           python3 tools/portar_java.py
           python3 tools/portar_teclas.py
           python3 tools/portar_lote.py
+          python3 tools/portar_lote2.py
           python3 tools/usos_gpu.py
       - name: Compilar (erros sao esperados)
         run: |
