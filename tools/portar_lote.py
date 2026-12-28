@@ -1,4 +1,4 @@
-# Atalhos, recorte de tela e tipos perdidos pelo descompilador (pode rodar varias vezes)
+# Atalhos, recorte, tipos genericos, cores e itens equipaveis (pode rodar varias vezes)
 import pathlib
 import re
 
@@ -13,11 +13,29 @@ def editar(nome, funcao):
         arq.write_text(depois, encoding='utf-8')
 
 
-# KeyBinding da 1.21.1 recebe os codigos, nao o objeto de entrada
+CORES = {'61320': 'alfa', '61327': 'vermelho', '61329': 'verde', '61331': 'azul',
+         '61334': 'opaco', '75601': 'opacidade', '61319': 'misturar'}
+
 for arq in raiz.rglob('*.java'):
     f = arq.read_text(encoding='utf-8')
+    # KeyBinding da 1.21.1 recebe os codigos, nao o objeto de entrada
     novo = re.sub(r'\.method_1417\((\w+)\)', r'.matchesKey(\1.comp_4795(), \1.comp_4796())', f)
     novo = re.sub(r'\.method_1433\((\w+)\)', r'.matchesMouse(\1.method_74245())', novo)
+    # ColorHelper nova
+    for numero, nome in CORES.items():
+        novo = novo.replace(f'class_9848.method_{numero}(', f'dev.sober.compat.Cor.{nome}(')
+    if 'class_9848.' not in novo:
+        novo = novo.replace('import net.minecraft.class_9848;\n', '')
+    # 1.21.1 nao tem o componente equippable: usa a interface Equipment
+    if 'class_10192' in novo:
+        novo, n = re.subn(
+            r'class_10192 (\w+) = \(class_10192\)(.+?)\.method_58694\(DataComponentTypes\.field_54196\);',
+            r'net.minecraft.item.Equipment \1 = net.minecraft.item.Equipment.fromStack(\2);', novo)
+        if n:
+            novo = re.sub(r'(\w+)\.comp_3174\(\)', r'\1.getSlotType()', novo)
+            if 'class_10192 ' not in novo:
+                novo = novo.replace('import net.minecraft.class_10192;\n', '')
+    novo = novo.replace('getInventory().method_67533()', 'getInventory().main')
     if novo != f:
         arq.write_text(novo, encoding='utf-8')
 
@@ -41,6 +59,7 @@ editar('dev/sober/modules/Product.java', lambda f: f.replace(
     '((RegistryEntry)entry.getKey()).getKey()', '((RegistryEntry<?>)entry.getKey()).getKey()'))
 editar('dev/sober/gui/ScWidgets.java', lambda f: f.replace(
     '-rowWidth(var1x, var7)', '-rowWidth((dev.sober.module.Module)var1x, var7)'))
+editar('dusk/air/Format.java', lambda f: f.replace('VertexFormatElement.byId(', 'VertexFormatElement.get('))
 
 # Levantamento para o proximo lote: onde estao os simbolos que faltam
 alvos = re.compile(r'class_9848\.|class_10192|field_54196|VertexFormatElement\.byId')
