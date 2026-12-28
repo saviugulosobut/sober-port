@@ -12,8 +12,6 @@ public enum Category {
    PLAYER("Player"),
    PACKS("Packs");
    public final String title;
-   // $VF: synthetic field
-   private static final Category[] $VALUES = $values();
 
    private Category(String nullxx) {
       this.title = nullxx;

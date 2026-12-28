@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 255 em 46 arquivos
+Erros: 241 em 42 arquivos
 
 ## Simbolos ausentes
 
@@ -28,7 +28,6 @@ Erros: 255 em 46 arquivos
 - 3: class class_11286
 - 3: class class_12160
 - 3: class class_12337
-- 3: variable gx
 - 2: class NameAndId
 - 2: class class_10442
 - 2: class class_9975
@@ -62,7 +61,6 @@ Erros: 255 em 46 arquivos
 - 1: class class_11897
 - 1: class class_10366
 - 1: class class_11734
-- 1: method $values()
 - 1: method method_73361()
 - 1: method findProfileByName(String)
 - 1: method uploadImmediateVertexBuffer(ByteBuffer)
@@ -70,10 +68,10 @@ Erros: 255 em 46 arquivos
 - 1: variable dist
 - 1: method method_74193()
 - 1: variable RenderStateDataKey
+- 1: method method_63512()
 - 1: method method_76648(int)
 - 1: variable class_11522
 - 1: method method_70987()
-- 1: method method_73360(MutableText)
 - 1: variable field_63390
 - 1: variable field_63389
 - 1: variable field_63387
@@ -94,8 +92,7 @@ Erros: 255 em 46 arquivos
 
 ## Mensagens
 
-- 207: cannot find symbol
-- 6: type Model does not take parameters
+- 203: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -110,16 +107,14 @@ Erros: 255 em 46 arquivos
 - 2: annotation value not of an allowable type
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
-- 2: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
-- 2: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
 
 - 40: src/main/java/dev/sober/modules/Dialogs.java
-- 39: src/main/java/dusk/light/w.java
+- 35: src/main/java/dusk/light/w.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
-- 12: src/main/java/dusk/light/s.java
+- 11: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
@@ -138,11 +133,9 @@ Erros: 255 em 46 arquivos
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
-- 4: src/main/java/dusk/Plates.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/gui/Theme.java
 - 3: src/main/java/dusk/cord/FieldKit.java
-- 3: src/main/java/dev/sober/util/SeedGeodes.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -154,11 +147,9 @@ Erros: 255 em 46 arquivos
 - 2: src/main/java/dusk/wearhooks/Steps.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
-- 2: src/main/java/dev/sober/modules/FakePay.java
+- 2: src/main/java/dusk/Plates.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
-- 1: src/main/java/dev/sober/module/Category.java
 - 1: src/main/java/dusk/cord/Gfx.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
-- 1: src/main/java/dev/sober/modules/RelogMethod.java
 - 1: src/main/java/dev/sober/gui/UiSounds.java
 - 1: src/main/java/dev/sober/gui/DropdownScreen.java

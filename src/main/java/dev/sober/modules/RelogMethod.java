@@ -114,7 +114,10 @@ public class RelogMethod extends Module {
             SoberClient.CONFIG.save();
          }
 
-         mc.execute(() -> mc.method_73360(Text.literal("SoberClient Relog Method")));
+         mc.execute(() -> {
+            if (mc.world != null) mc.world.disconnect();
+            mc.disconnect(new TitleScreen());
+         });
       }
    }
 

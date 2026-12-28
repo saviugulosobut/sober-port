@@ -81,7 +81,7 @@ public class FakePay extends Module {
 
    private void register(CommandDispatcher<FabricClientCommandSource> dispatcher) {
       SuggestionProvider<FabricClientCommandSource> players = (context, builder) -> CommandSource.suggestMatching(
-         ((FabricClientCommandSource)context.getSource()).getWorld().getRegistryManager(), builder
+         ((FabricClientCommandSource)context.getSource()).getPlayerNames(), builder
       );
       SuggestionProvider<FabricClientCommandSource> money = (context, builder) -> CommandSource.suggestMatching(this.amountList(), builder);
       dispatcher.register(

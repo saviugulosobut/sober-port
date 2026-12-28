@@ -140,10 +140,10 @@ public final class SeedGeodes {
             WORKER.execute(() -> {
                Optional<SeedGeodes.Geode> g;
                try {
-                  gx = Optional.ofNullable(generate(cx, cz));
+                  g = Optional.ofNullable(generate(cx, cz));
                } catch (Throwable var7) {
                   SoberClient.LOG.warn("Seed geode failed at chunk {} {}: {}", new Object[]{cx, cz, var7.toString()});
-                  gx = Optional.empty();
+                  g = Optional.empty();
                }
 
                synchronized (CHUNKS) {
@@ -151,7 +151,7 @@ public final class SeedGeodes {
                      CHUNKS.clear();
                   }
 
-                  CHUNKS.put(key, gx);
+                  CHUNKS.put(key, g);
                }
 
                PENDING.remove(key);

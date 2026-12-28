@@ -334,7 +334,9 @@ public final class Plates extends Module {
 
          if (var11) {
             if (var2 instanceof AbstractClientPlayerEntity var35) {
-               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
+               var1.setShaderColor(1.0F, 1.0F, 1.0F, (var23 >>> 24) / 255.0F);
+               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10);
+               var1.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);
             } else {
                var1.drawText(var9, "◆", 5, 4, var23 | 7461375, false);
             }

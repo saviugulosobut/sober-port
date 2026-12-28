@@ -379,9 +379,6 @@ import net.minecraft.class_11683.class_11792;
 final class w implements class_11659 {
                          ^
   symbol: class class_11659
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:999: error: type Model does not take parameters
-      public void model(Model<?> var1, MatrixStack var2) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:36: error: cannot find symbol
    private final class_11659 root;
                  ^
@@ -407,9 +404,6 @@ final class w implements class_11659 {
           ^
   symbol:   class class_11785
   location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:55: error: type Model does not take parameters
-      Model<? super S> var1,
-           ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:64: error: cannot find symbol
       @Nullable class_11792 var10
                 ^
@@ -465,9 +459,6 @@ final class w implements class_11659 {
                             ^
   symbol:   class class_11947
   location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:192: error: type Model does not take parameters
-      default void model(Model<?> var1, MatrixStack var2) {
-                              ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:10: error: cannot find symbol
 import net.minecraft.class_11414;
                     ^
@@ -734,11 +725,6 @@ import net.minecraft.class_11228;
 @Mixin({class_11473.class})
         ^
   symbol: class class_11473
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/module/Category.java:16: error: cannot find symbol
-   private static final Category[] $VALUES = $values();
-                                             ^
-  symbol:   method $values()
-  location: class Category
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:89: error: cannot find symbol
          ApiServices var6 = var5.method_73361();
                                 ^
@@ -810,20 +796,16 @@ import net.minecraft.class_11228;
                                                                                                      ^
   symbol:   method method_74193()
   location: variable var17 of type AbstractClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:337: error: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
-               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
-                               ^
-    method PlayerSkinDrawer.draw(DrawContext,SkinTextures,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int) is not applicable
-      (actual and formal argument lists differ in length)
-    method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int,boolean,boolean) is not applicable
-      (actual and formal argument lists differ in length)
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                        ^
   symbol:   variable RenderStateDataKey
   location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+         s.measure(var1.method_63512(), var2, this.bounds());
+                       ^
+  symbol:   method method_63512()
+  location: variable var1 of type Model
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                Vector3fc var8 = var6.method_76648(var7);
                                     ^
@@ -969,40 +951,6 @@ import net.minecraft.class_11228;
                                                                          ^
   symbol:   method method_70987()
   location: variable vehicle of type Entity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:143: error: cannot find symbol
-                  gx = Optional.ofNullable(generate(cx, cz));
-                  ^
-  symbol:   variable gx
-  location: class SeedGeodes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:146: error: cannot find symbol
-                  gx = Optional.empty();
-                  ^
-  symbol:   variable gx
-  location: class SeedGeodes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:154: error: cannot find symbol
-                  CHUNKS.put(key, gx);
-                                  ^
-  symbol:   variable gx
-  location: class SeedGeodes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RelogMethod.java:117: error: cannot find symbol
-         mc.execute(() -> mc.method_73360(Text.literal("SoberClient Relog Method")));
-                            ^
-  symbol:   method method_73360(MutableText)
-  location: variable mc of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:83: error: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
-      SuggestionProvider<FabricClientCommandSource> players = (context, builder) -> CommandSource.suggestMatching(
-                                                                                                 ^
-    method CommandSource.suggestMatching(Iterable<String>,SuggestionsBuilder) is not applicable
-      (argument mismatch; DynamicRegistryManager cannot be converted to Iterable<String>)
-    method CommandSource.suggestMatching(Stream<String>,SuggestionsBuilder) is not applicable
-      (argument mismatch; DynamicRegistryManager cannot be converted to Stream<String>)
-    method CommandSource.suggestMatching(String[],SuggestionsBuilder) is not applicable
-      (argument mismatch; DynamicRegistryManager cannot be converted to String[])
-    method CommandSource.<T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>) is not applicable
-      (cannot infer type-variable(s) T
-        (actual and formal argument lists differ in length))
-  where T is a type-variable:
-    T extends Object declared in method <T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>)
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:15: error: cannot find symbol
       Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
            ^
@@ -1171,10 +1119,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-239 errors
+230 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798480021803.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798482571144.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -1182,29 +1130,9 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:337: error: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
-                 PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
-                                 ^
-      method PlayerSkinDrawer.draw(DrawContext,SkinTextures,int,int,int) is not applicable
-        (actual and formal argument lists differ in length)
-      method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int) is not applicable
-        (actual and formal argument lists differ in length)
-      method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int,boolean,boolean) is not applicable
-        (actual and formal argument lists differ in length)
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:83: error: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
-        SuggestionProvider<FabricClientCommandSource> players = (context, builder) -> CommandSource.suggestMatching(
-                                                                                                   ^
-      method CommandSource.suggestMatching(Iterable<String>,SuggestionsBuilder) is not applicable
-        (argument mismatch; DynamicRegistryManager cannot be converted to Iterable<String>)
-      method CommandSource.suggestMatching(Stream<String>,SuggestionsBuilder) is not applicable
-        (argument mismatch; DynamicRegistryManager cannot be converted to Stream<String>)
-      method CommandSource.suggestMatching(String[],SuggestionsBuilder) is not applicable
-        (argument mismatch; DynamicRegistryManager cannot be converted to String[])
-      method CommandSource.<T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>) is not applicable
-        (cannot infer type-variable(s) T
-          (actual and formal argument lists differ in length))
-    where T is a type-variable:
-      T extends Object declared in method <T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>)
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
+        at = {@At(
+             ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
               .thenComposeAsync(
                                ^
@@ -1257,17 +1185,55 @@ Execution failed for task ':compileJava'.
   @Mixin({class_11473.class})
           ^
     symbol: class class_11473
+  Note: Some input files use unchecked or unsafe operations.
+  Note: Recompile with -Xlint:unchecked for details.
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
+  import net.minecraft.class_12247.class_12337;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_10018;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:13: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_11680;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:14: error: package net.minecraft.class_10444 does not exist
+  import net.minecraft.class_10444.class_10445;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:15: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11660;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11947;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
+  import net.minecraft.class_11683.class_11792;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
+  import net.minecraft.class_11521.class_11522;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
+  import net.minecraft.class_12185.class_12186;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
+  import net.minecraft.class_342.class_11734;
+                                ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
+                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+                                                         ^
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use or override a deprecated API.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
            var5.submitTextured(var0, PIPELINE, ATLAS, var4);
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
     reason: actual and formal argument lists differ in length
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/module/Category.java:16: error: cannot find symbol
-     private static final Category[] $VALUES = $values();
-                                               ^
-    symbol:   method $values()
-    location: class Category
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:89: error: cannot find symbol
            ApiServices var6 = var5.method_73361();
                                   ^
@@ -1288,6 +1254,11 @@ Execution failed for task ':compileJava'.
                                                                                                        ^
     symbol:   method method_74193()
     location: variable var17 of type AbstractClientPlayerEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+           s.measure(var1.method_63512(), var2, this.bounds());
+                         ^
+    symbol:   method method_63512()
+    location: variable var1 of type Model
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                  Vector3fc var8 = var6.method_76648(var7);
                                       ^
@@ -1298,11 +1269,6 @@ Execution failed for task ':compileJava'.
                                                                            ^
     symbol:   method method_70987()
     location: variable vehicle of type Entity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RelogMethod.java:117: error: cannot find symbol
-           mc.execute(() -> mc.method_73360(Text.literal("SoberClient Relog Method")));
-                              ^
-    symbol:   method method_73360(MutableText)
-    location: variable mc of type MinecraftClient
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:132: error: cannot find symbol
         CarvingMask mask = chunk.method_28510();
                                 ^
@@ -2136,21 +2102,6 @@ Execution failed for task ':compileJava'.
                                     ^
     symbol:   variable class_12180
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:143: error: cannot find symbol
-                    gx = Optional.ofNullable(generate(cx, cz));
-                    ^
-    symbol:   variable gx
-    location: class SeedGeodes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:146: error: cannot find symbol
-                    gx = Optional.empty();
-                    ^
-    symbol:   variable gx
-    location: class SeedGeodes
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:154: error: cannot find symbol
-                    CHUNKS.put(key, gx);
-                                    ^
-    symbol:   variable gx
-    location: class SeedGeodes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:15: error: cannot find symbol
         Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
              ^
@@ -2286,72 +2237,17 @@ Execution failed for task ':compileJava'.
                                                                                                                            ^
     symbol:   variable field_60101
     location: class FogType
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
-        at = {@At(
-             ^
-  Note: Some input files use unchecked or unsafe operations.
-  Note: Recompile with -Xlint:unchecked for details.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
-  import net.minecraft.class_12247.class_12337;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
-  import net.minecraft.class_10017.class_10018;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:13: error: package net.minecraft.class_10017 does not exist
-  import net.minecraft.class_10017.class_11680;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:14: error: package net.minecraft.class_10444 does not exist
-  import net.minecraft.class_10444.class_10445;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:15: error: package net.minecraft.class_11659 does not exist
-  import net.minecraft.class_11659.class_11660;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 does not exist
-  import net.minecraft.class_11659.class_11947;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
-  import net.minecraft.class_11683.class_11792;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
-  import net.minecraft.class_11521.class_11522;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
-  import net.minecraft.class_12185.class_12186;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
-  import net.minecraft.class_342.class_11734;
-                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
-                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
-                                                         ^
-  Note: Recompile with -Xlint:deprecation for details.
-  Note: Some input files use or override a deprecated API.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:999: error: type Model does not take parameters
-        public void model(Model<?> var1, MatrixStack var2) {
-                               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:55: error: type Model does not take parameters
-        Model<? super S> var1,
-             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:192: error: type Model does not take parameters
-        default void model(Model<?> var1, MatrixStack var2) {
-                                ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
   import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
                                                                      ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  239 errors
+  230 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 36s
+BUILD FAILED in 25s
 1 actionable task: 1 executed

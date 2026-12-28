@@ -996,7 +996,7 @@ public final class s {
       }
 
       @Override
-      public void model(Model<?> var1, MatrixStack var2) {
+      public void model(Model var1, MatrixStack var2) {
          s.measure(var1.method_63512(), var2, this.bounds());
       }
 

@@ -52,7 +52,7 @@ final class w implements class_11659 {
    }
 
    public <S> void method_73490(
-      Model<? super S> var1,
+      Model var1,
       S var2,
       MatrixStack var3,
       RenderLayer var4,
@@ -189,7 +189,7 @@ final class w implements class_11659 {
    interface a {
       int marker();
 
-      default void model(Model<?> var1, MatrixStack var2) {
+      default void model(Model var1, MatrixStack var2) {
       }
 
       default void part(ModelPart var1, MatrixStack var2) {

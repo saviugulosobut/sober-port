@@ -1,4 +1,4 @@
-156 erros no alvo; 478 linhas de erro no log
+152 erros no alvo; 460 linhas de erro no log
 
 
 
@@ -144,13 +144,7 @@ src/main/java/dusk/light/w.java:35: error: cannot find symbol
 final class w implements class_11659 {
                          ^
   symbol: class class_11659
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:999: error: type Model does not take parameters
-
-src/main/java/dusk/light/s.java:999: error: type Model does not take parameters
-      public void model(Model<?> var1, MatrixStack var2) {
-                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:36: error: cannot find symbol
-   private final class_11659 root;
 
 src/main/java/dusk/light/w.java:36: error: cannot find symbol
    private final class_11659 root;
@@ -181,12 +175,6 @@ src/main/java/dusk/light/w.java:46: error: cannot find symbol
           ^
   symbol:   class class_11785
   location: class w
-
-src/main/java/dusk/light/w.java:55: error: type Model does not take parameters
-      Model<? super S> var1,
-           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:64: error: cannot find symbol
-      @Nullable class_11792 var10
 
 src/main/java/dusk/light/w.java:64: error: cannot find symbol
       @Nullable class_11792 var10
@@ -253,12 +241,6 @@ src/main/java/dusk/light/w.java:185: error: cannot find symbol
                             ^
   symbol:   class class_11947
   location: class w
-
-src/main/java/dusk/light/w.java:192: error: type Model does not take parameters
-      default void model(Model<?> var1, MatrixStack var2) {
-                              ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:10: error: cannot find symbol
-import net.minecraft.class_11414;
 
 src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
 import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
@@ -355,6 +337,12 @@ src/main/java/dusk/light/s.java:75: error: cannot find symbol
                                                        ^
   symbol:   variable RenderStateDataKey
   location: class s
+
+src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+         s.measure(var1.method_63512(), var2, this.bounds());
+                       ^
+  symbol:   method method_63512()
+  location: variable var1 of type Model
 
 src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                Vector3fc var8 = var6.method_76648(var7);
@@ -476,68 +464,80 @@ src/main/java/dusk/light/w.java:35: error: cannot find symbol
     symbol: class class_11659
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
 
+src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
+  import net.minecraft.class_12247.class_12337;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_10018;
+
+src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_10018;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:13: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_11680;
+
+src/main/java/dusk/light/w.java:13: error: package net.minecraft.class_10017 does not exist
+  import net.minecraft.class_10017.class_11680;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:14: error: package net.minecraft.class_10444 does not exist
+  import net.minecraft.class_10444.class_10445;
+
+src/main/java/dusk/light/w.java:14: error: package net.minecraft.class_10444 does not exist
+  import net.minecraft.class_10444.class_10445;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:15: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11660;
+
+src/main/java/dusk/light/w.java:15: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11660;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11947;
+
+src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 does not exist
+  import net.minecraft.class_11659.class_11947;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
+  import net.minecraft.class_11683.class_11792;
+
+src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
+  import net.minecraft.class_11683.class_11792;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
+  import net.minecraft.class_11521.class_11522;
+
+src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
+  import net.minecraft.class_11521.class_11522;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+
+src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
+  import net.minecraft.class_12185.class_12186;
+
+src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
+  import net.minecraft.class_12185.class_12186;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
+  import net.minecraft.class_342.class_11734;
+
+src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+                                  ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
+                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+
+src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
+                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+                                                         ^
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use or override a deprecated API.
+
 src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
            var5.submitTextured(var0, PIPELINE, ATLAS, var4);
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
-
-src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
-              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-                                                             ^
-    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
-    location: class VertexFormat
-
-src/main/java/dusk/light/s.java:1015: error: cannot find symbol
-                 Vector3fc var8 = var6.method_76648(var7);
-                                      ^
-    symbol:   method method_76648(int)
-    location: variable var6 of type BakedQuad
-
-src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
-                    Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
-                                                                                                    ^
-    symbol:   method method_30278()
-    location: class Framebuffer
-
-src/main/java/dusk/light/s.java:24: error: cannot find symbol
-  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
-                                                    ^
-    symbol:   class RenderStateDataKey
-    location: package net.fabricmc.fabric.api.client.rendering.v1
-
-src/main/java/dusk/light/s.java:25: error: cannot find symbol
-  import net.minecraft.class_10017;
-                      ^
-    symbol:   class class_10017
-    location: package net.minecraft
-
-src/main/java/dusk/light/s.java:26: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-
-src/main/java/dusk/light/s.java:75: error: cannot find symbol
-     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                          ^
-    symbol:   class RenderStateDataKey
-    location: class s
-
-src/main/java/dusk/light/s.java:217: error: cannot find symbol
-     public static void extract(Entity var0, class_10017 var1) {
-                                             ^
-    symbol:   class class_10017
-    location: class s
-
-src/main/java/dusk/light/s.java:309: error: cannot find symbol
-     public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                         ^
-    symbol:   class class_10017
-    location: class s
-
-src/main/java/dusk/light/s.java:309: error: cannot find symbol
-     public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                                           ^
-    symbol:   class class_11659
-    location: class s
