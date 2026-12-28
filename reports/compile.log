@@ -444,20 +444,14 @@ public final class GlyphCanvas implements class_12175 {
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
-         var5.submitTextured(var0, PIPELINE, ATLAS, var4);
-             ^
-  required: DrawContext,Identifier,int
-  found:    DrawContext,RenderPipeline,Identifier,int
-  reason: actual and formal argument lists differ in length
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-93 errors
+92 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486479123.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486563920.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -514,12 +508,6 @@ Execution failed for task ':compileJava'.
                                   ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
-           var5.submitTextured(var0, PIPELINE, ATLAS, var4);
-               ^
-    required: DrawContext,Identifier,int
-    found:    DrawContext,RenderPipeline,Identifier,int
-    reason: actual and formal argument lists differ in length
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
            s.measure(var1.method_63512(), var2, this.bounds());
                          ^
@@ -913,11 +901,11 @@ Execution failed for task ':compileJava'.
                                     ^
     symbol:   variable class_12180
     location: class GlyphCanvas
-  93 errors
+  92 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 23s
+BUILD FAILED in 18s
 1 actionable task: 1 executed

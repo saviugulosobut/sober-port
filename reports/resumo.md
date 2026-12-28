@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 99 em 14 arquivos
+Erros: 97 em 13 arquivos
 
 ## Simbolos ausentes
 
@@ -45,7 +45,6 @@ Erros: 99 em 14 arquivos
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
 - 2: package net.minecraft.class_11683 does not exist
-- 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
 
@@ -62,4 +61,3 @@ Erros: 99 em 14 arquivos
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
-- 2: src/main/java/dev/sober/gui/SdfText.java

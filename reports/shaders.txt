@@ -17,6 +17,8 @@ src/main/resources/assets/sober/shaders/core/radiance_seed.fsh
 src/main/resources/assets/sober/shaders/core/rounded_texture.fsh
 src/main/resources/assets/sober/shaders/core/sdf_shape.fsh
 src/main/resources/assets/sober/shaders/core/sdf_shape.json
+src/main/resources/assets/sober/shaders/core/sdf_text.fsh
+src/main/resources/assets/sober/shaders/core/sdf_text.json
 src/main/resources/assets/sober/shaders/core/shockwave.fsh
 src/main/resources/assets/sober/shaders/core/shockwave.vsh
 src/main/resources/assets/sober/shaders/core/splash_fx.fsh
