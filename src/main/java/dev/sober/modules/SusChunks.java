@@ -449,7 +449,7 @@ public final class SusChunks extends Module {
                   int l = LightLeak.block(wx, wy, wz);
                   if (sky > 0 || l == 10 || l >= 13) {
                      BlockState shown = mc.world.getBlockState(m.set(wx, wy, wz));
-                     if (shown.method_26216() && shown.getLuminance() <= 0) {
+                     if (shown.isOpaqueFullCube(net.minecraft.world.EmptyBlockView.INSTANCE, net.minecraft.util.math.BlockPos.ORIGIN) && shown.getLuminance() <= 0) {
                         if (sky > 0 && SeedWorld.density(wx, wy, wz) > 0.0 && !SeedCarvers.cut(wx, wy, wz)) {
                            out[5]++;
                         }

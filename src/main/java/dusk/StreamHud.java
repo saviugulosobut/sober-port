@@ -179,7 +179,7 @@ public final class StreamHud implements ClientModInitializer {
                double var23 = Math.toRadians(var22.getYaw());
                Vec3d var25 = var22.getPos()
                   .add(-80.0 * Math.sin(var23), 80.0 * Math.tan(Math.toRadians(player.elevation.get().intValue())), 80.0 * Math.cos(var23));
-               Vec3d var26 = var1.gameRenderer.method_70778(var25);
+               Vec3d var26 = dev.sober.compat.Projecao.projetar(var25);
                if (var26.getZ() >= -1.0 && var26.getZ() < 1.0 && Math.abs(var26.getY()) < 1.0) {
                   int var27 = (int)((1.0 - var26.getY()) * var6 / 2.0);
                   if (var27 > var11 - 13 && var27 < var11 + var8 + var9 * 12 + 10) {

@@ -2,7 +2,6 @@ package dev.sober;
 
 import dev.sober.gui.MenuOptions;
 import net.fabricmc.fabric.api.client.keybinding.v1.KeyBindingHelper;
-import net.minecraft.class_304.class_11900;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.option.KeyBinding;
 import net.minecraft.client.util.InputUtil;

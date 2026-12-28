@@ -39,11 +39,11 @@ public final class TracerHud {
             float var16;
             float var17;
             if (!var15) {
-               Vec3d var18 = var1.gameRenderer.method_70778(var11);
+               Vec3d var18 = dev.sober.compat.Projecao.projetar(var11);
                var16 = (float)(var18.x + 1.0) * 0.5F * var5;
                var17 = (float)(1.0 - var18.y) * 0.5F * var6;
             } else {
-               Vec3d var35 = var1.gameRenderer.method_70778(var3.subtract(var12));
+               Vec3d var35 = dev.sober.compat.Projecao.projetar(var3.subtract(var12));
                var16 = var5 - (float)(var35.x + 1.0) * 0.5F * var5;
                var17 = var6 - (float)(1.0 - var35.y) * 0.5F * var6;
             }

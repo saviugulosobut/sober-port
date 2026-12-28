@@ -318,8 +318,8 @@ public final class ElytraSwap extends BusModule {
       AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.getOrDefault(
          DataComponentTypes.ATTRIBUTE_MODIFIERS, AttributeModifiersComponent.DEFAULT
       );
-      return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
-         + modifiers.method_57481(EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
+      return dev.sober.compat.Atributos.aplicar(modifiers, EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
+         + dev.sober.compat.Atributos.aplicar(modifiers, EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
    }
 
    private static int durabilityLeft(ItemStack stack) {

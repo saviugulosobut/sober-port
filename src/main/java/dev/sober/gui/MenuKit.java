@@ -347,7 +347,7 @@ public final class MenuKit {
    static void background(DrawContext var0, MinecraftClient var1, int var2, int var3, float var4, boolean var5) {
       MenuOptions var6 = options();
       if (var5 && var6.blur.get()) {
-         var0.method_71278();
+         net.minecraft.client.MinecraftClient.getInstance().gameRenderer.renderBlur(net.minecraft.client.MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(false)); net.minecraft.client.MinecraftClient.getInstance().getFramebuffer().beginWrite(false);
       }
 
       boolean var7 = Theme.liquidGlass();

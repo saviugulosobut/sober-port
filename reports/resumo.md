@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 275 em 57 arquivos
+Erros: 255 em 46 arquivos
 
 ## Simbolos ausentes
 
@@ -9,7 +9,6 @@ Erros: 275 em 57 arquivos
 - 8: class class_10055
 - 6: class class_12075
 - 6: class class_11473
-- 6: method method_70778(Vec3d)
 - 5: class class_9922
 - 5: class class_11419
 - 4: class class_12247
@@ -54,10 +53,7 @@ Erros: 275 em 57 arquivos
 - 2: class class_12179
 - 2: class class_12185
 - 2: class class_12181
-- 2: method method_26216()
-- 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
 - 2: variable class_12179
-- 2: method method_71278()
 - 1: class class_10445
 - 1: class class_11660
 - 1: class class_11680
@@ -69,18 +65,15 @@ Erros: 275 em 57 arquivos
 - 1: method $values()
 - 1: method method_73361()
 - 1: method findProfileByName(String)
-- 1: method method_60827(DrawMode,VertexFormat)
 - 1: method uploadImmediateVertexBuffer(ByteBuffer)
 - 1: variable l
 - 1: variable dist
 - 1: method method_74193()
-- 1: method method_44443(DrawContext,SkinTextures,int,int,int,int)
 - 1: variable RenderStateDataKey
 - 1: method method_76648(int)
 - 1: variable class_11522
 - 1: method method_70987()
 - 1: method method_73360(MutableText)
-- 1: method method_9262()
 - 1: variable field_63390
 - 1: variable field_63389
 - 1: variable field_63387
@@ -97,13 +90,11 @@ Erros: 275 em 57 arquivos
 - 1: method method_30278()
 - 1: variable field_54891
 - 1: method method_73544(GameProfile,boolean)
-- 1: method method_74187()
 - 1: variable field_60101
 
 ## Mensagens
 
-- 223: cannot find symbol
-- 6: package net.minecraft.class_11719 does not exist
+- 207: cannot find symbol
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
@@ -116,10 +107,11 @@ Erros: 275 em 57 arquivos
 - 2: package net.minecraft.class_11521 does not exist
 - 2: package net.minecraft.class_12185 does not exist
 - 2: package net.minecraft.class_342 does not exist
-- 2: package net.minecraft.class_304 does not exist
 - 2: annotation value not of an allowable type
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
+- 2: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
+- 2: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
@@ -134,7 +126,6 @@ Erros: 275 em 57 arquivos
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/Username.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
-- 6: src/main/java/dusk/Plates.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/light/q.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
@@ -147,11 +138,11 @@ Erros: 275 em 57 arquivos
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
+- 4: src/main/java/dusk/Plates.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/gui/Theme.java
 - 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dev/sober/util/SeedGeodes.java
-- 3: src/main/java/dev/sober/gui/DropdownScreen.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -161,23 +152,13 @@ Erros: 275 em 57 arquivos
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
 - 2: src/main/java/dusk/wearhooks/Steps.java
-- 2: src/main/java/dev/sober/gui/Fonts.java
-- 2: src/main/java/dev/sober/gui/RegionMap.java
-- 2: src/main/java/dev/sober/ClickGuiKey.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
-- 2: src/main/java/dusk/cord/Gfx.java
-- 2: src/main/java/dev/sober/modules/ElytraSwap.java
+- 2: src/main/java/dev/sober/modules/FakePay.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
-- 2: src/main/java/dev/sober/render/TracerHud.java
 - 1: src/main/java/dev/sober/module/Category.java
-- 1: src/main/java/dusk/StreamHud.java
-- 1: src/main/java/dusk/BeatsCard.java
-- 1: src/main/java/dev/sober/modules/AdvancedFinder.java
+- 1: src/main/java/dusk/cord/Gfx.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
-- 1: src/main/java/dev/sober/modules/SusChunks.java
 - 1: src/main/java/dev/sober/modules/RelogMethod.java
-- 1: src/main/java/dev/sober/modules/FakePay.java
 - 1: src/main/java/dev/sober/gui/UiSounds.java
-- 1: src/main/java/dev/sober/gui/WorldLabel.java
-- 1: src/main/java/dev/sober/gui/MenuKit.java
+- 1: src/main/java/dev/sober/gui/DropdownScreen.java

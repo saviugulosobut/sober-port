@@ -17,7 +17,7 @@ public final class WorldLabel {
    public static float[] project(MinecraftClient mc, Vec3d world, float screenW, float screenH) {
       Camera camera = mc.gameRenderer.getCamera();
       if (camera != null && camera.isReady() && TracerEngine.isInFront(camera, world)) {
-         Vec3d ndc = mc.gameRenderer.method_70778(world);
+         Vec3d ndc = dev.sober.compat.Projecao.projetar(world);
          if (Double.isFinite(ndc.x) && Double.isFinite(ndc.y)) {
             float x = (float)(ndc.x + 1.0) * 0.5F * screenW;
             float y = (float)(1.0 - ndc.y) * 0.5F * screenH;

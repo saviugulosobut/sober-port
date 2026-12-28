@@ -1,6 +1,5 @@
 package dev.sober.gui;
 
-import net.minecraft.class_11719.Identifier;
 import net.minecraft.util.Identifier;
 
 public final class Fonts {

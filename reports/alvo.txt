@@ -1,12 +1,6 @@
-162 erros no alvo; 514 linhas de erro no log
+156 erros no alvo; 478 linhas de erro no log
 
 
-
-src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
-import net.minecraft.class_11719.Identifier;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
-import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
 
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
@@ -338,12 +332,6 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
-src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
-      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
-                                      ^
-  symbol:   method method_60827(DrawMode,VertexFormat)
-  location: class Tessellator
-
 src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
                                                            ^
@@ -482,12 +470,6 @@ src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in cl
   required: DrawContext,Identifier,int
   found:    DrawContext,RenderPipeline,Identifier,int
 
-src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
-         var0.method_71278();
-             ^
-  symbol:   method method_71278()
-  location: variable var0 of type DrawContext
-
 src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
@@ -499,12 +481,6 @@ src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in cl
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
-
-src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
-        return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
-                                        ^
-    symbol:   method method_60827(DrawMode,VertexFormat)
-    location: class Tessellator
 
 src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
               GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
@@ -524,12 +500,6 @@ src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
     symbol:   method method_30278()
     location: class Framebuffer
 
-src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
-           var0.method_71278();
-               ^
-    symbol:   method method_71278()
-    location: variable var0 of type DrawContext
-
 src/main/java/dusk/light/s.java:24: error: cannot find symbol
   import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
                                                     ^
@@ -541,3 +511,33 @@ src/main/java/dusk/light/s.java:25: error: cannot find symbol
                       ^
     symbol:   class class_10017
     location: package net.minecraft
+
+src/main/java/dusk/light/s.java:26: error: cannot find symbol
+  import net.minecraft.class_11659;
+                      ^
+    symbol:   class class_11659
+    location: package net.minecraft
+
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                          ^
+    symbol:   class RenderStateDataKey
+    location: class s
+
+src/main/java/dusk/light/s.java:217: error: cannot find symbol
+     public static void extract(Entity var0, class_10017 var1) {
+                                             ^
+    symbol:   class class_10017
+    location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                         ^
+    symbol:   class class_10017
+    location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                                           ^
+    symbol:   class class_11659
+    location: class s

@@ -686,7 +686,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
          super.renderBackground(context, mouseX, mouseY, delta);
       } else {
          if (options().blur.get()) {
-            context.method_71278();
+            net.minecraft.client.MinecraftClient.getInstance().gameRenderer.renderBlur(net.minecraft.client.MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(false)); net.minecraft.client.MinecraftClient.getInstance().getFramebuffer().beginWrite(false);
          }
 
          int var5 = Math.round(255 * options().backgroundDim.get() / 100.0F * this.alpha * (Theme.liquidGlass() ? 0.45F : 1.0F));
@@ -1965,7 +1965,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
             this.panelMoved = true;
             float var10 = (float)(var6 - this.grabX);
             float var11 = (float)(var8 - this.grabY);
-            if (!this.client.method_74187()) {
+            if (!this.client.isFinishedLoading()) {
                for (DropdownScreen.Panel var13 : ORDER) {
                   if (var13 != this.draggingPanel) {
                      if (Math.abs(var11 - var13.y) < 6.0F) {

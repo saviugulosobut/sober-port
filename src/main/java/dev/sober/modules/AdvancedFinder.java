@@ -401,7 +401,7 @@ final class AdvancedFinder {
    private static boolean worthProbing(ClientWorld world, BlockPos pos) {
       BlockState state = world.getBlockState(pos);
       return !state.isAir() && state.getFluidState().isEmpty() && !state.isOf(Blocks.ANCIENT_DEBRIS)
-         ? state.method_26216() && state.getHardness(world, pos) > 0.0F
+         ? state.isOpaqueFullCube(net.minecraft.world.EmptyBlockView.INSTANCE, net.minecraft.util.math.BlockPos.ORIGIN) && state.getHardness(world, pos) > 0.0F
          : false;
    }
 

@@ -274,9 +274,6 @@ import net.minecraft.class_11659;
                                                                                      ^
   symbol:   class class_10034
   location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
-import net.minecraft.class_11719.Identifier;
-                                ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
 import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
                                                   ^
@@ -662,9 +659,6 @@ import net.minecraft.class_12185.class_12186;
                  ^
   symbol:   class class_12181
   location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Fonts.java:3: error: package net.minecraft.class_11719 does not exist
-import net.minecraft.class_11719.Identifier;
-                                ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
 import net.minecraft.class_342.class_11734;
                               ^
@@ -673,12 +667,6 @@ import net.minecraft.class_342.class_11734;
                  ^
   symbol:   class class_11734
   location: class Theme
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:3: error: package net.minecraft.class_11719 does not exist
-import net.minecraft.class_11719.Identifier;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:5: error: package net.minecraft.class_304 does not exist
-import net.minecraft.class_304.class_11900;
-                              ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:3: error: cannot find symbol
 import net.minecraft.class_11419;
                     ^
@@ -789,16 +777,6 @@ import net.minecraft.class_11228;
                              ^
   symbol:   class class_10055
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
-               Vec3d var26 = var1.gameRenderer.method_70778(var25);
-                                              ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
-      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
-                                      ^
-  symbol:   method method_60827(DrawMode,VertexFormat)
-  location: class Tessellator
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
                                                            ^
@@ -822,31 +800,25 @@ import net.minecraft.class_11228;
                           ^
   symbol:   class class_10055
   location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:186: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:185: error: cannot find symbol
                var10.sort(Comparator.comparingDouble(var0 -> -var0.dist));
                                                                   ^
   symbol:   variable dist
   location: variable var0 of type Object
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:204: error: cannot find symbol
-                     Vec3d var20 = var3.gameRenderer.method_70778(var17);
-                                                    ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:306: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:305: error: cannot find symbol
       Text var16 = this.yes("below_name") && var2 instanceof AbstractClientPlayerEntity var17 ? var17.method_74193() : null;
                                                                                                      ^
   symbol:   method method_74193()
   location: variable var17 of type AbstractClientPlayerEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:338: error: cannot find symbol
-               PlayerSkinDrawer.method_44443(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:337: error: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
+               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
                                ^
-  symbol:   method method_44443(DrawContext,SkinTextures,int,int,int,int)
-  location: class PlayerSkinDrawer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
-            Vec3d var15 = var1.gameRenderer.method_70778(var14);
-                                           ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
+    method PlayerSkinDrawer.draw(DrawContext,SkinTextures,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int) is not applicable
+      (actual and formal argument lists differ in length)
+    method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int,boolean,boolean) is not applicable
+      (actual and formal argument lists differ in length)
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                        ^
@@ -982,11 +954,6 @@ import net.minecraft.class_11228;
                  ^
   symbol:   class class_11522
   location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:404: error: cannot find symbol
-         ? state.method_26216() && state.getHardness(world, pos) > 0.0F
-                ^
-  symbol:   method method_26216()
-  location: variable state of type BlockState
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
          ^
@@ -997,26 +964,11 @@ import net.minecraft.class_11228;
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:321: error: cannot find symbol
-      return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
-                      ^
-  symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
-  location: variable modifiers of type AttributeModifiersComponent
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
-         + modifiers.method_57481(EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
-                    ^
-  symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
-  location: variable modifiers of type AttributeModifiersComponent
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
       return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                          ^
   symbol:   method method_70987()
   location: variable vehicle of type Entity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/SusChunks.java:452: error: cannot find symbol
-                     if (shown.method_26216() && shown.getLuminance() <= 0) {
-                              ^
-  symbol:   method method_26216()
-  location: variable shown of type BlockState
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:143: error: cannot find symbol
                   gx = Optional.ofNullable(generate(cx, cz));
                   ^
@@ -1037,11 +989,20 @@ import net.minecraft.class_11228;
                             ^
   symbol:   method method_73360(MutableText)
   location: variable mc of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:84: error: cannot find symbol
-         ((FabricClientCommandSource)context.getSource()).method_9262(), builder
-                                                         ^
-  symbol:   method method_9262()
-  location: interface FabricClientCommandSource
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:83: error: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
+      SuggestionProvider<FabricClientCommandSource> players = (context, builder) -> CommandSource.suggestMatching(
+                                                                                                 ^
+    method CommandSource.suggestMatching(Iterable<String>,SuggestionsBuilder) is not applicable
+      (argument mismatch; DynamicRegistryManager cannot be converted to Iterable<String>)
+    method CommandSource.suggestMatching(Stream<String>,SuggestionsBuilder) is not applicable
+      (argument mismatch; DynamicRegistryManager cannot be converted to Stream<String>)
+    method CommandSource.suggestMatching(String[],SuggestionsBuilder) is not applicable
+      (argument mismatch; DynamicRegistryManager cannot be converted to String[])
+    method CommandSource.<T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>) is not applicable
+      (cannot infer type-variable(s) T
+        (actual and formal argument lists differ in length))
+  where T is a type-variable:
+    T extends Object declared in method <T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>)
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/SpearSwapModule.java:15: error: cannot find symbol
       Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
            ^
@@ -1185,47 +1146,17 @@ import net.minecraft.class_11228;
                                ^
   symbol:   variable field_54891
   location: class SoundEvents
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:689: error: cannot find symbol
-            context.method_71278();
-                   ^
-  symbol:   method method_71278()
-  location: variable context of type DrawContext
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1327: error: cannot find symbol
             this.skin = this.client.getSkinProvider().method_73544(this.client.getGameProfile(), false);
                                                      ^
   symbol:   method method_73544(GameProfile,boolean)
   location: class PlayerSkinProvider
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1968: error: cannot find symbol
-            if (!this.client.method_74187()) {
-                            ^
-  symbol:   method method_74187()
-  location: variable client of type MinecraftClient
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/WorldLabel.java:20: error: cannot find symbol
-         Vec3d ndc = mc.gameRenderer.method_70778(world);
-                                    ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
          var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
   required: DrawContext,Identifier,int
   found:    DrawContext,RenderPipeline,Identifier,int
   reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
-         var0.method_71278();
-             ^
-  symbol:   method method_71278()
-  location: variable var0 of type DrawContext
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
-               Vec3d var18 = var1.gameRenderer.method_70778(var11);
-                                              ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:46: error: cannot find symbol
-               Vec3d var35 = var1.gameRenderer.method_70778(var3.subtract(var12));
-                                              ^
-  symbol:   method method_70778(Vec3d)
-  location: variable gameRenderer of type GameRenderer
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
       class_12181 capture = ShaderOverlay.capture();
       ^
@@ -1240,10 +1171,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-257 errors
+239 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798462826582.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798480021803.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -1251,6 +1182,29 @@ FAILURE: Build failed with an exception.
 * What went wrong:
 Execution failed for task ':compileJava'.
 > Compilation failed; see the compiler output below.
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:337: error: no suitable method found for draw(DrawContext,SkinTextures,int,int,int,int)
+                 PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
+                                 ^
+      method PlayerSkinDrawer.draw(DrawContext,SkinTextures,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int) is not applicable
+        (actual and formal argument lists differ in length)
+      method PlayerSkinDrawer.draw(DrawContext,Identifier,int,int,int,boolean,boolean) is not applicable
+        (actual and formal argument lists differ in length)
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:83: error: no suitable method found for suggestMatching(DynamicRegistryManager,SuggestionsBuilder)
+        SuggestionProvider<FabricClientCommandSource> players = (context, builder) -> CommandSource.suggestMatching(
+                                                                                                   ^
+      method CommandSource.suggestMatching(Iterable<String>,SuggestionsBuilder) is not applicable
+        (argument mismatch; DynamicRegistryManager cannot be converted to Iterable<String>)
+      method CommandSource.suggestMatching(Stream<String>,SuggestionsBuilder) is not applicable
+        (argument mismatch; DynamicRegistryManager cannot be converted to Stream<String>)
+      method CommandSource.suggestMatching(String[],SuggestionsBuilder) is not applicable
+        (argument mismatch; DynamicRegistryManager cannot be converted to String[])
+      method CommandSource.<T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>) is not applicable
+        (cannot infer type-variable(s) T
+          (actual and formal argument lists differ in length))
+    where T is a type-variable:
+      T extends Object declared in method <T>suggestMatching(Iterable<T>,SuggestionsBuilder,Function<T,String>,Function<T,Message>)
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:103: error: incompatible types: inference variable U has incompatible bounds
               .thenComposeAsync(
                                ^
@@ -1324,81 +1278,31 @@ Execution failed for task ':compileJava'.
                                                           ^
     symbol:   method findProfileByName(String)
     location: interface GameProfileRepository
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/StreamHud.java:182: error: cannot find symbol
-                 Vec3d var26 = var1.gameRenderer.method_70778(var25);
-                                                ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
-        return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
-                                        ^
-    symbol:   method method_60827(DrawMode,VertexFormat)
-    location: class Tessellator
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
               GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
                                                              ^
     symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
     location: class VertexFormat
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:204: error: cannot find symbol
-                       Vec3d var20 = var3.gameRenderer.method_70778(var17);
-                                                      ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:306: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:305: error: cannot find symbol
         Text var16 = this.yes("below_name") && var2 instanceof AbstractClientPlayerEntity var17 ? var17.method_74193() : null;
                                                                                                        ^
     symbol:   method method_74193()
     location: variable var17 of type AbstractClientPlayerEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:338: error: cannot find symbol
-                 PlayerSkinDrawer.method_44443(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
-                                 ^
-    symbol:   method method_44443(DrawContext,SkinTextures,int,int,int,int)
-    location: class PlayerSkinDrawer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/BeatsCard.java:371: error: cannot find symbol
-              Vec3d var15 = var1.gameRenderer.method_70778(var14);
-                                             ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                  Vector3fc var8 = var6.method_76648(var7);
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AdvancedFinder.java:404: error: cannot find symbol
-           ? state.method_26216() && state.getHardness(world, pos) > 0.0F
-                  ^
-    symbol:   method method_26216()
-    location: variable state of type BlockState
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:321: error: cannot find symbol
-        return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
-                        ^
-    symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
-    location: variable modifiers of type AttributeModifiersComponent
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
-           + modifiers.method_57481(EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
-                      ^
-    symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
-    location: variable modifiers of type AttributeModifiersComponent
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
         return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                            ^
     symbol:   method method_70987()
     location: variable vehicle of type Entity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/SusChunks.java:452: error: cannot find symbol
-                       if (shown.method_26216() && shown.getLuminance() <= 0) {
-                                ^
-    symbol:   method method_26216()
-    location: variable shown of type BlockState
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/RelogMethod.java:117: error: cannot find symbol
            mc.execute(() -> mc.method_73360(Text.literal("SoberClient Relog Method")));
                               ^
     symbol:   method method_73360(MutableText)
     location: variable mc of type MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/FakePay.java:84: error: cannot find symbol
-           ((FabricClientCommandSource)context.getSource()).method_9262(), builder
-                                                           ^
-    symbol:   method method_9262()
-    location: interface FabricClientCommandSource
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:132: error: cannot find symbol
         CarvingMask mask = chunk.method_28510();
                                 ^
@@ -1414,41 +1318,11 @@ Execution failed for task ':compileJava'.
                                                                                                     ^
     symbol:   method method_30278()
     location: class Framebuffer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:689: error: cannot find symbol
-              context.method_71278();
-                     ^
-    symbol:   method method_71278()
-    location: variable context of type DrawContext
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1327: error: cannot find symbol
               this.skin = this.client.getSkinProvider().method_73544(this.client.getGameProfile(), false);
                                                        ^
     symbol:   method method_73544(GameProfile,boolean)
     location: class PlayerSkinProvider
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1968: error: cannot find symbol
-              if (!this.client.method_74187()) {
-                              ^
-    symbol:   method method_74187()
-    location: variable client of type MinecraftClient
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/WorldLabel.java:20: error: cannot find symbol
-           Vec3d ndc = mc.gameRenderer.method_70778(world);
-                                      ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
-           var0.method_71278();
-               ^
-    symbol:   method method_71278()
-    location: variable var0 of type DrawContext
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:42: error: cannot find symbol
-                 Vec3d var18 = var1.gameRenderer.method_70778(var11);
-                                                ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/render/TracerHud.java:46: error: cannot find symbol
-                 Vec3d var35 = var1.gameRenderer.method_70778(var3.subtract(var12));
-                                                ^
-    symbol:   method method_70778(Vec3d)
-    location: variable gameRenderer of type GameRenderer
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:37: error: wrong number of type arguments; required 1
      private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
                                                    ^
@@ -2117,7 +1991,7 @@ Execution failed for task ':compileJava'.
                             ^
     symbol:   class class_10055
     location: class M1790
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:186: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:185: error: cannot find symbol
                  var10.sort(Comparator.comparingDouble(var0 -> -var0.dist));
                                                                     ^
     symbol:   variable dist
@@ -2417,9 +2291,6 @@ Execution failed for task ':compileJava'.
              ^
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
-  import net.minecraft.class_11719.Identifier;
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
   import net.minecraft.class_12247.class_12337;
                                   ^
@@ -2450,17 +2321,8 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
   import net.minecraft.class_12185.class_12186;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Fonts.java:3: error: package net.minecraft.class_11719 does not exist
-  import net.minecraft.class_11719.Identifier;
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
   import net.minecraft.class_342.class_11734;
-                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/RegionMap.java:3: error: package net.minecraft.class_11719 does not exist
-  import net.minecraft.class_11719.Identifier;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/ClickGuiKey.java:5: error: package net.minecraft.class_304 does not exist
-  import net.minecraft.class_304.class_11900;
                                 ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
@@ -2485,11 +2347,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  257 errors
+  239 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 29s
+BUILD FAILED in 36s
 1 actionable task: 1 executed

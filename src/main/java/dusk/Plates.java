@@ -17,7 +17,6 @@ import java.util.Map;
 import java.util.Properties;
 import java.util.WeakHashMap;
 import java.util.Map.Entry;
-import net.minecraft.class_11719.Identifier;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
@@ -201,7 +200,7 @@ public final class Plates extends Module {
                   var17 = var14.getLerpedPos(var2).add(0.0, var14.getHeight() + (var16 ? 0.1 : 0.25), 0.0);
                   var18 = var5.distanceTo(var17);
                   if (!(var18 > this.num(var16 ? "item_range" : "entity_range"))) {
-                     Vec3d var20 = var3.gameRenderer.method_70778(var17);
+                     Vec3d var20 = dev.sober.compat.Projecao.projetar(var17);
                      var21 = var20.getX();
                      var23 = var20.getY();
                      double var25 = var20.getZ();
@@ -335,7 +334,7 @@ public final class Plates extends Module {
 
          if (var11) {
             if (var2 instanceof AbstractClientPlayerEntity var35) {
-               PlayerSkinDrawer.method_44443(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
+               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);
             } else {
                var1.drawText(var9, "◆", 5, 4, var23 | 7461375, false);
             }

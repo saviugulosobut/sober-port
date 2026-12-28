@@ -58,7 +58,7 @@ public final class Gfx {
    }
 
    public static BufferBuilder begin() {
-      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
+      return Tessellator.getInstance().begin(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
    }
 
    public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
