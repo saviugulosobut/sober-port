@@ -2,6 +2,13 @@
 
 Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difíceis primeiro.
 
+## ATENÇÃO: o .jar original tem métodos vazios
+Conferido no bytecode do .jar do Release `v1`: vários métodos são só `return`. Não foi o port nem o descompilador.
+- `Config`: `load`, `save`, `apply`, `resetTo`, `backup` (não carrega nem salva configurações).
+- `ModuleManager`: `onTick`, `onRender`, `pollKeybinds` e outros eventos.
+- `ConfigSlots`: `save`, `delete`, `rename` e outros.
+- Compilar não faz essas partes funcionarem. É preciso um .jar completo ou reescrever (decidir com o dono).
+
 ## Como funciona
 - `src/main/java` e `src/main/resources`: código (nomes Yarn 1.21.1) e recursos originais do .jar.
 - Push em `src/`, `tools/` ou no workflow compila no GitHub Actions.
@@ -16,17 +23,19 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector. Os 60 erros de javac sumiram (confirmado); apareceram 25 erros de accessors, que antes estavam escondidos.
 4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double`. Sobrou 1 erro (confirmado).
 5. `GlassAccess` (`portar_lote12.py`): o vidro de `StreamGlass` e `Liquid` é desenhado por `compat/Vidro` (confirmado).
-6. `Smooth.brandTexture` (`portar_lote13.py`): "missing return" deixado pelo descompilador (conferir o relatório).
+6. `Smooth.brandTexture` (`portar_lote13.py`): "missing return" deixado pelo descompilador (confirmado).
+7. `Config` (`portar_lote14.py`): campos sem inicialização ficam `null`, como no .jar (conferir o relatório).
 
-## Feito (compila; nada foi testado no jogo)
+## Feito (compila por partes; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
 - `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`, shaders `sdf_shape` e `liquid_glass`, camada de GPU
 - Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. Alvos de mixin que o compilador só avisa (`warning:` no `compile.log`) e que quebram ao abrir o jogo: `reports/mixins.md`, `method = {"method_XXXX"}` e `M1674` (mira a 1.21.11 e ficou sem uso).
-2. `fabric.mod.json` (ainda pede 1.21.11?), access widener e gerar o .jar (`gradle build`).
+1. Ler `reports/resumo.md` (o javac revela erros novos quando os anteriores somem).
+2. Alvos de mixin que o compilador só avisa (`warning:` no `compile.log`) e que quebram ao abrir o jogo: `reports/mixins.md`, `method = {"method_XXXX"}` e `M1674` (mira a 1.21.11 e ficou sem uso).
+3. `fabric.mod.json` (ainda pede 1.21.11?), access widener e gerar o .jar (`gradle build`).
 
 ## Depois
 - Testes no jogo.
