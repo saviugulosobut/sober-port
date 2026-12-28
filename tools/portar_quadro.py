@@ -8,6 +8,8 @@ TIPOS = {
     'class_9925': 'Alca',
     'class_9960': 'Alvos',
 }
+# arquivos que so leem campos do estado de render: passam a usar dev.sober.compat.Boneco
+BONECO = ('dusk/festive/r.java', 'dusk/festive/w.java')
 ATRIBUTOS = {
     'field_63742': 'neblina',
     'field_63746': 'ceu',
@@ -27,6 +29,10 @@ for arq in pathlib.Path('src/main/java').rglob('*.java'):
     for antigo, novo in TIPOS.items():
         f = f.replace(f'import net.minecraft.{antigo};', f'import dev.sober.compat.quadro.{novo};')
         f = re.sub(rf'\b{antigo}\b', novo, f)
+
+    if arq.as_posix().endswith(BONECO):
+        f = f.replace('import net.minecraft.class_10055;', 'import dev.sober.compat.Boneco;')
+        f = re.sub(r'\bclass_10055\b', 'Boneco', f)
 
     for campo, nome in ATRIBUTOS.items():
         f = re.sub(
