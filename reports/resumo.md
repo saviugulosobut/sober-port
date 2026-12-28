@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 196 em 39 arquivos
+Erros: 188 em 38 arquivos
 
 ## Simbolos ausentes
 
@@ -56,14 +56,6 @@ Erros: 196 em 39 arquivos
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
-- 1: variable field_63390
-- 1: variable field_63389
-- 1: variable field_63387
-- 1: variable field_63388
-- 1: variable field_63386
-- 1: variable field_63385
-- 1: variable field_63384
-- 1: variable field_63420
 - 1: variable class_11897
 - 1: method method_28510()
 - 1: method method_30976()
@@ -76,7 +68,7 @@ Erros: 196 em 39 arquivos
 
 ## Mensagens
 
-- 160: cannot find symbol
+- 152: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -99,7 +91,6 @@ Erros: 196 em 39 arquivos
 - 11: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
-- 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/Username.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
