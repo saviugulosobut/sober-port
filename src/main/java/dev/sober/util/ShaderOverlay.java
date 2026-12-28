@@ -5,6 +5,8 @@ import com.mojang.blaze3d.systems.VertexSorter;
 import java.lang.invoke.MethodHandle;
 import java.lang.invoke.MethodHandles;
 import java.lang.invoke.MethodType;
+import java.util.ArrayList;
+import java.util.List;
 import net.fabricmc.loader.api.FabricLoader;
 import org.joml.Matrix4f;
 import org.joml.Matrix4fStack;
@@ -12,6 +14,7 @@ import org.joml.Matrix4fStack;
 /** Com shader pack do Iris, o desenho por cima do mundo fica para depois do shader. */
 public final class ShaderOverlay {
    private static final MethodHandle SHADER_PACK_IN_USE = irisProbe();
+   private static final List<Runnable> LATER = new ArrayList<>();
 
    private ShaderOverlay() {
    }
@@ -42,6 +45,15 @@ public final class ShaderOverlay {
       }
    }
 
+   /** Desenha agora ou, com shader pack, no fim do quadro. */
+   public static void draw(Runnable work) {
+      if (shaderPackInUse()) {
+         LATER.add(work);
+      } else {
+         work.run();
+      }
+   }
+
    public static void render(Matrix4f viewRotation, Matrix4f projection) {
       Matrix4fStack modelView = RenderSystem.getModelViewStack();
       RenderSystem.backupProjectionMatrix();
@@ -53,7 +65,9 @@ public final class ShaderOverlay {
 
       try {
          FoglessLines.flush();
+         LATER.forEach(Runnable::run);
       } finally {
+         LATER.clear();
          modelView.popMatrix();
          RenderSystem.applyModelViewMatrix();
          RenderSystem.restoreProjectionMatrix();
