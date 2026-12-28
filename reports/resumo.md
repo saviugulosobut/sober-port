@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 487 em 114 arquivos
+Erros: 461 em 111 arquivos
 
 ## Simbolos ausentes
 
@@ -15,8 +15,6 @@ Erros: 487 em 114 arquivos
 - 6: class class_10192
 - 6: method method_70778(Vec3d)
 - 6: variable field_6017
-- 6: method method_1417(TeclaInput)
-- 6: method method_1433(CliqueInput)
 - 5: class class_9922
 - 5: class class_11419
 - 5: method method_63535(Identifier)
@@ -104,17 +102,18 @@ Erros: 487 em 114 arquivos
 - 1: method comp_1627()
 - 1: variable class_7920
 - 1: method byId(int)
+- 1: method uploadImmediateVertexBuffer(ByteBuffer)
+- 1: method comp_752()
 
 ## Mensagens
 
-- 387: cannot find symbol
+- 373: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
-- 4: scissorStack has private access in DrawContext
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -129,11 +128,8 @@ Erros: 487 em 114 arquivos
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
 - 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
-- 2: incompatible types: Object[] cannot be converted to float[][]
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
 - 2: incompatible types: ModelPart cannot be converted to M1605
-- 2: ScissorStack.pop() is defined in an inaccessible class or interface
-- 2: incompatible types: Object cannot be converted to String
 - 2: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
 - 2: incompatible types: Targeting cannot be converted to PlayerEntity
 - 2: incompatible types: Standing cannot be converted to PlayerEntity
@@ -147,6 +143,7 @@ Erros: 487 em 114 arquivos
 - 2: bad operand type Object for unary operator '-'
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]over",NativeImage)
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
+- 2: no suitable constructor found for NativeImageBackedTexture(var1::toString,NativeImage)
 
 ## Arquivos
 
@@ -157,7 +154,6 @@ Erros: 487 em 114 arquivos
 - 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
-- 12: src/main/java/dev/sober/modules/AutoWalk.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
@@ -165,7 +161,6 @@ Erros: 487 em 114 arquivos
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 7: src/main/java/dusk/Plates.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
-- 7: src/main/java/dev/sober/gui/OverlayCanvas.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 6: src/main/java/dev/sober/modules/ElytraSwap.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
@@ -190,7 +185,6 @@ Erros: 487 em 114 arquivos
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dusk/cord/Gfx.java
-- 4: src/main/java/dev/sober/modules/Product.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
 - 4: src/main/java/dev/sober/gui/SettingsPane.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
@@ -204,7 +198,6 @@ Erros: 487 em 114 arquivos
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
 - 3: src/main/java/dev/sober/modules/ClickTp.java
 - 3: src/main/java/dev/sober/setting/ItemSetting.java
-- 3: src/main/java/dev/sober/gui/ScWidgets.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -218,7 +211,6 @@ Erros: 487 em 114 arquivos
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dev/sober/modules/AutoTool.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
-- 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java
@@ -251,6 +243,7 @@ Erros: 487 em 114 arquivos
 - 1: src/main/java/dev/sober/modules/ServerText.java
 - 1: src/main/java/dev/sober/modules/AutoSell.java
 - 1: src/main/java/dev/sober/modules/AutoShop.java
+- 1: src/main/java/dev/sober/modules/Product.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
 - 1: src/main/java/dev/sober/modules/NoFall.java
 - 1: src/main/java/dev/sober/modules/SusChunks.java
@@ -262,5 +255,6 @@ Erros: 487 em 114 arquivos
 - 1: src/main/java/dev/sober/gui/GlassScreen.java
 - 1: src/main/java/dev/sober/gui/Avatars.java
 - 1: src/main/java/dev/sober/gui/WorldLabel.java
+- 1: src/main/java/dev/sober/gui/ScWidgets.java
 - 1: src/main/java/dev/sober/gui/NamedPresets.java
 - 1: src/main/java/dev/sober/gui/MenuKit.java

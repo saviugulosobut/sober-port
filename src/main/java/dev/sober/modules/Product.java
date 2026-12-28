@@ -149,7 +149,7 @@ record Product(
 
    private static int levelOf(ItemEnchantmentsComponent present, String key) {
       for (Entry<RegistryEntry<Enchantment>> entry : present.getEnchantmentEntries()) {
-         String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
+         String path = ((RegistryEntry<?>)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
          if (ServerText.key(path).equals(key)) {
             return entry.getIntValue();
          }

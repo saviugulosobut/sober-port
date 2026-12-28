@@ -591,7 +591,7 @@ final class m {
       }
 
       var0.add(new float[]{D_SHOULDER[0] + 1.2F, D_SHOULDER[1] + 1.0F, D_BODY[0] + 3.0F, D_BODY[1] - 3.0F, 0.05F});
-      return var0.toArray(new float[0][]);
+      return (float[][])var0.toArray(new float[0][]);
    }
 
    private static void butterfly(int[] var0, int[] var1, boolean var2) {

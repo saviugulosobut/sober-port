@@ -74,12 +74,12 @@ public final class AutoWalk extends BusModule {
       if (event.action == 1 && this.disableOnInput.get() && event.key != -1) {
          GameOptions options = MinecraftClient.getInstance().options;
          dev.sober.compat.TeclaInput key = new dev.sober.compat.TeclaInput(event.key, event.scancode, event.mods);
-         if (options.forwardKey.method_1417(key)
-            || options.backKey.method_1417(key)
-            || options.leftKey.method_1417(key)
-            || options.rightKey.method_1417(key)
-            || options.sneakKey.method_1417(key)
-            || options.jumpKey.method_1417(key)) {
+         if (options.forwardKey.matchesKey(key.comp_4795(), key.comp_4796())
+            || options.backKey.matchesKey(key.comp_4795(), key.comp_4796())
+            || options.leftKey.matchesKey(key.comp_4795(), key.comp_4796())
+            || options.rightKey.matchesKey(key.comp_4795(), key.comp_4796())
+            || options.sneakKey.matchesKey(key.comp_4795(), key.comp_4796())
+            || options.jumpKey.matchesKey(key.comp_4795(), key.comp_4796())) {
             this.onMovementInput();
          }
       }
@@ -89,12 +89,12 @@ public final class AutoWalk extends BusModule {
       if (event.action == 1 && this.disableOnInput.get()) {
          GameOptions options = MinecraftClient.getInstance().options;
          dev.sober.compat.CliqueInput click = new dev.sober.compat.CliqueInput(0.0, 0.0, new dev.sober.compat.BotaoInput(event.button, event.mods));
-         if (options.forwardKey.method_1433(click)
-            || options.backKey.method_1433(click)
-            || options.leftKey.method_1433(click)
-            || options.rightKey.method_1433(click)
-            || options.sneakKey.method_1433(click)
-            || options.jumpKey.method_1433(click)) {
+         if (options.forwardKey.matchesMouse(click.method_74245())
+            || options.backKey.matchesMouse(click.method_74245())
+            || options.leftKey.matchesMouse(click.method_74245())
+            || options.rightKey.matchesMouse(click.method_74245())
+            || options.sneakKey.matchesMouse(click.method_74245())
+            || options.jumpKey.matchesMouse(click.method_74245())) {
             this.onMovementInput();
          }
       }

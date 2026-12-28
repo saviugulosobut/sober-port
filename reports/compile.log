@@ -1108,9 +1108,6 @@ import net.minecraft.class_11228;
                        ^
   symbol:   class class_10017
   location: class M1670
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
-      return var0.toArray(new float[0][]);
-                         ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1696.java:20: error: cannot find symbol
          i.onBlast(var1.comp_2883(), var1.comp_4594());
                        ^
@@ -1206,66 +1203,6 @@ import net.minecraft.class_11228;
                   ^
   symbol:   class class_12337
   location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
-         if (options.forwardKey.method_1417(key)
-                               ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable forwardKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:78: error: cannot find symbol
-            || options.backKey.method_1417(key)
-                              ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable backKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:79: error: cannot find symbol
-            || options.leftKey.method_1417(key)
-                              ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable leftKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:80: error: cannot find symbol
-            || options.rightKey.method_1417(key)
-                               ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable rightKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:81: error: cannot find symbol
-            || options.sneakKey.method_1417(key)
-                               ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable sneakKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:82: error: cannot find symbol
-            || options.jumpKey.method_1417(key)) {
-                              ^
-  symbol:   method method_1417(TeclaInput)
-  location: variable jumpKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:92: error: cannot find symbol
-         if (options.forwardKey.method_1433(click)
-                               ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable forwardKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:93: error: cannot find symbol
-            || options.backKey.method_1433(click)
-                              ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable backKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:94: error: cannot find symbol
-            || options.leftKey.method_1433(click)
-                              ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable leftKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:95: error: cannot find symbol
-            || options.rightKey.method_1433(click)
-                               ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable rightKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:96: error: cannot find symbol
-            || options.sneakKey.method_1433(click)
-                               ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable sneakKey of type KeyBinding
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:97: error: cannot find symbol
-            || options.jumpKey.method_1433(click)) {
-                              ^
-  symbol:   method method_1433(CliqueInput)
-  location: variable jumpKey of type KeyBinding
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:38: error: cannot find symbol
       if (!(mc.currentScreen instanceof class_11473<?> screen)) {
                                         ^
@@ -1381,20 +1318,6 @@ import net.minecraft.class_11228;
                 ^
   symbol:   method method_26216()
   location: variable state of type BlockState
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: scissorStack has private access in DrawContext
-      this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
-                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: cannot find symbol
-      this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
-                                                                                          ^
-  symbol:   method method_65185(Matriz2D)
-  location: class ScreenRect
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: scissorStack has private access in DrawContext
-      this.context.scissorStack.pop();
-                  ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
-      this.context.scissorStack.pop();
-                               ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
          ^
@@ -1510,14 +1433,6 @@ import net.minecraft.class_11228;
                                              ^
   symbol:   method method_63535(Identifier)
   location: variable ITEM of type DefaultedRegistry<Item>
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: cannot find symbol
-         String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
-                                                                          ^
-  symbol:   method getValue()
-  location: variable k of type Object
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
-         String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
-                                                                                                       ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
       return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                          ^
@@ -2131,9 +2046,6 @@ import net.minecraft.class_11228;
                                                       ^
   symbol:   variable name
   location: variable var0x of type Object
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
-         var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
-                                                                 ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/NamedPresets.java:26: error: cannot find symbol
          var1.method_25303(var8, var2, 0, 0, var6 | 0xFF000000);
              ^
@@ -2216,10 +2128,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-457 errors
+437 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798456697369.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798461707927.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -2255,9 +2167,6 @@ Execution failed for task ':compileJava'.
         (actual and formal argument lists differ in length)
       constructor NativeImageBackedTexture.NativeImageBackedTexture(int,int,boolean) is not applicable
         (actual and formal argument lists differ in length)
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: ScissorStack.pop() is defined in an inaccessible class or interface
-        this.context.scissorStack.pop();
-                                 ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:104: error: incompatible types: inference variable U has incompatible bounds
               .thenComposeAsync(
                                ^
@@ -2269,15 +2178,9 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
      private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
-        return var0.toArray(new float[0][]);
-                           ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
                             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
-           String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
-                                                                                                         ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:112: error: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
                  List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
                                                                                            ^
@@ -2296,9 +2199,6 @@ Execution failed for task ':compileJava'.
            var7.merge(var10.category, 1, Integer::sum);
                                          ^
       incompatible types: Object cannot be converted to int
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
-           var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
-                                                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
@@ -2560,66 +2460,6 @@ Execution failed for task ':compileJava'.
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:77: error: cannot find symbol
-           if (options.forwardKey.method_1417(key)
-                                 ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable forwardKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:78: error: cannot find symbol
-              || options.backKey.method_1417(key)
-                                ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable backKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:79: error: cannot find symbol
-              || options.leftKey.method_1417(key)
-                                ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable leftKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:80: error: cannot find symbol
-              || options.rightKey.method_1417(key)
-                                 ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable rightKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:81: error: cannot find symbol
-              || options.sneakKey.method_1417(key)
-                                 ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable sneakKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:82: error: cannot find symbol
-              || options.jumpKey.method_1417(key)) {
-                                ^
-    symbol:   method method_1417(TeclaInput)
-    location: variable jumpKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:92: error: cannot find symbol
-           if (options.forwardKey.method_1433(click)
-                                 ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable forwardKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:93: error: cannot find symbol
-              || options.backKey.method_1433(click)
-                                ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable backKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:94: error: cannot find symbol
-              || options.leftKey.method_1433(click)
-                                ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable leftKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:95: error: cannot find symbol
-              || options.rightKey.method_1433(click)
-                                 ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable rightKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:96: error: cannot find symbol
-              || options.sneakKey.method_1433(click)
-                                 ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable sneakKey of type KeyBinding
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AutoWalk.java:97: error: cannot find symbol
-              || options.jumpKey.method_1433(click)) {
-                                ^
-    symbol:   method method_1433(CliqueInput)
-    location: variable jumpKey of type KeyBinding
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java:63: error: cannot find symbol
         float yaw = player.method_61415(MinecraftClient.getInstance().method_61966().getTickDelta(true));
                                                                      ^
@@ -2630,11 +2470,6 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_26216()
     location: variable state of type BlockState
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: cannot find symbol
-        this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
-                                                                                            ^
-    symbol:   method method_65185(Matriz2D)
-    location: class ScreenRect
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:319: error: cannot find symbol
         AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.method_58695(
                                                                                   ^
@@ -2680,11 +2515,6 @@ Execution failed for task ':compileJava'.
                                                ^
     symbol:   method method_63535(Identifier)
     location: variable ITEM of type DefaultedRegistry<Item>
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: cannot find symbol
-           String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
-                                                                            ^
-    symbol:   method getValue()
-    location: variable k of type Object
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntitySpeed.java:33: error: cannot find symbol
         return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
                                                                            ^
@@ -4428,16 +4258,10 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
   import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
                                                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:82: error: scissorStack has private access in DrawContext
-        this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
-                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/OverlayCanvas.java:86: error: scissorStack has private access in DrawContext
-        this.context.scissorStack.pop();
-                    ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  457 errors
+  437 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)

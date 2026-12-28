@@ -6,7 +6,6 @@ import dev.sober.module.Module;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.font.TextRenderer;
 import net.minecraft.client.gui.DrawContext;
-import net.minecraft.client.gui.ScreenRect;
 import net.minecraft.util.Identifier;
 
 public final class OverlayCanvas {
@@ -79,11 +78,14 @@ public final class OverlayCanvas {
       int top = (int)Math.floor(y1);
       int right = Math.max(left, (int)Math.ceil(x2));
       int bottom = Math.max(top, (int)Math.ceil(y2));
-      this.context.scissorStack.push(new ScreenRect(left, top, right - left, bottom - top).method_65185(dev.sober.compat.Matriz2D.of(this.context)));
+      org.joml.Matrix4f m = this.context.getMatrices().peek().getPositionMatrix();
+      org.joml.Vector3f a = m.transformPosition(left, top, 0.0F, new org.joml.Vector3f());
+      org.joml.Vector3f b = m.transformPosition(right, bottom, 0.0F, new org.joml.Vector3f());
+      this.context.enableScissor(Math.round(a.x), Math.round(a.y), Math.round(b.x), Math.round(b.y));
    }
 
    public void popClipRect() {
-      this.context.scissorStack.pop();
+      this.context.disableScissor();
    }
 
    public void addRectFilled(float x1, float y1, float x2, float y2, int abgr) {

@@ -1,4 +1,4 @@
-176 erros no alvo; 914 linhas de erro no log
+174 erros no alvo; 874 linhas de erro no log
 
 
 
@@ -527,17 +527,17 @@ src/main/java/dev/sober/gui/CrispText.java:329: error: no suitable constructor f
 src/main/java/dusk/cord/ClientWidgets.java:90: error: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
      private final List<ClientWidgets.Widget> widgets = ScHudInput.soundsOnly(this.hud, this.fps, this.coords, this.cps, this.keyboard, this.creamy);
                                                                              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
-        return var0.toArray(new float[0][]);
-
-src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
-        return var0.toArray(new float[0][]);
-                           ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
 
 src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
                             ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Product.java:152: error: incompatible types: Object cannot be converted to String
-           String path = ((RegistryEntry)entry.getKey()).getKey().map(k -> k.getValue().getPath()).orElse("");
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:112: error: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
+                 List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
+
+src/main/java/dusk/light/w.java:35: error: cannot find symbol
+  final class w implements class_11659 {
+                           ^
+    symbol: class class_11659
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:14: error: cannot find symbol

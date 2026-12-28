@@ -1,0 +1,18 @@
+dev/sober/combat/ItemUtils.java:75: class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
+dev/sober/modules/ElytraSwap.java:311: class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
+dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
+dev/sober/util/glyph/GlyphCanvas.java:97: if (class_9848.method_61320(argb) >= 3 && this.reserveQuad()) {
+dev/sober/util/glyph/GlyphCanvas.java:139: if (class_9848.method_61320(argb) >= 3 && this.reserveLine()) {
+dev/sober/util/glyph/GlyphCanvas.java:205: if (class_9848.method_61320(argb) >= 3) {
+dev/sober/util/glyph/GlyphCanvas.java:243: if (class_9848.method_61320(argb) >= 3) {
+dev/sober/util/glyph/GlyphCanvas.java:264: if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
+dev/sober/util/glyph/GlyphCanvas.java:305: int color = faded ? class_9848.method_75601(this.quadColor[i], opacity) : this.quadColor[i];
+dev/sober/util/glyph/GlyphCanvas.java:320: int color = faded ? class_9848.method_75601(this.lineColor[ix], opacity) : this.lineColor[ix];
+dev/sober/util/glyph/GlyphTint.java:24: this.primary = class_9848.method_61334(manual ? manualMain : accent);
+dev/sober/util/glyph/GlyphTint.java:27: this.secondary = class_9848.method_61334(manualSecond);
+dev/sober/util/glyph/GlyphTint.java:41: int r = class_9848.method_61327(rgb);
+dev/sober/util/glyph/GlyphTint.java:42: int g = class_9848.method_61329(rgb);
+dev/sober/util/glyph/GlyphTint.java:43: int b = class_9848.method_61331(rgb);
+dev/sober/util/glyph/GlyphTint.java:105: return class_9848.method_61319(Math.max(0.0F, Math.min(1.0F, k)), from, to);
+dev/sober/util/glyph/GlyphTint.java:109: return mix(class_9848.method_61334(rgb), -1, amount);
+dusk/air/Format.java:50: if (VertexFormatElement.byId(var3) == null) {

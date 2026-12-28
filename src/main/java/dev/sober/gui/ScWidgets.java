@@ -523,7 +523,7 @@ public final class ScWidgets {
       if (var0.sort.get() == ScModuleList.Sort.Alphabetical) {
          var2.sort(Comparator.comparing(var0x -> var0x.name.toLowerCase(Locale.ROOT)));
       } else {
-         var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
+         var2.sort(Comparator.comparingDouble(var1x -> -rowWidth((dev.sober.module.Module)var1x, var7)));
       }
 
       return var2;
