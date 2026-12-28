@@ -5,42 +5,32 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 ## Como funciona
 - `src/main/java` e `src/main/resources`: código (nomes Yarn 1.21.1) e recursos originais do .jar.
 - Push em `src/`, `tools/` ou no workflow compila no GitHub Actions.
-- Relatórios em `reports/` (`tipos.txt`: erros com a linha de código). `alvo.txt` com 0 erros não vale se `resumo.md` mostrar erro de sintaxe.
+- Relatórios em `reports/` (`compile.log` tem a lista completa). `alvo.txt` com 0 erros não vale se `resumo.md` mostrar erro de sintaxe.
 - Os scripts `tools/portar_*.py` já foram aplicados e rodam de novo a cada build.
 - Antes de editar o workflow, ler a versão atual do `main` (duas sessões já se atropelaram).
 
 ## Feito (compila; nada foi testado no jogo)
-- Matriz 2D, teclado e mouse (`dev/sober/compat`)
-- `Render3D`, eventos de desenho no mundo e HUD
-- `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`, shaders `sdf_shape` e `liquid_glass`
-- Camada de GPU e `tools/portar_gpu.py`
-- `portar_api.py`, `portar_java.py` e `portar_lote.py`: trocas mecânicas
-- Clima (`dusk/air` g, t, u) com `dev/sober/compat/quadro` e `M1788`
-- `ToyRenderer`, `ToyHook`, movimento do jogador (`compat/Teclas`)
-- Chapéu (`festive` x, r, w, Bounds) e asas (`feather` d, e, w) com `compat/Boneco`
-- Atalhos, recorte do `OverlayCanvas`, cores (`compat/Cor`), `Equipment`
+- Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
+- `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`, shaders `sdf_shape` e `liquid_glass`, camada de GPU
+- Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
+- `portar_lote.py`, `portar_lote2.py`, `portar_lote3.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts
 
-Erros: 433 em 108 arquivos.
+Erros do javac: 257 (eram 433 antes destes lotes).
 
 ## Próximo passo
-1. `Dialogs` (40 erros; recriar, não remover), `dusk/light` (w, s), `ShaderOverlay`.
-2. `Username` (inclui o único erro de tipo genérico em `tipos.txt`), `DropdownScreen`, `Fonts`.
-3. Renderers restantes: `dusk/wearhooks` (M1790, Steps), `VisualTrio`.
+1. Sobras fáceis: imports `class_11719.Identifier` (Fonts, Plates, RegionMap) e `class_304.class_11900` (ClickGuiKey), `Tessellator.method_60827` = `begin` (Gfx), `PlayerSkinDrawer.method_44443` = `draw`.
+2. `Dialogs` (recriar, não remover), `dusk/light` (w, s), `ShaderOverlay`, gizmos (`GlyphCanvas`, `FoglessLines`).
+3. `gameRenderer.method_70778` (mundo para tela) precisa de uma classe compat.
+4. Lanças (`SpearSwapModule`): não existem na 1.21.1, decidir com o dono.
 
 ## Depois
-- `SdfText`, texto no `DrawContext`.
-- Recursos inexistentes na 1.21.1 (lança, diálogos): recriar, não remover.
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
-- O javac não valida alvos de mixin: `M1788`, `ToyHook`, `SneakPlayerMixin` (o de veículo usa `require = 0`), `tick` dos mixins de `KeyboardInput`.
+- O javac não valida alvos de mixin: `M1788`, `ToyHook`, `SneakPlayerMixin`, mixins de `KeyboardInput` e de barco (agora em `BoatEntity`).
+- Lote 2: opções de camelo husk, náutilo e happy ghast viraram condição fixa (essas entidades não existem na 1.21.1); `method_71048` virou `context.draw()` (suposição); elytra sem a checagem de blocos que deixam planar.
 - `ElytraSwap` olha o movimento atual, não o último enviado. `Teclas.aplicar` ignora "correr".
-- Chapéu: encaixe com capacete, cabeça de mob e outros itens (caixas fixas).
-- Asas: textura das penas (mipmaps e filtro), brilho, raiz com capa e peitoral.
-- Bonecos: prévia no menu e brilho do palco.
-- Clima: posição no frame, profundidade do próprio alvo, modo Fabulous, cores e sol.
+- Chapéu, asas, bonecos e clima: posição, textura, brilho e cores.
 - `AFTER_ENTITIES` no lugar de `BEFORE_TRANSLUCENT`; `VIEW_OFFSET_Z_LAYERING` no `Render3D`.
-- Menu: ordem de desenho, filtro das texturas, shader das formas; o `Backdrop` pode borrar o HUD.
-- Recorte do `OverlayCanvas` com escala da tela.
-- Log "Sober: falha no shader": GLSL só compila no jogo.
-- `Sistema.setShaderFog` mantém a neblina trocada; o cache de pipelines não é limpo no F3+T.
+- Menu: ordem de desenho, filtro das texturas, `Backdrop`, recorte do `OverlayCanvas`.
+- Log "Sober: falha no shader"; `Sistema.setShaderFog` mantém a neblina; cache de pipelines no F3+T.
