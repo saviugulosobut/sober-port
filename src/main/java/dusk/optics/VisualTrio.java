@@ -20,24 +20,22 @@ import java.util.Properties;
 import java.util.Map.Entry;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.loader.api.FabricLoader;
-import net.minecraft.class_10725;
-import net.minecraft.class_10889;
 import net.minecraft.block.Block;
 import net.minecraft.block.BlockState;
 import net.minecraft.block.Blocks;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.render.model.BakedModel;
 import net.minecraft.client.render.model.BakedQuad;
+import net.minecraft.client.render.model.json.ModelOverrideList;
+import net.minecraft.client.render.model.json.ModelTransformation;
+import net.minecraft.client.texture.MissingSprite;
 import net.minecraft.client.texture.Sprite;
 import net.minecraft.client.texture.SpriteAtlasTexture;
-import net.minecraft.client.util.math.Vector2f;
 import net.minecraft.item.ItemStack;
 import net.minecraft.item.Items;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.math.Direction;
 import net.minecraft.util.math.random.Random;
-import org.joml.Vector3f;
-import org.joml.Vector3fc;
 
 public final class VisualTrio implements ClientModInitializer {
    static final Map<String, IntSetting> sliders = new LinkedHashMap<>();
@@ -80,11 +78,11 @@ public final class VisualTrio implements ClientModInitializer {
          }
       }
 
-      for (Entry var3 : sliders.entrySet()) {
+      for (Entry<String, IntSetting> var3 : sliders.entrySet()) {
          if (var1.containsKey(var3.getKey())) {
             try {
-               IntSetting var4 = (IntSetting)var3.getValue();
-               var4.set(Math.clamp((long)Integer.parseInt(var1.getProperty((String)var3.getKey())), var4.min, var4.max));
+               IntSetting var4 = var3.getValue();
+               var4.set(Math.clamp((long)Integer.parseInt(var1.getProperty(var3.getKey())), var4.min, var4.max));
             } catch (NumberFormatException var6) {
             }
          }
@@ -165,7 +163,7 @@ public final class VisualTrio implements ClientModInitializer {
       VisualTrio.Shape var2 = shape;
       if (var2 != null && var0 != null) {
          Block var3 = var1.getBlock();
-         return (BakedModel)(var3 != Blocks.FIRE && var3 != Blocks.SOUL_FIRE ? var0 : new VisualTrio.Flame(var0, var2));
+         return var3 != Blocks.FIRE && var3 != Blocks.SOUL_FIRE ? var0 : new VisualTrio.Flame(var0, var2);
       } else {
          return var0;
       }
@@ -176,24 +174,52 @@ public final class VisualTrio implements ClientModInitializer {
       return var0 == null ? -1 : var0.argb | 0xFF000000;
    }
 
-   static long map(long var0, Sprite var2, Sprite var3) {
-      float var4 = (Vector2f.method_76641(var0) - var2.getMinU()) / (var2.getMaxU() - var2.getMinU());
-      float var5 = (Vector2f.method_76642(var0) - var2.getMinV()) / (var2.getMaxV() - var2.getMinV());
-      return Vector2f.method_76640(var3.getFrameU(var4), var3.getFrameV(var5));
-   }
-
    record Flame(BakedModel base, VisualTrio.Shape shape) implements BakedModel {
-      public Sprite method_68511() {
-         return this.base.method_68511();
+      @Override
+      public List<BakedQuad> getQuads(BlockState state, Direction face, Random random) {
+         List<BakedQuad> quads = this.base.getQuads(state, face, random);
+         List<BakedQuad> shaped = new ArrayList<>(quads.size());
+
+         for (BakedQuad quad : quads) {
+            shaped.add(this.shape.quad(quad));
+         }
+
+         return shaped;
       }
 
-      public void method_68513(Random var1, List<class_10889> var2) {
-         int var3 = var2.size();
-         this.base.method_68513(var1, var2);
+      @Override
+      public boolean useAmbientOcclusion() {
+         return this.base.useAmbientOcclusion();
+      }
 
-         for (int var4 = var3; var4 < var2.size(); var4++) {
-            var2.set(var4, new VisualTrio.Part((class_10889)var2.get(var4), this.shape));
-         }
+      @Override
+      public boolean hasDepth() {
+         return this.base.hasDepth();
+      }
+
+      @Override
+      public boolean isSideLit() {
+         return this.base.isSideLit();
+      }
+
+      @Override
+      public boolean isBuiltin() {
+         return this.base.isBuiltin();
+      }
+
+      @Override
+      public Sprite getParticleSprite() {
+         return this.base.getParticleSprite();
+      }
+
+      @Override
+      public ModelTransformation getTransformation() {
+         return this.base.getTransformation();
+      }
+
+      @Override
+      public ModelOverrideList getOverrides() {
+         return this.base.getOverrides();
       }
    }
 
@@ -240,75 +266,42 @@ public final class VisualTrio implements ClientModInitializer {
       }
    }
 
-   record Part(class_10889 base, VisualTrio.Shape shape) implements class_10889 {
-      public Sprite comp_3752() {
-         return this.base.comp_3752();
-      }
-
-      public boolean comp_3751() {
-         return this.base.comp_3751();
-      }
-
-      public List<BakedQuad> method_68509(Direction var1) {
-         List var2 = this.base.method_68509(var1);
-         if (var2.isEmpty()) {
-            return var2;
-         } else {
-            ArrayList var3 = new ArrayList(var2.size());
-
-            for (BakedQuad var5 : (Iterable<BakedQuad>)(Iterable)var2) {
-               var3.add(this.shape.quad(var5));
-            }
-
-            return var3;
-         }
-      }
-   }
-
    record Shape(float width, float height, float lift, int argb) {
-      Vector3fc point(Vector3fc var1) {
-         return new Vector3f(0.5F + (var1.x() - 0.5F) * this.width, var1.y() * this.height + this.lift, 0.5F + (var1.z() - 0.5F) * this.width);
-      }
+      // vertice da 1.21.1: 8 ints (x, y, z, cor, u, v, luz, normal)
+      private static final int PASSO = 8;
 
-      BakedQuad quad(BakedQuad var1) {
-         Sprite var2 = var1.comp_3724();
+      BakedQuad quad(BakedQuad original) {
+         int[] dados = original.getVertexData().clone();
+         Sprite antigo = original.getSprite();
+         Sprite novo = antigo;
+         int cor = original.getColorIndex();
          if (this.argb >>> 24 > 0) {
-            SpriteAtlasTexture var3 = MinecraftClient.getInstance().method_72703().method_73025(class_10725.field_56382);
-            Sprite var4 = var3.getSprite(var2.getContents().getId().toString().endsWith("_1") ? VisualTrio.Sprites.B : VisualTrio.Sprites.A);
-            if (var4 != var3.method_73023()) {
-               return new BakedQuad(
-                  this.point(var1.comp_5238()),
-                  this.point(var1.comp_5239()),
-                  this.point(var1.comp_5240()),
-                  this.point(var1.comp_5241()),
-                  VisualTrio.map(var1.comp_5242(), var2, var4),
-                  VisualTrio.map(var1.comp_5243(), var2, var4),
-                  VisualTrio.map(var1.comp_5244(), var2, var4),
-                  VisualTrio.map(var1.comp_5245(), var2, var4),
-                  0,
-                  var1.comp_3723(),
-                  var4,
-                  var1.comp_3725(),
-                  var1.comp_3726()
-               );
+            SpriteAtlasTexture atlas = MinecraftClient.getInstance()
+               .getBakedModelManager()
+               .getAtlas(SpriteAtlasTexture.BLOCK_ATLAS_TEXTURE);
+            Sprite brasa = atlas.getSprite(antigo.getContents().getId().toString().endsWith("_1") ? VisualTrio.Sprites.B : VisualTrio.Sprites.A);
+            if (brasa != atlas.getSprite(MissingSprite.getMissingSpriteId())) {
+               novo = brasa;
+               cor = 0;
             }
          }
 
-         return new BakedQuad(
-            this.point(var1.comp_5238()),
-            this.point(var1.comp_5239()),
-            this.point(var1.comp_5240()),
-            this.point(var1.comp_5241()),
-            var1.comp_5242(),
-            var1.comp_5243(),
-            var1.comp_5244(),
-            var1.comp_5245(),
-            var1.comp_3722(),
-            var1.comp_3723(),
-            var1.comp_3724(),
-            var1.comp_3725(),
-            var1.comp_3726()
-         );
+         for (int i = 0; i + PASSO <= dados.length; i += PASSO) {
+            float x = Float.intBitsToFloat(dados[i]);
+            float y = Float.intBitsToFloat(dados[i + 1]);
+            float z = Float.intBitsToFloat(dados[i + 2]);
+            dados[i] = Float.floatToRawIntBits(0.5F + (x - 0.5F) * this.width);
+            dados[i + 1] = Float.floatToRawIntBits(y * this.height + this.lift);
+            dados[i + 2] = Float.floatToRawIntBits(0.5F + (z - 0.5F) * this.width);
+            if (novo != antigo) {
+               float u = (Float.intBitsToFloat(dados[i + 4]) - antigo.getMinU()) / (antigo.getMaxU() - antigo.getMinU());
+               float v = (Float.intBitsToFloat(dados[i + 5]) - antigo.getMinV()) / (antigo.getMaxV() - antigo.getMinV());
+               dados[i + 4] = Float.floatToRawIntBits(novo.getFrameU(u));
+               dados[i + 5] = Float.floatToRawIntBits(novo.getFrameV(v));
+            }
+         }
+
+         return new BakedQuad(dados, cor, original.getFace(), novo, original.hasShade());
       }
    }
 
