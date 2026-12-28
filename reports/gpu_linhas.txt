@@ -13,11 +13,11 @@
 62 RenderSystem.enableDepthTest();
 63 RenderSystem.disableBlend();
 == dev/sober/util/ShaderOverlay.java
-46 Matrix4fStack modelView = RenderSystem.getModelViewStack();
-47 RenderSystem.backupProjectionMatrix();
-48 RenderSystem.setProjectionMatrix(projection, VertexSorter.BY_DISTANCE);
-52 RenderSystem.applyModelViewMatrix();
-59 RenderSystem.restoreProjectionMatrix();
+58 Matrix4fStack modelView = RenderSystem.getModelViewStack();
+59 RenderSystem.backupProjectionMatrix();
+60 RenderSystem.setProjectionMatrix(projection, VertexSorter.BY_DISTANCE);
+64 RenderSystem.applyModelViewMatrix();
+73 RenderSystem.restoreProjectionMatrix();
 == dusk/Panorama.java
 32 static GpuBuffer mesh;
 33 static GpuBuffer quad;

@@ -1,22 +1,18 @@
 package dev.sober.util.glyph;
 
 import java.util.Arrays;
-import net.minecraft.class_12175;
-import net.minecraft.class_12177;
-import net.minecraft.class_12178;
-import net.minecraft.class_12180;
 import net.minecraft.client.render.Camera;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
 import org.joml.Vector3fc;
 
-public final class GlyphCanvas implements class_12175 {
+public final class GlyphCanvas {
    public static final int MAX_QUADS = 12000;
    private static final int MAX_LINES = 4000;
    private static final int MIN_ALPHA = 3;
    private static final int VERTEX_BITS = 9;
    private static final double RIBBON_NEAR = 0.05;
-   private final Vec3d[] vertices = new Vec3d[512];
+   private static final net.minecraft.client.util.BufferAllocator ALOCADOR = new net.minecraft.client.util.BufferAllocator(65536);
    private double[] quadPos = new double[3072];
    private int[] quadColor = new int[256];
    private int quads;
@@ -60,10 +56,14 @@ public final class GlyphCanvas implements class_12175 {
 
    public void submit(boolean onTop) {
       if (this.quads != 0 || this.lines != 0) {
-         class_12178 properties = class_12180.method_75553(this);
-         if (onTop) {
-            properties.method_75533();
+         double pixel = dev.sober.util.FoglessLines.pixelScale(net.minecraft.client.MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(false));
+         double[] l = this.linePos;
+         for (int i = 0; i < this.lines; i++) {
+            int p = i * 6;
+            this.ribbon(l[p], l[p + 1], l[p + 2], l[p + 3], l[p + 4], l[p + 5], this.lineColor[i], this.lineWidth[i], pixel);
          }
+         this.lines = 0;
+         dev.sober.util.ShaderOverlay.draw(() -> this.desenhar(onTop));
       }
    }
 
@@ -295,46 +295,39 @@ public final class GlyphCanvas implements class_12175 {
       this.band(x, y, z, inner, outer, 0.0F, (float) (Math.PI * 2), segments, argb);
    }
 
-   public void method_75531(class_12177 consumer, float opacity) {
-      boolean faded = opacity < 1.0F;
+   private void desenhar(boolean onTop) {
+      if (this.quads == 0) {
+         return;
+      }
+      net.minecraft.client.render.BufferBuilder b = new net.minecraft.client.render.BufferBuilder(
+         ALOCADOR, net.minecraft.client.render.VertexFormat.DrawMode.QUADS, net.minecraft.client.render.VertexFormats.POSITION_COLOR);
+      Vec3d cam = net.minecraft.client.MinecraftClient.getInstance().gameRenderer.getCamera().getPos();
       double[] q = this.quadPos;
-      int i = 0;
-
-      for (int p = 0; i < this.quads; p += 12) {
-         int color = faded ? dev.sober.compat.Cor.opacidade(this.quadColor[i], opacity) : this.quadColor[i];
-         consumer.method_75474(
-            this.vertex(q[p], q[p + 1], q[p + 2]),
-            this.vertex(q[p + 3], q[p + 4], q[p + 5]),
-            this.vertex(q[p + 6], q[p + 7], q[p + 8]),
-            this.vertex(q[p + 9], q[p + 10], q[p + 11]),
-            color
-         );
-         i++;
+      for (int i = 0; i < this.quads; i++) {
+         for (int v = 0; v < 4; v++) {
+            int p = i * 12 + v * 3;
+            b.vertex((float)(q[p] - cam.x), (float)(q[p + 1] - cam.y), (float)(q[p + 2] - cam.z)).color(this.quadColor[i]);
+         }
       }
-
-      double[] l = this.linePos;
-      int ix = 0;
-
-      for (int p = 0; ix < this.lines; p += 6) {
-         int color = faded ? dev.sober.compat.Cor.opacidade(this.lineColor[ix], opacity) : this.lineColor[ix];
-         consumer.method_75473(this.vertex(l[p], l[p + 1], l[p + 2]), this.vertex(l[p + 3], l[p + 4], l[p + 5]), color, this.lineWidth[ix]);
-         ix++;
+      net.minecraft.client.render.BuiltBuffer pronto = b.endNullable();
+      if (pronto == null) {
+         return;
       }
-   }
-
-   private Vec3d vertex(double x, double y, double z) {
-      long hash = Double.doubleToRawLongBits(x) * -7046029254386353131L
-         ^ Double.doubleToRawLongBits(y) * -4417276706812531889L
-         ^ Double.doubleToRawLongBits(z) * 1609587929392839161L;
-      int slot = (int)(hash >>> 55);
-      Vec3d cached = this.vertices[slot];
-      if (cached != null && cached.x == x && cached.y == y && cached.z == z) {
-         return cached;
+      com.mojang.blaze3d.systems.RenderSystem.enableBlend();
+      com.mojang.blaze3d.systems.RenderSystem.defaultBlendFunc();
+      com.mojang.blaze3d.systems.RenderSystem.disableCull();
+      com.mojang.blaze3d.systems.RenderSystem.depthMask(false);
+      if (onTop) {
+         com.mojang.blaze3d.systems.RenderSystem.disableDepthTest();
       } else {
-         Vec3d made = new Vec3d(x, y, z);
-         this.vertices[slot] = made;
-         return made;
+         com.mojang.blaze3d.systems.RenderSystem.enableDepthTest();
       }
+      com.mojang.blaze3d.systems.RenderSystem.setShader(net.minecraft.client.render.GameRenderer::getPositionColorProgram);
+      net.minecraft.client.render.BufferRenderer.drawWithGlobalProgram(pronto);
+      com.mojang.blaze3d.systems.RenderSystem.enableDepthTest();
+      com.mojang.blaze3d.systems.RenderSystem.depthMask(true);
+      com.mojang.blaze3d.systems.RenderSystem.enableCull();
+      com.mojang.blaze3d.systems.RenderSystem.disableBlend();
    }
 
    private boolean reserveQuad() {

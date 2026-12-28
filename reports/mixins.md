@@ -23,7 +23,7 @@
 - src/main/java/dev/sober/mixin/feature/EntityControlMobMixin.java: method_66672
 - src/main/java/dev/sober/mixin/feature/JesusCollisionMixin.java: method_62878
 
-## Outros (36 arquivos)
+## Outros (35 arquivos)
 
 - src/main/java/dusk/LiveGlint.java: class_11245, class_11540, method_70946, method_72121, method_72239
 - src/main/java/dusk/StreamGlass.java: method_75294
@@ -44,7 +44,6 @@
 - src/main/java/dusk/light/w.java: class_10017, class_10018, class_10444, class_10445, class_11515, class_11659, class_11660, class_11680, class_11683, class_11785, class_11791, class_11792, class_11947, class_12075, method_73478, method_73479, method_73480, method_73481, method_73482, method_73483, method_73484, method_73485, method_73486, method_73488, method_73490, method_73494, method_73529, method_74315
 - src/main/java/dev/sober/modules/AutoWalk.java: method_74245
 - src/main/java/dev/sober/util/SeedGeodes.java: method_61630, method_61816, method_61817, method_61983, method_64310, method_64311, method_64312, method_64313, method_65370, method_65582, method_66433, method_66475, method_66480, method_72095, method_75301, method_75823, method_76622
-- src/main/java/dev/sober/util/glyph/GlyphCanvas.java: class_12175, class_12177, class_12178, class_12180, method_75473, method_75474, method_75531, method_75533, method_75553
 - src/main/java/dev/sober/gui/BlockPickerScreen.java: method_74226, method_74227, method_74245
 - src/main/java/dev/sober/gui/ConfigPanel.java: method_74226
 - src/main/java/dev/sober/gui/CrispText.java: method_75293, method_75484

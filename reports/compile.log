@@ -344,35 +344,6 @@ final class w implements class_11659 {
                             ^
   symbol:   class class_11947
   location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
-import net.minecraft.class_12175;
-                    ^
-  symbol:   class class_12175
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:5: error: cannot find symbol
-import net.minecraft.class_12177;
-                    ^
-  symbol:   class class_12177
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:6: error: cannot find symbol
-import net.minecraft.class_12178;
-                    ^
-  symbol:   class class_12178
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:7: error: cannot find symbol
-import net.minecraft.class_12180;
-                    ^
-  symbol:   class class_12180
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
-public final class GlyphCanvas implements class_12175 {
-                                          ^
-  symbol: class class_12175
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:298: error: cannot find symbol
-   public void method_75531(class_12177 consumer, float opacity) {
-                            ^
-  symbol:   class class_12177
-  location: class GlyphCanvas
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
 @Mixin({class_12247.class})
         ^
@@ -434,24 +405,14 @@ public final class GlyphCanvas implements class_12175 {
                   ^
   symbol:   class class_12337
   location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
-         class_12178 properties = class_12180.method_75553(this);
-         ^
-  symbol:   class class_12178
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
-         class_12178 properties = class_12180.method_75553(this);
-                                  ^
-  symbol:   variable class_12180
-  location: class GlyphCanvas
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-92 errors
+84 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486646583.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486696672.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -463,10 +424,6 @@ Execution failed for task ':compileJava'.
   final class w implements class_11659 {
                            ^
     symbol: class class_11659
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
-  public final class GlyphCanvas implements class_12175 {
-                                            ^
-    symbol: class class_12175
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
   @Mixin({class_12247.class})
           ^
@@ -831,31 +788,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_11947
     location: class w
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
-  import net.minecraft.class_12175;
-                      ^
-    symbol:   class class_12175
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:5: error: cannot find symbol
-  import net.minecraft.class_12177;
-                      ^
-    symbol:   class class_12177
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:6: error: cannot find symbol
-  import net.minecraft.class_12178;
-                      ^
-    symbol:   class class_12178
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:7: error: cannot find symbol
-  import net.minecraft.class_12180;
-                      ^
-    symbol:   class class_12180
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:298: error: cannot find symbol
-     public void method_75531(class_12177 consumer, float opacity) {
-                              ^
-    symbol:   class class_12177
-    location: class GlyphCanvas
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -891,21 +823,11 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_12337
     location: class q
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
-           class_12178 properties = class_12180.method_75553(this);
-           ^
-    symbol:   class class_12178
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
-           class_12178 properties = class_12180.method_75553(this);
-                                    ^
-    symbol:   variable class_12180
-    location: class GlyphCanvas
-  92 errors
+  84 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 15s
+BUILD FAILED in 21s
 1 actionable task: 1 executed
