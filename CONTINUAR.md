@@ -15,13 +15,13 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Camada de GPU e `tools/portar_gpu.py`
 - `portar_api.py` e `portar_java.py`: trocas mecânicas
 - Clima (`dusk/air` g, t, u) com `dev/sober/compat/quadro` e `M1788`
-- `ToyRenderer` e `ToyHook` (modelo para os outros renderers)
-- Movimento do jogador: `dev/sober/compat/Teclas` no lugar do `PlayerInput`, `tools/portar_teclas.py`
+- `ToyRenderer`, `ToyHook`, movimento do jogador (`compat/Teclas`)
+- Chapéu (`festive` x, r, w, Bounds) e asas (`feather` d, e, w) com `compat/Boneco`
 
-Erros: 591 em 125 arquivos.
+Erros: 526 em 115 arquivos.
 
 ## Próximo passo
-1. Renderers sem estado de render (`class_10055`, `class_11659`, `class_10017`): `dusk/feather`, `dusk/festive`, `dusk/wearhooks`, `dusk/light`, `ShaderOverlay`, `VisualTrio`.
+1. Renderers restantes: `dusk/wearhooks` (M1790, Steps), `dusk/feather` (t, m), `dusk/light`, `ShaderOverlay`, `VisualTrio`.
 2. Equippable (`class_10192`, `field_54196`), `class_9848` (`ColorHelper.Argb`), atalhos (`method_1417`, `method_1433`).
 3. `VertexFormatElement.byId` em `dusk/air/Format.java`; vértices em `dusk/cord/Gfx.java`.
 
@@ -31,10 +31,11 @@ Erros: 591 em 125 arquivos.
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
-- O javac não valida alvos de mixin: `M1788`, `ToyHook`, `SneakPlayerMixin` (o de veículo usa `require = 0` e falha em silêncio), `tick` dos mixins de `KeyboardInput`.
-- `ElytraSwap` olha o movimento atual, não o último enviado ao servidor.
-- `Teclas.aplicar` ignora "correr" e recalcula o movimento só se a direção mudar.
-- Bonecos: prévia no menu (posição, recorte, iluminação) e brilho do palco.
+- O javac não valida alvos de mixin: `M1788`, `ToyHook`, `SneakPlayerMixin` (o de veículo usa `require = 0`), `tick` dos mixins de `KeyboardInput`.
+- `ElytraSwap` olha o movimento atual, não o último enviado. `Teclas.aplicar` ignora "correr".
+- Chapéu: encaixe com capacete, cabeça de mob e outros itens (caixas fixas).
+- Asas: textura das penas (mipmaps e filtro), brilho, raiz com capa e peitoral.
+- Bonecos: prévia no menu e brilho do palco.
 - Clima: posição no frame, profundidade do próprio alvo, modo Fabulous, cores e sol.
 - `AFTER_ENTITIES` no lugar de `BEFORE_TRANSLUCENT`; `VIEW_OFFSET_Z_LAYERING` no `Render3D`.
 - Menu: ordem de desenho, filtro das texturas, shader das formas; o `Backdrop` pode borrar o HUD.
