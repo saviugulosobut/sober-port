@@ -2,18 +2,13 @@ package dev.sober.combat;
 
 import dev.sober.setting.BoolSetting;
 import java.util.function.Predicate;
-import net.minecraft.enchantment.Enchantment;
+import net.minecraft.component.DataComponentTypes;
+import net.minecraft.component.type.LoreComponent;
 import net.minecraft.enchantment.Enchantments;
-import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
-import net.minecraft.item.Items;
-import net.minecraft.registry.RegistryKey;
 import net.minecraft.registry.tag.ItemTags;
 
 public final class SpearSwapModule extends SoberModule {
-   private static final Item[] SPEARS = new Item[]{
-      Items.field_63390, Items.field_63389, Items.field_63387, Items.field_63388, Items.field_63386, Items.field_63385, Items.field_63384
-   };
    private final BoolSetting lunge;
    private final BoolSetting sharpness;
    private final BoolSetting onlySword;
@@ -47,19 +42,20 @@ public final class SpearSwapModule extends SoberModule {
       this.restoring = false;
    }
 
-   private boolean holdingSpear() {
-      for (Item item : SPEARS) {
-         if (mc.player.getMainHandStack().isOf(item)) {
-            return true;
-         }
-      }
+   // Na 1.21.1 o ViaBackwards mostra a lança como espada chamada "1.21.11 ... Spear"
+   private static boolean isSpear(ItemStack stack) {
+      return stack.isIn(ItemTags.SWORDS) && stack.getName().getString().contains("Spear");
+   }
 
-      return false;
+   // Encantamento que a 1.21.1 não conhece vem escrito na descrição do item
+   private static boolean hasLunge(ItemStack stack) {
+      LoreComponent lore = stack.get(DataComponentTypes.LORE);
+      return lore != null && lore.lines().stream().anyMatch(line -> line.getString().contains("Lunge"));
    }
 
    @Override
    public void attack(Action event) {
-      if (mc.player != null && !this.holdingSpear()) {
+      if (mc.player != null && !isSpear(mc.player.getMainHandStack())) {
          ItemStack hand = mc.player.getMainHandStack();
          boolean sword = hand.isIn(ItemTags.SWORDS);
          boolean axe = hand.isIn(ItemTags.AXES);
@@ -75,36 +71,21 @@ public final class SpearSwapModule extends SoberModule {
             this.previousSlot = mc.player.getInventory().selectedSlot;
          }
 
-         boolean selected = this.lunge.get() && this.selectEnchanted(Enchantments.field_63420);
+         boolean selected = this.lunge.get() && this.selectSpear(SpearSwapModule::hasLunge);
          if (!selected && this.sharpness.get()) {
-            selected = this.selectEnchanted(Enchantments.SHARPNESS);
+            selected = this.selectSpear(stack -> ItemUtils.hasEnchantment(stack, Enchantments.SHARPNESS));
          }
 
          if (!selected) {
-            for (Item item : SPEARS) {
-               if (InventoryUtils.selectHotbarItem(item)) {
-                  break;
-               }
-            }
+            this.selectSpear(stack -> true);
          }
 
          this.restoring = true;
       }
    }
 
-   private boolean selectEnchanted(RegistryKey<Enchantment> enchantment) {
-      return InventoryUtils.selectStack(new Object[]{(Predicate<ItemStack>)stack -> {
-         boolean spear = false;
-
-         for (Item item : SPEARS) {
-            if (stack.isOf(item)) {
-               spear = true;
-               break;
-            }
-         }
-
-         return spear && ItemUtils.hasEnchantment(stack, enchantment);
-      }, 0L});
+   private boolean selectSpear(Predicate<ItemStack> extra) {
+      return InventoryUtils.selectStack(new Object[]{(Predicate<ItemStack>)stack -> isSpear(stack) && extra.test(stack), 0L});
    }
 
    @Override
