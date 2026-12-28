@@ -1,24 +1,21 @@
 package dusk.mix;
 
+import com.mojang.blaze3d.systems.RenderSystem;
 import dusk.Dusk;
 import dusk.gifts.Prizes;
-import net.minecraft.class_12247;
 import net.minecraft.util.Identifier;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.ModifyArg;
+import org.spongepowered.asm.mixin.injection.ModifyVariable;
 
-@Mixin({class_12247.class})
+@Mixin({RenderSystem.class})
 abstract class FinishTexture {
-   @ModifyArg(
-      method = {"method_75926"},
-      at = @At(
-         value = "INVOKE",
-         target = "Lnet/minecraft/class_1060;method_4619(Lnet/minecraft/class_2960;)Lnet/minecraft/class_1044;"
-      ),
-      index = 0
+   @ModifyVariable(
+      method = {"setShaderTexture(ILnet/minecraft/util/Identifier;)V"},
+      at = @At("HEAD"),
+      argsOnly = true
    )
-   private Identifier glint(Identifier var1) {
-      return Prizes.apply(Dusk.glintTexture(var1), var1);
+   private static Identifier glint(Identifier var0) {
+      return Prizes.apply(Dusk.glintTexture(var0), var0);
    }
 }
