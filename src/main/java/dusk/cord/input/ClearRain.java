@@ -1,29 +1,32 @@
 package dusk.cord.input;
 
 import dusk.cord.ClearView;
-import net.minecraft.class_12077;
-import net.minecraft.class_9976;
-import net.minecraft.client.render.VertexConsumerProvider;
-import net.minecraft.util.math.Vec3d;
+import net.minecraft.client.render.WorldRenderer;
+import net.minecraft.util.math.BlockPos;
+import net.minecraft.world.biome.Biome;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
+import org.spongepowered.asm.mixin.injection.Redirect;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 
-@Mixin({class_9976.class})
+@Mixin({WorldRenderer.class})
 abstract class ClearRain {
-   @Inject(
-      method = {"method_62320"},
-      at = {@At("HEAD")}
+   /** So a chuva some; a neve continua. */
+   @Redirect(
+      method = {"renderWeather"},
+      at = @At(
+         value = "INVOKE",
+         target = "Lnet/minecraft/world/biome/Biome;getPrecipitation(Lnet/minecraft/util/math/BlockPos;)Lnet/minecraft/world/biome/Biome$Precipitation;"
+      )
    )
-   private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
-      if (ClearView.rain()) {
-         state.field_63101.clear();
-      }
+   private Biome.Precipitation soberRain(Biome biome, BlockPos pos) {
+      Biome.Precipitation kind = biome.getPrecipitation(pos);
+      return ClearView.rain() && kind == Biome.Precipitation.RAIN ? Biome.Precipitation.NONE : kind;
    }
 
    @Inject(
-      method = {"method_62319"},
+      method = {"tickRainSplashing"},
       at = {@At("HEAD")},
       cancellable = true
    )
