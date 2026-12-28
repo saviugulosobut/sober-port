@@ -11,7 +11,8 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Atualizar este arquivo a cada erro consertado.
 
 ## Correções (uma por uma)
-1. `Items` (`portar_lote8.py`): totem e pérola trocam o modelo em `ItemRenderer.getModel`; modelos registrados em `Entry`. Antes: 69 erros.
+1. `Items` (`portar_lote8.py`): totem e pérola trocam o modelo em `ItemRenderer.getModel`; modelos registrados em `Entry`. 69 -> 67 erros (confirmado).
+2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído).
 
 ## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
@@ -20,8 +21,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. `q` e `M1677` (textura da máscara do brilho).
-2. `w`, `s`, `M1670`, `M1671` (brilho sem o submit collector).
+1. `w`, `s`, `M1670`, `M1671` (brilho sem o submit collector).
 
 ## Depois
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
@@ -29,6 +29,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 
 ## A conferir no jogo
 - Modelos de totem e pérola (todos os estilos).
+- Máscara do brilho: recorte pela textura (itens, mobs).
 - `M1672`, `M1673`, `M1695` (brilho e onda de choque) e `Speed` (velocidade do encantamento): alvos de mixin novos. O acessor `getGuiRenderer`, sem uso, saiu (não existe na 1.21.1).
 - Modo leve (celular fraco): menu `Standard`, `Background Blur` e `Shimmer` desligados (`lookVersion` 7); dá para religar no menu.
 - `ClearRain`, `M1786` (chuva e neve) e `PlateEntity` (esconder nomes): alvos de mixin novos.
