@@ -30,7 +30,7 @@ public final class EntitySpeed extends BusModule {
    }
 
    public boolean appliesTo(Entity vehicle) {
-      return (!this.onlyOnGround.get() || vehicle.isOnGround() || vehicle.method_70987()) && (this.inWater.get() || !vehicle.isTouchingWater());
+      return (!this.onlyOnGround.get() || vehicle.isOnGround()) && (this.inWater.get() || !vehicle.isTouchingWater());
    }
 
    public double horizontalSpeed() {
