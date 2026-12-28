@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 130 em 17 arquivos
+Erros: 123 em 16 arquivos
 
 ## Simbolos ausentes
 
@@ -11,8 +11,6 @@ Erros: 130 em 17 arquivos
 - 4: class class_11245
 - 4: class class_11540
 - 4: class class_11785
-- 4: variable class_12180
-- 3: class class_12180
 - 3: class class_11286
 - 3: class class_12160
 - 3: class class_12337
@@ -29,10 +27,10 @@ Erros: 130 em 17 arquivos
 - 2: class class_12175
 - 2: class class_12177
 - 2: class class_12178
-- 2: class class_12179
+- 2: class class_12180
 - 2: class class_12185
 - 2: class class_12181
-- 2: variable class_12179
+- 2: variable class_12180
 - 1: class class_10445
 - 1: class class_11660
 - 1: class class_11680
@@ -48,7 +46,7 @@ Erros: 130 em 17 arquivos
 
 ## Mensagens
 
-- 106: cannot find symbol
+- 99: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: package net.minecraft.class_12180 does not exist
@@ -66,7 +64,6 @@ Erros: 130 em 17 arquivos
 - 11: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
-- 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
 - 5: src/main/java/dusk/light/q.java
 - 4: src/main/java/dusk/mix/GlintQueue.java

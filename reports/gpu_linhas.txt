@@ -3,6 +3,15 @@
 == dev/sober/gui/Smooth.java
 58 RenderSystem.texParameter(3553, 10242, 33071);
 59 RenderSystem.texParameter(3553, 10243, 33071);
+== dev/sober/util/FoglessLines.java
+55 RenderSystem.enableBlend();
+56 RenderSystem.defaultBlendFunc();
+57 RenderSystem.disableDepthTest();
+58 RenderSystem.disableCull();
+59 RenderSystem.setShader(GameRenderer::getPositionColorProgram);
+61 RenderSystem.enableCull();
+62 RenderSystem.enableDepthTest();
+63 RenderSystem.disableBlend();
 == dev/sober/util/ShaderOverlay.java
 77 public static void render(Camera camera, Matrix4f viewRotation, Matrix4f projection, GpuBufferSlice fog, GpuBufferSlice onTopFog) {
 100 Matrix4fStack modelView = RenderSystem.getModelViewStack();

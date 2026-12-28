@@ -73,6 +73,14 @@
 2 CommandEncoder/GpuDevice.transform
 2 GpuTextureView.bindTexture
 2 RenderPipeline/Std140Builder.hasStatusEffect
+1 RenderSystem.enableBlend
+1 RenderSystem.defaultBlendFunc
+1 RenderSystem.disableDepthTest
+1 RenderSystem.disableCull
+1 RenderSystem.setShader
+1 RenderSystem.enableCull
+1 RenderSystem.enableDepthTest
+1 RenderSystem.disableBlend
 1 RenderSystem.getModelViewStack
 1 RenderSystem.backupProjectionMatrix
 1 RenderSystem.setProjectionMatrix
@@ -152,7 +160,7 @@
 1 CommandEncoder.writeToTexture
 1 Std140Builder.get
 == imports
-15 com.mojang.blaze3d.systems.RenderSystem
+16 com.mojang.blaze3d.systems.RenderSystem
 == arquivos (linhas com GPU)
 50 dusk/air/g.java
 41 dusk/wave/f.java
@@ -166,6 +174,7 @@
 15 dusk/Panorama.java
 13 dusk/StreamGlass.java
 13 dusk/cord/Liquid.java
+9 dev/sober/util/FoglessLines.java
 8 dev/sober/util/ShaderOverlay.java
 4 dev/sober/gui/CrispText.java
 3 dev/sober/gui/Smooth.java
