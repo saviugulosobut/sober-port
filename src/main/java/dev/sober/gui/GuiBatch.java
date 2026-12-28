@@ -2,6 +2,7 @@ package dev.sober.gui;
 
 import dev.sober.compat.Gui2D;
 import dev.sober.compat.Sombreadores;
+import dev.sober.compat.gpu.RenderPipeline;
 import java.util.Arrays;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.render.BufferBuilder;
@@ -58,6 +59,11 @@ final class GuiBatch {
 
    void submitTextured(DrawContext context, Identifier texture, int color) {
       this.submit(context, texture, color, null);
+   }
+
+   /** Usado pelo SdfText: na 1.21.1 o pipeline vira o shader sober:sdf_text. */
+   void submitTextured(DrawContext context, RenderPipeline pipeline, Identifier texture, int color) {
+      this.submit(context, texture, color, Sombreadores::sdfTexto);
    }
 
    void submitSdf(DrawContext context, Identifier texture, int color) {
