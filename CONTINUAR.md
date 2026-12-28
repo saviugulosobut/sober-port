@@ -15,7 +15,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
 - `portar_lote.py`, `portar_lote2.py`, `portar_lote3.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts
 
-Erros do javac no último relatório: 166. Depois dele: `Dance` e `Steps` passaram a usar `setAngles` (ainda sem compilar).
+Erros do javac no último relatório: 162. Depois dele: `SkyHook`, `TotemPop` e `ExactDensity` (ainda sem compilar).
 
 ## Próximo passo
 1. Sobras fáceis: imports `class_11719.Identifier` (Fonts, Plates, RegionMap) e `class_304.class_11900` (ClickGuiKey), `Tessellator.method_60827` = `begin` (Gfx), `PlayerSkinDrawer.method_44443` = `draw`.
@@ -27,6 +27,7 @@ Erros do javac no último relatório: 166. Depois dele: `Dance` e `Steps` passar
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
+- `SkyHook` (cor do céu, panorama) e `TotemPop` (tamanho do totem): alvos de mixin novos.
 - Danças: pose, camadas da skin e armadura; `Steps` zera cabeça, tronco, braços e pernas antes de cada `setAngles`.
 - O javac não valida alvos de mixin: `M1788`, `ToyHook`, `SneakPlayerMixin`, mixins de `KeyboardInput` e de barco (agora em `BoatEntity`).
 - Lote 2: opções de camelo husk, náutilo e happy ghast viraram condição fixa (essas entidades não existem na 1.21.1); `method_71048` virou `context.draw()` (suposição); elytra sem a checagem de blocos que deixam planar.

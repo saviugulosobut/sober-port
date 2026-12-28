@@ -8,7 +8,7 @@ import net.minecraft.world.gen.densityfunction.DensityFunction.DensityFunctionVi
 import net.minecraft.world.gen.densityfunction.DensityFunction.EachApplier;
 import net.minecraft.world.gen.densityfunction.DensityFunction.NoisePos;
 import net.minecraft.world.gen.densityfunction.DensityFunction.UnblendedNoisePos;
-import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
+import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapper;
 
 public final class ExactDensity {
    private ExactDensity() {
@@ -16,7 +16,7 @@ public final class ExactDensity {
 
    public static DensityFunction of(DensityFunction root) {
       return root.apply(df -> {
-         if (df instanceof Wrapping w) {
+         if (df instanceof Wrapper w) {
             Object type = w.type();
             String name = type instanceof StringIdentifiable id ? id.asString() : String.valueOf(type);
             if ("interpolated".equals(name)) {
