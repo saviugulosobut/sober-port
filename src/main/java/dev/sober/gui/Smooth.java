@@ -849,32 +849,32 @@ public final class Smooth {
       Identifier var1 = BRANDS.get(var0);
       if (var1 != null) {
          return var1;
-      } else {
-         label42:
-         if (brandSource != null) {
-            if (BRANDS.size() >= 12) {
-               Iterator var8 = BRANDS.entrySet().iterator();
-               MinecraftClient.getInstance().getTextureManager().destroyTexture((Identifier)((Entry)var8.next()).getValue());
-               var8.remove();
-            }
+      }
 
-            Identifier var9 = Identifier.of("sober", "dynamic/brand_" + var0);
-            register(var9, downscale(brandSource, var0, 1.7F));
-            BRANDS.put(var0, var9);
-            return var9;
-         } else if (brandFailed) {
+      if (brandSource == null) {
+         if (brandFailed) {
             return null;
-         } else {
-            try (InputStream var2 = MinecraftClient.getInstance().getResourceManager().open(Identifier.of("sober", "textures/gui/brand.png"))) {
-               brandSource = NativeImage.read(var2);
-               break label42;
-            } catch (Exception var7) {
-               brandFailed = true;
-               SoberClient.LOG.error("Could not load brand logo", var7);
-               return null;
-            }
+         }
+
+         try (InputStream var2 = MinecraftClient.getInstance().getResourceManager().open(Identifier.of("sober", "textures/gui/brand.png"))) {
+            brandSource = NativeImage.read(var2);
+         } catch (Exception var7) {
+            brandFailed = true;
+            SoberClient.LOG.error("Could not load brand logo", var7);
+            return null;
          }
       }
+
+      if (BRANDS.size() >= 12) {
+         Iterator var8 = BRANDS.entrySet().iterator();
+         MinecraftClient.getInstance().getTextureManager().destroyTexture((Identifier)((Entry)var8.next()).getValue());
+         var8.remove();
+      }
+
+      Identifier var9 = Identifier.of("sober", "dynamic/brand_" + var0);
+      register(var9, downscale(brandSource, var0, 1.7F));
+      BRANDS.put(var0, var9);
+      return var9;
    }
 
    public static void brandCrisp(DrawContext var0, float var1, float var2, float var3, int var4) {

@@ -1,14 +1,15 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 2 em 1 arquivos
+Erros: 4 em 1 arquivos
 
 ## Simbolos ausentes
 
 
 ## Mensagens
 
-- 2: missing return statement
+- 2: variable GSON might not have been initialized
+- 2: variable LEGACY might not have been initialized
 
 ## Arquivos
 
-- 2: src/main/java/dev/sober/gui/Smooth.java
+- 4: src/main/java/dev/sober/Config.java
