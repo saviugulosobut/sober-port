@@ -2,11 +2,11 @@ package dusk;
 
 import dev.sober.module.Category;
 import dev.sober.module.Module;
-import net.minecraft.class_10055;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.model.ModelPart;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.render.entity.model.PlayerEntityModel;
+import net.minecraft.entity.LivingEntity;
 
 public final class Dance extends Module {
    static final Dance kick = new Dance("L-Step", "Side kicks with a raised arm and a shoulder swing.");
@@ -42,12 +42,19 @@ public final class Dance extends Module {
       this.setEnabled(false);
    }
 
-   public static void pose(PlayerEntityModel var0, class_10055 var1) {
+   public static void pose(PlayerEntityModel var0, LivingEntity var1) {
       Dance var2 = live;
       if (var2 != null && var2.isActive()) {
          ClientPlayerEntity var3 = MinecraftClient.getInstance().player;
-         if (var3 != null && var1.field_53528 == var3.getId() && !var3.hasVehicle() && var3.getVehicle() == null && var3.isAlive()) {
+         if (var3 != null && var1 == var3 && !var3.hasVehicle() && var3.getVehicle() == null && var3.isAlive()) {
             Choreo.animate(var0, var2 == kick, (System.nanoTime() - var2.start) * 1.0E-9);
+            // na 1.21.1 as camadas da skin sao pecas separadas
+            var0.hat.copyTransform(var0.head);
+            var0.jacket.copyTransform(var0.body);
+            var0.rightSleeve.copyTransform(var0.rightArm);
+            var0.leftSleeve.copyTransform(var0.leftArm);
+            var0.rightPants.copyTransform(var0.rightLeg);
+            var0.leftPants.copyTransform(var0.leftLeg);
          }
       }
    }
