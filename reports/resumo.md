@@ -1,18 +1,16 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 123 em 16 arquivos
+Erros: 99 em 14 arquivos
 
 ## Simbolos ausentes
 
 - 13: class class_11659
 - 9: class class_10017
-- 6: class class_12075
 - 4: class class_12247
 - 4: class class_11245
 - 4: class class_11540
+- 4: class class_12075
 - 4: class class_11785
-- 3: class class_11286
-- 3: class class_12160
 - 3: class class_12337
 - 2: class class_10442
 - 2: class class_11246
@@ -27,40 +25,31 @@ Erros: 123 em 16 arquivos
 - 2: class class_12175
 - 2: class class_12177
 - 2: class class_12178
-- 2: class class_12180
-- 2: class class_12185
-- 2: class class_12181
-- 2: variable class_12180
 - 1: class class_10445
 - 1: class class_11660
 - 1: class class_11680
 - 1: class class_10018
 - 1: class class_11947
-- 1: class class_10366
+- 1: class class_12180
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
-- 1: class class_12186
-- 1: variable class_10366
-- 1: variable field_60101
+- 1: variable class_12180
 
 ## Mensagens
 
-- 99: cannot find symbol
+- 81: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
-- 4: package net.minecraft.class_12180 does not exist
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
 - 2: package net.minecraft.class_11683 does not exist
-- 2: package net.minecraft.class_12185 does not exist
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
 
 - 35: src/main/java/dusk/light/w.java
-- 20: src/main/java/dev/sober/util/ShaderOverlay.java
 - 11: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
@@ -70,7 +59,6 @@ Erros: 123 em 16 arquivos
 - 4: src/main/java/dusk/mix/GlintDraw.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
-- 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/lighthooks/M1677.java

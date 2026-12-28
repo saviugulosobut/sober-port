@@ -373,60 +373,6 @@ public final class GlyphCanvas implements class_12175 {
                             ^
   symbol:   class class_12177
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
-import net.minecraft.class_10366;
-                    ^
-  symbol:   class class_10366
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:11: error: cannot find symbol
-import net.minecraft.class_11286;
-                    ^
-  symbol:   class class_11286
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:12: error: cannot find symbol
-import net.minecraft.class_12075;
-                    ^
-  symbol:   class class_12075
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:13: error: cannot find symbol
-import net.minecraft.class_12160;
-                    ^
-  symbol:   class class_12160
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:14: error: cannot find symbol
-import net.minecraft.class_12180;
-                    ^
-  symbol:   class class_12180
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:15: error: cannot find symbol
-import net.minecraft.class_12185;
-                    ^
-  symbol:   class class_12185
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
-import net.minecraft.class_12180.class_12181;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
-import net.minecraft.class_12185.class_12186;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
-   private static final class_12185 COLLECTOR = new class_12185();
-                        ^
-  symbol:   class class_12185
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:30: error: cannot find symbol
-   private static class_11286 projectionBuffer;
-                  ^
-  symbol:   class class_11286
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
-   public static class_12181 capture() {
-                 ^
-  symbol:   class class_12181
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:10: error: package net.minecraft.class_12180 does not exist
-import net.minecraft.class_12180.class_12181;
-                                ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
 @Mixin({class_12247.class})
         ^
@@ -498,85 +444,20 @@ import net.minecraft.class_12180.class_12181;
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
-   private static final class_12185 COLLECTOR = new class_12185();
-                                                    ^
-  symbol:   class class_12185
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:69: error: cannot find symbol
-         return class_12180.method_75554(COLLECTOR);
-                ^
-  symbol:   variable class_12180
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
-         class_12160 standard = new class_12160();
-         ^
-  symbol:   class class_12160
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
-         class_12160 standard = new class_12160();
-                                    ^
-  symbol:   class class_12160
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
-         class_12160 onTop = new class_12160();
-         ^
-  symbol:   class class_12160
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
-         class_12160 onTop = new class_12160();
-                                 ^
-  symbol:   class class_12160
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:83: error: cannot find symbol
-         for (class_12186 instance : COLLECTOR.method_75558()) {
-              ^
-  symbol:   class class_12186
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-            class_12075 state = new class_12075();
-            ^
-  symbol:   class class_12075
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-            class_12075 state = new class_12075();
-                                    ^
-  symbol:   class class_12075
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:95: error: cannot find symbol
-               projectionBuffer = new class_11286("sober overlay");
-                                      ^
-  symbol:   class class_11286
-  location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:103: error: cannot find symbol
-            RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
-                                                                                        ^
-  symbol:   variable class_10366
-  location: class ShaderOverlay
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
          var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
   required: DrawContext,Identifier,int
   found:    DrawContext,RenderPipeline,Identifier,int
   reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:39: error: cannot find symbol
-      class_12181 capture = ShaderOverlay.capture();
-      ^
-  symbol:   class class_12181
-  location: class WorldEventsMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:84: error: cannot find symbol
-         : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
-                                                                                                                         ^
-  symbol:   variable field_60101
-  location: class FogType
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-118 errors
+93 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486198280.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798486479123.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -630,15 +511,6 @@ Execution failed for task ':compileJava'.
                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
-  import net.minecraft.class_12185.class_12186;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:10: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
                                   ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
@@ -996,51 +868,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_12177
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
-  import net.minecraft.class_10366;
-                      ^
-    symbol:   class class_10366
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:11: error: cannot find symbol
-  import net.minecraft.class_11286;
-                      ^
-    symbol:   class class_11286
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:12: error: cannot find symbol
-  import net.minecraft.class_12075;
-                      ^
-    symbol:   class class_12075
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:13: error: cannot find symbol
-  import net.minecraft.class_12160;
-                      ^
-    symbol:   class class_12160
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:14: error: cannot find symbol
-  import net.minecraft.class_12180;
-                      ^
-    symbol:   class class_12180
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:15: error: cannot find symbol
-  import net.minecraft.class_12185;
-                      ^
-    symbol:   class class_12185
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
-     private static final class_12185 COLLECTOR = new class_12185();
-                          ^
-    symbol:   class class_12185
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:30: error: cannot find symbol
-     private static class_11286 projectionBuffer;
-                    ^
-    symbol:   class class_11286
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
-     public static class_12181 capture() {
-                   ^
-    symbol:   class class_12181
-    location: class ShaderOverlay
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -1086,76 +913,11 @@ Execution failed for task ':compileJava'.
                                     ^
     symbol:   variable class_12180
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
-     private static final class_12185 COLLECTOR = new class_12185();
-                                                      ^
-    symbol:   class class_12185
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:69: error: cannot find symbol
-           return class_12180.method_75554(COLLECTOR);
-                  ^
-    symbol:   variable class_12180
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
-           class_12160 standard = new class_12160();
-           ^
-    symbol:   class class_12160
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:79: error: cannot find symbol
-           class_12160 standard = new class_12160();
-                                      ^
-    symbol:   class class_12160
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
-           class_12160 onTop = new class_12160();
-           ^
-    symbol:   class class_12160
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:80: error: cannot find symbol
-           class_12160 onTop = new class_12160();
-                                   ^
-    symbol:   class class_12160
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:83: error: cannot find symbol
-           for (class_12186 instance : COLLECTOR.method_75558()) {
-                ^
-    symbol:   class class_12186
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-              class_12075 state = new class_12075();
-              ^
-    symbol:   class class_12075
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:88: error: cannot find symbol
-              class_12075 state = new class_12075();
-                                      ^
-    symbol:   class class_12075
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:95: error: cannot find symbol
-                 projectionBuffer = new class_11286("sober overlay");
-                                        ^
-    symbol:   class class_11286
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:103: error: cannot find symbol
-              RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
-                                                                                          ^
-    symbol:   variable class_10366
-    location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:39: error: cannot find symbol
-        class_12181 capture = ShaderOverlay.capture();
-        ^
-    symbol:   class class_12181
-    location: class WorldEventsMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:84: error: cannot find symbol
-           : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
-                                                                                                                           ^
-    symbol:   variable field_60101
-    location: class FogType
-  118 errors
+  93 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 20s
+BUILD FAILED in 23s
 1 actionable task: 1 executed

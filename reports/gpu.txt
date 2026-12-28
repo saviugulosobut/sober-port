@@ -59,7 +59,7 @@
 3 CommandEncoder/GpuDevice.writeToBuffer
 2 encadeado.getSamplerCache().method_75293
 2 RenderSystem.texParameter
-2 encadeado.getDevice().createCommandEncoder
+2 RenderSystem.applyModelViewMatrix
 2 GpuTextureView.texture
 2 GpuBuffer.size
 2 CommandEncoder.enabled
@@ -118,6 +118,7 @@
 1 GpuDevice/GpuTextureView.texture
 1 GpuDevice/GpuTextureView.createBuffer
 1 GpuTextureView.getDrawParameters
+1 encadeado.getDevice().createCommandEncoder
 1 GpuTextureView/RenderPipeline.setData
 1 GpuTextureView/RenderPipeline.isOutline
 1 GpuTextureView/RenderPipeline.getAffectedOutline
@@ -161,6 +162,7 @@
 1 Std140Builder.get
 == imports
 16 com.mojang.blaze3d.systems.RenderSystem
+1 com.mojang.blaze3d.systems.VertexSorter
 == arquivos (linhas com GPU)
 50 dusk/air/g.java
 41 dusk/wave/f.java
@@ -175,6 +177,6 @@
 13 dusk/StreamGlass.java
 13 dusk/cord/Liquid.java
 9 dev/sober/util/FoglessLines.java
-8 dev/sober/util/ShaderOverlay.java
+7 dev/sober/util/ShaderOverlay.java
 4 dev/sober/gui/CrispText.java
 3 dev/sober/gui/Smooth.java

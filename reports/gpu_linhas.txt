@@ -13,12 +13,11 @@
 62 RenderSystem.enableDepthTest();
 63 RenderSystem.disableBlend();
 == dev/sober/util/ShaderOverlay.java
-77 public static void render(Camera camera, Matrix4f viewRotation, Matrix4f projection, GpuBufferSlice fog, GpuBufferSlice onTopFog) {
-100 Matrix4fStack modelView = RenderSystem.getModelViewStack();
-101 GpuBufferSlice previousFog = Sistema.getShaderFog();
-102 RenderSystem.backupProjectionMatrix();
-103 RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
-122 RenderSystem.restoreProjectionMatrix();
+46 Matrix4fStack modelView = RenderSystem.getModelViewStack();
+47 RenderSystem.backupProjectionMatrix();
+48 RenderSystem.setProjectionMatrix(projection, VertexSorter.BY_DISTANCE);
+52 RenderSystem.applyModelViewMatrix();
+59 RenderSystem.restoreProjectionMatrix();
 == dusk/Panorama.java
 32 static GpuBuffer mesh;
 33 static GpuBuffer quad;
