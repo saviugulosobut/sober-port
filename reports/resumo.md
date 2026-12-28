@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 526 em 115 arquivos
+Erros: 487 em 114 arquivos
 
 ## Simbolos ausentes
 
@@ -21,7 +21,6 @@ Erros: 526 em 115 arquivos
 - 5: class class_11419
 - 5: method method_63535(Identifier)
 - 5: method method_71048()
-- 4: class class_10889
 - 4: class class_12247
 - 4: class class_11245
 - 4: class class_11228
@@ -74,18 +73,6 @@ Erros: 526 em 115 arquivos
 - 2: class class_12185
 - 2: class class_12181
 - 2: class class_11719
-- 2: method comp_3724()
-- 2: method comp_3726()
-- 2: method comp_3725()
-- 2: method comp_3723()
-- 2: method comp_5245()
-- 2: method comp_5244()
-- 2: method comp_5243()
-- 2: method comp_5242()
-- 2: method comp_5241()
-- 2: method comp_5240()
-- 2: method comp_5239()
-- 2: method comp_5238()
 - 2: method method_46747(RegistryKey<Enchantment>)
 - 2: method comp_2883()
 - 2: method comp_4594()
@@ -98,16 +85,29 @@ Erros: 526 em 115 arquivos
 - 2: method method_67533()
 - 2: variable class_12179
 - 2: method method_71278()
-- 1: class class_10725
 - 1: class class_7920
 - 1: class class_10445
 - 1: class class_11660
 - 1: class class_11680
 - 1: class class_10018
+- 1: class class_11947
+- 1: class class_11897
+- 1: class class_10366
+- 1: class class_11734
+- 1: method $values()
+- 1: method isActive()
+- 1: method setEnabled(boolean)
+- 1: method setEnabledSilently(boolean)
+- 1: method method_73361()
+- 1: method findProfileByName(String)
+- 1: method comp_1628()
+- 1: method comp_1627()
+- 1: variable class_7920
+- 1: method byId(int)
 
 ## Mensagens
 
-- 424: cannot find symbol
+- 387: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
@@ -126,7 +126,6 @@ Erros: 526 em 115 arquivos
 - 2: package net.minecraft.class_342 does not exist
 - 2: package net.minecraft.class_304 does not exist
 - 2: annotation value not of an allowable type
-- 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
 - 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
@@ -147,11 +146,11 @@ Erros: 526 em 115 arquivos
 - 2: incompatible types: invalid method reference
 - 2: bad operand type Object for unary operator '-'
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]over",NativeImage)
+- 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
 
 - 40: src/main/java/dev/sober/modules/Dialogs.java
-- 39: src/main/java/dusk/optics/VisualTrio.java
 - 39: src/main/java/dusk/light/w.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 17: src/main/java/dusk/Username.java
