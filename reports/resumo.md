@@ -1,18 +1,18 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 566 em 120 arquivos
+Erros: 530 em 117 arquivos
 
 ## Simbolos ausentes
 
 - 21: class class_10255
-- 18: class class_10055
-- 17: class class_11659
+- 15: class class_11659
 - 14: variable class_9848
 - 12: class class_10017
 - 11: class class_11721
-- 8: class class_10192
+- 8: class class_10055
 - 6: class class_12075
 - 6: class class_11473
+- 6: class class_10192
 - 6: method method_70778(Vec3d)
 - 6: variable field_6017
 - 6: method method_1417(TeclaInput)
@@ -32,7 +32,6 @@ Erros: 566 em 120 arquivos
 - 4: class class_11519
 - 4: method comp_1626()
 - 4: method name()
-- 4: variable field_54196
 - 4: variable class_12180
 - 4: method method_63680()
 - 3: class class_11424
@@ -44,10 +43,10 @@ Erros: 566 em 120 arquivos
 - 3: class class_12160
 - 3: method comp_1629()
 - 3: method id()
-- 3: variable field_56974
 - 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
 - 3: class class_12337
 - 3: method method_61966()
+- 3: variable field_54196
 - 3: variable gx
 - 2: class NameAndId
 - 2: class class_10442
@@ -91,8 +90,6 @@ Erros: 566 em 120 arquivos
 - 2: method comp_2883()
 - 2: method comp_4594()
 - 2: variable field_1576
-- 2: variable class_12249
-- 2: method method_71659()
 - 2: method method_26216()
 - 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
 - 2: method method_61414(float)
@@ -103,12 +100,14 @@ Erros: 566 em 120 arquivos
 - 2: method method_71278()
 - 1: class class_10725
 - 1: class class_7920
-- 1: class class_12249
+- 1: class PlayerModelPart
+- 1: class class_10445
+- 1: class class_11660
+- 1: class class_11680
 
 ## Mensagens
 
-- 450: cannot find symbol
-- 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
+- 426: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
@@ -131,10 +130,8 @@ Erros: 566 em 120 arquivos
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
 - 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
-- 2: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
 - 2: incompatible types: Object[] cannot be converted to float[][]
-- 2: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
-- 2: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
+- 2: method writeToTexture in class CommandEncoder cannot be applied to given types;
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
 - 2: incompatible types: ModelPart cannot be converted to M1605
 - 2: ScissorStack.pop() is defined in an inaccessible class or interface
@@ -147,6 +144,9 @@ Erros: 566 em 120 arquivos
 - 2: bad operand types for binary operator '*'
 - 2: package class_11719 does not exist
 - 2: <null> cannot be dereferenced
+- 2: constructor ChatScreen in class ChatScreen cannot be applied to given types;
+- 2: incompatible types: invalid method reference
+- 2: bad operand type Object for unary operator '-'
 
 ## Arquivos
 
@@ -158,12 +158,9 @@ Erros: 566 em 120 arquivos
 - 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
-- 13: src/main/java/dusk/feather/w.java
-- 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 9: src/main/java/dusk/feather/e.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
@@ -193,7 +190,6 @@ Erros: 566 em 120 arquivos
 - 4: src/main/java/dev/sober/gui/RegionMap.java
 - 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
-- 4: src/main/java/dusk/feather/t.java
 - 4: src/main/java/dusk/cord/Gfx.java
 - 4: src/main/java/dev/sober/modules/Product.java
 - 4: src/main/java/dev/sober/modules/elytrafly/BounceMode.java
@@ -215,6 +211,7 @@ Erros: 566 em 120 arquivos
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/mix/SkyHook.java
 - 2: src/main/java/dusk/mix/Speed.java
+- 2: src/main/java/dev/sober/compat/Boneco.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
@@ -224,8 +221,8 @@ Erros: 566 em 120 arquivos
 - 2: src/main/java/dev/sober/modules/AutoTool.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
 - 2: src/main/java/dusk/feather/m.java
+- 2: src/main/java/dusk/feather/w.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
-- 2: src/main/java/dusk/wearhooks/M1791.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java
 - 2: src/main/java/dev/sober/modules/ElytraFly.java

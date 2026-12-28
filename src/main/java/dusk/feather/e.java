@@ -1,8 +1,7 @@
 package dusk.feather;
 
 import dusk.Wardrobe;
-import net.minecraft.class_10055;
-import net.minecraft.class_10192;
+import dev.sober.compat.Boneco;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.render.LightmapTextureManager;
@@ -51,7 +50,7 @@ public final class e {
       return Wardrobe.WINGS;
    }
 
-   public static boolean wears(class_10055 var0) {
+   public static boolean wears(Boneco var0) {
       ClientPlayerEntity var1 = MinecraftClient.getInstance().player;
       return module().enabled()
          && var1 != null
@@ -62,7 +61,7 @@ public final class e {
          && true;
    }
 
-   public static boolean hidesElytra(class_10055 var0) {
+   public static boolean hidesElytra(Boneco var0) {
       return module().elytra.enabled() && wears(var0);
    }
 
@@ -87,7 +86,7 @@ public final class e {
       RIG.act(var0, var1);
    }
 
-   static l update(class_10055 var0, int var1) {
+   static l update(Boneco var0, int var1) {
       Wardrobe.Wings var2 = module();
       f var3 = shown();
       read(var0, var3, var2);
@@ -97,7 +96,7 @@ public final class e {
       } else {
          built = true;
          boolean var5 = covered(var0.field_53418);
-         boolean var6 = var0.field_53532 && var0.field_53520 != null && var0.field_53520.comp_1627() != null && !var5;
+         boolean var6 = var0.temCapa && !var5;
          ROOT.set(1.6F, 2.4F, 2.25F + (var5 ? 1.05F : 0.0F) + (var6 ? 0.9F : 0.0F));
          float var7 = ((Double)var2.glow.get()).floatValue() * darkness(var1);
          MESH.build(var3, RIG.left, RIG.right, ROOT, var2.size(), PALETTE.of(var3, var2.colour.get()), var7, RIG.time());
@@ -105,7 +104,7 @@ public final class e {
       }
    }
 
-   private static void read(class_10055 var0, f var1, Wardrobe.Wings var2) {
+   private static void read(Boneco var0, f var1, Wardrobe.Wings var2) {
       MinecraftClient var3 = MinecraftClient.getInstance();
       t.u var4 = INPUT;
       Entity var5 = var3.world == null ? null : var3.world.getEntityById(var0.field_53528);
@@ -153,8 +152,7 @@ public final class e {
    }
 
    private static boolean covered(ItemStack var0) {
-      class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-      return var1 != null && var1.comp_3174() == EquipmentSlot.CHEST && !var0.isOf(Items.ELYTRA) && !var0.isOf(net.minecraft.item.Items.ELYTRA);
+      return var0.getItem() instanceof net.minecraft.item.ArmorItem armor && armor.getSlotType() == EquipmentSlot.CHEST;
    }
 
    static void emitSurface(l var0, Entry var1, VertexConsumer var2, int var3, int var4) {
@@ -214,7 +212,7 @@ public final class e {
       return false;
    }
 
-   static void drawn(class_10055 var0, Matrix4f var1, l var2) {
+   static void drawn(Boneco var0, Matrix4f var1, l var2) {
       if (!i.drawing()) {
          Vec3d var3 = MinecraftClient.getInstance().gameRenderer.getCamera().getPos();
 

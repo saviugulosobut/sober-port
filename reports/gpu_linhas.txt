@@ -236,20 +236,6 @@
 158 pass.bindTexture("Scene", dev.sober.compat.gpu.Alvo.cor(this.copy), Sistema.getSamplerCache().method_75294(FilterMode.LINEAR));
 159 pass.bindTexture("Depth", dev.sober.compat.gpu.Alvo.profundidade(target), Sistema.getSamplerCache().method_75294(FilterMode.NEAREST));
 160 pass.draw(0, 3);
-== dusk/feather/w.java
-67 GpuDevice var1 = Sistema.getDevice();
-69 int var2 = Math.max(1, Math.min(8, var1.getMaxSupportedAnisotropy()));
-70 sampler = var1.createSampler(
-71 AddressMode.CLAMP_TO_EDGE, AddressMode.CLAMP_TO_EDGE, FilterMode.LINEAR, FilterMode.LINEAR, var2, OptionalDouble.empty()
-104 static GpuTextureView albedoView() {
-109 static GpuTextureView glowView() {
-133 var4.writeTo(var3);
-165 GpuDevice var4 = Sistema.getDevice();
-166 this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
-167 this.field_60597 = var4.createTextureView(this.field_56974);
-169 CommandEncoder var5 = var4.createCommandEncoder();
-173 var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-181 var4.close();
 == dusk/light/j.java
 11 private GpuTexture mask;
 12 private GpuTexture coarseA;
@@ -282,6 +268,8 @@
 81 int var3 = var2.getDrawParameters().vertexCount();
 85 var2.close();
 92 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
+97 GpuDevice var4 = Sistema.getDevice();
+98 CommandEncoder var5 = var4.createCommandEncoder();
 104 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
 109 GpuBuffer var25 = var24.getBuffer(var7 * 6);
 110 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());

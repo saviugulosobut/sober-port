@@ -36,7 +36,6 @@ public final class t {
    private float phase = 0.75F;
    private float amp;
    private float beatsLeft;
-   @Nullable
    private t.v beat;
    private boolean wasGround = true;
    private boolean wasHurt;
@@ -44,7 +43,6 @@ public final class t {
    private float lastSpeed;
    private float lastRaise;
    private float lastStroke;
-   @Nullable
    private t.b action;
    private float actionLeft;
    private long lastNanos;

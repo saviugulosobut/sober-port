@@ -116,6 +116,11 @@ import net.minecraft.class_10055;
                                                                             ^
   symbol:   class class_10017
   location: class PlateEntity
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:5: error: cannot find symbol
+import net.minecraft.client.render.entity.PlayerModelPart;
+                                         ^
+  symbol:   class PlayerModelPart
+  location: package net.minecraft.client.render.entity
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
 import net.minecraft.class_12077;
                     ^
@@ -239,75 +244,6 @@ import net.minecraft.class_11659;
       ^
   symbol:   class class_11659
   location: class M1672
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:3: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:4: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:5: error: cannot find symbol
-import net.minecraft.class_12249;
-                    ^
-  symbol:   class class_12249
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: cannot find symbol
-public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
-                                             ^
-  symbol: class class_10055
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:17: error: cannot find symbol
-   public d(FeatureRendererContext<class_10055, PlayerEntityModel> var1) {
-                                   ^
-  symbol:   class class_10055
-  location: class d
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:21: error: cannot find symbol
-   public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                        ^
-  symbol:   class class_11659
-  location: class d
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:21: error: cannot find symbol
-   public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                                                    ^
-  symbol:   class class_10055
-  location: class d
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:4: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:5: error: cannot find symbol
-import net.minecraft.class_10192;
-                    ^
-  symbol:   class class_10192
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:54: error: cannot find symbol
-   public static boolean wears(class_10055 var0) {
-                               ^
-  symbol:   class class_10055
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:65: error: cannot find symbol
-   public static boolean hidesElytra(class_10055 var0) {
-                                     ^
-  symbol:   class class_10055
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:90: error: cannot find symbol
-   static l update(class_10055 var0, int var1) {
-                   ^
-  symbol:   class class_10055
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:108: error: cannot find symbol
-   private static void read(class_10055 var0, f var1, Wardrobe.Wings var2) {
-                            ^
-  symbol:   class class_10055
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:217: error: cannot find symbol
-   static void drawn(class_10055 var0, Matrix4f var1, l var2) {
-                     ^
-  symbol:   class class_10055
-  location: class e
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
 import net.minecraft.class_9922;
                     ^
@@ -984,18 +920,6 @@ import net.minecraft.class_11228;
 @Mixin({class_11473.class})
         ^
   symbol: class class_11473
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/t.java:40: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-   private t.v beat;
-            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/t.java:48: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-   private t.b action;
-            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:33: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-   private static w.a albedo;
-                   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-   private static w.a glow;
-                   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:180: error: cannot find symbol
       float var4 = (Vector2f.method_76641(var0) - var2.getMinU()) / (var2.getMaxU() - var2.getMinU());
                             ^
@@ -1297,6 +1221,11 @@ import net.minecraft.class_11228;
                                               ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:70: error: cannot find symbol
+        b.temCapa = p.isPartVisible(PlayerModelPart.CAPE) && p.getSkinTextures().capeTexture() != null;
+                                    ^
+  symbol:   variable PlayerModelPart
+  location: class Boneco
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
          if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                               ^
@@ -1382,75 +1311,15 @@ import net.minecraft.class_11228;
                        ^
   symbol:   class class_10017
   location: class M1670
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
-public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
-             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:14: error: cannot find symbol
-   private static final RenderLayer SURFACE = class_12249.method_75994(w.ALBEDO);
-                                              ^
-  symbol:   variable class_12249
-  location: class d
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:15: error: cannot find symbol
-   private static final RenderLayer LIGHT = class_12249.method_76014(w.GLOW);
-                                            ^
-  symbol:   variable class_12249
-  location: class d
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:28: error: cannot find symbol
-            var9.method_63512().rotate(var1);
-                ^
-  symbol:   method method_63512()
-  location: variable var9 of type PlayerEntityModel
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-      class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-      ^
-  symbol:   class class_10192
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-      class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                          ^
-  symbol:   class class_10192
-  location: class e
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-      class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                                                                          ^
-  symbol:   variable field_54196
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
                          ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:105: error: cannot find symbol
-      return albedo == null ? null : albedo.method_71659();
-                                           ^
-  symbol:   method method_71659()
-  location: variable albedo of type a
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:110: error: cannot find symbol
-      return glow == null ? null : glow.method_71659();
-                                       ^
-  symbol:   method method_71659()
-  location: variable glow of type a
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:163: error: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
-   private static final class a extends AbstractTexture {
-                        ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:166: error: cannot find symbol
-         this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
-             ^
-  symbol: variable field_56974
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
-         this.field_60597 = var4.createTextureView(this.field_56974);
-             ^
-  symbol: variable field_60597
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
-         this.field_60597 = var4.createTextureView(this.field_56974);
-                                                       ^
-  symbol: variable field_56974
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:168: error: cannot find symbol
-         this.field_63613 = var3;
-             ^
-  symbol: variable field_63613
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: cannot find symbol
-            var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-                                    ^
-  symbol: variable field_56974
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: method writeToTexture in class CommandEncoder cannot be applied to given types;
+            var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+                ^
+  required: GpuTexture,ByteBuffer,Format,int,int,int,int,int,int
+  found:    GpuTexture,NativeImage,int,int,int,int,int,int,int,int
+  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1696.java:20: error: cannot find symbol
          i.onBlast(var1.comp_2883(), var1.comp_4594());
                        ^
@@ -1471,9 +1340,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                    ^
   symbol:   method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
   location: variable var1 of type ItemStack
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-      ((M1439)var4).soberWear$addLayer(new d(var4));
-                                             ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:22: error: cannot find symbol
       if (var4 instanceof class_10055 var8 && e.hidesElytra(var8)) {
                           ^
@@ -2559,10 +2425,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-530 errors
+499 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798450149347.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798450616840.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -2615,9 +2481,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
         return var0.toArray(new float[0][]);
                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-        ((M1439)var4).soberWear$addLayer(new d(var4));
-                                               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
                             ^
@@ -2645,10 +2508,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
            var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: cannot find symbol
-  public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
-                                               ^
-    symbol: class class_10055
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
@@ -2705,29 +2564,15 @@ Execution failed for task ':compileJava'.
            this.field_55868 = Vec2f.ZERO;
                ^
     symbol: variable field_55868
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:166: error: cannot find symbol
-           this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
-               ^
-    symbol: variable field_56974
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
-           this.field_60597 = var4.createTextureView(this.field_56974);
-               ^
-    symbol: variable field_60597
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:167: error: cannot find symbol
-           this.field_60597 = var4.createTextureView(this.field_56974);
-                                                         ^
-    symbol: variable field_56974
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:168: error: cannot find symbol
-           this.field_63613 = var3;
-               ^
-    symbol: variable field_63613
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: cannot find symbol
-              var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-                                      ^
-    symbol: variable field_56974
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1817: error: <null> cannot be dereferenced
                     boolean var13 = var12 != null && false && (Boolean)null.get();
                                                                            ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: method writeToTexture in class CommandEncoder cannot be applied to given types;
+              var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+                  ^
+    required: GpuTexture,ByteBuffer,Format,int,int,int,int,int,int
+    found:    GpuTexture,NativeImage,int,int,int,int,int,int,int,int
+    reason: actual and formal argument lists differ in length
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1818: error: constructor ChatScreen in class ChatScreen cannot be applied to given types;
                     this.client.setScreen(new ChatScreen("", false));
                                           ^
@@ -3045,21 +2890,6 @@ Execution failed for task ':compileJava'.
                                                    ^
     symbol:   method name()
     location: class GameProfile
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:28: error: cannot find symbol
-              var9.method_63512().rotate(var1);
-                  ^
-    symbol:   method method_63512()
-    location: variable var9 of type PlayerEntityModel
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:105: error: cannot find symbol
-        return albedo == null ? null : albedo.method_71659();
-                                             ^
-    symbol:   method method_71659()
-    location: variable albedo of type a
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:110: error: cannot find symbol
-        return glow == null ? null : glow.method_71659();
-                                         ^
-    symbol:   method method_71659()
-    location: variable glow of type a
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1696.java:20: error: cannot find symbol
            i.onBlast(var1.comp_2883(), var1.comp_4594());
                          ^
@@ -3560,6 +3390,11 @@ Execution failed for task ':compileJava'.
                                                                               ^
     symbol:   class class_10017
     location: class PlateEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:5: error: cannot find symbol
+  import net.minecraft.client.render.entity.PlayerModelPart;
+                                           ^
+    symbol:   class PlayerModelPart
+    location: package net.minecraft.client.render.entity
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
   import net.minecraft.class_12077;
                       ^
@@ -3680,71 +3515,6 @@ Execution failed for task ':compileJava'.
         ^
     symbol:   class class_11659
     location: class M1672
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:3: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:4: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:5: error: cannot find symbol
-  import net.minecraft.class_12249;
-                      ^
-    symbol:   class class_12249
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:17: error: cannot find symbol
-     public d(FeatureRendererContext<class_10055, PlayerEntityModel> var1) {
-                                     ^
-    symbol:   class class_10055
-    location: class d
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:21: error: cannot find symbol
-     public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                          ^
-    symbol:   class class_11659
-    location: class d
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:21: error: cannot find symbol
-     public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                                                      ^
-    symbol:   class class_10055
-    location: class d
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:4: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:5: error: cannot find symbol
-  import net.minecraft.class_10192;
-                      ^
-    symbol:   class class_10192
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:54: error: cannot find symbol
-     public static boolean wears(class_10055 var0) {
-                                 ^
-    symbol:   class class_10055
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:65: error: cannot find symbol
-     public static boolean hidesElytra(class_10055 var0) {
-                                       ^
-    symbol:   class class_10055
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:90: error: cannot find symbol
-     static l update(class_10055 var0, int var1) {
-                     ^
-    symbol:   class class_10055
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:108: error: cannot find symbol
-     private static void read(class_10055 var0, f var1, Wardrobe.Wings var2) {
-                              ^
-    symbol:   class class_10055
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:217: error: cannot find symbol
-     static void drawn(class_10055 var0, Matrix4f var1, l var2) {
-                       ^
-    symbol:   class class_10055
-    location: class e
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
   import net.minecraft.class_9922;
                       ^
@@ -4335,6 +4105,11 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   class class_10055
     location: class PlateEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:70: error: cannot find symbol
+          b.temCapa = p.isPartVisible(PlayerModelPart.CAPE) && p.getSkinTextures().capeTexture() != null;
+                                      ^
+    symbol:   variable PlayerModelPart
+    location: class Boneco
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
            .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
                                           ^
@@ -4360,31 +4135,6 @@ Execution failed for task ':compileJava'.
                          ^
     symbol:   class class_10017
     location: class M1670
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:14: error: cannot find symbol
-     private static final RenderLayer SURFACE = class_12249.method_75994(w.ALBEDO);
-                                                ^
-    symbol:   variable class_12249
-    location: class d
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:15: error: cannot find symbol
-     private static final RenderLayer LIGHT = class_12249.method_76014(w.GLOW);
-                                              ^
-    symbol:   variable class_12249
-    location: class d
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-        class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-        ^
-    symbol:   class class_10192
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-        class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                            ^
-    symbol:   class class_10192
-    location: class e
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/e.java:156: error: cannot find symbol
-        class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                                                                            ^
-    symbol:   variable field_54196
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1692.java:27: error: cannot find symbol
            i.onLand(var7, var7.field_6017);
                               ^
@@ -5017,24 +4767,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:185: error: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
      record Flame(BakedModel base, VisualTrio.Shape shape) implements BakedModel {
      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
-  public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
-               ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:163: error: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
-     private static final class a extends AbstractTexture {
-                          ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/t.java:40: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-     private t.v beat;
-              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/t.java:48: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-     private t.b action;
-              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:33: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-     private static w.a albedo;
-                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:35: error: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
-     private static w.a glow;
-                     ^
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/Plates.java:20: error: package net.minecraft.class_11719 does not exist
@@ -5123,11 +4855,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  530 errors
+  499 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 31s
+BUILD FAILED in 24s
 1 actionable task: 1 executed
