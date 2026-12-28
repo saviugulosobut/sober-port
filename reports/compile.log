@@ -459,94 +459,6 @@ final class w implements class_11659 {
                             ^
   symbol:   class class_11947
   location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:10: error: cannot find symbol
-import net.minecraft.class_11414;
-                    ^
-  symbol:   class class_11414
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:11: error: cannot find symbol
-import net.minecraft.class_11419;
-                    ^
-  symbol:   class class_11419
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:12: error: cannot find symbol
-import net.minecraft.class_11424;
-                    ^
-  symbol:   class class_11424
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:13: error: cannot find symbol
-import net.minecraft.class_11426;
-                    ^
-  symbol:   class class_11426
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:14: error: cannot find symbol
-import net.minecraft.class_11430;
-                    ^
-  symbol:   class class_11430
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:15: error: cannot find symbol
-import net.minecraft.class_11432;
-                    ^
-  symbol:   class class_11432
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:16: error: cannot find symbol
-import net.minecraft.class_11434;
-                    ^
-  symbol:   class class_11434
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:17: error: cannot find symbol
-import net.minecraft.class_11435;
-                    ^
-  symbol:   class class_11435
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:18: error: cannot find symbol
-import net.minecraft.class_11437;
-                    ^
-  symbol:   class class_11437
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:19: error: cannot find symbol
-import net.minecraft.class_11444;
-                    ^
-  symbol:   class class_11444
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:20: error: cannot find symbol
-import net.minecraft.class_11473;
-                    ^
-  symbol:   class class_11473
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:21: error: cannot find symbol
-import net.minecraft.class_11519;
-                    ^
-  symbol:   class class_11519
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:22: error: cannot find symbol
-import net.minecraft.class_11722;
-                    ^
-  symbol:   class class_11722
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
-import net.minecraft.class_11521.class_11522;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:177: error: cannot find symbol
-   record View(class_11419 dialog, String title, List<Dialogs.Button> buttons, List<String> body, List<String> textInputs, List<ItemStack> items) {
-               ^
-  symbol:   class class_11419
-  location: class View
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:162: error: cannot find symbol
-   record Button(class_11519 raw, String label, String key, Text component) {
-                 ^
-  symbol:   class class_11519
-  location: class Button
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:142: error: cannot find symbol
-   private static class_11522 booleanValue(class_11437 input) {
-                                           ^
-  symbol:   class class_11437
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:142: error: cannot find symbol
-   private static class_11522 booleanValue(class_11437 input) {
-                  ^
-  symbol:   class class_11522
-  location: class Dialogs
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
 import net.minecraft.class_12175;
                     ^
@@ -658,21 +570,6 @@ import net.minecraft.class_342.class_11734;
                  ^
   symbol:   class class_11734
   location: class Theme
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:3: error: cannot find symbol
-import net.minecraft.class_11419;
-                    ^
-  symbol:   class class_11419
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:4: error: cannot find symbol
-import net.minecraft.class_11473;
-                    ^
-  symbol:   class class_11473
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:11: error: cannot find symbol
-   class_11419 sober$dialog();
-   ^
-  symbol:   class class_11419
-  location: interface DialogScreenAccessor
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
 import net.minecraft.class_12180.class_12181;
                                 ^
@@ -721,10 +618,6 @@ import net.minecraft.class_11228;
 @Mixin({class_9976.class})
         ^
   symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:8: error: cannot find symbol
-@Mixin({class_11473.class})
-        ^
-  symbol: class class_11473
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/Username.java:89: error: cannot find symbol
          ApiServices var6 = var5.method_73361();
                                 ^
@@ -831,111 +724,6 @@ import net.minecraft.class_11228;
                   ^
   symbol:   class class_12337
   location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:38: error: cannot find symbol
-      if (!(mc.currentScreen instanceof class_11473<?> screen)) {
-                                        ^
-  symbol:   class class_11473
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:41: error: cannot find symbol
-         class_11419 dialog = ((DialogScreenAccessor)screen).sober$dialog();
-         ^
-  symbol:   class class_11419
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:45: error: cannot find symbol
-            List<class_11519> raw = new ArrayList<>();
-                 ^
-  symbol:   class class_11519
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:46: error: cannot find symbol
-            if (dialog instanceof class_11426 multi) {
-                                  ^
-  symbol:   class class_11426
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:50: error: cannot find symbol
-            if (dialog instanceof class_11430 simple) {
-                                  ^
-  symbol:   class class_11430
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:54: error: cannot find symbol
-            if (dialog instanceof class_11414 list) {
-                                  ^
-  symbol:   class class_11414
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:60: error: cannot find symbol
-            for (class_11519 button : raw) {
-                 ^
-  symbol:   class class_11519
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:69: error: cannot find symbol
-            for (class_11432 part : dialog.comp_4305().comp_4304()) {
-                 ^
-  symbol:   class class_11432
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:70: error: cannot find symbol
-               if (part instanceof class_11435 message) {
-                                   ^
-  symbol:   class class_11435
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:74: error: cannot find symbol
-               if (part instanceof class_11434 item) {
-                                   ^
-  symbol:   class class_11434
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:82: error: cannot find symbol
-            for (class_11424 input : dialog.comp_4305().comp_4394()) {
-                 ^
-  symbol:   class class_11424
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:83: error: cannot find symbol
-               if (input.comp_4313() instanceof class_11444) {
-                                                ^
-  symbol:   class class_11444
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:100: error: cannot find symbol
-      if (!(component.getContent() instanceof class_11722)) {
-                                              ^
-  symbol:   class class_11722
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:113: error: cannot find symbol
-      if (mc.currentScreen instanceof class_11473<?> screen) {
-                                      ^
-  symbol:   class class_11473
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:117: error: cannot find symbol
-            Map<String, class_11522> values = new HashMap<>();
-                        ^
-  symbol:   class class_11522
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:119: error: cannot find symbol
-            for (class_11424 input : view.dialog().comp_4305().comp_4394()) {
-                 ^
-  symbol:   class class_11424
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:120: error: cannot find symbol
-               if (input.comp_4313() instanceof class_11444 textInput) {
-                                                ^
-  symbol:   class class_11444
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:121: error: cannot find symbol
-                  values.put(input.comp_4312(), class_11522.method_72070(text.getOrDefault(input.comp_4312(), textInput.comp_4354())));
-                                                ^
-  symbol:   variable class_11522
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:122: error: cannot find symbol
-               } else if (input.comp_4313() instanceof class_11437 bool) {
-                                                       ^
-  symbol:   class class_11437
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:137: error: cannot find symbol
-      if (mc.currentScreen instanceof class_11473<?> screen) {
-                                      ^
-  symbol:   class class_11473
-  location: class Dialogs
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:144: error: cannot find symbol
-      return new class_11522() {
-                 ^
-  symbol:   class class_11522
-  location: class Dialogs
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
          ^
@@ -1114,10 +902,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-229 errors
+186 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798482992851.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798483138492.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -1176,10 +964,6 @@ Execution failed for task ':compileJava'.
   @Mixin({class_9976.class})
           ^
     symbol: class class_9976
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:8: error: cannot find symbol
-  @Mixin({class_11473.class})
-          ^
-    symbol: class class_11473
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
@@ -1202,9 +986,6 @@ Execution failed for task ':compileJava'.
                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
-  import net.minecraft.class_11521.class_11522;
                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
@@ -1707,91 +1488,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_11947
     location: class w
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:10: error: cannot find symbol
-  import net.minecraft.class_11414;
-                      ^
-    symbol:   class class_11414
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:11: error: cannot find symbol
-  import net.minecraft.class_11419;
-                      ^
-    symbol:   class class_11419
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:12: error: cannot find symbol
-  import net.minecraft.class_11424;
-                      ^
-    symbol:   class class_11424
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:13: error: cannot find symbol
-  import net.minecraft.class_11426;
-                      ^
-    symbol:   class class_11426
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:14: error: cannot find symbol
-  import net.minecraft.class_11430;
-                      ^
-    symbol:   class class_11430
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:15: error: cannot find symbol
-  import net.minecraft.class_11432;
-                      ^
-    symbol:   class class_11432
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:16: error: cannot find symbol
-  import net.minecraft.class_11434;
-                      ^
-    symbol:   class class_11434
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:17: error: cannot find symbol
-  import net.minecraft.class_11435;
-                      ^
-    symbol:   class class_11435
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:18: error: cannot find symbol
-  import net.minecraft.class_11437;
-                      ^
-    symbol:   class class_11437
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:19: error: cannot find symbol
-  import net.minecraft.class_11444;
-                      ^
-    symbol:   class class_11444
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:20: error: cannot find symbol
-  import net.minecraft.class_11473;
-                      ^
-    symbol:   class class_11473
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:21: error: cannot find symbol
-  import net.minecraft.class_11519;
-                      ^
-    symbol:   class class_11519
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:22: error: cannot find symbol
-  import net.minecraft.class_11722;
-                      ^
-    symbol:   class class_11722
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:177: error: cannot find symbol
-     record View(class_11419 dialog, String title, List<Dialogs.Button> buttons, List<String> body, List<String> textInputs, List<ItemStack> items) {
-                 ^
-    symbol:   class class_11419
-    location: class View
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:162: error: cannot find symbol
-     record Button(class_11519 raw, String label, String key, Text component) {
-                   ^
-    symbol:   class class_11519
-    location: class Button
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:142: error: cannot find symbol
-     private static class_11522 booleanValue(class_11437 input) {
-                                             ^
-    symbol:   class class_11437
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:142: error: cannot find symbol
-     private static class_11522 booleanValue(class_11437 input) {
-                    ^
-    symbol:   class class_11522
-    location: class Dialogs
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
   import net.minecraft.class_12175;
                       ^
@@ -1887,21 +1583,6 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_11734
     location: class Theme
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:3: error: cannot find symbol
-  import net.minecraft.class_11419;
-                      ^
-    symbol:   class class_11419
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:4: error: cannot find symbol
-  import net.minecraft.class_11473;
-                      ^
-    symbol:   class class_11473
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/DialogScreenAccessor.java:11: error: cannot find symbol
-     class_11419 sober$dialog();
-     ^
-    symbol:   class class_11419
-    location: interface DialogScreenAccessor
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
   import net.minecraft.class_11228;
                       ^
@@ -1977,111 +1658,6 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_12337
     location: class q
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:38: error: cannot find symbol
-        if (!(mc.currentScreen instanceof class_11473<?> screen)) {
-                                          ^
-    symbol:   class class_11473
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:41: error: cannot find symbol
-           class_11419 dialog = ((DialogScreenAccessor)screen).sober$dialog();
-           ^
-    symbol:   class class_11419
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:45: error: cannot find symbol
-              List<class_11519> raw = new ArrayList<>();
-                   ^
-    symbol:   class class_11519
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:46: error: cannot find symbol
-              if (dialog instanceof class_11426 multi) {
-                                    ^
-    symbol:   class class_11426
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:50: error: cannot find symbol
-              if (dialog instanceof class_11430 simple) {
-                                    ^
-    symbol:   class class_11430
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:54: error: cannot find symbol
-              if (dialog instanceof class_11414 list) {
-                                    ^
-    symbol:   class class_11414
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:60: error: cannot find symbol
-              for (class_11519 button : raw) {
-                   ^
-    symbol:   class class_11519
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:69: error: cannot find symbol
-              for (class_11432 part : dialog.comp_4305().comp_4304()) {
-                   ^
-    symbol:   class class_11432
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:70: error: cannot find symbol
-                 if (part instanceof class_11435 message) {
-                                     ^
-    symbol:   class class_11435
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:74: error: cannot find symbol
-                 if (part instanceof class_11434 item) {
-                                     ^
-    symbol:   class class_11434
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:82: error: cannot find symbol
-              for (class_11424 input : dialog.comp_4305().comp_4394()) {
-                   ^
-    symbol:   class class_11424
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:83: error: cannot find symbol
-                 if (input.comp_4313() instanceof class_11444) {
-                                                  ^
-    symbol:   class class_11444
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:100: error: cannot find symbol
-        if (!(component.getContent() instanceof class_11722)) {
-                                                ^
-    symbol:   class class_11722
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:113: error: cannot find symbol
-        if (mc.currentScreen instanceof class_11473<?> screen) {
-                                        ^
-    symbol:   class class_11473
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:117: error: cannot find symbol
-              Map<String, class_11522> values = new HashMap<>();
-                          ^
-    symbol:   class class_11522
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:119: error: cannot find symbol
-              for (class_11424 input : view.dialog().comp_4305().comp_4394()) {
-                   ^
-    symbol:   class class_11424
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:120: error: cannot find symbol
-                 if (input.comp_4313() instanceof class_11444 textInput) {
-                                                  ^
-    symbol:   class class_11444
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:121: error: cannot find symbol
-                    values.put(input.comp_4312(), class_11522.method_72070(text.getOrDefault(input.comp_4312(), textInput.comp_4354())));
-                                                  ^
-    symbol:   variable class_11522
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:122: error: cannot find symbol
-                 } else if (input.comp_4313() instanceof class_11437 bool) {
-                                                         ^
-    symbol:   class class_11437
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:137: error: cannot find symbol
-        if (mc.currentScreen instanceof class_11473<?> screen) {
-                                        ^
-    symbol:   class class_11473
-    location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:144: error: cannot find symbol
-        return new class_11522() {
-                   ^
-    symbol:   class class_11522
-    location: class Dialogs
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
            class_12178 properties = class_12180.method_75553(this);
            ^
@@ -2233,11 +1809,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  229 errors
+  186 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 15s
+BUILD FAILED in 16s
 1 actionable task: 1 executed

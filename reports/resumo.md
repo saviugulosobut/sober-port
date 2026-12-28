@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 240 em 41 arquivos
+Erros: 196 em 39 arquivos
 
 ## Simbolos ausentes
 
@@ -8,9 +8,7 @@ Erros: 240 em 41 arquivos
 - 12: class class_10017
 - 8: class class_10055
 - 6: class class_12075
-- 6: class class_11473
 - 5: class class_9922
-- 5: class class_11419
 - 4: class class_12247
 - 4: class class_11245
 - 4: class class_11228
@@ -18,12 +16,7 @@ Erros: 240 em 41 arquivos
 - 4: class class_12077
 - 4: class class_9976
 - 4: class class_11785
-- 4: class class_11519
 - 4: variable class_12180
-- 3: class class_11424
-- 3: class class_11437
-- 3: class class_11444
-- 3: class class_11522
 - 3: class class_12180
 - 3: class class_11286
 - 3: class class_12160
@@ -39,13 +32,6 @@ Erros: 240 em 41 arquivos
 - 2: class class_11515
 - 2: class class_11791
 - 2: class class_11792
-- 2: class class_11414
-- 2: class class_11426
-- 2: class class_11430
-- 2: class class_11432
-- 2: class class_11434
-- 2: class class_11435
-- 2: class class_11722
 - 2: class class_12175
 - 2: class class_12177
 - 2: class class_12178
@@ -70,7 +56,6 @@ Erros: 240 em 41 arquivos
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
-- 1: variable class_11522
 - 1: variable field_63390
 - 1: variable field_63389
 - 1: variable field_63387
@@ -91,7 +76,7 @@ Erros: 240 em 41 arquivos
 
 ## Mensagens
 
-- 202: cannot find symbol
+- 160: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -100,7 +85,6 @@ Erros: 240 em 41 arquivos
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
 - 2: package net.minecraft.class_11683 does not exist
-- 2: package net.minecraft.class_11521 does not exist
 - 2: package net.minecraft.class_12185 does not exist
 - 2: package net.minecraft.class_342 does not exist
 - 2: annotation value not of an allowable type
@@ -110,7 +94,6 @@ Erros: 240 em 41 arquivos
 
 ## Arquivos
 
-- 40: src/main/java/dev/sober/modules/Dialogs.java
 - 35: src/main/java/dusk/light/w.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 11: src/main/java/dusk/light/s.java
@@ -130,7 +113,6 @@ Erros: 240 em 41 arquivos
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dev/sober/util/SeedCarvers.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
-- 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/gui/Theme.java

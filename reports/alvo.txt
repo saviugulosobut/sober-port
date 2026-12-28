@@ -1,4 +1,4 @@
-152 erros no alvo; 458 linhas de erro no log
+151 erros no alvo; 372 linhas de erro no log
 
 
 
@@ -503,12 +503,6 @@ src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 doe
 src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
-  import net.minecraft.class_11521.class_11522;
-
-src/main/java/dev/sober/modules/Dialogs.java:23: error: package net.minecraft.class_11521 does not exist
-  import net.minecraft.class_11521.class_11522;
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
 
@@ -541,3 +535,9 @@ src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in cl
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
+
+src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
+              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+                                                             ^
+    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
+    location: class VertexFormat
