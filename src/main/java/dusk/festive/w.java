@@ -1,6 +1,6 @@
 package dusk.festive;
 
-import net.minecraft.class_10055;
+import dev.sober.compat.Boneco;
 import net.minecraft.util.math.MathHelper;
 
 final class w {
@@ -27,7 +27,7 @@ final class w {
    private float turn;
    private float nod;
 
-   boolean update(class_10055 var1, boolean var2, i var3) {
+   boolean update(Boneco var1, boolean var2, i var3) {
       long var4 = System.nanoTime();
       float var6 = (float)(var4 - this.last) / 1.0E9F;
       if (this.started && var6 < 8.0E-4F && var3 == this.design) {

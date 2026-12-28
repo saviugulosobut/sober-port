@@ -1,4 +1,4 @@
-199 erros no alvo; 1108 linhas de erro no log
+199 erros no alvo; 1060 linhas de erro no log
 
 
 

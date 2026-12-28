@@ -116,85 +116,6 @@ import net.minecraft.class_10055;
                                                                             ^
   symbol:   class class_10017
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/w.java:3: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/w.java:30: error: cannot find symbol
-   boolean update(class_10055 var1, boolean var2, i var3) {
-                  ^
-  symbol:   class class_10055
-  location: class w
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:3: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:4: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:5: error: cannot find symbol
-import net.minecraft.class_12249;
-                    ^
-  symbol:   class class_12249
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: cannot find symbol
-public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
-                                             ^
-  symbol: class class_10055
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:19: error: cannot find symbol
-   public x(FeatureRendererContext<class_10055, PlayerEntityModel> var1) {
-                                   ^
-  symbol:   class class_10055
-  location: class x
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:23: error: cannot find symbol
-   public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                        ^
-  symbol:   class class_11659
-  location: class x
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:23: error: cannot find symbol
-   public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                                                    ^
-  symbol:   class class_10055
-  location: class x
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:4: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:26: error: cannot find symbol
-   public static boolean wears(class_10055 var0) {
-                               ^
-  symbol:   class class_10055
-  location: class r
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:37: error: cannot find symbol
-   static b.r update(class_10055 var0, PlayerEntityModel var1) {
-                     ^
-  symbol:   class class_10055
-  location: class r
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:52: error: cannot find symbol
-   public static void raise(class_10055 var0, float[] var1) {
-                            ^
-  symbol:   class class_10055
-  location: class r
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:3: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:4: error: cannot find symbol
-import net.minecraft.class_10192;
-                    ^
-  symbol:   class class_10192
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:20: error: cannot find symbol
-   public static void bounds(PlayerEntityModel var0, class_10055 var1, float[] var2) {
-                                                     ^
-  symbol:   class class_10055
-  location: class Bounds
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
 import net.minecraft.class_12077;
                     ^
@@ -1376,39 +1297,6 @@ import net.minecraft.class_11228;
                                               ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: x is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
-public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
-             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:16: error: cannot find symbol
-   private static final RenderLayer FELT = class_12249.method_75994(WOOL);
-                                           ^
-  symbol:   variable class_12249
-  location: class x
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:17: error: cannot find symbol
-   private static final RenderLayer SHINE = class_12249.method_76014(WOOL);
-                                            ^
-  symbol:   variable class_12249
-  location: class x
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:30: error: cannot find symbol
-            var7.method_63512().rotate(var1);
-                ^
-  symbol:   method method_63512()
-  location: variable var7 of type PlayerEntityModel
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-         class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-         ^
-  symbol:   class class_10192
-  location: class Bounds
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-         class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                             ^
-  symbol:   class class_10192
-  location: class Bounds
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-         class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                                                                             ^
-  symbol:   variable field_54196
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
          if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                               ^
@@ -1585,9 +1473,6 @@ public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
   location: variable var1 of type ItemStack
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
       ((M1439)var4).soberWear$addLayer(new d(var4));
-                                             ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-      ((M1439)var4).soberWear$addLayer(new x(var4));
                                              ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:22: error: cannot find symbol
       if (var4 instanceof class_10055 var8 && e.hidesElytra(var8)) {
@@ -2674,10 +2559,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-554 errors
+530 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798410587036.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798450149347.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -2733,9 +2618,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1791.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
         ((M1439)var4).soberWear$addLayer(new d(var4));
                                                ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1423.java:19: error: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
-        ((M1439)var4).soberWear$addLayer(new x(var4));
-                                               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot be converted to M1605
         M1605 var3 = (M1605)var0;
                             ^
@@ -2763,10 +2645,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/ScWidgets.java:526: error: incompatible types: Object cannot be converted to Module
            var2.sort(Comparator.comparingDouble(var1x -> -rowWidth(var1x, var7)));
                                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: cannot find symbol
-  public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
-                                               ^
-    symbol: class class_10055
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: cannot find symbol
   public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                                                ^
@@ -3117,11 +2995,6 @@ Execution failed for task ':compileJava'.
                                                 ^
     symbol:   method method_70778(Vec3d)
     location: variable gameRenderer of type GameRenderer
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:30: error: cannot find symbol
-              var7.method_63512().rotate(var1);
-                  ^
-    symbol:   method method_63512()
-    location: variable var7 of type PlayerEntityModel
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
            if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                                 ^
@@ -3687,81 +3560,6 @@ Execution failed for task ':compileJava'.
                                                                               ^
     symbol:   class class_10017
     location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/w.java:3: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/w.java:30: error: cannot find symbol
-     boolean update(class_10055 var1, boolean var2, i var3) {
-                    ^
-    symbol:   class class_10055
-    location: class w
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:3: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:4: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:5: error: cannot find symbol
-  import net.minecraft.class_12249;
-                      ^
-    symbol:   class class_12249
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:19: error: cannot find symbol
-     public x(FeatureRendererContext<class_10055, PlayerEntityModel> var1) {
-                                     ^
-    symbol:   class class_10055
-    location: class x
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:23: error: cannot find symbol
-     public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                          ^
-    symbol:   class class_11659
-    location: class x
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:23: error: cannot find symbol
-     public void submit(MatrixStack var1, class_11659 var2, int var3, class_10055 var4, float var5, float var6) {
-                                                                      ^
-    symbol:   class class_10055
-    location: class x
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:4: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:26: error: cannot find symbol
-     public static boolean wears(class_10055 var0) {
-                                 ^
-    symbol:   class class_10055
-    location: class r
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:37: error: cannot find symbol
-     static b.r update(class_10055 var0, PlayerEntityModel var1) {
-                       ^
-    symbol:   class class_10055
-    location: class r
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/r.java:52: error: cannot find symbol
-     public static void raise(class_10055 var0, float[] var1) {
-                              ^
-    symbol:   class class_10055
-    location: class r
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:3: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:4: error: cannot find symbol
-  import net.minecraft.class_10192;
-                      ^
-    symbol:   class class_10192
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:20: error: cannot find symbol
-     public static void bounds(PlayerEntityModel var0, class_10055 var1, float[] var2) {
-                                                       ^
-    symbol:   class class_10055
-    location: class Bounds
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
   import net.minecraft.class_12077;
                       ^
@@ -4537,31 +4335,6 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   class class_10055
     location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:16: error: cannot find symbol
-     private static final RenderLayer FELT = class_12249.method_75994(WOOL);
-                                             ^
-    symbol:   variable class_12249
-    location: class x
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:17: error: cannot find symbol
-     private static final RenderLayer SHINE = class_12249.method_76014(WOOL);
-                                              ^
-    symbol:   variable class_12249
-    location: class x
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-           class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-           ^
-    symbol:   class class_10192
-    location: class Bounds
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-           class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                               ^
-    symbol:   class class_10192
-    location: class Bounds
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/Bounds.java:93: error: cannot find symbol
-           class_10192 var1 = (class_10192)var0.method_58694(DataComponentTypes.field_54196);
-                                                                               ^
-    symbol:   variable field_54196
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
            .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
                                           ^
@@ -5244,9 +5017,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/VisualTrio.java:185: error: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
      record Flame(BakedModel base, VisualTrio.Shape shape) implements BakedModel {
      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/festive/x.java:14: error: x is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
-  public final class x extends FeatureRenderer<class_10055, PlayerEntityModel> {
-               ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/d.java:13: error: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
   public final class d extends FeatureRenderer<class_10055, PlayerEntityModel> {
                ^
@@ -5353,11 +5123,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  554 errors
+  530 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 26s
+BUILD FAILED in 31s
 1 actionable task: 1 executed

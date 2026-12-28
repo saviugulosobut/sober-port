@@ -1,16 +1,16 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 591 em 125 arquivos
+Erros: 566 em 120 arquivos
 
 ## Simbolos ausentes
 
-- 30: class class_10055
 - 21: class class_10255
-- 19: class class_11659
+- 18: class class_10055
+- 17: class class_11659
 - 14: variable class_9848
 - 12: class class_10017
 - 11: class class_11721
-- 10: class class_10192
+- 8: class class_10192
 - 6: class class_12075
 - 6: class class_11473
 - 6: method method_70778(Vec3d)
@@ -19,7 +19,6 @@ Erros: 591 em 125 arquivos
 - 6: method method_1433(CliqueInput)
 - 5: class class_9922
 - 5: class class_11419
-- 5: variable field_54196
 - 5: method method_63535(Identifier)
 - 5: method method_71048()
 - 4: class class_10889
@@ -32,8 +31,8 @@ Erros: 591 em 125 arquivos
 - 4: class class_11785
 - 4: class class_11519
 - 4: method comp_1626()
-- 4: variable class_12249
 - 4: method name()
+- 4: variable field_54196
 - 4: variable class_12180
 - 4: method method_63680()
 - 3: class class_11424
@@ -55,7 +54,6 @@ Erros: 591 em 125 arquivos
 - 2: class class_9975
 - 2: class class_12250
 - 2: class class_11246
-- 2: class class_12249
 - 2: class class_11279
 - 2: class class_10034
 - 2: class RenderStateDataKey
@@ -89,11 +87,11 @@ Erros: 591 em 125 arquivos
 - 2: method comp_5240()
 - 2: method comp_5239()
 - 2: method comp_5238()
-- 2: method method_63512()
 - 2: method method_46747(RegistryKey<Enchantment>)
 - 2: method comp_2883()
 - 2: method comp_4594()
 - 2: variable field_1576
+- 2: variable class_12249
 - 2: method method_71659()
 - 2: method method_26216()
 - 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
@@ -104,10 +102,12 @@ Erros: 591 em 125 arquivos
 - 2: variable class_12179
 - 2: method method_71278()
 - 1: class class_10725
+- 1: class class_7920
+- 1: class class_12249
 
 ## Mensagens
 
-- 471: cannot find symbol
+- 450: cannot find symbol
 - 8: scoping construct cannot be annotated with type-use annotation: @org.jspecify.annotations.Nullable
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
@@ -115,7 +115,6 @@ Erros: 591 em 125 arquivos
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
-- 4: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
 - 4: scissorStack has private access in DrawContext
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
@@ -130,12 +129,12 @@ Erros: 591 em 125 arquivos
 - 2: annotation value not of an allowable type
 - 2: Flame is not abstract and does not override abstract method getOverrides() in BakedModel
 - 2: incompatible types: inference variable U has incompatible bounds
-- 2: x is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
 - 2: package l does not exist
 - 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
 - 2: d is not abstract and does not override abstract method render(MatrixStack,VertexConsumerProvider,int,class_10055,float,float,float,float,float,float) in FeatureRenderer
 - 2: incompatible types: Object[] cannot be converted to float[][]
 - 2: a is not abstract and does not override abstract method load(ResourceManager) in AbstractTexture
+- 2: incompatible types: PlayerEntityRenderer cannot be converted to FeatureRendererContext<class_10055,PlayerEntityModel>
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
 - 2: incompatible types: ModelPart cannot be converted to M1605
 - 2: ScissorStack.pop() is defined in an inaccessible class or interface
@@ -147,6 +146,7 @@ Erros: 591 em 125 arquivos
 - 2: incompatible types: CAP#1 cannot be converted to Setting
 - 2: bad operand types for binary operator '*'
 - 2: package class_11719 does not exist
+- 2: <null> cannot be dereferenced
 
 ## Arquivos
 
@@ -159,7 +159,6 @@ Erros: 591 em 125 arquivos
 - 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
 - 13: src/main/java/dusk/feather/w.java
-- 12: src/main/java/dusk/festive/x.java
 - 12: src/main/java/dusk/feather/d.java
 - 12: src/main/java/dev/sober/modules/AutoWalk.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
@@ -176,7 +175,6 @@ Erros: 591 em 125 arquivos
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
-- 5: src/main/java/dusk/festive/Bounds.java
 - 5: src/main/java/dusk/light/q.java
 - 5: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
@@ -184,7 +182,6 @@ Erros: 591 em 125 arquivos
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
-- 4: src/main/java/dusk/festive/r.java
 - 4: src/main/java/dusk/airhooks/M1786.java
 - 4: src/main/java/dusk/cord/input/ClearRain.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
@@ -218,7 +215,6 @@ Erros: 591 em 125 arquivos
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/mix/SkyHook.java
 - 2: src/main/java/dusk/mix/Speed.java
-- 2: src/main/java/dusk/festive/w.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
@@ -230,7 +226,6 @@ Erros: 591 em 125 arquivos
 - 2: src/main/java/dusk/feather/m.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/wearhooks/M1791.java
-- 2: src/main/java/dusk/wearhooks/M1423.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java
 - 2: src/main/java/dev/sober/modules/ElytraFly.java

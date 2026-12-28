@@ -1,7 +1,7 @@
 package dusk.festive;
 
 import dusk.Wardrobe;
-import net.minecraft.class_10055;
+import dev.sober.compat.Boneco;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.render.entity.model.PlayerEntityModel;
@@ -23,7 +23,7 @@ public final class r {
       return Wardrobe.CHRISTMAS_HAT;
    }
 
-   public static boolean wears(class_10055 var0) {
+   public static boolean wears(Boneco var0) {
       ClientPlayerEntity var1 = MinecraftClient.getInstance().player;
       return module().wearing()
          && var1 != null
@@ -34,7 +34,7 @@ public final class r {
          && true;
    }
 
-   static b.r update(class_10055 var0, PlayerEntityModel var1) {
+   static b.r update(Boneco var0, PlayerEntityModel var1) {
       Wardrobe.Hat var2 = module();
       i var3 = devDesign != null ? devDesign : var2.selected();
       boolean var4 = RIG.update(var0, var2.floppy.enabled(), var3);
@@ -49,7 +49,7 @@ public final class r {
       }
    }
 
-   public static void raise(class_10055 var0, float[] var1) {
+   public static void raise(Boneco var0, float[] var1) {
       if (wears(var0)) {
          i var2 = devDesign != null ? devDesign : module().selected();
          float var3 = (var1[3] - var1[0]) / 2.0F;
