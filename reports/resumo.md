@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 530 em 117 arquivos
+Erros: 526 em 115 arquivos
 
 ## Simbolos ausentes
 
@@ -100,14 +100,14 @@ Erros: 530 em 117 arquivos
 - 2: method method_71278()
 - 1: class class_10725
 - 1: class class_7920
-- 1: class PlayerModelPart
 - 1: class class_10445
 - 1: class class_11660
 - 1: class class_11680
+- 1: class class_10018
 
 ## Mensagens
 
-- 426: cannot find symbol
+- 424: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
@@ -131,7 +131,6 @@ Erros: 530 em 117 arquivos
 - 2: package l does not exist
 - 2: incompatible types: List<Object> cannot be converted to List<ClientWidgets.Widget>
 - 2: incompatible types: Object[] cannot be converted to float[][]
-- 2: method writeToTexture in class CommandEncoder cannot be applied to given types;
 - 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]label,NativeImage)
 - 2: incompatible types: ModelPart cannot be converted to M1605
 - 2: ScissorStack.pop() is defined in an inaccessible class or interface
@@ -147,6 +146,7 @@ Erros: 530 em 117 arquivos
 - 2: constructor ChatScreen in class ChatScreen cannot be applied to given types;
 - 2: incompatible types: invalid method reference
 - 2: bad operand type Object for unary operator '-'
+- 2: no suitable constructor found for NativeImageBackedTexture(()->"sober[...]over",NativeImage)
 
 ## Arquivos
 
@@ -211,7 +211,6 @@ Erros: 530 em 117 arquivos
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/mix/SkyHook.java
 - 2: src/main/java/dusk/mix/Speed.java
-- 2: src/main/java/dev/sober/compat/Boneco.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
@@ -221,7 +220,6 @@ Erros: 530 em 117 arquivos
 - 2: src/main/java/dev/sober/modules/AutoTool.java
 - 2: src/main/java/dusk/airhooks/SnowBlast.java
 - 2: src/main/java/dusk/feather/m.java
-- 2: src/main/java/dusk/feather/w.java
 - 2: src/main/java/dusk/wavehooks/M1696.java
 - 2: src/main/java/dusk/NvgCanvas.java
 - 2: src/main/java/dev/sober/modules/PlayerESP.java

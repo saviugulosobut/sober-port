@@ -170,7 +170,8 @@ public final class w {
 
          for (int var6 = 0; var6 < var2.length; var6++) {
             NativeImage var7 = var2[var6];
-            var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+            com.mojang.blaze3d.platform.GlStateManager._bindTexture(this.textura.id());
+            var7.upload(var6, 0, 0, false);
          }
       }
 

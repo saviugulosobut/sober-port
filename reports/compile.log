@@ -116,11 +116,6 @@ import net.minecraft.class_10055;
                                                                             ^
   symbol:   class class_10017
   location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:5: error: cannot find symbol
-import net.minecraft.client.render.entity.PlayerModelPart;
-                                         ^
-  symbol:   class PlayerModelPart
-  location: package net.minecraft.client.render.entity
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
 import net.minecraft.class_12077;
                     ^
@@ -1221,11 +1216,6 @@ import net.minecraft.class_11228;
                                               ^
   symbol:   method method_70778(Vec3d)
   location: variable gameRenderer of type GameRenderer
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:70: error: cannot find symbol
-        b.temCapa = p.isPartVisible(PlayerModelPart.CAPE) && p.getSkinTextures().capeTexture() != null;
-                                    ^
-  symbol:   variable PlayerModelPart
-  location: class Boneco
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/PlayerTools.java:44: error: cannot find symbol
          if (var2 != null && var0.getProfile().id().equals(var2.getUuid())) {
                                               ^
@@ -1314,12 +1304,6 @@ import net.minecraft.class_11228;
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/m.java:594: error: incompatible types: Object[] cannot be converted to float[][]
       return var0.toArray(new float[0][]);
                          ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: method writeToTexture in class CommandEncoder cannot be applied to given types;
-            var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-                ^
-  required: GpuTexture,ByteBuffer,Format,int,int,int,int,int,int
-  found:    GpuTexture,NativeImage,int,int,int,int,int,int,int,int
-  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1696.java:20: error: cannot find symbol
          i.onBlast(var1.comp_2883(), var1.comp_4594());
                        ^
@@ -2425,10 +2409,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-499 errors
+496 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798450616840.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798450939616.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -2567,12 +2551,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1817: error: <null> cannot be dereferenced
                     boolean var13 = var12 != null && false && (Boolean)null.get();
                                                                            ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/feather/w.java:173: error: method writeToTexture in class CommandEncoder cannot be applied to given types;
-              var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
-                  ^
-    required: GpuTexture,ByteBuffer,Format,int,int,int,int,int,int
-    found:    GpuTexture,NativeImage,int,int,int,int,int,int,int,int
-    reason: actual and formal argument lists differ in length
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/DropdownScreen.java:1818: error: constructor ChatScreen in class ChatScreen cannot be applied to given types;
                     this.client.setScreen(new ChatScreen("", false));
                                           ^
@@ -3390,11 +3368,6 @@ Execution failed for task ':compileJava'.
                                                                               ^
     symbol:   class class_10017
     location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:5: error: cannot find symbol
-  import net.minecraft.client.render.entity.PlayerModelPart;
-                                           ^
-    symbol:   class PlayerModelPart
-    location: package net.minecraft.client.render.entity
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
   import net.minecraft.class_12077;
                       ^
@@ -4105,11 +4078,6 @@ Execution failed for task ':compileJava'.
                                ^
     symbol:   class class_10055
     location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/compat/Boneco.java:70: error: cannot find symbol
-          b.temCapa = p.isPartVisible(PlayerModelPart.CAPE) && p.getSkinTextures().capeTexture() != null;
-                                      ^
-    symbol:   variable PlayerModelPart
-    location: class Boneco
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
            .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
                                           ^
@@ -4855,11 +4823,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  499 errors
+  496 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 24s
+BUILD FAILED in 34s
 1 actionable task: 1 executed
