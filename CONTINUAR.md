@@ -27,6 +27,7 @@ Erros do javac no último relatório: 154. Depois dele: `ClearRain`, `M1786` e `
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
+- Modo leve (celular fraco): menu `Standard`, `Background Blur` e `Shimmer` desligados (`lookVersion` 7); dá para religar no menu.
 - `ClearRain`, `M1786` (chuva e neve) e `PlateEntity` (esconder nomes): alvos de mixin novos.
 - `SkyHook` (cor do céu, panorama) e `TotemPop` (tamanho do totem): alvos de mixin novos.
 - Danças: pose, camadas da skin e armadura; `Steps` zera cabeça, tronco, braços e pernas antes de cada `setAngles`.

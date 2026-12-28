@@ -107,7 +107,7 @@ public class MenuOptions extends Module {
             new IntSetting("Glass Tint", "How strongly the Liquid Glass is tinted in your accent color, in percent. 0 is clear glass.", 45, 0, 100)
          )
          .visible(() -> this.format.get() == MenuOptions.Format.LiquidGlass);
-      this.shimmer = this.add(new BoolSetting("Shimmer", "Now and then a soft light runs over the glass panels.", true))
+      this.shimmer = this.add(new BoolSetting("Shimmer", "Now and then a soft light runs over the glass panels.", false))
          .visible(() -> this.format.get() == MenuOptions.Format.LiquidGlass);
       this.guiScale = this.add(
          new IntSetting(
@@ -133,7 +133,7 @@ public class MenuOptions extends Module {
       this.lookVersion = this.add(new IntSetting("Look Version", "", 0, 0, 100)).visible(() -> false);
       this.uppercase = this.add(new BoolSetting("Uppercase", "Writes module and panel names in capitals.", false));
       this.blur = this.add(
-         new BoolSetting("Background Blur", "Blurs the game behind the menu for a frosted glass look. Uses the blur strength from the video settings.", true)
+         new BoolSetting("Background Blur", "Blurs the game behind the menu for a frosted glass look. Uses the blur strength from the video settings.", false)
       );
       this.group("Fonts");
       this.font = this.add(
@@ -344,6 +344,15 @@ public class MenuOptions extends Module {
       if (this.lookVersion.get() < 5) {
          this.panelScale.set(46);
          this.lookVersion.set(5);
+         var1 = true;
+      }
+
+      // Modo leve para celular fraco; da para religar no menu
+      if (this.lookVersion.get() < 7) {
+         this.format.set(MenuOptions.Format.Standard);
+         this.blur.set(false);
+         this.shimmer.set(false);
+         this.lookVersion.set(7);
          var1 = true;
       }
 
