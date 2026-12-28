@@ -1,12 +1,72 @@
-142 erros no alvo; 302 linhas de erro no log
+140 erros no alvo; 300 linhas de erro no log
 
 
+
+src/main/java/dusk/light/s.java:24: error: cannot find symbol
+import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                  ^
+  symbol:   class RenderStateDataKey
+  location: package net.fabricmc.fabric.api.client.rendering.v1
+
+src/main/java/dusk/light/s.java:25: error: cannot find symbol
+import net.minecraft.class_10017;
+                    ^
+  symbol:   class class_10017
+  location: package net.minecraft
+
+src/main/java/dusk/light/s.java:26: error: cannot find symbol
+import net.minecraft.class_11659;
+                    ^
+  symbol:   class class_11659
+  location: package net.minecraft
+
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                        ^
+  symbol:   class RenderStateDataKey
+  location: class s
 
 src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
 import net.minecraft.class_12247.class_12337;
                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:5: error: cannot find symbol
-import net.minecraft.class_10017;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
+   public static void extract(Entity var0, class_10017 var1) {
+
+src/main/java/dusk/light/s.java:217: error: cannot find symbol
+   public static void extract(Entity var0, class_10017 var1) {
+                                           ^
+  symbol:   class class_10017
+  location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                       ^
+  symbol:   class class_10017
+  location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                                         ^
+  symbol:   class class_11659
+  location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                 ^
+  symbol:   class class_11659
+  location: class s
+
+src/main/java/dusk/light/s.java:390: error: cannot find symbol
+   public static class_11659 handCollector(class_11659 var0) {
+                                           ^
+  symbol:   class class_11659
+  location: class s
+
+src/main/java/dusk/light/s.java:390: error: cannot find symbol
+   public static class_11659 handCollector(class_11659 var0) {
+                 ^
+  symbol:   class class_11659
+  location: class s
 
 src/main/java/dusk/light/w.java:5: error: cannot find symbol
 import net.minecraft.class_10017;
@@ -182,66 +242,6 @@ src/main/java/dusk/light/w.java:185: error: cannot find symbol
   symbol:   class class_11947
   location: class w
 
-src/main/java/dusk/light/s.java:24: error: cannot find symbol
-import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
-                                                  ^
-  symbol:   class RenderStateDataKey
-  location: package net.fabricmc.fabric.api.client.rendering.v1
-
-src/main/java/dusk/light/s.java:25: error: cannot find symbol
-import net.minecraft.class_10017;
-                    ^
-  symbol:   class class_10017
-  location: package net.minecraft
-
-src/main/java/dusk/light/s.java:26: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-
-src/main/java/dusk/light/s.java:75: error: cannot find symbol
-   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                        ^
-  symbol:   class RenderStateDataKey
-  location: class s
-
-src/main/java/dusk/light/s.java:217: error: cannot find symbol
-   public static void extract(Entity var0, class_10017 var1) {
-                                           ^
-  symbol:   class class_10017
-  location: class s
-
-src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                       ^
-  symbol:   class class_10017
-  location: class s
-
-src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                                         ^
-  symbol:   class class_11659
-  location: class s
-
-src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                 ^
-  symbol:   class class_11659
-  location: class s
-
-src/main/java/dusk/light/s.java:390: error: cannot find symbol
-   public static class_11659 handCollector(class_11659 var0) {
-                                           ^
-  symbol:   class class_11659
-  location: class s
-
-src/main/java/dusk/light/s.java:390: error: cannot find symbol
-   public static class_11659 handCollector(class_11659 var0) {
-                 ^
-  symbol:   class class_11659
-  location: class s
-
 src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
 import net.minecraft.class_10366;
                     ^
@@ -308,6 +308,24 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                                                       ^
+  symbol:   variable RenderStateDataKey
+  location: class s
+
+src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+         s.measure(var1.method_63512(), var2, this.bounds());
+                       ^
+  symbol:   method method_63512()
+  location: variable var1 of type Model
+
+src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+               Vector3fc var8 = var6.method_76648(var7);
+                                    ^
+  symbol:   method method_76648(int)
+  location: variable var6 of type BakedQuad
+
 src/main/java/dusk/light/q.java:112: error: cannot find symbol
             class_12337[] var12 = new class_12337[this.runs.size()];
             ^
@@ -331,30 +349,6 @@ src/main/java/dusk/light/q.java:136: error: cannot find symbol
                   ^
   symbol:   class class_12337
   location: class q
-
-src/main/java/dusk/light/s.java:75: error: cannot find symbol
-   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                                                       ^
-  symbol:   variable RenderStateDataKey
-  location: class s
-
-src/main/java/dusk/light/s.java:1000: error: cannot find symbol
-         s.measure(var1.method_63512(), var2, this.bounds());
-                       ^
-  symbol:   method method_63512()
-  location: variable var1 of type Model
-
-src/main/java/dusk/light/s.java:1015: error: cannot find symbol
-               Vector3fc var8 = var6.method_76648(var7);
-                                    ^
-  symbol:   method method_76648(int)
-  location: variable var6 of type BakedQuad
-
-src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
-         var5.submitTextured(var0, PIPELINE, ATLAS, var4);
-             ^
-  required: DrawContext,Identifier,int
-  found:    DrawContext,RenderPipeline,Identifier,int
 
 src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
    private static final class_12185 COLLECTOR = new class_12185();
@@ -422,11 +416,11 @@ src/main/java/dev/sober/util/ShaderOverlay.java:103: error: cannot find symbol
   symbol:   variable class_10366
   location: class ShaderOverlay
 
-src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
-        at = {@At(
+src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
+         var5.submitTextured(var0, PIPELINE, ATLAS, var4);
              ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
-  final class w implements class_11659 {
+  required: DrawContext,Identifier,int
+  found:    DrawContext,RenderPipeline,Identifier,int
 
 src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
@@ -473,12 +467,6 @@ src/main/java/dusk/light/w.java:16: error: package net.minecraft.class_11659 doe
 src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-
-src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
 
@@ -491,8 +479,8 @@ src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft
 src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
   import net.minecraft.class_12185.class_12186;
                                   ^
-  Note: Recompile with -Xlint:deprecation for details.
-  Note: Some input files use or override a deprecated API.
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
 
 src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
            var5.submitTextured(var0, PIPELINE, ATLAS, var4);
@@ -512,32 +500,44 @@ src/main/java/dusk/light/s.java:1015: error: cannot find symbol
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
 
-src/main/java/dusk/light/w.java:5: error: cannot find symbol
+src/main/java/dusk/light/s.java:24: error: cannot find symbol
+  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                    ^
+    symbol:   class RenderStateDataKey
+    location: package net.fabricmc.fabric.api.client.rendering.v1
+
+src/main/java/dusk/light/s.java:25: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
     symbol:   class class_10017
     location: package net.minecraft
 
-src/main/java/dusk/light/w.java:6: error: cannot find symbol
-  import net.minecraft.class_11515;
-                      ^
-    symbol:   class class_11515
-    location: package net.minecraft
-
-src/main/java/dusk/light/w.java:7: error: cannot find symbol
+src/main/java/dusk/light/s.java:26: error: cannot find symbol
   import net.minecraft.class_11659;
                       ^
     symbol:   class class_11659
     location: package net.minecraft
 
-src/main/java/dusk/light/w.java:8: error: cannot find symbol
-  import net.minecraft.class_11785;
-                      ^
-    symbol:   class class_11785
-    location: package net.minecraft
+src/main/java/dusk/light/s.java:75: error: cannot find symbol
+     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                          ^
+    symbol:   class RenderStateDataKey
+    location: class s
 
-src/main/java/dusk/light/w.java:9: error: cannot find symbol
-  import net.minecraft.class_11791;
-                      ^
-    symbol:   class class_11791
-    location: package net.minecraft
+src/main/java/dusk/light/s.java:217: error: cannot find symbol
+     public static void extract(Entity var0, class_10017 var1) {
+                                             ^
+    symbol:   class class_10017
+    location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                         ^
+    symbol:   class class_10017
+    location: class s
+
+src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                                           ^
+    symbol:   class class_11659
+    location: class s
