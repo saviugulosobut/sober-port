@@ -15,6 +15,6 @@ abstract class HudClock {
       at = {@At("RETURN")}
    )
    private void sober$time(WorldTimeUpdateS2CPacket packet, CallbackInfo ci) {
-      ClientWidgets.timeSample(this, packet.comp_3219());
+      ClientWidgets.timeSample(this, packet.getTime());
    }
 }

@@ -3,7 +3,6 @@ package dev.sober.gui;
 import dev.sober.SoberClient;
 import dev.sober.render.Color;
 import java.util.Locale;
-import net.minecraft.class_11719;
 import net.minecraft.class_342.class_11734;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
@@ -175,8 +174,8 @@ public final class Theme {
       return styleFor(Fonts.Family.Xuong, gui().fontWeight.get());
    }
 
-   public static class_11719 gameFont(class_11719 var0) {
-      if (var0 != class_11719.field_61972 && !class_11719.field_61972.equals(var0)) {
+   public static net.minecraft.util.Identifier gameFont(net.minecraft.util.Identifier var0) {
+      if (var0 != net.minecraft.text.Style.DEFAULT_FONT_ID && !net.minecraft.text.Style.DEFAULT_FONT_ID.equals(var0)) {
          return var0;
       } else {
          MenuOptions var1 = gui();

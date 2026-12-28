@@ -1815,7 +1815,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
                   UiSounds.click();
                   Module var12 = SoberClient.MODULES.get(Module.class);
                   boolean var13 = false;
-                  this.client.setScreen(new ChatScreen("", false));
+                  this.client.setScreen(new ChatScreen(""));
                   Notifications.push(
                      "HUD",
                      var13

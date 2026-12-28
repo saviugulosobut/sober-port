@@ -23,7 +23,7 @@ public abstract class VelocityMixin {
       at = {@At("TAIL")}
    )
    private void sober$scaleKnockback(EntityVelocityUpdateS2CPacket packet, CallbackInfo ci) {
-      Velocity.onKnockback(packet.getEntityId(), packet.method_73085());
+      Velocity.onKnockback(packet.getEntityId(), new net.minecraft.util.math.Vec3d(packet.getVelocityX(), packet.getVelocityY(), packet.getVelocityZ()));
    }
 
    @Inject(
@@ -41,7 +41,7 @@ public abstract class VelocityMixin {
    )
    private void sober$afterExplosion(ExplosionS2CPacket packet, CallbackInfo ci) {
       ClientPlayerEntity player = MinecraftClient.getInstance().player;
-      if (player != null && this.sober$velocityBefore != null && !packet.comp_2884().isEmpty()) {
+      if (player != null && this.sober$velocityBefore != null && (packet.getPlayerVelocityX() != 0 || packet.getPlayerVelocityY() != 0 || packet.getPlayerVelocityZ() != 0)) {
          player.setVelocity(Velocity.onExplosion(this.sober$velocityBefore, player.getVelocity()));
          this.sober$velocityBefore = null;
       }

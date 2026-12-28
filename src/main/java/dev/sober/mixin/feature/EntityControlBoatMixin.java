@@ -17,7 +17,7 @@ public abstract class EntityControlBoatMixin {
       )}
    )
    private boolean sober$entityControlInputLeft(boolean original) {
-      return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)this);
+      return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)(Object)this);
    }
 
    @ModifyExpressionValue(
@@ -29,6 +29,6 @@ public abstract class EntityControlBoatMixin {
       )}
    )
    private boolean sober$entityControlInputRight(boolean original) {
-      return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)this);
+      return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)(Object)this);
    }
 }

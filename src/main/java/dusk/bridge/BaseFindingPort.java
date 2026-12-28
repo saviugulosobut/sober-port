@@ -86,8 +86,8 @@ public final class BaseFindingPort implements ClientModInitializer {
             String var1x = var0x.getClass().getName();
             if (var1x.equals("dusk.StreamHud$Player") || var1x.equals("dusk.StreamHud$Songs")) {
                try {
-                  if (var0x.isActive()) {
-                     var0x.setEnabled(false);
+                  if (((dev.sober.module.Module)var0x).isActive()) {
+                     ((dev.sober.module.Module)var0x).setEnabled(false);
                   }
                } catch (RuntimeException var4) {
                }
@@ -95,7 +95,7 @@ public final class BaseFindingPort implements ClientModInitializer {
                return true;
             } else if (var1x.startsWith("dusk.cord.ClientWidgets$") && !var1x.equals("dusk.cord.ClientWidgets$Creamy")) {
                try {
-                  var0x.setEnabledSilently(false);
+                  ((dev.sober.module.Module)var0x).setEnabledSilently(false);
                } catch (RuntimeException var3) {
                }
 

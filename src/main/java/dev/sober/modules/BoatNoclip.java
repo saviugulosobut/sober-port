@@ -62,7 +62,7 @@ public final class BoatNoclip extends BusModule {
 
    private void releaseBoat() {
       if (this.noclipBoat != null) {
-         this.noclipBoat.field_5960 = false;
+         this.noclipBoat.noClip = false;
       }
 
       this.noclipBoat = null;
@@ -74,7 +74,7 @@ public final class BoatNoclip extends BusModule {
          this.noclipBoat = boat;
       }
 
-      boat.field_5960 = true;
+      boat.noClip = true;
       double blocksPerSecond = isInsideBlock(boat, player) ? this.speedInsideBlocks.get() : this.speed.get();
       Vec3d horizontal = EntityControlVehicleHook.horizontalVelocity(player, blocksPerSecond);
       MinecraftClient mc = MinecraftClient.getInstance();
@@ -97,7 +97,7 @@ public final class BoatNoclip extends BusModule {
       if (world == null) {
          return false;
       } else {
-         Box boatBox = boat.method_5829();
+         Box boatBox = boat.getBoundingBox();
          Box box = boatBox.shrink(0.0, 0.05, 0.0).expand(0.5, 0.0, 0.5);
          Mutable pos = new Mutable();
 
@@ -116,7 +116,7 @@ public final class BoatNoclip extends BusModule {
          }
 
          for (Entity other : world.getOtherEntities(boat, box)) {
-            if (other != player && !other.hasPassenger(boat) && !boat.method_5626(other) && other.isAlive() && other.getBoundingBox().intersects(box)) {
+            if (other != player && !other.hasPassenger(boat) && !boat.isConnectedThroughVehicle(other) && other.isAlive() && other.getBoundingBox().intersects(box)) {
                return true;
             }
          }

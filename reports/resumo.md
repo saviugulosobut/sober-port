@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 306 em 65 arquivos
+Erros: 275 em 57 arquivos
 
 ## Simbolos ausentes
 
@@ -54,11 +54,8 @@ Erros: 306 em 65 arquivos
 - 2: class class_12179
 - 2: class class_12185
 - 2: class class_12181
-- 2: class class_11719
-- 2: variable field_1576
 - 2: method method_26216()
 - 2: method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
-- 2: variable field_5960
 - 2: variable class_12179
 - 2: method method_71278()
 - 1: class class_10445
@@ -70,24 +67,17 @@ Erros: 306 em 65 arquivos
 - 1: class class_10366
 - 1: class class_11734
 - 1: method $values()
-- 1: method isActive()
-- 1: method setEnabled(boolean)
-- 1: method setEnabledSilently(boolean)
 - 1: method method_73361()
 - 1: method findProfileByName(String)
+- 1: method method_60827(DrawMode,VertexFormat)
 - 1: method uploadImmediateVertexBuffer(ByteBuffer)
-- 1: method comp_752()
 - 1: variable l
-- 1: method comp_3219()
 - 1: variable dist
 - 1: method method_74193()
 - 1: method method_44443(DrawContext,SkinTextures,int,int,int,int)
 - 1: variable RenderStateDataKey
 - 1: method method_76648(int)
 - 1: variable class_11522
-- 1: method method_61415(float)
-- 1: method method_5829()
-- 1: method method_5626(Entity)
 - 1: method method_70987()
 - 1: method method_73360(MutableText)
 - 1: method method_9262()
@@ -104,18 +94,21 @@ Erros: 306 em 65 arquivos
 - 1: method method_30976()
 - 1: class class_12186
 - 1: variable class_10366
+- 1: method method_30278()
+- 1: variable field_54891
+- 1: method method_73544(GameProfile,boolean)
+- 1: method method_74187()
+- 1: variable field_60101
 
 ## Mensagens
 
-- 240: cannot find symbol
+- 223: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
-- 4: incompatible types: Object cannot be converted to RegistryEntry<Enchantment>
-- 4: incompatible types: EntityControlBoatMixin cannot be converted to BoatEntity
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -127,10 +120,7 @@ Erros: 306 em 65 arquivos
 - 2: annotation value not of an allowable type
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: package l does not exist
-- 2: package class_11719 does not exist
-- 2: constructor ChatScreen in class ChatScreen cannot be applied to given types;
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
-- 2: incompatible types: BoatNoclipMixin cannot be converted to BoatEntity
 
 ## Arquivos
 
@@ -140,7 +130,6 @@ Erros: 306 em 65 arquivos
 - 12: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
-- 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/Username.java
@@ -148,7 +137,6 @@ Erros: 306 em 65 arquivos
 - 6: src/main/java/dusk/Plates.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/light/q.java
-- 5: src/main/java/dev/sober/gui/DropdownScreen.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
 - 4: src/main/java/dusk/airhooks/M1786.java
@@ -159,15 +147,11 @@ Erros: 306 em 65 arquivos
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/DialogScreenAccessor.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
-- 4: src/main/java/dev/sober/modules/AutoTool.java
-- 4: src/main/java/dusk/cord/Gfx.java
-- 4: src/main/java/dev/sober/modules/BoatNoclip.java
-- 4: src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
-- 3: src/main/java/dusk/bridge/BaseFindingPort.java
+- 3: src/main/java/dev/sober/gui/Theme.java
 - 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dev/sober/util/SeedGeodes.java
-- 3: src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java
+- 3: src/main/java/dev/sober/gui/DropdownScreen.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -182,15 +166,13 @@ Erros: 306 em 65 arquivos
 - 2: src/main/java/dev/sober/ClickGuiKey.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
+- 2: src/main/java/dusk/cord/Gfx.java
 - 2: src/main/java/dev/sober/modules/ElytraSwap.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
 - 2: src/main/java/dev/sober/render/TracerHud.java
-- 2: src/main/java/dev/sober/mixin/feature/VelocityMixin.java
 - 1: src/main/java/dev/sober/module/Category.java
 - 1: src/main/java/dusk/StreamHud.java
-- 1: src/main/java/dusk/cord/input/HudClock.java
 - 1: src/main/java/dusk/BeatsCard.java
-- 1: src/main/java/dev/sober/modules/speed/StrafeSpeedMode.java
 - 1: src/main/java/dev/sober/modules/AdvancedFinder.java
 - 1: src/main/java/dev/sober/modules/EntitySpeed.java
 - 1: src/main/java/dev/sober/modules/SusChunks.java

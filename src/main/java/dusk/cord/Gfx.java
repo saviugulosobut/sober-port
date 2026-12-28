@@ -49,7 +49,7 @@ public final class Gfx {
          .withBlend(blend)
          .withDepthWrite(false)
          .withCull(false)
-         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
+         .withVertexFormat(VertexFormats.POSITION_COLOR, DrawMode.QUADS);
       if (!depthTest) {
          builder = builder.withDepthTestFunction(DepthTestFunction.NO_DEPTH_TEST);
       }
@@ -58,7 +58,7 @@ public final class Gfx {
    }
 
    public static BufferBuilder begin() {
-      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.field_1576);
+      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
    }
 
    public static void draw(RenderPipeline pipeline, BufferBuilder builder) {
@@ -73,7 +73,7 @@ public final class Gfx {
 
          try {
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-            IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
+            IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().mode());
             int indexCount = mesh.getDrawParameters().indexCount();
             GpuBuffer indexBuffer = indices.getBuffer(indexCount);
             Framebuffer target = MinecraftClient.getInstance().getFramebuffer();

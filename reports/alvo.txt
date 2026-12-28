@@ -1,4 +1,4 @@
-168 erros no alvo; 564 linhas de erro no log
+162 erros no alvo; 514 linhas de erro no log
 
 
 
@@ -338,35 +338,17 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
-src/main/java/dev/sober/modules/AutoTool.java:93: error: incompatible types: Object cannot be converted to RegistryEntry<Enchantment>
-            if (this.preferSilk.get() && EnchantmentHelper.getLevel(var5.getEntry(Enchantments.SILK_TOUCH).orElseThrow(), var1) > 0) {
-                                                                                                                      ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
-         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
-
-src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
-         .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
-                                        ^
-  symbol:   variable field_1576
-  location: class VertexFormats
-
 src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
-      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.field_1576);
-                                                                                 ^
-  symbol:   variable field_1576
-  location: class VertexFormats
+      return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
+                                      ^
+  symbol:   method method_60827(DrawMode,VertexFormat)
+  location: class Tessellator
 
 src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
             GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
                                                            ^
   symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
   location: class VertexFormat
-
-src/main/java/dusk/cord/Gfx.java:76: error: cannot find symbol
-            IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
-                                                                                             ^
-  symbol:   method comp_752()
-  location: class DrawParameters
 
 src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
                         .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
@@ -506,12 +488,6 @@ src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
   symbol:   method method_71278()
   location: variable var0 of type DrawContext
 
-src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java:32: error: incompatible types: EntityControlBoatMixin cannot be converted to BoatEntity
-        return original && !EntityControlVehicleHook.locksBoatTurning((BoatEntity)this);
-                                                                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:35: error: cannot find symbol
-  final class w implements class_11659 {
-
 src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
@@ -524,20 +500,44 @@ src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in cl
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
 
+src/main/java/dusk/cord/Gfx.java:61: error: cannot find symbol
+        return Tessellator.getInstance().method_60827(DrawMode.QUADS, VertexFormats.POSITION_COLOR);
+                                        ^
+    symbol:   method method_60827(DrawMode,VertexFormat)
+    location: class Tessellator
+
 src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
               GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
                                                              ^
     symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
     location: class VertexFormat
 
-src/main/java/dusk/cord/Gfx.java:76: error: cannot find symbol
-              IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().comp_752());
-                                                                                               ^
-    symbol:   method comp_752()
-    location: class DrawParameters
-
 src/main/java/dusk/light/s.java:1015: error: cannot find symbol
                  Vector3fc var8 = var6.method_76648(var7);
                                       ^
     symbol:   method method_76648(int)
     location: variable var6 of type BakedQuad
+
+src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
+                    Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
+                                                                                                    ^
+    symbol:   method method_30278()
+    location: class Framebuffer
+
+src/main/java/dev/sober/gui/MenuKit.java:350: error: cannot find symbol
+           var0.method_71278();
+               ^
+    symbol:   method method_71278()
+    location: variable var0 of type DrawContext
+
+src/main/java/dusk/light/s.java:24: error: cannot find symbol
+  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                    ^
+    symbol:   class RenderStateDataKey
+    location: package net.fabricmc.fabric.api.client.rendering.v1
+
+src/main/java/dusk/light/s.java:25: error: cannot find symbol
+  import net.minecraft.class_10017;
+                      ^
+    symbol:   class class_10017
+    location: package net.minecraft
