@@ -34,6 +34,13 @@ for arq in pathlib.Path('src/main/java').rglob('*.java'):
         f = f.replace('import net.minecraft.class_10055;', 'import dev.sober.compat.Boneco;')
         f = re.sub(r'\bclass_10055\b', 'Boneco', f)
 
+    if arq.as_posix().endswith('dusk/feather/w.java'):
+        # envio da imagem pelo NativeImage do jogo
+        f = f.replace(
+            'var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);',
+            'com.mojang.blaze3d.platform.GlStateManager._bindTexture(this.textura.id());\n            var7.upload(var6, 0, 0, false);',
+        )
+
     if arq.as_posix().endswith('dusk/feather/e.java'):
         f = re.sub(r'var0\.field_53532 && var0\.field_53520 != null && var0\.field_53520\.\w+\(\) != null', 'var0.temCapa', f)
         # peitoral (que nao seja elytra) cobre a raiz das asas
