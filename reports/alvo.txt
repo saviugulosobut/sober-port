@@ -1,4 +1,4 @@
-0 erros no alvo; 4 linhas de erro no log
+0 erros no alvo; 2 linhas de erro no log
 
 
 

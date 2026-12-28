@@ -11,8 +11,8 @@ import java.util.function.Predicate;
 import net.fabricmc.loader.api.FabricLoader;
 
 public final class Config {
-   private static final Gson GSON;
-   private static final Map<String, String> LEGACY;
+   private static final Gson GSON = null;
+   private static final Map<String, String> LEGACY = null;
    private static final int BACKUPS = 5;
    private final Path file = FabricLoader.getInstance().getConfigDir().resolve("soberclient.json");
    private final Path backups = FabricLoader.getInstance().getConfigDir().resolve("sober").resolve("backups");
