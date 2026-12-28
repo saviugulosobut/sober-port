@@ -15,7 +15,8 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído). 67 -> 60 erros (confirmado).
 3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector. Os 60 erros de javac sumiram (confirmado); apareceram 25 erros de accessors, que antes estavam escondidos.
 4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double`. Sobrou 1 erro (confirmado).
-5. `GlassAccess` (`portar_lote12.py`): o vidro de `StreamGlass` e `Liquid` é desenhado por `compat/Vidro` (conferir o relatório).
+5. `GlassAccess` (`portar_lote12.py`): o vidro de `StreamGlass` e `Liquid` é desenhado por `compat/Vidro` (confirmado).
+6. `Smooth.brandTexture` (`portar_lote13.py`): "missing return" deixado pelo descompilador (conferir o relatório).
 
 ## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
