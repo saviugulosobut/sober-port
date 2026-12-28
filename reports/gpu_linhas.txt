@@ -213,7 +213,7 @@
 65 draw(pipeline, builder, RenderSystem.getModelViewMatrix());
 68 public static void draw(RenderPipeline pipeline, BufferBuilder builder, Matrix4fc modelView) {
 71 GpuBufferSlice transforms = Sistema.getDynamicUniforms().write(modelView, WHITE, ZERO, IDENTITY);
-75 GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+75 GpuBuffer vertices = Sistema.getDevice().createBuffer(() -> "Sober vertices", GpuBuffer.VERTEX, mesh.getBuffer());
 78 GpuBuffer indexBuffer = indices.getBuffer(indexCount);
 80 RenderPass pass = Sistema.getDevice()
 85 pass.setPipeline(pipeline);
@@ -222,6 +222,7 @@
 89 pass.setIndexBuffer(indexBuffer, indices.getIndexType());
 90 pass.drawIndexed(0, 0, indexCount, 1);
 94 pass.close();
+107 vertices.close();
 == dusk/cord/Shaders.java
 43 private final RenderPipeline[] variants = new RenderPipeline[6];
 115 private RenderPipeline pipeline(boolean underwater) {

@@ -7,6 +7,7 @@
 14 RenderPass.setUniform
 11 encadeado.getSamplerCache().method_75294
 11 GpuBuffer.slice
+10 GpuBuffer.close
 10 RenderPipeline.builder
 10 DepthTestFunction.NO_DEPTH_TEST
 10 encadeado.withLocation
@@ -17,7 +18,6 @@
 10 encadeado.withCull
 10 encadeado.withVertexFormat
 9 FilterMode.LINEAR
-9 GpuBuffer.close
 9 RenderPass.setPipeline
 9 GpuDevice.precompilePipeline
 8 GpuDevice.createCommandEncoder
@@ -48,6 +48,7 @@
 4 GpuDevice.createTextureView
 4 CommandEncoder/GpuDevice.getId
 3 AddressMode.CLAMP_TO_EDGE
+3 encadeado.getDevice().createBuffer
 3 GpuQuery.getValue
 3 GpuTextureView.getWidth
 3 GpuTextureView.getHeight
@@ -59,7 +60,6 @@
 2 encadeado.getSamplerCache().method_75293
 2 RenderSystem.texParameter
 2 encadeado.getDevice().createCommandEncoder
-2 encadeado.getDevice().createBuffer
 2 GpuTextureView.texture
 2 GpuBuffer.size
 2 CommandEncoder.enabled
@@ -103,7 +103,7 @@
 1 GpuBuffer.isEmpty
 1 GpuBuffer.getHeight
 1 encadeado.getDevice().precompilePipeline
-1 RenderPipeline.getVertexFormat
+1 GpuBuffer.VERTEX
 1 encadeado.withAlpha
 1 TextureFormat.RED8
 1 GpuDevice/GpuTextureView.endNullable

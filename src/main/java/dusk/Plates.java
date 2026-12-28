@@ -294,6 +294,20 @@ public final class Plates extends Module {
       }
    }
 
+   /** Texto "abaixo do nome" do placar, como o jogo 1.21.1 monta. */
+   private static Text belowName(AbstractClientPlayerEntity player) {
+      var board = player.getScoreboard();
+      var objective = board.getObjectiveForSlot(net.minecraft.scoreboard.ScoreboardDisplaySlot.BELOW_NAME);
+      if (objective == null) {
+         return null;
+      }
+
+      var score = net.minecraft.scoreboard.ReadableScoreboardScore.getFormattedScore(
+         board.getScore(player, objective),
+         objective.getNumberFormatOr(net.minecraft.scoreboard.number.StyledNumberFormat.EMPTY));
+      return Text.empty().append(score).append(net.minecraft.screen.ScreenTexts.SPACE).append(objective.getDisplayName());
+   }
+
    void paint(DrawContext var1, Entity var2, String var3, float var4, float var5, float var6, float var7, boolean var8) {
       TextRenderer var9 = MinecraftClient.getInstance().textRenderer;
       boolean var10 = var2 instanceof LivingEntity || var8;
@@ -302,7 +316,7 @@ public final class Plates extends Module {
       float var32 = var2 instanceof LivingEntity var14 ? var14.getMaxHealth() : 20.0F;
       boolean var33 = var10 && this.val("health") == Plates.Health.Bar;
       boolean var15 = this.val("style") == Plates.Style.Glass;
-      Text var16 = this.yes("below_name") && var2 instanceof AbstractClientPlayerEntity var17 ? var17.method_74193() : null;
+      Text var16 = this.yes("below_name") && var2 instanceof AbstractClientPlayerEntity var17 ? belowName(var17) : null;
       String var34 = var16 == null ? "" : var16.getString();
       String var18 = var10 && this.val("health") == Plates.Health.Hearts ? "  " + Math.round(var12 * 5.0F) / 10.0F + " ♥" : "";
       if (var3.length() > 82) {

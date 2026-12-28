@@ -72,7 +72,7 @@ public final class Gfx {
          BuiltBuffer var5 = mesh;
 
          try {
-            GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+            GpuBuffer vertices = Sistema.getDevice().createBuffer(() -> "Sober vertices", GpuBuffer.VERTEX, mesh.getBuffer());
             IndicesSequenciais indices = Sistema.getSequentialBuffer(mesh.getDrawParameters().mode());
             int indexCount = mesh.getDrawParameters().indexCount();
             GpuBuffer indexBuffer = indices.getBuffer(indexCount);
@@ -103,6 +103,8 @@ public final class Gfx {
             if (pass != null) {
                pass.close();
             }
+
+            vertices.close();
          } catch (Throwable var17) {
             if (mesh != null) {
                try {

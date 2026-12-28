@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 178 em 34 arquivos
+Erros: 173 em 31 arquivos
 
 ## Simbolos ausentes
 
@@ -45,11 +45,8 @@ Erros: 178 em 34 arquivos
 - 1: class class_10018
 - 1: class class_11947
 - 1: class class_10366
-- 1: class class_11734
 - 1: method method_73361()
 - 1: method findProfileByName(String)
-- 1: method uploadImmediateVertexBuffer(ByteBuffer)
-- 1: method method_74193()
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
@@ -60,7 +57,7 @@ Erros: 178 em 34 arquivos
 
 ## Mensagens
 
-- 144: cannot find symbol
+- 141: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -70,7 +67,6 @@ Erros: 178 em 34 arquivos
 - 2: package net.minecraft.class_10444 does not exist
 - 2: package net.minecraft.class_11683 does not exist
 - 2: package net.minecraft.class_12185 does not exist
-- 2: package net.minecraft.class_342 does not exist
 - 2: annotation value not of an allowable type
 - 2: incompatible types: inference variable U has incompatible bounds
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
@@ -96,7 +92,6 @@ Erros: 178 em 34 arquivos
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
-- 3: src/main/java/dev/sober/gui/Theme.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -109,5 +104,3 @@ Erros: 178 em 34 arquivos
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
-- 1: src/main/java/dusk/cord/Gfx.java
-- 1: src/main/java/dusk/Plates.java

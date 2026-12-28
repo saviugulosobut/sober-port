@@ -1,4 +1,4 @@
-146 erros no alvo; 338 linhas de erro no log
+144 erros no alvo; 330 linhas de erro no log
 
 
 
@@ -314,12 +314,6 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
   symbol:   class class_12181
   location: class ShaderOverlay
 
-src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
-            GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-                                                           ^
-  symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
-  location: class VertexFormat
-
 src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                        ^
@@ -503,20 +497,14 @@ src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft
 src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
   import net.minecraft.class_12185.class_12186;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
-  import net.minecraft.class_342.class_11734;
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
 
 src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
            var5.submitTextured(var0, PIPELINE, ATLAS, var4);
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
-
-src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
-              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-                                                             ^
-    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
-    location: class VertexFormat
 
 src/main/java/dusk/light/s.java:1000: error: cannot find symbol
            s.measure(var1.method_63512(), var2, this.bounds());
@@ -541,3 +529,15 @@ src/main/java/dusk/light/s.java:24: error: cannot find symbol
                                                     ^
     symbol:   class RenderStateDataKey
     location: package net.fabricmc.fabric.api.client.rendering.v1
+
+src/main/java/dusk/light/s.java:25: error: cannot find symbol
+  import net.minecraft.class_10017;
+                      ^
+    symbol:   class class_10017
+    location: package net.minecraft
+
+src/main/java/dusk/light/s.java:26: error: cannot find symbol
+  import net.minecraft.class_11659;
+                      ^
+    symbol:   class class_11659
+    location: package net.minecraft

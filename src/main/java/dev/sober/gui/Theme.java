@@ -3,7 +3,6 @@ package dev.sober.gui;
 import dev.sober.SoberClient;
 import dev.sober.render.Color;
 import java.util.Locale;
-import net.minecraft.class_342.class_11734;
 import net.minecraft.text.Style;
 import net.minecraft.text.Text;
 import net.minecraft.text.TextVisitFactory;
@@ -210,7 +209,7 @@ public final class Theme {
       return Style.EMPTY.withFont(cleanFamily().large(Fonts.Weight.Medium));
    }
 
-   public static class_11734 fieldFormatter() {
+   public static java.util.function.BiFunction<String, Integer, net.minecraft.text.OrderedText> fieldFormatter() {
       return (var0, var1) -> var1x -> TextVisitFactory.visitFormatted(var0, crispStyle(), var1x);
    }
 
