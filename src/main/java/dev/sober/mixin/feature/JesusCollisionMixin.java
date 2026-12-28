@@ -8,22 +8,29 @@ import net.minecraft.block.ShapeContext;
 import net.minecraft.util.math.BlockPos;
 import net.minecraft.util.shape.VoxelShape;
 import net.minecraft.world.BlockCollisionSpliterator;
+import net.minecraft.world.BlockView;
 import net.minecraft.world.CollisionView;
+import org.spongepowered.asm.mixin.Final;
 import org.spongepowered.asm.mixin.Mixin;
+import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
 
 @Mixin({BlockCollisionSpliterator.class})
 public abstract class JesusCollisionMixin {
+   @Shadow
+   @Final
+   private CollisionView world;
+
    @WrapOperation(
       method = {"computeNext"},
       at = {@At(
          value = "INVOKE",
-         target = "Lnet/minecraft/class_3726;method_62878(Lnet/minecraft/class_2680;Lnet/minecraft/class_1941;Lnet/minecraft/class_2338;)Lnet/minecraft/class_265;"
+         target = "Lnet/minecraft/block/BlockState;getCollisionShape(Lnet/minecraft/world/BlockView;Lnet/minecraft/util/math/BlockPos;Lnet/minecraft/block/ShapeContext;)Lnet/minecraft/util/shape/VoxelShape;"
       )}
    )
-   private VoxelShape sober$jesusCollisionShape(ShapeContext context, BlockState state, CollisionView level, BlockPos pos, Operation<VoxelShape> original) {
-      VoxelShape shape = (VoxelShape)original.call(new Object[]{context, state, level, pos});
+   private VoxelShape sober$jesusCollisionShape(BlockState state, BlockView view, BlockPos pos, ShapeContext context, Operation<VoxelShape> original) {
+      VoxelShape shape = (VoxelShape)original.call(new Object[]{state, view, pos, context});
       Jesus jesus = Jesus.active;
-      return jesus == null ? shape : jesus.collisionShape(level, state, pos, shape);
+      return jesus == null ? shape : jesus.collisionShape(this.world, state, pos, shape);
    }
 }
