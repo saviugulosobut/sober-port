@@ -16,11 +16,6 @@ import net.minecraft.class_10442;
                     ^
   symbol:   class class_10442
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
-import net.minecraft.class_12250;
-                    ^
-  symbol:   class class_12250
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
 import net.minecraft.class_11245;
                     ^
@@ -119,41 +114,6 @@ import net.minecraft.class_11659;
                                                           ^
   symbol:   class class_11279
   location: class M1671
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
-import net.minecraft.class_9922;
-                    ^
-  symbol:   class class_9922
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1673
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1673
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
-      class_11659 var6,
-      ^
-  symbol:   class class_11659
-  location: class M1672
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
-import net.minecraft.class_9922;
-                    ^
-  symbol:   class class_9922
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1695
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
 import net.minecraft.class_11245;
                     ^
@@ -482,16 +442,6 @@ import net.minecraft.class_12185.class_12186;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
 import net.minecraft.class_12180.class_12181;
                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
-import net.minecraft.class_11228;
-                    ^
-  symbol:   class class_11228
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
-   class_11228 sober$getGuiRenderer();
-   ^
-  symbol:   class class_11228
-  location: interface GameRendererAccessor
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
 @Mixin({class_12247.class})
         ^
@@ -500,10 +450,6 @@ import net.minecraft.class_11228;
 @Mixin({class_10442.class})
         ^
   symbol: class class_10442
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:10: error: cannot find symbol
-@Mixin({class_12250.class})
-        ^
-  symbol: class class_12250
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:11: error: cannot find symbol
 @Mixin({class_11246.class})
         ^
@@ -662,10 +608,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-136 errors
+125 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485788898.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485913355.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -689,10 +635,6 @@ Execution failed for task ':compileJava'.
   @Mixin({class_10442.class})
           ^
     symbol: class class_10442
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:10: error: cannot find symbol
-  @Mixin({class_12250.class})
-          ^
-    symbol: class class_12250
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:11: error: cannot find symbol
   @Mixin({class_11246.class})
           ^
@@ -763,11 +705,6 @@ Execution failed for task ':compileJava'.
   import net.minecraft.class_10442;
                       ^
     symbol:   class class_10442
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
-  import net.minecraft.class_12250;
-                      ^
-    symbol:   class class_12250
     location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
   import net.minecraft.class_11245;
@@ -864,41 +801,6 @@ Execution failed for task ':compileJava'.
                                                             ^
     symbol:   class class_11279
     location: class M1671
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
-  import net.minecraft.class_9922;
-                      ^
-    symbol:   class class_9922
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1673
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1673
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
-        class_11659 var6,
-        ^
-    symbol:   class class_11659
-    location: class M1672
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
-  import net.minecraft.class_9922;
-                      ^
-    symbol:   class class_9922
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1695
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
   import net.minecraft.class_11245;
                       ^
@@ -1189,16 +1091,6 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_12181
     location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
-  import net.minecraft.class_11228;
-                      ^
-    symbol:   class class_11228
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
-     class_11228 sober$getGuiRenderer();
-     ^
-    symbol:   class class_11228
-    location: interface GameRendererAccessor
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -1329,11 +1221,11 @@ Execution failed for task ':compileJava'.
                                                                                                                            ^
     symbol:   variable field_60101
     location: class FogType
-  136 errors
+  125 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 21s
+BUILD FAILED in 22s
 1 actionable task: 1 executed

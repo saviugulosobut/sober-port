@@ -1,16 +1,14 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 141 em 22 arquivos
+Erros: 130 em 17 arquivos
 
 ## Simbolos ausentes
 
-- 15: class class_11659
+- 13: class class_11659
 - 9: class class_10017
 - 6: class class_12075
-- 5: class class_9922
 - 4: class class_12247
 - 4: class class_11245
-- 4: class class_11228
 - 4: class class_11540
 - 4: class class_11785
 - 4: variable class_12180
@@ -19,8 +17,8 @@ Erros: 141 em 22 arquivos
 - 3: class class_12160
 - 3: class class_12337
 - 2: class class_10442
-- 2: class class_12250
 - 2: class class_11246
+- 2: class class_11228
 - 2: class class_11279
 - 2: class class_10034
 - 2: class class_10055
@@ -50,7 +48,7 @@ Erros: 141 em 22 arquivos
 
 ## Mensagens
 
-- 117: cannot find symbol
+- 106: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: package net.minecraft.class_12180 does not exist
@@ -76,12 +74,7 @@ Erros: 141 em 22 arquivos
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
-- 3: src/main/java/dusk/lighthooks/M1673.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
-- 2: src/main/java/dusk/mix/Speed.java
 - 2: src/main/java/dusk/lighthooks/M1677.java
-- 2: src/main/java/dusk/lighthooks/M1672.java
-- 2: src/main/java/dusk/wavehooks/M1695.java
-- 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
