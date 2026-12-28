@@ -1,10 +1,16 @@
 package dev.sober.util;
 
+import com.mojang.blaze3d.systems.RenderSystem;
 import dev.sober.mixin.GameRendererAccessor;
-import net.minecraft.class_12179;
-import net.minecraft.class_12180;
 import net.minecraft.client.MinecraftClient;
+import net.minecraft.client.render.BufferBuilder;
+import net.minecraft.client.render.BufferRenderer;
+import net.minecraft.client.render.BuiltBuffer;
 import net.minecraft.client.render.Camera;
+import net.minecraft.client.render.GameRenderer;
+import net.minecraft.client.render.VertexFormat;
+import net.minecraft.client.render.VertexFormats;
+import net.minecraft.client.util.BufferAllocator;
 import net.minecraft.util.math.Box;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
@@ -12,11 +18,11 @@ import org.joml.Vector3fc;
 
 public final class FoglessLines {
    private static final double NEAR = 0.05;
+   private static final BufferAllocator ALLOCATOR = new BufferAllocator(65536);
+   private static BufferBuilder pending;
    private final Vec3d eye;
    private final Vector3fc forward;
    private final double pixelPerDepth;
-   private class_12179 lastFill;
-   private int lastArgb;
 
    private FoglessLines(Vec3d eye, Vector3fc forward, double pixelPerDepth) {
       this.eye = eye;
@@ -40,58 +46,61 @@ public final class FoglessLines {
       return new FoglessLines(eye, forward, pixelPerDepth);
    }
 
-   public void line(Vec3d from, Vec3d to, int argb, float width) {
-      if (MobilePerformance.active()) {
-         this.scalarLine(from.x, from.y, from.z, to.x, to.y, to.z, argb, width);
-      } else {
-         double depthFrom = this.depth(from);
-         double depthTo = this.depth(to);
-         if (!(depthFrom < 0.05) || !(depthTo < 0.05)) {
-            if (depthFrom < 0.05) {
-               from = from.lerp(to, (0.05 - depthFrom) / (depthTo - depthFrom));
-               depthFrom = 0.05;
-            } else if (depthTo < 0.05) {
-               to = to.lerp(from, (0.05 - depthTo) / (depthFrom - depthTo));
-               depthTo = 0.05;
-            }
-
-            Vec3d side = from.subtract(this.eye).crossProduct(to.subtract(from));
-            double length = side.length();
-            if (!(length < 1.0E-9)) {
-               double scale = width * 0.5 * this.pixelPerDepth / length;
-               Vec3d atFrom = side.multiply(scale * depthFrom);
-               Vec3d atTo = side.multiply(scale * depthTo);
-               class_12180.method_75547(from.add(atFrom), to.add(atTo), to.subtract(atTo), from.subtract(atFrom), class_12179.method_75539(argb))
-                  .method_75533();
-            }
+   /** Desenha, por cima do mundo e sem neblina, tudo o que foi acumulado. */
+   public static void flush() {
+      if (pending != null) {
+         BuiltBuffer built = pending.endNullable();
+         pending = null;
+         if (built != null) {
+            RenderSystem.enableBlend();
+            RenderSystem.defaultBlendFunc();
+            RenderSystem.disableDepthTest();
+            RenderSystem.disableCull();
+            RenderSystem.setShader(GameRenderer::getPositionColorProgram);
+            BufferRenderer.drawWithGlobalProgram(built);
+            RenderSystem.enableCull();
+            RenderSystem.enableDepthTest();
+            RenderSystem.disableBlend();
          }
       }
    }
 
-   public void line(double fromX, double fromY, double fromZ, double toX, double toY, double toZ, int argb, float width) {
-      if (MobilePerformance.active()) {
-         this.scalarLine(fromX, fromY, fromZ, toX, toY, toZ, argb, width);
-      } else {
-         this.line(new Vec3d(fromX, fromY, fromZ), new Vec3d(toX, toY, toZ), argb, width);
+   private static void quad(int argb, double ax, double ay, double az, double bx, double by, double bz, double cx, double cy, double cz, double dx, double dy, double dz) {
+      if (pending == null) {
+         pending = new BufferBuilder(ALLOCATOR, VertexFormat.DrawMode.QUADS, VertexFormats.POSITION_COLOR);
       }
+
+      Vec3d cam = MinecraftClient.getInstance().gameRenderer.getCamera().getPos();
+      pending.vertex((float)(ax - cam.x), (float)(ay - cam.y), (float)(az - cam.z)).color(argb);
+      pending.vertex((float)(bx - cam.x), (float)(by - cam.y), (float)(bz - cam.z)).color(argb);
+      pending.vertex((float)(cx - cam.x), (float)(cy - cam.y), (float)(cz - cam.z)).color(argb);
+      pending.vertex((float)(dx - cam.x), (float)(dy - cam.y), (float)(dz - cam.z)).color(argb);
+   }
+
+   public void line(Vec3d from, Vec3d to, int argb, float width) {
+      this.scalarLine(from.x, from.y, from.z, to.x, to.y, to.z, argb, width);
+   }
+
+   public void line(double fromX, double fromY, double fromZ, double toX, double toY, double toZ, int argb, float width) {
+      this.scalarLine(fromX, fromY, fromZ, toX, toY, toZ, argb, width);
    }
 
    private void scalarLine(double fromX, double fromY, double fromZ, double toX, double toY, double toZ, int argb, float width) {
       double depthFrom = this.depth(fromX, fromY, fromZ);
       double depthTo = this.depth(toX, toY, toZ);
-      if (!(depthFrom < 0.05) || !(depthTo < 0.05)) {
-         if (depthFrom < 0.05) {
-            double amount = (0.05 - depthFrom) / (depthTo - depthFrom);
+      if (!(depthFrom < NEAR) || !(depthTo < NEAR)) {
+         if (depthFrom < NEAR) {
+            double amount = (NEAR - depthFrom) / (depthTo - depthFrom);
             fromX = MathHelper.lerp(amount, fromX, toX);
             fromY = MathHelper.lerp(amount, fromY, toY);
             fromZ = MathHelper.lerp(amount, fromZ, toZ);
-            depthFrom = 0.05;
-         } else if (depthTo < 0.05) {
-            double amount = (0.05 - depthTo) / (depthFrom - depthTo);
+            depthFrom = NEAR;
+         } else if (depthTo < NEAR) {
+            double amount = (NEAR - depthTo) / (depthFrom - depthTo);
             toX = MathHelper.lerp(amount, toX, fromX);
             toY = MathHelper.lerp(amount, toY, fromY);
             toZ = MathHelper.lerp(amount, toZ, fromZ);
-            depthTo = 0.05;
+            depthTo = NEAR;
          }
 
          double ax = fromX - this.eye.x;
@@ -114,19 +123,11 @@ public final class FoglessLines {
             double tx = sx * endScale;
             double ty = sy * endScale;
             double tz = sz * endScale;
-            if (this.lastFill == null || this.lastArgb != argb) {
-               this.lastFill = class_12179.method_75539(argb);
-               this.lastArgb = argb;
-            }
-
-            class_12180.method_75547(
-                  new Vec3d(fromX + fx, fromY + fy, fromZ + fz),
-                  new Vec3d(toX + tx, toY + ty, toZ + tz),
-                  new Vec3d(toX - tx, toY - ty, toZ - tz),
-                  new Vec3d(fromX - fx, fromY - fy, fromZ - fz),
-                  this.lastFill
-               )
-               .method_75533();
+            quad(argb,
+               fromX + fx, fromY + fy, fromZ + fz,
+               toX + tx, toY + ty, toZ + tz,
+               toX - tx, toY - ty, toZ - tz,
+               fromX - fx, fromY - fy, fromZ - fz);
          }
       }
    }
@@ -138,36 +139,19 @@ public final class FoglessLines {
       double x1 = box.maxX;
       double y1 = box.maxY;
       double z1 = box.maxZ;
-      if (MobilePerformance.active()) {
-         for (int level = 0; level < 2; level++) {
-            double y = level == 0 ? y0 : y1;
-            this.scalarLine(x0, y, z0, x1, y, z0, argb, width);
-            this.scalarLine(x1, y, z0, x1, y, z1, argb, width);
-            this.scalarLine(x1, y, z1, x0, y, z1, argb, width);
-            this.scalarLine(x0, y, z1, x0, y, z0, argb, width);
-         }
 
-         this.scalarLine(x0, y0, z0, x0, y1, z0, argb, width);
-         this.scalarLine(x1, y0, z0, x1, y1, z0, argb, width);
-         this.scalarLine(x1, y0, z1, x1, y1, z1, argb, width);
-         this.scalarLine(x0, y0, z1, x0, y1, z1, argb, width);
-      } else {
-         for (double y : new double[]{y0, y1}) {
-            this.line(new Vec3d(x0, y, z0), new Vec3d(x1, y, z0), argb, width);
-            this.line(new Vec3d(x1, y, z0), new Vec3d(x1, y, z1), argb, width);
-            this.line(new Vec3d(x1, y, z1), new Vec3d(x0, y, z1), argb, width);
-            this.line(new Vec3d(x0, y, z1), new Vec3d(x0, y, z0), argb, width);
-         }
-
-         this.line(new Vec3d(x0, y0, z0), new Vec3d(x0, y1, z0), argb, width);
-         this.line(new Vec3d(x1, y0, z0), new Vec3d(x1, y1, z0), argb, width);
-         this.line(new Vec3d(x1, y0, z1), new Vec3d(x1, y1, z1), argb, width);
-         this.line(new Vec3d(x0, y0, z1), new Vec3d(x0, y1, z1), argb, width);
+      for (int level = 0; level < 2; level++) {
+         double y = level == 0 ? y0 : y1;
+         this.scalarLine(x0, y, z0, x1, y, z0, argb, width);
+         this.scalarLine(x1, y, z0, x1, y, z1, argb, width);
+         this.scalarLine(x1, y, z1, x0, y, z1, argb, width);
+         this.scalarLine(x0, y, z1, x0, y, z0, argb, width);
       }
-   }
 
-   private double depth(Vec3d point) {
-      return (point.x - this.eye.x) * this.forward.x() + (point.y - this.eye.y) * this.forward.y() + (point.z - this.eye.z) * this.forward.z();
+      this.scalarLine(x0, y0, z0, x0, y1, z0, argb, width);
+      this.scalarLine(x1, y0, z0, x1, y1, z0, argb, width);
+      this.scalarLine(x1, y0, z1, x1, y1, z1, argb, width);
+      this.scalarLine(x0, y0, z1, x0, y1, z1, argb, width);
    }
 
    private double depth(double x, double y, double z) {

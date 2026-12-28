@@ -3,6 +3,7 @@ package dev.sober.mixin;
 import com.llamalad7.mixinextras.sugar.Local;
 import dev.sober.compat.gpu.GpuBufferSlice;
 import dev.sober.event.impl.Render3DEvent;
+import dev.sober.util.FoglessLines;
 import dev.sober.util.ShaderOverlay;
 import dev.sober.util.TracerEngine;
 import net.minecraft.block.enums.CameraSubmersionType;
@@ -39,6 +40,7 @@ public abstract class WorldEventsMixin {
 
       try {
          Render3DEvent.dispatch(MinecraftClient.getInstance().getRenderTickCounter().getTickDelta(false), frustum);
+         FoglessLines.flush();
       } catch (Throwable var8) {
          if (capture != null) {
             try {
