@@ -1,39 +1,49 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 60 em 4 arquivos
+Erros: 50 em 15 arquivos
 
 ## Simbolos ausentes
 
-- 11: class class_11659
-- 9: class class_10017
-- 4: class class_12075
-- 4: class class_11785
-- 2: class class_11279
-- 2: class RenderStateDataKey
-- 2: class class_11515
-- 2: class class_11791
-- 2: class class_11792
-- 1: class class_10445
-- 1: class class_11660
-- 1: class class_11680
-- 1: class class_10018
-- 1: class class_11947
-- 1: variable RenderStateDataKey
-- 1: method method_63512()
-- 1: method method_76648(int)
 
 ## Mensagens
 
-- 46: cannot find symbol
-- 4: package net.minecraft.class_10017 does not exist
-- 4: package net.minecraft.class_11659 does not exist
-- 2: wrong number of type arguments; required 1
-- 2: package net.minecraft.class_10444 does not exist
-- 2: package net.minecraft.class_11683 does not exist
+- 4: Could not locate @Accessor target field_1752 in target net.minecraft.client.MinecraftClient
+- 4: Could not locate @Accessor target field_3715 in target net.minecraft.client.network.ClientPlayerInteractionManager
+- 4: Could not locate @Invoker target method_2911 in target net.minecraft.client.network.ClientPlayerInteractionManager
+- 2: Could not locate @Accessor target field_3663 in target net.minecraft.client.model.ModelPart
+- 2: Could not locate @Accessor target field_3661 in target net.minecraft.client.model.ModelPart
+- 2: Could not locate @Accessor target field_2787 in target net.minecraft.client.gui.screen.ingame.HandledScreen
+- 2: Could not locate @Accessor target field_3716 in target net.minecraft.client.network.ClientPlayerInteractionManager
+- 2: Could not locate @Accessor target field_3714 in target net.minecraft.client.network.ClientPlayerInteractionManager
+- 2: Could not locate @Accessor target field_3717 in target net.minecraft.client.network.ClientPlayerInteractionManager
+- 2: Could not locate @Accessor target field_23159 in target net.minecraft.block.AbstractBlock
+- 2: Could not locate @Accessor target field_15796 in target net.minecraft.world.chunk.light.LightStorage
+- 2: Could not locate @Accessor target field_2153 in target net.minecraft.client.gui.hud.PlayerListHud
+- 2: Could not locate @Accessor target field_2154 in target net.minecraft.client.gui.hud.PlayerListHud
+- 2: Could not locate @Accessor target field_15793 in target net.minecraft.world.chunk.light.ChunkLightProvider
+- 2: Could not locate @Accessor target field_21526 in target net.minecraft.client.world.ClientWorld
+- 2: Could not locate @Accessor target field_37951 in target net.minecraft.client.world.ClientWorld
+- 2: Could not locate @Accessor target field_39412 in target net.minecraft.world.gen.chunk.ChunkGenerator
+- 2: Could not locate @Accessor target field_15791 in target net.minecraft.world.chunk.ChunkToNibbleArrayMap
+- 2: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
+- 2: Could not locate @Invoker target method_4046 in target net.minecraft.client.render.entity.LivingEntityRenderer
+- 2: Could not locate @Invoker target method_3196 in target net.minecraft.client.render.GameRenderer
+- 2: Could not locate @Invoker target method_3202 in target net.minecraft.client.render.GameRenderer
 
 ## Arquivos
 
-- 35: src/main/java/dusk/light/w.java
-- 11: src/main/java/dusk/light/s.java
-- 10: src/main/java/dusk/lighthooks/M1670.java
-- 4: src/main/java/dusk/lighthooks/M1671.java
+- 12: src/main/java/dev/sober/mixin/InteractionManagerAccessor.java
+- 4: src/main/java/dusk/lighthooks/M1605.java
+- 4: src/main/java/dusk/playerhooks/MinecraftClientAccessor.java
+- 4: src/main/java/dev/sober/mixin/PlayerListHudAccessor.java
+- 4: src/main/java/dev/sober/mixin/ClientWorldAccessor.java
+- 4: src/main/java/dev/sober/mixin/GameRendererAccessor.java
+- 2: src/main/java/dev/sober/combat/mix/SlotAccess.java
+- 2: src/main/java/dev/sober/mixin/BlockCollisionAccessor.java
+- 2: src/main/java/dev/sober/mixin/LightStorageAccessor.java
+- 2: src/main/java/dev/sober/mixin/ChunkLightProviderAccessor.java
+- 2: src/main/java/dev/sober/mixin/ChunkGeneratorAccessor.java
+- 2: src/main/java/dev/sober/mixin/ChunkToNibbleArrayMapAccessor.java
+- 2: src/main/java/dusk/cord/input/GlassAccess.java
+- 2: src/main/java/dusk/wearhooks/M1439.java
+- 2: src/main/java/dev/sober/combat/mix/Sync.java

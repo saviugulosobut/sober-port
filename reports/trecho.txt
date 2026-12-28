@@ -1,2 +1,1 @@
-1 erros
-dusk/lighthooks/M1671.java:46 [class class_11279] private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
+0 erros

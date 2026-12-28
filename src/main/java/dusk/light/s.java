@@ -13,7 +13,6 @@ import dev.sober.compat.gpu.FilterMode;
 import dev.sober.compat.gpu.GpuTextureView;
 import dusk.ItemGlow;
 import dusk.Wave;
-import dusk.lighthooks.M1605;
 import it.unimi.dsi.fastutil.ints.Int2ObjectOpenHashMap;
 import java.nio.ByteBuffer;
 import java.util.List;
@@ -21,21 +20,14 @@ import java.util.Locale;
 import java.util.OptionalInt;
 import java.util.OptionalLong;
 import java.util.function.Consumer;
-import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
-import net.minecraft.class_10017;
-import net.minecraft.class_11659;
+import net.minecraft.client.render.VertexConsumerProvider;
 import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
-import net.minecraft.client.model.Model;
-import net.minecraft.client.model.ModelPart;
-import net.minecraft.client.model.ModelPart.Cuboid;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.VertexConsumer;
-import net.minecraft.client.render.model.BakedQuad;
-import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.client.world.ClientWorld;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.ItemEntity;
@@ -48,7 +40,6 @@ import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
 import net.minecraft.util.math.Vec3d;
 import org.joml.Matrix4f;
-import org.joml.Vector3fc;
 import org.joml.Vector4f;
 import org.jspecify.annotations.Nullable;
 import org.lwjgl.system.MemoryUtil;
@@ -72,7 +63,6 @@ public final class s {
    private static final long FORGET_NANOS = 2000000000L;
    private static final int ROSE = 16740252;
    private static final int[] RARITY = new int[]{0, 16767354, 8840959, 16746220};
-   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
    private static final q WORLD = new q("Sober world glow");
    private static final q HAND = new q("Sober hand glow");
    private static final Int2ObjectOpenHashMap<s.h> TRACKS = new Int2ObjectOpenHashMap();
@@ -214,19 +204,20 @@ public final class s {
       settled = true;
    }
 
-   public static void extract(Entity var0, class_10017 var1) {
-      if (active && inLevel && !var1.field_53333) {
+   public static int extract(Entity var0, float tickDelta) {
+      if (active && inLevel && !var0.isInvisible()) {
          try {
             ItemGlow var2 = ItemGlow.RADIANCE;
             MinecraftClient var3 = MinecraftClient.getInstance();
             if (!radiates(var0, var2, var3) || slotCount >= 128) {
-               return;
+               return 0;
             }
 
-            double var4 = Math.sqrt(var1.field_53332);
+            Vec3d pos = var0.getLerpedPos(tickDelta);
+            double var4 = var3.gameRenderer.getCamera().getPos().distanceTo(pos);
             float var6 = var2.range.floatValue();
             if (var4 > var6) {
-               return;
+               return 0;
             }
 
             s.h var7 = (s.h)TRACKS.get(var0.getId());
@@ -262,28 +253,30 @@ public final class s {
             step(var7, var10, var0 == var3.targetedEntity, var22, var12);
             int var24 = slotCount++;
             int var26 = var24 * 16;
-            float var15 = Math.max(0.6F, 0.35F * Math.max(var1.field_53329, var1.field_53330));
-            float var16 = var1.field_53329 * 0.5F + var15;
+            float var15 = Math.max(0.6F, 0.35F * Math.max(var0.getWidth(), var0.getHeight()));
+            float var16 = var0.getWidth() * 0.5F + var15;
             Vec3d var17 = var3.gameRenderer.getCamera().getPos();
             project(
                levelViewProjection,
-               (float)(var1.field_53325 - var17.x),
-               (float)(var1.field_53326 - var17.y),
-               (float)(var1.field_53327 - var17.z),
+               (float)(pos.x - var17.x),
+               (float)(pos.y - var17.y),
+               (float)(pos.z - var17.z),
                var16,
                -var15,
-               var1.field_53330 + var15,
+               var0.getHeight() + var15,
                var26
             );
             float var18 = slots[var26 + 3] - slots[var26 + 1];
             float var19 = Math.clamp(var18 / (150.0F * px), var0 instanceof ItemEntity ? 0.6F : 0.5F, 1.0F);
             clampToScreen(var26);
             fillSlot(var26, var7, var19, (float)var4);
-            var1.setData(MARK, new s.k(frame, var24));
+            return var24;
          } catch (Throwable var20) {
             fail(var20);
          }
       }
+
+      return 0;
    }
 
    private static boolean radiates(Entity var0, ItemGlow var1, MinecraftClient var2) {
@@ -306,17 +299,12 @@ public final class s {
       }
    }
 
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-      if (false) {
-         return var1;
+   public static VertexConsumerProvider collector(int slot, VertexConsumerProvider root) {
+      if (slot > 0 && active) {
+         int marker = MARKER | slot;
+         return new w(root, () -> marker);
       } else {
-         s.k var2 = (s.k)var0.getData(MARK);
-         if (var2 != null && var2.frame == frame && active && true) {
-            int var3 = 1006632960 | var2.slot;
-            return new w(var1, var1, () -> var3);
-         } else {
-            return var1;
-         }
+         return root;
       }
    }
 
@@ -377,34 +365,27 @@ public final class s {
       }
    }
 
-   public static void hudProjection(int var0, int var1, float var2) {
-      hudProjection.setPerspective(var2 * (float) (Math.PI / 180.0), (float)var0 / var1, 0.05F, 100.0F);
-   }
-
    public static float handLight(float[] var0) {
       System.arraycopy(palette, 0, var0, 0, palette.length);
       ItemGlow var1 = ItemGlow.RADIANCE;
       return !active || !var1.hand.enabled() && !var1.items.enabled() ? 0.0F : fade;
    }
 
-   public static class_11659 handCollector(class_11659 var0) {
-      if (!active) {
-         return var0;
-      } else {
-         ItemGlow var1 = ItemGlow.RADIANCE;
-         boolean var2 = var1.hand.enabled();
-         boolean var3 = var1.items.enabled();
-         if (!var2 && !var3) {
-            return var0;
-         } else {
-            handMatrix.set(hudProjection).mul(RenderSystem.getModelViewMatrix());
-            reset(armBounds);
-            reset(heldBounds);
-            submittingItem = false;
-            heldNow[0] = heldNow[1] = null;
-            return new w(var0, var0, new s.i(var2, var3));
-         }
+   public static void beginHand() {
+      if (active) {
+         handMatrix.set(RenderSystem.getProjectionMatrix()).mul(RenderSystem.getModelViewMatrix());
+         reset(armBounds);
+         reset(heldBounds);
+         submittingItem = false;
+         heldNow[0] = heldNow[1] = null;
       }
+   }
+
+   public static VertexConsumerProvider handCollector(VertexConsumerProvider root) {
+      ItemGlow glowing = ItemGlow.RADIANCE;
+      boolean arm = glowing.hand.enabled();
+      boolean held = glowing.items.enabled();
+      return active && (arm || held) ? new w(root, new s.i(arm, held)) : root;
    }
 
    public static void submittingItem(@Nullable ItemStack var0) {
@@ -482,35 +463,6 @@ public final class s {
       }
 
       fillSlot(var3, var1, 1.0F, 0.0F);
-   }
-
-   private static void measure(ModelPart var0, MatrixStack var1, float[] var2) {
-      M1605 var3 = (M1605)(Object)var0;
-      if (var0.visible) {
-         var1.push();
-         var0.rotate(var1);
-         if (!var0.hidden) {
-            Matrix4f var4 = var1.peek().getPositionMatrix();
-
-            for (Cuboid var6 : var3.soberGlow$cubes()) {
-               for (int var7 = 0; var7 < 8; var7++) {
-                  include(
-                     var4,
-                     ((var7 & 1) == 0 ? var6.minX : var6.maxX) / 16.0F,
-                     ((var7 & 2) == 0 ? var6.minY : var6.maxY) / 16.0F,
-                     ((var7 & 4) == 0 ? var6.minZ : var6.maxZ) / 16.0F,
-                     var2
-                  );
-               }
-            }
-         }
-
-         for (ModelPart var9 : var3.soberGlow$children().values()) {
-            measure(var9, var1, var2);
-         }
-
-         var1.pop();
-      }
    }
 
    private static void include(Matrix4f var0, float var1, float var2, float var3, float[] var4) {
@@ -996,43 +948,27 @@ public final class s {
       }
 
       @Override
-      public void model(Model var1, MatrixStack var2) {
-         s.measure(var1.method_63512(), var2, this.bounds());
-      }
-
-      @Override
-      public void part(ModelPart var1, MatrixStack var2) {
-         s.measure(var1, var2, this.bounds());
-      }
-
-      @Override
-      public void quads(List<BakedQuad> var1, MatrixStack var2) {
-         Matrix4f var3 = var2.peek().getPositionMatrix();
-         float[] var4 = this.bounds();
-
-         for (BakedQuad var6 : var1) {
-            for (int var7 = 0; var7 < 4; var7++) {
-               Vector3fc var8 = var6.method_76648(var7);
-               s.include(var3, var8.x(), var8.y(), var8.z(), var4);
-            }
-         }
-      }
-
-      @Override
-      public void block(MatrixStack var1) {
-         Matrix4f var2 = var1.peek().getPositionMatrix();
-         float[] var3 = this.bounds();
-
-         for (int var4 = 0; var4 < 8; var4++) {
-            s.include(var2, (float)(var4 & 1), (float)(var4 >> 1 & 1), (float)(var4 >> 2 & 1), var3);
-         }
+      public VertexConsumer measure() {
+         return new s.medida(this.bounds());
       }
    }
 
-   private record k(long frame, int slot) {
+   private static final class medida extends s.n {
+      private static final Matrix4f IDENTIDADE = new Matrix4f();
+      private final float[] bounds;
+
+      medida(float[] bounds) {
+         this.bounds = bounds;
+      }
+
+      @Override
+      public VertexConsumer vertex(float x, float y, float z) {
+         s.include(IDENTIDADE, x, y, z, this.bounds);
+         return this;
+      }
    }
 
-   private static final class n implements VertexConsumer {
+   private static class n implements VertexConsumer {
       static final s.n INSTANCE = new s.n();
 
       @Override

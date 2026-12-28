@@ -298,86 +298,81 @@
 194 this.vertexBuffer.close();
 197 this.vertexBuffer = var1.createBuffer(() -> "Sober Item Glow mask vertices (" + this.name + ")", 40, var4);
 == dusk/light/s.java
-120 private static GpuBuffer slotUniforms;
-121 private static GpuBuffer stepUniforms;
-178 Framebuffer var7 = var5.getFramebuffer();
-232 s.h var7 = (s.h)TRACKS.get(var0.getId());
-235 var7 = new s.h(hash(var0.getId()));
-236 TRACKS.put(var0.getId(), var7);
-242 if (var0 instanceof LivingEntity var11 && var11.isDead()) {
-248 if (var2.health.enabled() && var0 instanceof LivingEntity var13 && var13.getMaxHealth() > 0.0F) {
-249 float var14 = Math.clamp(var13.getHealth() / var13.getMaxHealth(), 0.0F, 1.0F);
-282 var1.setData(MARK, new s.k(frame, var24));
-313 s.k var2 = (s.k)var0.getData(MARK);
-331 s.h var4 = (s.h)TRACKS.get(var0.getId());
-349 RenderLayer var3 = var1.isOutline() ? var1 : var1.getAffectedOutline().orElse(null);
-363 GpuTextureView var1 = dev.sober.compat.gpu.Alvo.profundidade(var0);
-400 handMatrix.set(hudProjection).mul(RenderSystem.getModelViewMatrix());
-412 if (var0 != null && !var0.isEmpty()) {
-413 heldNow[heldNow[0] == null ? 0 : 1] = var0.getItem();
-440 float var5 = var1 == null ? 1.0F : Math.clamp(var1.getHealth() / Math.max(var1.getMaxHealth(), 1.0F), 0.0F, 1.0F);
-447 int var10 = RARITY[Math.max(var1.getMainHandStack().getRarity().ordinal(), var1.getOffHandStack().getRarity().ordinal())];
-457 Framebuffer var13 = var0.getFramebuffer();
-458 GpuTextureView var11 = dev.sober.compat.gpu.Alvo.profundidade(var13);
-490 var1.push();
-491 var0.rotate(var1);
-493 Matrix4f var4 = var1.peek().getPositionMatrix();
-512 var1.pop();
-517 var0.transform(corner.set(var1, var2, var3, 1.0F));
-568 var0.transform(
-609 if (var4 != null && (var4.hasStatusEffect(StatusEffects.BLINDNESS) || var4.hasStatusEffect(StatusEffects.DARKNESS))) {
-625 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4);
-635 GpuDevice var7 = Sistema.getDevice();
-636 CommandEncoder var8 = var7.createCommandEncoder();
-640 Amostrador var10 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
-641 GpuQuery var11 = timing ? beginTiming(var8) : null;
-654 GpuTextureView var13 = TARGETS.coarseAView;
-655 GpuTextureView var14 = TARGETS.coarseBView;
-658 GpuTextureView var16 = var13;
-661 var4x.setUniform("RadianceStep", stepUniforms.slice(var17, 16L));
-668 GpuTextureView var24 = var13;
-670 var2.bindTexture("MaskSampler", TARGETS.maskView, var10);
-671 var2.bindTexture("FloodSampler", var24, var10);
-679 var8.timerQueryEnd(var11);
-693 private static void pass(CommandEncoder var0, String var1, GpuTextureView var2, boolean var3, RenderPipeline var4, int var5, Consumer<RenderPass> var6) {
-694 RenderPass var7 = var0.createRenderPass(() -> "Sober Item Glow " + var1, var2, var3 ? OptionalInt.of(0) : OptionalInt.empty());
-697 var7.setPipeline(var4);
-698 var7.setUniform("SoberRadiance", uniforms);
-699 var7.setUniform("SoberRadianceSlots", slotUniforms);
-701 var7.draw(0, var5);
-705 var7.close();
-707 var11.addSuppressed(var10);
-809 private static void writeUniforms(CommandEncoder var0, int var1) {
-812 Std140Builder var4 = Std140Builder.intoBuffer(staging.clear())
-813 .putVec4(width, height, px, flow)
-814 .putVec4(lineWidth * px, line, halo, wisps)
-815 .putVec4(var2, var3, 0.4F + 0.8F * glow, fill)
-816 .putVec4(palette[0], palette[1], palette[2], fade)
-817 .putVec4(palette[3], palette[4], palette[5], var1)
-818 .putVec4(palette[6], palette[7], palette[8], sparkles);
-821 var4.putVec4(rects[var5 * 4], rects[var5 * 4 + 1], rects[var5 * 4 + 2], rects[var5 * 4 + 3]);
-824 var0.writeToBuffer(uniforms.slice(), var4.get());
-825 Std140Builder var7 = Std140Builder.intoBuffer(slotStaging.clear());
-828 var7.putVec4(slots[var6], slots[var6 + 1], slots[var6 + 2], slots[var6 + 3]);
-831 var0.writeToBuffer(slotUniforms.slice(0L, slotCount * 16L * 4L), var7.get());
-842 private static int writeSteps(CommandEncoder var0, int var1) {
-848 stepStaging.putFloat(var3++ * stepStride, var4);
-852 var0.writeToBuffer(stepUniforms.slice(0L, (long)var3 * stepStride), stepStaging);
-857 GpuDevice var0 = Sistema.getDevice();
-866 private static boolean valid(GpuDevice var0, RenderPipeline var1) {
-867 return var0.precompilePipeline(var1).isValid();
-870 private static void ensureUniforms(GpuDevice var0) {
-872 uniforms = var0.createBuffer(() -> "Sober Item Glow uniforms", 136, 352L);
-874 slotUniforms = var0.createBuffer(() -> "Sober Item Glow slots", 136, 8192L);
-876 stepStride = Math.max(16, var0.getUniformOffsetAlignment());
-877 stepUniforms = var0.createBuffer(() -> "Sober Item Glow flood steps", 136, stepStride * 8L);
-883 String var1 = var0.toString();
-884 if (!var1.equals(lastError)) {
-907 timingGpu = timingGpu + var1.getAsLong() / 1000000.0;
-1000 s.measure(var1.method_63512(), var2, this.bounds());
-1010 Matrix4f var3 = var2.peek().getPositionMatrix();
-1016 s.include(var3, var8.x(), var8.y(), var8.z(), var4);
-1023 Matrix4f var2 = var1.peek().getPositionMatrix();
+110 private static GpuBuffer slotUniforms;
+111 private static GpuBuffer stepUniforms;
+168 Framebuffer var7 = var5.getFramebuffer();
+208 if (active && inLevel && !var0.isInvisible()) {
+216 Vec3d pos = var0.getLerpedPos(tickDelta);
+223 s.h var7 = (s.h)TRACKS.get(var0.getId());
+226 var7 = new s.h(hash(var0.getId()));
+227 TRACKS.put(var0.getId(), var7);
+233 if (var0 instanceof LivingEntity var11 && var11.isDead()) {
+239 if (var2.health.enabled() && var0 instanceof LivingEntity var13 && var13.getMaxHealth() > 0.0F) {
+240 float var14 = Math.clamp(var13.getHealth() / var13.getMaxHealth(), 0.0F, 1.0F);
+256 float var15 = Math.max(0.6F, 0.35F * Math.max(var0.getWidth(), var0.getHeight()));
+257 float var16 = var0.getWidth() * 0.5F + var15;
+266 var0.getHeight() + var15,
+319 s.h var4 = (s.h)TRACKS.get(var0.getId());
+337 RenderLayer var3 = var1.isOutline() ? var1 : var1.getAffectedOutline().orElse(null);
+351 GpuTextureView var1 = dev.sober.compat.gpu.Alvo.profundidade(var0);
+376 handMatrix.set(RenderSystem.getProjectionMatrix()).mul(RenderSystem.getModelViewMatrix());
+393 if (var0 != null && !var0.isEmpty()) {
+394 heldNow[heldNow[0] == null ? 0 : 1] = var0.getItem();
+421 float var5 = var1 == null ? 1.0F : Math.clamp(var1.getHealth() / Math.max(var1.getMaxHealth(), 1.0F), 0.0F, 1.0F);
+428 int var10 = RARITY[Math.max(var1.getMainHandStack().getRarity().ordinal(), var1.getOffHandStack().getRarity().ordinal())];
+438 Framebuffer var13 = var0.getFramebuffer();
+439 GpuTextureView var11 = dev.sober.compat.gpu.Alvo.profundidade(var13);
+469 var0.transform(corner.set(var1, var2, var3, 1.0F));
+520 var0.transform(
+561 if (var4 != null && (var4.hasStatusEffect(StatusEffects.BLINDNESS) || var4.hasStatusEffect(StatusEffects.DARKNESS))) {
+577 GpuTextureView var5 = dev.sober.compat.gpu.Alvo.cor(var4);
+587 GpuDevice var7 = Sistema.getDevice();
+588 CommandEncoder var8 = var7.createCommandEncoder();
+592 Amostrador var10 = Sistema.getSamplerCache().method_75294(FilterMode.NEAREST);
+593 GpuQuery var11 = timing ? beginTiming(var8) : null;
+606 GpuTextureView var13 = TARGETS.coarseAView;
+607 GpuTextureView var14 = TARGETS.coarseBView;
+610 GpuTextureView var16 = var13;
+613 var4x.setUniform("RadianceStep", stepUniforms.slice(var17, 16L));
+620 GpuTextureView var24 = var13;
+622 var2.bindTexture("MaskSampler", TARGETS.maskView, var10);
+623 var2.bindTexture("FloodSampler", var24, var10);
+631 var8.timerQueryEnd(var11);
+645 private static void pass(CommandEncoder var0, String var1, GpuTextureView var2, boolean var3, RenderPipeline var4, int var5, Consumer<RenderPass> var6) {
+646 RenderPass var7 = var0.createRenderPass(() -> "Sober Item Glow " + var1, var2, var3 ? OptionalInt.of(0) : OptionalInt.empty());
+649 var7.setPipeline(var4);
+650 var7.setUniform("SoberRadiance", uniforms);
+651 var7.setUniform("SoberRadianceSlots", slotUniforms);
+653 var7.draw(0, var5);
+657 var7.close();
+659 var11.addSuppressed(var10);
+761 private static void writeUniforms(CommandEncoder var0, int var1) {
+764 Std140Builder var4 = Std140Builder.intoBuffer(staging.clear())
+765 .putVec4(width, height, px, flow)
+766 .putVec4(lineWidth * px, line, halo, wisps)
+767 .putVec4(var2, var3, 0.4F + 0.8F * glow, fill)
+768 .putVec4(palette[0], palette[1], palette[2], fade)
+769 .putVec4(palette[3], palette[4], palette[5], var1)
+770 .putVec4(palette[6], palette[7], palette[8], sparkles);
+773 var4.putVec4(rects[var5 * 4], rects[var5 * 4 + 1], rects[var5 * 4 + 2], rects[var5 * 4 + 3]);
+776 var0.writeToBuffer(uniforms.slice(), var4.get());
+777 Std140Builder var7 = Std140Builder.intoBuffer(slotStaging.clear());
+780 var7.putVec4(slots[var6], slots[var6 + 1], slots[var6 + 2], slots[var6 + 3]);
+783 var0.writeToBuffer(slotUniforms.slice(0L, slotCount * 16L * 4L), var7.get());
+794 private static int writeSteps(CommandEncoder var0, int var1) {
+800 stepStaging.putFloat(var3++ * stepStride, var4);
+804 var0.writeToBuffer(stepUniforms.slice(0L, (long)var3 * stepStride), stepStaging);
+809 GpuDevice var0 = Sistema.getDevice();
+818 private static boolean valid(GpuDevice var0, RenderPipeline var1) {
+819 return var0.precompilePipeline(var1).isValid();
+822 private static void ensureUniforms(GpuDevice var0) {
+824 uniforms = var0.createBuffer(() -> "Sober Item Glow uniforms", 136, 352L);
+826 slotUniforms = var0.createBuffer(() -> "Sober Item Glow slots", 136, 8192L);
+828 stepStride = Math.max(16, var0.getUniformOffsetAlignment());
+829 stepUniforms = var0.createBuffer(() -> "Sober Item Glow flood steps", 136, stepStride * 8L);
+835 String var1 = var0.toString();
+836 if (!var1.equals(lastError)) {
+859 timingGpu = timingGpu + var1.getAsLong() / 1000000.0;
 == dusk/mix/FinishTexture.java
 11 @Mixin({RenderSystem.class})
 == dusk/wave/f.java

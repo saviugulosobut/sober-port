@@ -3,38 +3,26 @@ package dusk.lighthooks;
 import com.llamalad7.mixinextras.injector.wrapoperation.Operation;
 import com.llamalad7.mixinextras.injector.wrapoperation.WrapOperation;
 import dusk.light.s;
-import net.minecraft.class_10017;
-import net.minecraft.class_11659;
-import net.minecraft.class_12075;
+import net.minecraft.client.render.VertexConsumerProvider;
 import net.minecraft.client.render.entity.EntityRenderDispatcher;
 import net.minecraft.client.render.entity.EntityRenderer;
 import net.minecraft.client.util.math.MatrixStack;
 import net.minecraft.entity.Entity;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin({EntityRenderDispatcher.class})
 public abstract class M1670 {
-   private static final String RENDERER_SUBMIT = "Lnet/minecraft/client/renderer/entity/EntityRenderer;submit(Lnet/minecraft/client/renderer/entity/state/EntityRenderState;Lcom/mojang/blaze3d/vertex/PoseStack;Lnet/minecraft/client/renderer/SubmitNodeCollector;Lnet/minecraft/client/renderer/state/CameraRenderState;)V";
-
-   @Inject(
-      method = {"method_72977"},
-      at = {@At("RETURN")}
-   )
-   private void soberGlow$radianceExtract(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
-      s.extract(var1, (class_10017)var3.getReturnValue());
-   }
-
    @WrapOperation(
-      method = {"method_72976"},
+      method = {"render"},
       at = {@At(
          value = "INVOKE",
-         target = "Lnet/minecraft/class_897;method_3936(Lnet/minecraft/class_10017;Lnet/minecraft/class_4587;Lnet/minecraft/class_11659;Lnet/minecraft/class_12075;)V"
+         target = "Lnet/minecraft/client/render/entity/EntityRenderer;render(Lnet/minecraft/entity/Entity;FFLnet/minecraft/client/util/math/MatrixStack;Lnet/minecraft/client/render/VertexConsumerProvider;I)V"
       )}
    )
-   private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
-      var6.call(new Object[]{var1, var2, var3, s.collector(var2, var4), var5});
+   private void soberGlow$radiance(EntityRenderer<?> renderer, Entity entity, float yaw, float tickDelta, MatrixStack matrices,
+         VertexConsumerProvider consumers, int light, Operation<Void> original) {
+      int slot = s.extract(entity, tickDelta);
+      original.call(new Object[]{renderer, entity, yaw, tickDelta, matrices, s.collector(slot, consumers), light});
    }
 }
