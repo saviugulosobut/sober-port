@@ -44,6 +44,19 @@ public final class CommandEncoder {
         estado.restaurar();
     }
 
+    public void clearDepthTexture(GpuTexture textura, double profundidade) {
+        if (textura == null) {
+            return;
+        }
+        EstadoGL estado = new EstadoGL();
+        anexar(GL30.GL_DRAW_FRAMEBUFFER, desenho(), null, textura);
+        GlStateManager._disableScissorTest();
+        GlStateManager._depthMask(true);
+        GL11.glClearDepth(profundidade);
+        GL11.glClear(GL11.GL_DEPTH_BUFFER_BIT);
+        estado.restaurar();
+    }
+
     public void copyTextureToTexture(GpuTexture origem, GpuTexture destino, int nivel, int destinoX, int destinoY,
                                      int origemX, int origemY, int largura, int altura) {
         EstadoGL estado = new EstadoGL();

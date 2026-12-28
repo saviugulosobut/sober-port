@@ -2,7 +2,8 @@ package dusk;
 
 import com.mojang.authlib.GameProfile;
 import com.mojang.authlib.yggdrasil.ProfileResult;
-import com.mojang.authlib.yggdrasil.response.NameAndId;
+import com.mojang.authlib.ProfileLookupCallback;
+import com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService;
 import dev.sober.module.Module;
 import dev.sober.setting.StringSetting;
 import java.util.Optional;
@@ -13,7 +14,6 @@ import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gui.DrawContext;
 import net.minecraft.client.util.DefaultSkinHelper;
 import net.minecraft.client.util.SkinTextures;
-import net.minecraft.util.ApiServices;
 import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 public final class Username extends StringSetting {
@@ -86,13 +86,23 @@ public final class Username extends StringSetting {
          String var4 = this.value;
          status = "Searching...";
          MinecraftClient var5 = MinecraftClient.getInstance();
-         ApiServices var6 = var5.method_73361();
          CompletableFuture.<GameProfile>supplyAsync(() -> {
-               Optional var2x = var6.profileRepository().findProfileByName(var4);
-               if (var2x.isEmpty()) {
+               GameProfile[] found = new GameProfile[1];
+               new YggdrasilAuthenticationService(var5.getNetworkProxy()).createProfileRepository()
+                  .findProfilesByNames(new String[]{var4}, new ProfileLookupCallback() {
+                     @Override
+                     public void onProfileLookupSucceeded(GameProfile profile) {
+                        found[0] = profile;
+                     }
+
+                     @Override
+                     public void onProfileLookupFailed(String name, Exception error) {
+                     }
+                  });
+               if (found[0] == null) {
                   return null;
                } else {
-                  ProfileResult var3x = var6.sessionService().fetchProfile(((NameAndId)var2x.get()).id(), true);
+                  ProfileResult var3x = var5.getSessionService().fetchProfile(found[0].getId(), true);
                   if (var3x == null) {
                      throw new IllegalStateException();
                   } else {
@@ -101,7 +111,10 @@ public final class Username extends StringSetting {
                }
             })
             .thenComposeAsync(
-               var1x -> var1x == null ? CompletableFuture.completedFuture(Optional.empty()) : var5.getSkinProvider().fetchSkinTextures(var1x), var5
+               var1x -> var1x == null
+                  ? CompletableFuture.completedFuture(Optional.<SkinTextures>empty())
+                  : var5.getSkinProvider().fetchSkinTextures(var1x).thenApply(Optional::of),
+               var5
             )
             .orTimeout(20L, TimeUnit.SECONDS)
             .whenCompleteAsync((var3x, var4x) -> {

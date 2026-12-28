@@ -23,6 +23,12 @@ public final class Alvo {
         return t == null ? null : new GpuTextureView(t);
     }
 
+    public static GpuTexture texProfundidade(Framebuffer f) {
+        int id = f.getDepthAttachment();
+        return !f.useDepthAttachment || id <= 0 ? null
+            : GpuTexture.externa(id, f.textureWidth, f.textureHeight, TextureFormat.DEPTH32);
+    }
+
     public static GpuTextureView profundidade(Framebuffer f) {
         int id = f.getDepthAttachment();
         return !f.useDepthAttachment || id <= 0 ? null

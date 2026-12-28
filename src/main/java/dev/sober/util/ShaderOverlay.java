@@ -112,7 +112,7 @@ public final class ShaderOverlay {
                }
 
                if (!onTop.method_76659()) {
-                  Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
+                  Sistema.getDevice().createCommandEncoder().clearDepthTexture(dev.sober.compat.gpu.Alvo.texProfundidade(mc.getFramebuffer()), 1.0);
                   Sistema.setShaderFog(onTopFog);
                   onTop.method_75477(poseStack, buffers, state, viewRotation);
                   buffers.draw();

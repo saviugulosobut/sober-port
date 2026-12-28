@@ -15,7 +15,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
 - `portar_lote.py`, `portar_lote2.py`, `portar_lote3.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts
 
-Erros do javac no último relatório: 178. Depois dele: `Theme.fieldFormatter`, envio de vértices em `Gfx` e `below_name` em `Plates` (ainda sem compilar).
+Erros do javac no último relatório: 173. Depois dele: busca de skin em `Username` e `clearDepthTexture` (ainda sem compilar).
 
 ## Próximo passo
 1. Sobras fáceis: imports `class_11719.Identifier` (Fonts, Plates, RegionMap) e `class_304.class_11900` (ClickGuiKey), `Tessellator.method_60827` = `begin` (Gfx), `PlayerSkinDrawer.method_44443` = `draw`.
