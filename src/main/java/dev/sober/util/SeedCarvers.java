@@ -7,7 +7,6 @@ import java.util.concurrent.ConcurrentHashMap;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
 import java.util.function.Function;
-import net.minecraft.class_11897;
 import net.minecraft.block.Blocks;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.registry.DynamicRegistryManager;
@@ -114,7 +113,7 @@ public final class SeedCarvers {
       NoiseChunkGenerator gen = SeedWorld.generator();
       NoiseConfig noise = SeedWorld.noise();
       ChunkPos pos = new ChunkPos(cx, cz);
-      ProtoChunk chunk = new ProtoChunk(pos, UpgradeData.NO_UPGRADE_DATA, OVERWORLD, class_11897.method_74159(registries), null);
+      ProtoChunk chunk = new ProtoChunk(pos, UpgradeData.NO_UPGRADE_DATA, OVERWORLD, registries.get(net.minecraft.registry.RegistryKeys.BIOME), null);
       ChunkSection[] sections = chunk.getSectionArray();
 
       for (int s = 0; s < 13 && s < sections.length; s++) {

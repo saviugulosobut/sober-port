@@ -503,11 +503,6 @@ import net.minecraft.class_12180;
            ^
   symbol:   class class_12179
   location: class FoglessLines
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:10: error: cannot find symbol
-import net.minecraft.class_11897;
-                    ^
-  symbol:   class class_11897
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
 import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
                                                                    ^
@@ -661,12 +656,6 @@ import net.minecraft.class_11228;
                                                            ^
   symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
   location: class VertexFormat
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
-      if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
-                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-               radius = Math.max(radius, lx.range.get());
-                                           ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
       s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
@@ -747,11 +736,6 @@ import net.minecraft.class_11228;
             ^
   symbol:   variable class_12180
   location: class FoglessLines
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:117: error: cannot find symbol
-      ProtoChunk chunk = new ProtoChunk(pos, UpgradeData.NO_UPGRADE_DATA, OVERWORLD, class_11897.method_74159(registries), null);
-                                                                                     ^
-  symbol:   variable class_11897
-  location: class SeedCarvers
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
          if (df instanceof Wrapping w) {
                            ^
@@ -835,10 +819,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-173 errors
+169 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798484200665.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798484273629.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -932,12 +916,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
-        if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
-                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-                 radius = Math.max(radius, lx.range.get());
-                                             ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
@@ -1449,11 +1427,6 @@ Execution failed for task ':compileJava'.
              ^
     symbol:   class class_12179
     location: class FoglessLines
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:10: error: cannot find symbol
-  import net.minecraft.class_11897;
-                      ^
-    symbol:   class class_11897
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
   import net.minecraft.class_10366;
                       ^
@@ -1599,11 +1572,6 @@ Execution failed for task ':compileJava'.
               ^
     symbol:   variable class_12180
     location: class FoglessLines
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedCarvers.java:117: error: cannot find symbol
-        ProtoChunk chunk = new ProtoChunk(pos, UpgradeData.NO_UPGRADE_DATA, OVERWORLD, class_11897.method_74159(registries), null);
-                                                                                       ^
-    symbol:   variable class_11897
-    location: class SeedCarvers
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
      private static final class_12185 COLLECTOR = new class_12185();
                                                       ^
@@ -1675,11 +1643,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  173 errors
+  169 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 21s
+BUILD FAILED in 16s
 1 actionable task: 1 executed

@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 184 em 36 arquivos
+Erros: 178 em 34 arquivos
 
 ## Simbolos ausentes
 
@@ -44,7 +44,6 @@ Erros: 184 em 36 arquivos
 - 1: class class_11680
 - 1: class class_10018
 - 1: class class_11947
-- 1: class class_11897
 - 1: class class_10366
 - 1: class class_11734
 - 1: method method_73361()
@@ -54,7 +53,6 @@ Erros: 184 em 36 arquivos
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
-- 1: variable class_11897
 - 1: class class_12186
 - 1: variable class_10366
 - 1: method method_30278()
@@ -62,12 +60,11 @@ Erros: 184 em 36 arquivos
 
 ## Mensagens
 
-- 146: cannot find symbol
+- 144: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
-- 4: package lx does not exist
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -98,7 +95,6 @@ Erros: 184 em 36 arquivos
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
-- 4: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/gui/Theme.java
 - 2: src/main/java/dusk/Dance.java
@@ -110,7 +106,6 @@ Erros: 184 em 36 arquivos
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
 - 2: src/main/java/dusk/wearhooks/Steps.java
-- 2: src/main/java/dev/sober/util/SeedCarvers.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dev/sober/gui/SdfText.java

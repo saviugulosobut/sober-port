@@ -190,7 +190,7 @@ public final class FieldKit implements ClientModInitializer {
    }
 
    static void put(FieldKit.Lens l, BlockPos p, String type) {
-      if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
+      if (type != null && near(p, l.range.get()) && l.boxes.size() < l.limit.get()) {
          l.boxes.put(p.toImmutable(), type);
       }
    }
@@ -242,7 +242,7 @@ public final class FieldKit implements ClientModInitializer {
 
          for (FieldKit.Lens l : this.lenses) {
             if (l != this.activity && l.isActive()) {
-               radius = Math.max(radius, lx.range.get());
+               radius = Math.max(radius, l.range.get());
             }
          }
 

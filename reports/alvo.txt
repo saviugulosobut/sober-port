@@ -1,4 +1,4 @@
-151 erros no alvo; 346 linhas de erro no log
+146 erros no alvo; 338 linhas de erro no log
 
 
 
@@ -320,18 +320,6 @@ src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
   symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
   location: class VertexFormat
 
-src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
-      if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
-                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-               radius = Math.max(radius, lx.range.get());
-
-src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-               radius = Math.max(radius, lx.range.get());
-                                           ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
-      s.extract(var1, (class_10017)var3.getReturnValue());
-
 src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
                                                        ^
@@ -518,26 +506,38 @@ src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Theme.java:6: error: package net.minecraft.class_342 does not exist
   import net.minecraft.class_342.class_11734;
 
-src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
-        if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
-
-src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
-        if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
-                                      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-                 radius = Math.max(radius, lx.range.get());
-
-src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
-                 radius = Math.max(radius, lx.range.get());
-                                             ^
-  Note: Recompile with -Xlint:deprecation for details.
-  Note: Some input files use or override a deprecated API.
-
 src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
            var5.submitTextured(var0, PIPELINE, ATLAS, var4);
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
+
+src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
+              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
+                                                             ^
+    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
+    location: class VertexFormat
+
+src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+           s.measure(var1.method_63512(), var2, this.bounds());
+                         ^
+    symbol:   method method_63512()
+    location: variable var1 of type Model
+
+src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+                 Vector3fc var8 = var6.method_76648(var7);
+                                      ^
+    symbol:   method method_76648(int)
+    location: variable var6 of type BakedQuad
+
+src/main/java/dev/sober/util/ShaderOverlay.java:115: error: cannot find symbol
+                    Sistema.getDevice().createCommandEncoder().clearDepthTexture(mc.getFramebuffer().method_30278(), 1.0);
+                                                                                                    ^
+    symbol:   method method_30278()
+    location: class Framebuffer
+
+src/main/java/dusk/light/s.java:24: error: cannot find symbol
+  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                    ^
+    symbol:   class RenderStateDataKey
+    location: package net.fabricmc.fabric.api.client.rendering.v1
