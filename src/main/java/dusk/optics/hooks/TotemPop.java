@@ -16,10 +16,10 @@ abstract class TotemPop {
 
    @ModifyArgs(
       method = {"renderFloatingItem"},
-      at = {@At(
+      at = @At(
          value = "INVOKE",
          target = "Lnet/minecraft/client/util/math/MatrixStack;scale(FFF)V"
-      )}
+      )
    )
    private void sober$pop(Args var1) {
       float var2 = VisualTrio.size(this.floatingItem);
