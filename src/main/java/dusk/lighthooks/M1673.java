@@ -1,13 +1,12 @@
 package dusk.lighthooks;
 
-import dev.sober.compat.gpu.GpuBufferSlice;
 import dusk.light.s;
-import net.minecraft.class_9922;
+import net.minecraft.client.render.GameRenderer;
+import net.minecraft.client.render.LightmapTextureManager;
 import net.minecraft.client.render.Camera;
 import net.minecraft.client.render.RenderTickCounter;
 import net.minecraft.client.render.WorldRenderer;
 import org.joml.Matrix4f;
-import org.joml.Vector4f;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Inject;
@@ -16,41 +15,35 @@ import org.spongepowered.asm.mixin.injection.callback.CallbackInfo;
 @Mixin({WorldRenderer.class})
 public abstract class M1673 {
    @Inject(
-      method = {"method_22710"},
+      method = {"render"},
       at = {@At("HEAD")}
    )
    private void soberGlow$radianceFrame(
-      class_9922 var1,
-      RenderTickCounter var2,
-      boolean var3,
-      Camera var4,
-      Matrix4f var5,
-      Matrix4f var6,
-      Matrix4f var7,
-      GpuBufferSlice var8,
-      Vector4f var9,
-      boolean var10,
-      CallbackInfo var11
+      RenderTickCounter counter,
+      boolean blockOutline,
+      Camera camera,
+      GameRenderer gameRenderer,
+      LightmapTextureManager lightmap,
+      Matrix4f position,
+      Matrix4f projection,
+      CallbackInfo ci
    ) {
-      s.beginFrame(var5, var6);
+      s.beginFrame(position, projection);
    }
 
    @Inject(
-      method = {"method_22710"},
+      method = {"render"},
       at = {@At("RETURN")}
    )
    private void soberGlow$radianceLevelDone(
-      class_9922 var1,
-      RenderTickCounter var2,
-      boolean var3,
-      Camera var4,
-      Matrix4f var5,
-      Matrix4f var6,
-      Matrix4f var7,
-      GpuBufferSlice var8,
-      Vector4f var9,
-      boolean var10,
-      CallbackInfo var11
+      RenderTickCounter counter,
+      boolean blockOutline,
+      Camera camera,
+      GameRenderer gameRenderer,
+      LightmapTextureManager lightmap,
+      Matrix4f position,
+      Matrix4f projection,
+      CallbackInfo ci
    ) {
       s.endLevel();
    }

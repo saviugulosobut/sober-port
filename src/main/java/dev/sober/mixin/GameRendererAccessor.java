@@ -1,6 +1,5 @@
 package dev.sober.mixin;
 
-import net.minecraft.class_11228;
 import net.minecraft.client.render.BackgroundRenderer;
 import net.minecraft.client.render.Camera;
 import net.minecraft.client.render.GameRenderer;
@@ -18,7 +17,4 @@ public interface GameRendererAccessor {
 
    @Invoker("method_3202")
    boolean sober$shouldRenderBlockOutline();
-
-   @Accessor("field_59965")
-   class_11228 sober$getGuiRenderer();
 }

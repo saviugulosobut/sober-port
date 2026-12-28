@@ -15,7 +15,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
 - `portar_lote.py`, `portar_lote2.py`, `portar_lote3.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts
 
-Erros do javac no último relatório: 154. Depois dele: `ClearRain`, `M1786` e `PlateEntity` (ainda sem compilar).
+Erros do javac no último relatório: 141. Depois dele: `M1672`, `M1673`, `M1695`, `Speed` e `GameRendererAccessor` (ainda sem compilar).
 
 ## Próximo passo
 1. Sobras fáceis: imports `class_11719.Identifier` (Fonts, Plates, RegionMap) e `class_304.class_11900` (ClickGuiKey), `Tessellator.method_60827` = `begin` (Gfx), `PlayerSkinDrawer.method_44443` = `draw`.
@@ -27,6 +27,7 @@ Erros do javac no último relatório: 154. Depois dele: `ClearRain`, `M1786` e `
 - Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
 
 ## A conferir no jogo
+- `M1672`, `M1673`, `M1695` (brilho e onda de choque) e `Speed` (velocidade do encantamento): alvos de mixin novos. O acessor `getGuiRenderer`, sem uso, saiu (não existe na 1.21.1).
 - Modo leve (celular fraco): menu `Standard`, `Background Blur` e `Shimmer` desligados (`lookVersion` 7); dá para religar no menu.
 - `ClearRain`, `M1786` (chuva e neve) e `PlateEntity` (esconder nomes): alvos de mixin novos.
 - `SkyHook` (cor do céu, panorama) e `TotemPop` (tamanho do totem): alvos de mixin novos.

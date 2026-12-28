@@ -2,15 +2,15 @@ package dusk.mix;
 
 import dusk.Dusk;
 import dusk.LiveGlint;
-import net.minecraft.class_12250;
+import net.minecraft.client.render.RenderPhase;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
 import org.spongepowered.asm.mixin.injection.Redirect;
 
-@Mixin({class_12250.class})
+@Mixin({RenderPhase.class})
 abstract class Speed {
    @Redirect(
-      method = {"method_76031"},
+      method = {"setupGlintTexturing"},
       at = @At(
          value = "INVOKE",
          target = "Ljava/lang/Double;doubleValue()D"
