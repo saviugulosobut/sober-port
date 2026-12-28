@@ -7,8 +7,8 @@ Erros: 2 em 1 arquivos
 
 ## Mensagens
 
-- 2: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
+- 2: missing return statement
 
 ## Arquivos
 
-- 2: src/main/java/dusk/cord/input/GlassAccess.java
+- 2: src/main/java/dev/sober/gui/Smooth.java

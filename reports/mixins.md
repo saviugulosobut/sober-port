@@ -1,13 +1,12 @@
 # Nomes que nao existem na 1.21.1
 
-## Mixins (9 arquivos)
+## Mixins (8 arquivos)
 
 - src/main/java/dusk/optics/hooks/BlastDebris.java: method_73228
 - src/main/java/dusk/mix/Strength.java: class_11284, method_71116
 - src/main/java/dusk/airhooks/M1787.java: class_9922
 - src/main/java/dusk/cord/input/ChatEditor.java: method_74245
 - src/main/java/dusk/cord/input/ClearFog.java: method_71652
-- src/main/java/dusk/cord/input/GlassAccess.java: method_70847
 - src/main/java/dusk/lighthooks/M1674.java: field_61740, method_73477
 - src/main/java/dusk/wavehooks/M1693.java: class_9922
 - src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java: field_54428, field_54444, method_64482

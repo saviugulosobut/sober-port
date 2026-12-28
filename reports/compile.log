@@ -306,14 +306,18 @@ Fabric Loom: 1.9.2
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:12: error: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
-   @Invoker("method_70847")
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Smooth.java:878: error: missing return statement
+   }
    ^
+Note: Some input files use or override a deprecated API.
+Note: Recompile with -Xlint:deprecation for details.
+Note: Some input files use unchecked or unsafe operations.
+Note: Recompile with -Xlint:unchecked for details.
 1 error
 100 warnings
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798489315264.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798489559627.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -621,8 +625,12 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
      @ModifyReturnValue(
      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:12: error: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
-     @Invoker("method_70847")
+  Note: Some input files use unchecked or unsafe operations.
+  Note: Recompile with -Xlint:unchecked for details.
+  Note: Recompile with -Xlint:deprecation for details.
+  Note: Some input files use or override a deprecated API.
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/Smooth.java:878: error: missing return statement
+     }
      ^
   1 error
   100 warnings
@@ -631,5 +639,5 @@ Execution failed for task ':compileJava'.
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 19s
+BUILD FAILED in 21s
 1 actionable task: 1 executed

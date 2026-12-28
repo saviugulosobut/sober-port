@@ -9,7 +9,7 @@ import dev.sober.compat.gpu.GpuDevice;
 import com.mojang.blaze3d.systems.RenderSystem;
 import dev.sober.compat.gpu.FilterMode;
 import net.minecraft.client.render.VertexFormat.DrawMode;
-import dusk.cord.input.GlassAccess;
+import dev.sober.compat.Vidro;
 import dev.sober.compat.gpu.UniformType;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.gl.Framebuffer;
@@ -75,8 +75,8 @@ final class StreamGlass {
 
    int draw(DrawContext g, int y, int width, int height, int alpha) {
       if (this.copy != null && alpha != 0) {
-         ((GlassAccess)g)
-            .sober$glass(
+         Vidro.desenhar(
+               g,
                this.pipe,
                dev.sober.compat.gpu.Alvo.cor(this.copy),
                Sistema.getSamplerCache().method_75294(FilterMode.LINEAR),
