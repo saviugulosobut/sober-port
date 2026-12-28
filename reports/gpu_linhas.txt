@@ -377,6 +377,8 @@
 1010 Matrix4f var3 = var2.peek().getPositionMatrix();
 1016 s.include(var3, var8.x(), var8.y(), var8.z(), var4);
 1023 Matrix4f var2 = var1.peek().getPositionMatrix();
+== dusk/mix/FinishTexture.java
+11 @Mixin({RenderSystem.class})
 == dusk/wave/f.java
 39 private static final RenderPipeline PIPELINE = pipeline("shockwave", false);
 40 private static final RenderPipeline PIPELINE_MASKED = pipeline("shockwave_masked", true);

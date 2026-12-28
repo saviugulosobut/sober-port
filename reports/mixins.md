@@ -1,11 +1,9 @@
 # Nomes que nao existem na 1.21.1
 
-## Mixins (16 arquivos)
+## Mixins (14 arquivos)
 
 - src/main/java/dusk/optics/hooks/BlastDebris.java: method_73228
-- src/main/java/dusk/mix/FinishTexture.java: class_12247, method_75926
 - src/main/java/dusk/mix/GlintDraw.java: class_11228, class_11540, method_70889
-- src/main/java/dusk/mix/GlintQueue.java: class_11245, class_11246, method_70920
 - src/main/java/dusk/mix/Items.java: class_10442, method_65596
 - src/main/java/dusk/mix/Strength.java: class_11284, method_71116
 - src/main/java/dusk/airhooks/M1787.java: class_9922
@@ -19,9 +17,8 @@
 - src/main/java/dusk/wavehooks/M1693.java: class_9922
 - src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java: field_54428, field_54444, method_64482
 
-## Outros (35 arquivos)
+## Outros (34 arquivos)
 
-- src/main/java/dusk/LiveGlint.java: class_11245, class_11540, method_70946, method_72121, method_72239
 - src/main/java/dusk/StreamGlass.java: method_75294
 - src/main/java/dusk/wave/f.java: method_75294
 - src/main/java/dusk/festive/Bounds.java: field_55309, field_55315, field_62758
