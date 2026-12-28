@@ -11,21 +11,6 @@ import net.minecraft.class_10442;
                     ^
   symbol:   class class_10442
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
-import net.minecraft.class_11228;
-                    ^
-  symbol:   class class_11228
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
-import net.minecraft.class_11540;
-                    ^
-  symbol:   class class_11540
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
-   private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
-                                ^
-  symbol:   class class_11540
-  location: class GlintDraw
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -283,15 +268,6 @@ final class w implements class_11659 {
 @Mixin({class_10442.class})
         ^
   symbol: class class_10442
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:12: error: cannot find symbol
-@Mixin({class_11228.class})
-        ^
-  symbol: class class_11228
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:27: error: cannot find symbol
-      LiveGlint.stop();
-               ^
-  symbol:   method stop()
-  location: class LiveGlint
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
       s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
@@ -336,10 +312,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-69 errors
+64 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798487632398.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798487673542.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -355,10 +331,6 @@ Execution failed for task ':compileJava'.
   @Mixin({class_10442.class})
           ^
     symbol: class class_10442
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:12: error: cannot find symbol
-  @Mixin({class_11228.class})
-          ^
-    symbol: class class_11228
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
@@ -384,11 +356,6 @@ Execution failed for task ':compileJava'.
                                   ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:27: error: cannot find symbol
-        LiveGlint.stop();
-                 ^
-    symbol:   method stop()
-    location: class LiveGlint
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
            s.measure(var1.method_63512(), var2, this.bounds());
                          ^
@@ -407,21 +374,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_10442
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
-  import net.minecraft.class_11228;
-                      ^
-    symbol:   class class_11228
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
-  import net.minecraft.class_11540;
-                      ^
-    symbol:   class class_11540
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
-     private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
-                                  ^
-    symbol:   class class_11540
-    location: class GlintDraw
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -677,11 +629,11 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_12337
     location: class q
-  69 errors
+  64 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 11s
+BUILD FAILED in 15s
 1 actionable task: 1 executed

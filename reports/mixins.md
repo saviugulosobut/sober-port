@@ -1,9 +1,8 @@
 # Nomes que nao existem na 1.21.1
 
-## Mixins (14 arquivos)
+## Mixins (13 arquivos)
 
 - src/main/java/dusk/optics/hooks/BlastDebris.java: method_73228
-- src/main/java/dusk/mix/GlintDraw.java: class_11228, class_11540, method_70889
 - src/main/java/dusk/mix/Items.java: class_10442, method_65596
 - src/main/java/dusk/mix/Strength.java: class_11284, method_71116
 - src/main/java/dusk/airhooks/M1787.java: class_9922
