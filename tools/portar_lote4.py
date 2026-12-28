@@ -20,7 +20,20 @@ for arq in pathlib.Path('src/main/java').rglob('*.java'):
     if nome == 'Gfx.java':
         f = f.replace('.method_60827(', '.begin(')
     if nome == 'FakePay.java':
-        f = f.replace('.method_9262()', '.getWorld().getRegistryManager()')
+        f = f.replace('.method_9262()', '.getPlayerNames()')
+        f = f.replace('.getWorld().getRegistryManager()', '.getPlayerNames()')
+    if nome == 'Category.java':
+        f = f.replace('   // $VF: synthetic field\n   private static final Category[] $VALUES = $values();\n', '')
+    if nome == 'SeedGeodes.java':
+        f = re.sub(r'\bgx\b', 'g', f)
+    if nome == 'RelogMethod.java':
+        f = f.replace('mc.execute(() -> mc.method_73360(Text.literal("SoberClient Relog Method")));',
+                      'mc.execute(() -> {\n            if (mc.world != null) mc.world.disconnect();\n            mc.disconnect(new TitleScreen());\n         });')
+    if nome == 'Plates.java':
+        f = f.replace('PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10, var23 | 16777215);',
+                      'var1.setShaderColor(1.0F, 1.0F, 1.0F, (var23 >>> 24) / 255.0F);\n               PlayerSkinDrawer.draw(var1, var35.getSkinTextures(), 5, 3, 10);\n               var1.setShaderColor(1.0F, 1.0F, 1.0F, 1.0F);')
+    if nome in ('s.java', 'w.java') and arq.parent.name == 'light':
+        f = f.replace('Model<? super S> ', 'Model ').replace('Model<?> ', 'Model ')
     if nome in ('AdvancedFinder.java', 'SusChunks.java'):
         f = f.replace('method_26216()', CHEIO)
     if nome in ('DropdownScreen.java', 'MenuKit.java'):
