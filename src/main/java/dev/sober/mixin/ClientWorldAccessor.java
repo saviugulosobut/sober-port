@@ -7,9 +7,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({ClientWorld.class})
 public interface ClientWorldAccessor {
-   @Accessor("field_21526")
+   @Accessor("lightningTicksLeft")
    int sober$atmosphereSkyFlash();
 
-   @Accessor("field_37951")
+   @Accessor("pendingUpdateManager")
    PendingUpdateManager sober$blockStatePredictionHandler();
 }

@@ -38,7 +38,7 @@ public final class FoglessLines {
    public static double pixelScale(float partialTick) {
       MinecraftClient mc = MinecraftClient.getInstance();
       Camera camera = mc.gameRenderer.getCamera();
-      float fov = ((GameRendererAccessor)mc.gameRenderer).sober$getFov(camera, partialTick, true);
+      float fov = (float)((GameRendererAccessor)mc.gameRenderer).sober$getFov(camera, partialTick, true);
       return 2.0 * Math.tan(Math.toRadians(fov) * 0.5) / Math.max(1, mc.getWindow().getFramebufferHeight());
    }
 

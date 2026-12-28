@@ -9,9 +9,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({ModelPart.class})
 public interface M1605 {
-   @Accessor("field_3663")
+   @Accessor("cuboids")
    List<Cuboid> soberGlow$cubes();
 
-   @Accessor("field_3661")
+   @Accessor("children")
    Map<String, ModelPart> soberGlow$children();
 }

@@ -8,6 +8,6 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({ChunkToNibbleArrayMap.class})
 public interface ChunkToNibbleArrayMapAccessor {
-   @Accessor("field_15791")
+   @Accessor("arrays")
    Long2ObjectOpenHashMap<ChunkNibbleArray> sober$getArrays();
 }

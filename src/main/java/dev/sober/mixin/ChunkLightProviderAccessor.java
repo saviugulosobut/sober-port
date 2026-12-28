@@ -7,6 +7,6 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({ChunkLightProvider.class})
 public interface ChunkLightProviderAccessor {
-   @Accessor("field_15793")
+   @Accessor("lightStorage")
    LightStorage<?> sober$getLightStorage();
 }

@@ -306,86 +306,14 @@ Fabric Loom: 1.9.2
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1605.java:12: error: Could not locate @Accessor target field_3663 in target net.minecraft.client.model.ModelPart
-   @Accessor("field_3663")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1605.java:15: error: Could not locate @Accessor target field_3661 in target net.minecraft.client.model.ModelPart
-   @Accessor("field_3661")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/playerhooks/MinecraftClientAccessor.java:9: error: Could not locate @Accessor target field_1752 in target net.minecraft.client.MinecraftClient
-   @Accessor("field_1752")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/playerhooks/MinecraftClientAccessor.java:12: error: Could not locate @Accessor target field_1752 in target net.minecraft.client.MinecraftClient
-   @Accessor("field_1752")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/SlotAccess.java:10: error: Could not locate @Accessor target field_2787 in target net.minecraft.client.gui.screen.ingame.HandledScreen
-   @Accessor("field_2787")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:14: error: Could not locate @Accessor target field_3715 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Accessor("field_3715")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:17: error: Could not locate @Accessor target field_3715 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Accessor("field_3715")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:20: error: Could not locate @Accessor target field_3716 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Accessor("field_3716")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:23: error: Could not locate @Accessor target field_3714 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Accessor("field_3714")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:26: error: Could not locate @Accessor target field_3717 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Accessor("field_3717")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/BlockCollisionAccessor.java:9: error: Could not locate @Accessor target field_23159 in target net.minecraft.block.AbstractBlock
-   @Accessor("field_23159")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/LightStorageAccessor.java:10: error: Could not locate @Accessor target field_15796 in target net.minecraft.world.chunk.light.LightStorage
-   @Accessor("field_15796")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PlayerListHudAccessor.java:10: error: Could not locate @Accessor target field_2153 in target net.minecraft.client.gui.hud.PlayerListHud
-   @Accessor("field_2153")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PlayerListHudAccessor.java:13: error: Could not locate @Accessor target field_2154 in target net.minecraft.client.gui.hud.PlayerListHud
-   @Accessor("field_2154")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkLightProviderAccessor.java:10: error: Could not locate @Accessor target field_15793 in target net.minecraft.world.chunk.light.ChunkLightProvider
-   @Accessor("field_15793")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientWorldAccessor.java:10: error: Could not locate @Accessor target field_21526 in target net.minecraft.client.world.ClientWorld
-   @Accessor("field_21526")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientWorldAccessor.java:13: error: Could not locate @Accessor target field_37951 in target net.minecraft.client.world.ClientWorld
-   @Accessor("field_37951")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkGeneratorAccessor.java:12: error: Could not locate @Accessor target field_39412 in target net.minecraft.world.gen.chunk.ChunkGenerator
-   @Accessor("field_39412")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkToNibbleArrayMapAccessor.java:11: error: Could not locate @Accessor target field_15791 in target net.minecraft.world.chunk.ChunkToNibbleArrayMap
-   @Accessor("field_15791")
-   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:12: error: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
    @Invoker("method_70847")
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1439.java:10: error: Could not locate @Invoker target method_4046 in target net.minecraft.client.render.entity.LivingEntityRenderer
-   @Invoker("method_4046")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Sync.java:9: error: Could not locate @Invoker target method_2911 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Invoker("method_2911")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:11: error: Could not locate @Invoker target method_2911 in target net.minecraft.client.network.ClientPlayerInteractionManager
-   @Invoker("method_2911")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:10: error: Could not locate @Invoker target method_3196 in target net.minecraft.client.render.GameRenderer
-   @Invoker("method_3196")
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:13: error: Could not locate @Invoker target method_3202 in target net.minecraft.client.render.GameRenderer
-   @Invoker("method_3202")
-   ^
-25 errors
+1 error
 100 warnings
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798489053044.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798489315264.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -693,82 +621,10 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
      @ModifyReturnValue(
      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1605.java:12: error: Could not locate @Accessor target field_3663 in target net.minecraft.client.model.ModelPart
-     @Accessor("field_3663")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1605.java:15: error: Could not locate @Accessor target field_3661 in target net.minecraft.client.model.ModelPart
-     @Accessor("field_3661")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/playerhooks/MinecraftClientAccessor.java:9: error: Could not locate @Accessor target field_1752 in target net.minecraft.client.MinecraftClient
-     @Accessor("field_1752")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/playerhooks/MinecraftClientAccessor.java:12: error: Could not locate @Accessor target field_1752 in target net.minecraft.client.MinecraftClient
-     @Accessor("field_1752")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/SlotAccess.java:10: error: Could not locate @Accessor target field_2787 in target net.minecraft.client.gui.screen.ingame.HandledScreen
-     @Accessor("field_2787")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:14: error: Could not locate @Accessor target field_3715 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Accessor("field_3715")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:17: error: Could not locate @Accessor target field_3715 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Accessor("field_3715")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:20: error: Could not locate @Accessor target field_3716 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Accessor("field_3716")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:23: error: Could not locate @Accessor target field_3714 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Accessor("field_3714")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:26: error: Could not locate @Accessor target field_3717 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Accessor("field_3717")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/BlockCollisionAccessor.java:9: error: Could not locate @Accessor target field_23159 in target net.minecraft.block.AbstractBlock
-     @Accessor("field_23159")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/LightStorageAccessor.java:10: error: Could not locate @Accessor target field_15796 in target net.minecraft.world.chunk.light.LightStorage
-     @Accessor("field_15796")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PlayerListHudAccessor.java:10: error: Could not locate @Accessor target field_2153 in target net.minecraft.client.gui.hud.PlayerListHud
-     @Accessor("field_2153")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/PlayerListHudAccessor.java:13: error: Could not locate @Accessor target field_2154 in target net.minecraft.client.gui.hud.PlayerListHud
-     @Accessor("field_2154")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkLightProviderAccessor.java:10: error: Could not locate @Accessor target field_15793 in target net.minecraft.world.chunk.light.ChunkLightProvider
-     @Accessor("field_15793")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientWorldAccessor.java:10: error: Could not locate @Accessor target field_21526 in target net.minecraft.client.world.ClientWorld
-     @Accessor("field_21526")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ClientWorldAccessor.java:13: error: Could not locate @Accessor target field_37951 in target net.minecraft.client.world.ClientWorld
-     @Accessor("field_37951")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkGeneratorAccessor.java:12: error: Could not locate @Accessor target field_39412 in target net.minecraft.world.gen.chunk.ChunkGenerator
-     @Accessor("field_39412")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/ChunkToNibbleArrayMapAccessor.java:11: error: Could not locate @Accessor target field_15791 in target net.minecraft.world.chunk.ChunkToNibbleArrayMap
-     @Accessor("field_15791")
-     ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/GlassAccess.java:12: error: Could not locate @Invoker target method_70847 in target net.minecraft.client.gui.DrawContext
      @Invoker("method_70847")
      ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1439.java:10: error: Could not locate @Invoker target method_4046 in target net.minecraft.client.render.entity.LivingEntityRenderer
-     @Invoker("method_4046")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/mix/Sync.java:9: error: Could not locate @Invoker target method_2911 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Invoker("method_2911")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/InteractionManagerAccessor.java:11: error: Could not locate @Invoker target method_2911 in target net.minecraft.client.network.ClientPlayerInteractionManager
-     @Invoker("method_2911")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:10: error: Could not locate @Invoker target method_3196 in target net.minecraft.client.render.GameRenderer
-     @Invoker("method_3196")
-     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:13: error: Could not locate @Invoker target method_3202 in target net.minecraft.client.render.GameRenderer
-     @Invoker("method_3202")
-     ^
-  25 errors
+  1 error
   100 warnings
 
 * Try:

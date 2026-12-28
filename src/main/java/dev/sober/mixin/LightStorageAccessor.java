@@ -7,6 +7,6 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({LightStorage.class})
 public interface LightStorageAccessor {
-   @Accessor("field_15796")
+   @Accessor("storage")
    ChunkToNibbleArrayMap<?> sober$getStorage();
 }

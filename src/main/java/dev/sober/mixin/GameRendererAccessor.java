@@ -7,9 +7,9 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 
 @Mixin({GameRenderer.class})
 public interface GameRendererAccessor {
-   @Invoker("method_3196")
-   float sober$getFov(Camera var1, float var2, boolean var3);
+   @Invoker("getFov")
+   double sober$getFov(Camera var1, float var2, boolean var3);
 
-   @Invoker("method_3202")
+   @Invoker("shouldRenderBlockOutline")
    boolean sober$shouldRenderBlockOutline();
 }

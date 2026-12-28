@@ -6,9 +6,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({MinecraftClient.class})
 public interface MinecraftClientAccessor {
-   @Accessor("field_1752")
+   @Accessor("itemUseCooldown")
    int sober$getItemUseCooldown();
 
-   @Accessor("field_1752")
+   @Accessor("itemUseCooldown")
    void sober$setItemUseCooldown(int var1);
 }

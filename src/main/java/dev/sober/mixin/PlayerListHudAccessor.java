@@ -7,9 +7,9 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({PlayerListHud.class})
 public interface PlayerListHudAccessor {
-   @Accessor("field_2153")
+   @Accessor("header")
    Text sober$getHeader();
 
-   @Accessor("field_2154")
+   @Accessor("footer")
    Text sober$getFooter();
 }

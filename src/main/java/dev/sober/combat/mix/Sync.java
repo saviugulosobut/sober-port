@@ -6,6 +6,6 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 
 @Mixin({ClientPlayerInteractionManager.class})
 public interface Sync {
-   @Invoker("method_2911")
+   @Invoker("syncSelectedSlot")
    void sober$sync();
 }

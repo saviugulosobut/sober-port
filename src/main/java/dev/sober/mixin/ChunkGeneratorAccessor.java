@@ -9,6 +9,6 @@ import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin({ChunkGenerator.class})
 public interface ChunkGeneratorAccessor {
-   @Accessor("field_39412")
+   @Accessor("indexedFeaturesListSupplier")
    Supplier<List<IndexedFeatures>> sober$indexedFeatures();
 }

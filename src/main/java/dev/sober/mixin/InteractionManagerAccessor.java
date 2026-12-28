@@ -8,21 +8,21 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 
 @Mixin({ClientPlayerInteractionManager.class})
 public interface InteractionManagerAccessor {
-   @Invoker("method_2911")
+   @Invoker("syncSelectedSlot")
    void sober$elytraFlySyncSelected();
 
-   @Accessor("field_3715")
+   @Accessor("currentBreakingProgress")
    float sober$breakingProgress();
 
-   @Accessor("field_3715")
+   @Accessor("currentBreakingProgress")
    void sober$setBreakingProgress(float var1);
 
-   @Accessor("field_3716")
+   @Accessor("blockBreakingCooldown")
    void sober$setBreakingCooldown(int var1);
 
-   @Accessor("field_3714")
+   @Accessor("currentBreakingPos")
    BlockPos sober$breakingPos();
 
-   @Accessor("field_3717")
+   @Accessor("breakingBlock")
    boolean sober$breaking();
 }

@@ -7,6 +7,6 @@ import org.spongepowered.asm.mixin.gen.Invoker;
 
 @Mixin({LivingEntityRenderer.class})
 public interface M1439 {
-   @Invoker("method_4046")
+   @Invoker("addFeature")
    boolean soberWear$addLayer(FeatureRenderer<?, ?> var1);
 }
