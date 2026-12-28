@@ -6,14 +6,15 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `src/main/java` e `src/main/resources`: código (nomes Yarn 1.21.1) e recursos originais do .jar.
 - Push em `src/`, `tools/` ou no workflow compila no GitHub Actions.
 - Relatórios em `reports/` (`compile.log` tem a lista completa). `alvo.txt` com 0 erros não vale se `resumo.md` mostrar erro de sintaxe.
-- Os scripts `tools/portar_*.py` já foram aplicados e rodam de novo a cada build.
+- Os scripts `tools/portar_*.py` já foram aplicados e rodam de novo a cada build (lotes 8 a 40 rodam sozinhos).
 - Antes de editar o workflow, ler a versão atual do `main` (duas sessões já se atropelaram).
 - Atualizar este arquivo a cada erro consertado.
 
 ## Correções (uma por uma)
 1. `Items` (`portar_lote8.py`): totem e pérola trocam o modelo em `ItemRenderer.getModel`; modelos registrados em `Entry`. 69 -> 67 erros (confirmado).
 2. `q` (`portar_lote9.py`): a textura da máscara vem de `RenderLayer.startDrawing`; o acessor `M1677` saiu (substituído). 67 -> 60 erros (confirmado).
-3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector (conferir o relatório).
+3. `w`, `s`, `M1670`, `M1671`, `M1672` (`portar_lote10.py`): brilho usa `VertexConsumerProvider` no lugar do submit collector. Os 60 erros de javac sumiram (confirmado); apareceram 25 erros de accessors, que antes estavam escondidos.
+4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double` (conferir o relatório).
 
 ## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
@@ -22,11 +23,11 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. Ler `reports/resumo.md`: erros novos podem aparecer depois que os atuais somem.
-2. Conferir os alvos de mixin em `reports/mixins.md` (`M1674` mira um método da 1.21.11 e ficou sem uso).
+1. `GlassAccess` (`method_70847`, usado por `StreamGlass` e `Liquid`): não existe na 1.21.1; recriar o desenho do vidro com o `RenderPass` de `compat/gpu` (ver `q.draw`).
+2. Alvos de mixin em `reports/mixins.md` e `method = {"method_XXXX"}` (`M1674` mira a 1.21.11 e ficou sem uso).
 
 ## Depois
-- Mixins com alvos `method_XXXX`, `fabric.mod.json`, access widener, testes no jogo.
+- `fabric.mod.json`, access widener, testes no jogo.
 - Lanças (`SpearSwapModule`): não existem na 1.21.1, decidir com o dono.
 
 ## A conferir no jogo
