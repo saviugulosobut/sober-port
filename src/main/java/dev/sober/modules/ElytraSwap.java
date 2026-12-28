@@ -18,7 +18,6 @@ import dev.sober.setting.lite.KeySetting;
 import dev.sober.setting.lite.NumberSetting;
 import dev.sober.util.pvp.InputControl;
 import dev.sober.compat.Teclas;
-import net.minecraft.class_10192;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.component.DataComponentTypes;
@@ -308,8 +307,8 @@ public final class ElytraSwap extends BusModule {
 
    private static boolean isChestplate(ItemStack stack) {
       if (!stack.isEmpty() && !stack.isOf(net.minecraft.item.Items.ELYTRA)) {
-         class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-         return equippable != null && equippable.comp_3174() == EquipmentSlot.CHEST;
+         net.minecraft.item.Equipment equippable = net.minecraft.item.Equipment.fromStack(stack);
+         return equippable != null && equippable.getSlotType() == EquipmentSlot.CHEST;
       } else {
          return false;
       }

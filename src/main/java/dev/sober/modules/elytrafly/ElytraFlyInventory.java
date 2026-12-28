@@ -2,7 +2,6 @@ package dev.sober.modules.elytrafly;
 
 import dev.sober.mixin.InteractionManagerAccessor;
 import java.util.function.Predicate;
-import net.minecraft.class_10192;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.network.ClientPlayerEntity;
 import net.minecraft.client.network.ClientPlayerInteractionManager;
@@ -142,10 +141,10 @@ public final class ElytraFlyInventory {
       ClientPlayerEntity player = MinecraftClient.getInstance().player;
       if (player != null) {
          ItemStack current = player.getEquippedStack(EquipmentSlot.CHEST);
-         class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
+         net.minecraft.item.Equipment equippable = net.minecraft.item.Equipment.fromStack(current);
          if (current.isOf(net.minecraft.item.Items.ELYTRA)) {
             equipChestplate(player);
-         } else if (equippable != null && equippable.comp_3174().getEntitySlotId() == EquipmentSlot.CHEST.getEntitySlotId()) {
+         } else if (equippable != null && equippable.getSlotType().getEntitySlotId() == EquipmentSlot.CHEST.getEntitySlotId()) {
             equipElytra(player);
          } else if (!equipChestplate(player)) {
             equipElytra(player);
@@ -154,7 +153,7 @@ public final class ElytraFlyInventory {
    }
 
    private static boolean equipChestplate(ClientPlayerEntity player) {
-      DefaultedList<ItemStack> items = player.getInventory().method_67533();
+      DefaultedList<ItemStack> items = player.getInventory().main;
       int bestSlot = -1;
 
       for (int i = 0; i < items.size(); i++) {
@@ -175,7 +174,7 @@ public final class ElytraFlyInventory {
    }
 
    private static void equipElytra(ClientPlayerEntity player) {
-      DefaultedList<ItemStack> items = player.getInventory().method_67533();
+      DefaultedList<ItemStack> items = player.getInventory().main;
 
       for (int i = 0; i < items.size(); i++) {
          if (items.get(i).isOf(net.minecraft.item.Items.ELYTRA)) {

@@ -47,7 +47,7 @@ public final class Format {
 
    private static VertexFormatElement allocate(ComponentType var0, Usage var1, int var2) {
       for (int var3 = 31; var3 > 6; var3--) {
-         if (VertexFormatElement.byId(var3) == null) {
+         if (VertexFormatElement.get(var3) == null) {
             return VertexFormatElement.register(var3, 0, var0, var1, var2);
          }
       }

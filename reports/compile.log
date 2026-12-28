@@ -584,25 +584,15 @@ import net.minecraft.class_12180;
                     ^
   symbol:   class class_12180
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:8: error: cannot find symbol
-import net.minecraft.class_9848;
-                    ^
-  symbol:   class class_9848
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:14: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
 public final class GlyphCanvas implements class_12175 {
                                           ^
   symbol: class class_12175
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:299: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:298: error: cannot find symbol
    public void method_75531(class_12177 consumer, float opacity) {
                             ^
   symbol:   class class_12177
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:21: error: cannot find symbol
-import net.minecraft.class_10192;
-                    ^
-  symbol:   class class_10192
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Boatfly.java:10: error: cannot find symbol
 import net.minecraft.class_10255;
                     ^
@@ -628,11 +618,6 @@ import net.minecraft.class_10255;
                                         ^
   symbol:   class class_10255
   location: class BoatNoclip
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:5: error: cannot find symbol
-import net.minecraft.class_10192;
-                    ^
-  symbol:   class class_10192
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:8: error: cannot find symbol
 import net.minecraft.class_10255;
                     ^
@@ -659,11 +644,6 @@ import net.minecraft.class_10255;
                     ^
   symbol:   class class_10255
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:5: error: cannot find symbol
-import net.minecraft.class_10192;
-                    ^
-  symbol:   class class_10192
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:4: error: cannot find symbol
 import net.minecraft.class_12179;
                     ^
@@ -687,11 +667,6 @@ import net.minecraft.class_11897;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
 import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
                                                                    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:3: error: cannot find symbol
-import net.minecraft.class_9848;
-                    ^
-  symbol:   class class_9848
-  location: package net.minecraft
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
 import net.minecraft.class_10366;
                     ^
@@ -1038,11 +1013,6 @@ import net.minecraft.class_11228;
                                                                         ^
   symbol:   method method_46747(RegistryKey<Enchantment>)
   location: variable var5 of type Registry
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/air/Format.java:50: error: cannot find symbol
-         if (VertexFormatElement.byId(var3) == null) {
-                                ^
-  symbol:   method byId(int)
-  location: class VertexFormatElement
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/SnowBlast.java:22: error: cannot find symbol
          Vec3d var3 = var1.comp_2883();
                           ^
@@ -1318,77 +1288,27 @@ import net.minecraft.class_11228;
                 ^
   symbol:   method method_26216()
   location: variable state of type BlockState
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
          ^
   symbol:   class class_12178
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:97: error: cannot find symbol
-      if (class_9848.method_61320(argb) >= 3 && this.reserveQuad()) {
-          ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:139: error: cannot find symbol
-      if (class_9848.method_61320(argb) >= 3 && this.reserveLine()) {
-          ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:205: error: cannot find symbol
-      if (class_9848.method_61320(argb) >= 3) {
-          ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:243: error: cannot find symbol
-      if (class_9848.method_61320(argb) >= 3) {
-          ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:264: error: cannot find symbol
-      if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
-                                               ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:305: error: cannot find symbol
-         int color = faded ? class_9848.method_75601(this.quadColor[i], opacity) : this.quadColor[i];
-                             ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:320: error: cannot find symbol
-         int color = faded ? class_9848.method_75601(this.lineColor[ix], opacity) : this.lineColor[ix];
-                             ^
-  symbol:   variable class_9848
-  location: class GlyphCanvas
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-         class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-         ^
-  symbol:   class class_10192
-  location: class ElytraSwap
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-         class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-                                   ^
-  symbol:   class class_10192
-  location: class ElytraSwap
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-         class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-                                                                                    ^
-  symbol:   variable field_54196
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:319: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:318: error: cannot find symbol
       AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.method_58695(
                                                                                 ^
   symbol:   method method_58695(ComponentType<AttributeModifiersComponent>,AttributeModifiersComponent)
   location: variable stack of type ItemStack
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:321: error: cannot find symbol
       return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
                       ^
   symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
   location: variable modifiers of type AttributeModifiersComponent
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:323: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
          + modifiers.method_57481(EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
                     ^
   symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
@@ -1536,31 +1456,6 @@ import net.minecraft.class_11228;
                          ^
   symbol:   method method_63624(ItemStack,EquipmentSlot)
   location: class LivingEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-         class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-         ^
-  symbol:   class class_10192
-  location: class ElytraFlyInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-         class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-                                   ^
-  symbol:   class class_10192
-  location: class ElytraFlyInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-         class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-                                                                                      ^
-  symbol:   variable field_54196
-  location: class DataComponentTypes
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:157: error: cannot find symbol
-      DefaultedList<ItemStack> items = player.getInventory().method_67533();
-                                                            ^
-  symbol:   method method_67533()
-  location: class PlayerInventory
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:178: error: cannot find symbol
-      DefaultedList<ItemStack> items = player.getInventory().method_67533();
-                                                            ^
-  symbol:   method method_67533()
-  location: class PlayerInventory
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:65: error: cannot find symbol
       if (entity instanceof class_10255) {
                             ^
@@ -1719,26 +1614,11 @@ import net.minecraft.class_11228;
                                                                                  ^
   symbol:   variable field_63420
   location: class Enchantments
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:21: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:20: error: cannot find symbol
       return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.method_58694(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
                                                                                 ^
   symbol:   method method_58694(ComponentType<ItemEnchantmentsComponent>)
   location: variable stack of type ItemStack
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-      class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-      ^
-  symbol:   class class_10192
-  location: class ItemUtils
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-      class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-                               ^
-  symbol:   class class_10192
-  location: class ItemUtils
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-      class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-                                                                                                 ^
-  symbol:   variable field_54196
-  location: class DataComponentTypes
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:79: error: cannot find symbol
                      if (!mc.player.isOnGround() && mc.player.field_6017 <= 0.0) {
                                                              ^
@@ -1787,41 +1667,6 @@ import net.minecraft.class_11228;
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
          if (df instanceof Wrapping w) {
                            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:24: error: cannot find symbol
-      this.primary = class_9848.method_61334(manual ? manualMain : accent);
-                     ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:27: error: cannot find symbol
-         this.secondary = class_9848.method_61334(manualSecond);
-                          ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:41: error: cannot find symbol
-      int r = class_9848.method_61327(rgb);
-              ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:42: error: cannot find symbol
-      int g = class_9848.method_61329(rgb);
-              ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:43: error: cannot find symbol
-      int b = class_9848.method_61331(rgb);
-              ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:105: error: cannot find symbol
-      return class_9848.method_61319(Math.max(0.0F, Math.min(1.0F, k)), from, to);
-             ^
-  symbol:   variable class_9848
-  location: class GlyphTint
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:109: error: cannot find symbol
-      return mix(class_9848.method_61334(rgb), -1, amount);
-                 ^
-  symbol:   variable class_9848
-  location: class GlyphTint
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
    private static final class_12185 COLLECTOR = new class_12185();
                                                     ^
@@ -2128,10 +1973,10 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 Note: Some messages have been simplified; recompile with -Xdiags:verbose to get full output
-437 errors
+406 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798461707927.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798462040978.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -2203,7 +2048,7 @@ Execution failed for task ':compileJava'.
   final class w implements class_11659 {
                            ^
     symbol: class class_11659
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:14: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:13: error: cannot find symbol
   public final class GlyphCanvas implements class_12175 {
                                             ^
     symbol: class class_12175
@@ -2385,11 +2230,6 @@ Execution failed for task ':compileJava'.
                                                                           ^
     symbol:   method method_46747(RegistryKey<Enchantment>)
     location: variable var5 of type Registry
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/air/Format.java:50: error: cannot find symbol
-           if (VertexFormatElement.byId(var3) == null) {
-                                  ^
-    symbol:   method byId(int)
-    location: class VertexFormatElement
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/SnowBlast.java:22: error: cannot find symbol
            Vec3d var3 = var1.comp_2883();
                             ^
@@ -2470,17 +2310,17 @@ Execution failed for task ':compileJava'.
                   ^
     symbol:   method method_26216()
     location: variable state of type BlockState
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:319: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:318: error: cannot find symbol
         AttributeModifiersComponent modifiers = (AttributeModifiersComponent)stack.method_58695(
                                                                                   ^
     symbol:   method method_58695(ComponentType<AttributeModifiersComponent>,AttributeModifiersComponent)
     location: variable stack of type ItemStack
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:321: error: cannot find symbol
         return modifiers.method_57481(EntityAttributes.GENERIC_ARMOR, 0.0, EquipmentSlot.CHEST)
                         ^
     symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
     location: variable modifiers of type AttributeModifiersComponent
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:323: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:322: error: cannot find symbol
            + modifiers.method_57481(EntityAttributes.GENERIC_ARMOR_TOUGHNESS, 0.0, EquipmentSlot.CHEST);
                       ^
     symbol:   method method_57481(RegistryEntry<EntityAttribute>,double,EquipmentSlot)
@@ -2560,16 +2400,6 @@ Execution failed for task ':compileJava'.
                            ^
     symbol:   method method_63624(ItemStack,EquipmentSlot)
     location: class LivingEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:157: error: cannot find symbol
-        DefaultedList<ItemStack> items = player.getInventory().method_67533();
-                                                              ^
-    symbol:   method method_67533()
-    location: class PlayerInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:178: error: cannot find symbol
-        DefaultedList<ItemStack> items = player.getInventory().method_67533();
-                                                              ^
-    symbol:   method method_67533()
-    location: class PlayerInventory
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/AuctionHouse.java:441: error: cannot find symbol
         this.worker.run(() -> Gui.player().getInventory().method_61496(hotbar));
                                                          ^
@@ -2627,7 +2457,7 @@ Execution failed for task ':compileJava'.
                                                  ^
     symbol:   method method_63535(Identifier)
     location: variable BLOCK of type DefaultedRegistry<Block>
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:21: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:20: error: cannot find symbol
         return stack.isOf(Items.ENCHANTED_BOOK) ? (ItemEnchantmentsComponent)stack.method_58694(DataComponentTypes.STORED_ENCHANTMENTS) : stack.getEnchantments();
                                                                                   ^
     symbol:   method method_58694(ComponentType<ItemEnchantmentsComponent>)
@@ -3275,21 +3105,11 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_12180
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:8: error: cannot find symbol
-  import net.minecraft.class_9848;
-                      ^
-    symbol:   class class_9848
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:299: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:298: error: cannot find symbol
      public void method_75531(class_12177 consumer, float opacity) {
                               ^
     symbol:   class class_12177
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:21: error: cannot find symbol
-  import net.minecraft.class_10192;
-                      ^
-    symbol:   class class_10192
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Boatfly.java:10: error: cannot find symbol
   import net.minecraft.class_10255;
                       ^
@@ -3315,11 +3135,6 @@ Execution failed for task ':compileJava'.
                                           ^
     symbol:   class class_10255
     location: class BoatNoclip
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:5: error: cannot find symbol
-  import net.minecraft.class_10192;
-                      ^
-    symbol:   class class_10192
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:8: error: cannot find symbol
   import net.minecraft.class_10255;
                       ^
@@ -3340,11 +3155,6 @@ Execution failed for task ':compileJava'.
                       ^
     symbol:   class class_10255
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:5: error: cannot find symbol
-  import net.minecraft.class_10192;
-                      ^
-    symbol:   class class_10192
-    location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:4: error: cannot find symbol
   import net.minecraft.class_12179;
                       ^
@@ -3364,11 +3174,6 @@ Execution failed for task ':compileJava'.
   import net.minecraft.class_11897;
                       ^
     symbol:   class class_11897
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:3: error: cannot find symbol
-  import net.minecraft.class_9848;
-                      ^
-    symbol:   class class_9848
     location: package net.minecraft
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
   import net.minecraft.class_10366;
@@ -3700,66 +3505,16 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_11522
     location: class Dialogs
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
            class_12178 properties = class_12180.method_75553(this);
            ^
     symbol:   class class_12178
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:64: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
            class_12178 properties = class_12180.method_75553(this);
                                     ^
     symbol:   variable class_12180
     location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:97: error: cannot find symbol
-        if (class_9848.method_61320(argb) >= 3 && this.reserveQuad()) {
-            ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:139: error: cannot find symbol
-        if (class_9848.method_61320(argb) >= 3 && this.reserveLine()) {
-            ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:205: error: cannot find symbol
-        if (class_9848.method_61320(argb) >= 3) {
-            ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:243: error: cannot find symbol
-        if (class_9848.method_61320(argb) >= 3) {
-            ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:264: error: cannot find symbol
-        if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
-                                                 ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:305: error: cannot find symbol
-           int color = faded ? class_9848.method_75601(this.quadColor[i], opacity) : this.quadColor[i];
-                               ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:320: error: cannot find symbol
-           int color = faded ? class_9848.method_75601(this.lineColor[ix], opacity) : this.lineColor[ix];
-                               ^
-    symbol:   variable class_9848
-    location: class GlyphCanvas
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-           class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-           ^
-    symbol:   class class_10192
-    location: class ElytraSwap
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-           class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-                                     ^
-    symbol:   class class_10192
-    location: class ElytraSwap
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/ElytraSwap.java:311: error: cannot find symbol
-           class_10192 equippable = (class_10192)stack.method_58694(DataComponentTypes.field_54196);
-                                                                                      ^
-    symbol:   variable field_54196
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Boatfly.java:76: error: cannot find symbol
            return fly != null && fly.isActive() ? mc.player.getVehicle() instanceof class_10255 || fly.allVehicles.get() : false;
                                                                                     ^
@@ -3825,21 +3580,6 @@ Execution failed for task ':compileJava'.
                                                         ^
     symbol:   variable field_54086
     location: class EquipmentSlot
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-           class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-           ^
-    symbol:   class class_10192
-    location: class ElytraFlyInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-           class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-                                     ^
-    symbol:   class class_10192
-    location: class ElytraFlyInventory
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java:145: error: cannot find symbol
-           class_10192 equippable = (class_10192)current.method_58694(DataComponentTypes.field_54196);
-                                                                                        ^
-    symbol:   variable field_54196
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/EntityControl.java:65: error: cannot find symbol
         if (entity instanceof class_10255) {
                               ^
@@ -3935,21 +3675,6 @@ Execution failed for task ':compileJava'.
                                                                                    ^
     symbol:   variable field_63420
     location: class Enchantments
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-        class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-        ^
-    symbol:   class class_10192
-    location: class ItemUtils
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-        class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-                                 ^
-    symbol:   class class_10192
-    location: class ItemUtils
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/ItemUtils.java:75: error: cannot find symbol
-        class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-                                                                                                   ^
-    symbol:   variable field_54196
-    location: class DataComponentTypes
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/combat/TriggerBotModule.java:79: error: cannot find symbol
                        if (!mc.player.isOnGround() && mc.player.field_6017 <= 0.0) {
                                                                ^
@@ -3985,41 +3710,6 @@ Execution failed for task ':compileJava'.
                                                                                        ^
     symbol:   variable class_11897
     location: class SeedCarvers
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:24: error: cannot find symbol
-        this.primary = class_9848.method_61334(manual ? manualMain : accent);
-                       ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:27: error: cannot find symbol
-           this.secondary = class_9848.method_61334(manualSecond);
-                            ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:41: error: cannot find symbol
-        int r = class_9848.method_61327(rgb);
-                ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:42: error: cannot find symbol
-        int g = class_9848.method_61329(rgb);
-                ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:43: error: cannot find symbol
-        int b = class_9848.method_61331(rgb);
-                ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:105: error: cannot find symbol
-        return class_9848.method_61319(Math.max(0.0F, Math.min(1.0F, k)), from, to);
-               ^
-    symbol:   variable class_9848
-    location: class GlyphTint
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphTint.java:109: error: cannot find symbol
-        return mix(class_9848.method_61334(rgb), -1, amount);
-                   ^
-    symbol:   variable class_9848
-    location: class GlyphTint
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
      private static final class_12185 COLLECTOR = new class_12185();
                                                       ^
@@ -4261,11 +3951,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  437 errors
+  406 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 30s
+BUILD FAILED in 29s
 1 actionable task: 1 executed

@@ -5,7 +5,6 @@ import net.minecraft.class_12175;
 import net.minecraft.class_12177;
 import net.minecraft.class_12178;
 import net.minecraft.class_12180;
-import net.minecraft.class_9848;
 import net.minecraft.client.render.Camera;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
@@ -94,7 +93,7 @@ public final class GlyphCanvas implements class_12175 {
    public void quad(
       double ax, double ay, double az, double bx, double by, double bz, double cx, double cy, double cz, double dx, double dy, double dz, int argb
    ) {
-      if (class_9848.method_61320(argb) >= 3 && this.reserveQuad()) {
+      if (dev.sober.compat.Cor.alfa(argb) >= 3 && this.reserveQuad()) {
          int p = this.quads * 12;
          double[] out = this.quadPos;
          out[p] = ax;
@@ -136,7 +135,7 @@ public final class GlyphCanvas implements class_12175 {
    }
 
    public void line(double ax, double ay, double az, double bx, double by, double bz, int argb, float width) {
-      if (class_9848.method_61320(argb) >= 3 && this.reserveLine()) {
+      if (dev.sober.compat.Cor.alfa(argb) >= 3 && this.reserveLine()) {
          int p = this.lines * 6;
          double[] out = this.linePos;
          out[p] = ax;
@@ -202,7 +201,7 @@ public final class GlyphCanvas implements class_12175 {
    }
 
    public void shape(float[] shape, double x, double y, double z, double ux, double uy, double uz, double vx, double vy, double vz, int argb) {
-      if (class_9848.method_61320(argb) >= 3) {
+      if (dev.sober.compat.Cor.alfa(argb) >= 3) {
          for (int i = 0; i + 7 < shape.length; i += 8) {
             float u0 = shape[i];
             float v0 = shape[i + 1];
@@ -240,7 +239,7 @@ public final class GlyphCanvas implements class_12175 {
    }
 
    public void sprite(float[] shape, double x, double y, double z, float width, float height, float angle, float shiftU, float shiftV, int argb) {
-      if (class_9848.method_61320(argb) >= 3) {
+      if (dev.sober.compat.Cor.alfa(argb) >= 3) {
          float cos = dev.sober.compat.Trig.cosseno(angle);
          float sin = dev.sober.compat.Trig.seno(angle);
          double ux = (this.rightX * cos + this.upX * sin) * width;
@@ -261,7 +260,7 @@ public final class GlyphCanvas implements class_12175 {
    }
 
    public void band(double x, double y, double z, float inner, float outer, float from, float to, int segments, int argb) {
-      if (!(outer <= inner) && segments > 0 && class_9848.method_61320(argb) >= 3) {
+      if (!(outer <= inner) && segments > 0 && dev.sober.compat.Cor.alfa(argb) >= 3) {
          double flip = this.camY >= y ? -1.0 : 1.0;
          float step = (to - from) / segments;
          float cosA = dev.sober.compat.Trig.cosseno(from);
@@ -302,7 +301,7 @@ public final class GlyphCanvas implements class_12175 {
       int i = 0;
 
       for (int p = 0; i < this.quads; p += 12) {
-         int color = faded ? class_9848.method_75601(this.quadColor[i], opacity) : this.quadColor[i];
+         int color = faded ? dev.sober.compat.Cor.opacidade(this.quadColor[i], opacity) : this.quadColor[i];
          consumer.method_75474(
             this.vertex(q[p], q[p + 1], q[p + 2]),
             this.vertex(q[p + 3], q[p + 4], q[p + 5]),
@@ -317,7 +316,7 @@ public final class GlyphCanvas implements class_12175 {
       int ix = 0;
 
       for (int p = 0; ix < this.lines; p += 6) {
-         int color = faded ? class_9848.method_75601(this.lineColor[ix], opacity) : this.lineColor[ix];
+         int color = faded ? dev.sober.compat.Cor.opacidade(this.lineColor[ix], opacity) : this.lineColor[ix];
          consumer.method_75473(this.vertex(l[p], l[p + 1], l[p + 2]), this.vertex(l[p + 3], l[p + 4], l[p + 5]), color, this.lineWidth[ix]);
          ix++;
       }

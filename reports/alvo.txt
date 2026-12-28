@@ -1,4 +1,4 @@
-174 erros no alvo; 874 linhas de erro no log
+174 erros no alvo; 812 linhas de erro no log
 
 
 
@@ -266,6 +266,12 @@ src/main/java/dusk/light/w.java:192: error: type Model does not take parameters
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/modules/Dialogs.java:10: error: cannot find symbol
 import net.minecraft.class_11414;
 
+src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
+import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
+                                                                   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
+import net.minecraft.class_10366;
+
 src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
 import net.minecraft.class_10366;
                     ^
@@ -331,12 +337,6 @@ src/main/java/dev/sober/util/ShaderOverlay.java:61: error: cannot find symbol
                  ^
   symbol:   class class_12181
   location: class ShaderOverlay
-
-src/main/java/dusk/air/Format.java:50: error: cannot find symbol
-         if (VertexFormatElement.byId(var3) == null) {
-                                ^
-  symbol:   method byId(int)
-  location: class VertexFormatElement
 
 src/main/java/dusk/cord/Gfx.java:52: error: cannot find symbol
          .withVertexFormat(VertexFormats.field_1576, DrawMode.QUADS);
@@ -427,6 +427,12 @@ src/main/java/dusk/light/q.java:136: error: cannot find symbol
                   ^
   symbol:   class class_12337
   location: class q
+
+src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
+         if (df instanceof Wrapping w) {
+                           ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
+   private static final class_12185 COLLECTOR = new class_12185();
 
 src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
    private static final class_12185 COLLECTOR = new class_12185();
@@ -535,9 +541,3 @@ src/main/java/dusk/light/s.java:488: error: incompatible types: ModelPart cannot
                             ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/SeedGeodes.java:112: error: incompatible types: NoiseChunkGenerator cannot be converted to ChunkGeneratorAccessor
                  List<IndexedFeatures> lists = ((ChunkGeneratorAccessor)SeedWorld.generator()).sober$indexedFeatures().get();
-
-src/main/java/dusk/light/w.java:35: error: cannot find symbol
-  final class w implements class_11659 {
-                           ^
-    symbol: class class_11659
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:14: error: cannot find symbol

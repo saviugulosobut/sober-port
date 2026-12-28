@@ -1,18 +1,16 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 461 em 111 arquivos
+Erros: 433 em 108 arquivos
 
 ## Simbolos ausentes
 
 - 21: class class_10255
 - 15: class class_11659
-- 14: variable class_9848
 - 12: class class_10017
 - 11: class class_11721
 - 8: class class_10055
 - 6: class class_12075
 - 6: class class_11473
-- 6: class class_10192
 - 6: method method_70778(Vec3d)
 - 6: variable field_6017
 - 5: class class_9922
@@ -43,7 +41,6 @@ Erros: 461 em 111 arquivos
 - 3: method method_58695(ComponentType<ItemEnchantmentsComponent>,ItemEnchantmentsComponent)
 - 3: class class_12337
 - 3: method method_61966()
-- 3: variable field_54196
 - 3: variable gx
 - 2: class NameAndId
 - 2: class class_10442
@@ -66,7 +63,6 @@ Erros: 461 em 111 arquivos
 - 2: class class_12175
 - 2: class class_12177
 - 2: class class_12178
-- 2: class class_9848
 - 2: class class_12179
 - 2: class class_12185
 - 2: class class_12181
@@ -80,7 +76,6 @@ Erros: 461 em 111 arquivos
 - 2: method method_61414(float)
 - 2: variable field_5811
 - 2: variable field_12525
-- 2: method method_67533()
 - 2: variable class_12179
 - 2: method method_71278()
 - 1: class class_7920
@@ -101,13 +96,18 @@ Erros: 461 em 111 arquivos
 - 1: method comp_1628()
 - 1: method comp_1627()
 - 1: variable class_7920
-- 1: method byId(int)
 - 1: method uploadImmediateVertexBuffer(ByteBuffer)
 - 1: method comp_752()
+- 1: variable l
+- 1: variable field_60563
+- 1: method comp_3219()
+- 1: variable field_55868
+- 1: variable dist
+- 1: method method_74193()
 
 ## Mensagens
 
-- 373: cannot find symbol
+- 345: cannot find symbol
 - 6: package net.minecraft.class_11719 does not exist
 - 6: type Model does not take parameters
 - 4: package net.minecraft.class_10017 does not exist
@@ -151,23 +151,20 @@ Erros: 461 em 111 arquivos
 - 39: src/main/java/dusk/light/w.java
 - 21: src/main/java/dev/sober/util/ShaderOverlay.java
 - 17: src/main/java/dusk/Username.java
-- 16: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 16: src/main/java/dev/sober/gui/DropdownScreen.java
 - 14: src/main/java/dusk/light/s.java
 - 10: src/main/java/dusk/lighthooks/M1670.java
 - 10: src/main/java/dev/sober/gui/Fonts.java
-- 8: src/main/java/dev/sober/util/glyph/GlyphTint.java
+- 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 8: src/main/java/dev/sober/gui/Theme.java
 - 8: src/main/java/dev/sober/combat/SpearSwapModule.java
 - 7: src/main/java/dusk/Plates.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
-- 6: src/main/java/dev/sober/modules/ElytraSwap.java
 - 6: src/main/java/dev/sober/modules/EntityControl.java
 - 6: src/main/java/dev/sober/modules/StaffLive.java
 - 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/light/q.java
-- 5: src/main/java/dev/sober/modules/elytrafly/ElytraFlyInventory.java
 - 5: src/main/java/dev/sober/modules/Jesus.java
 - 5: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 5: src/main/java/dev/sober/util/SeedGeodes.java
@@ -178,7 +175,6 @@ Erros: 461 em 111 arquivos
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dev/sober/modules/BoatNoclip.java
-- 4: src/main/java/dev/sober/combat/ItemUtils.java
 - 4: src/main/java/dev/sober/util/SeedCarvers.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/gui/RegionMap.java
@@ -195,6 +191,7 @@ Erros: 461 em 111 arquivos
 - 3: src/main/java/dusk/bridge/BaseFindingPort.java
 - 3: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/cord/ClientWidgets.java
+- 3: src/main/java/dev/sober/modules/ElytraSwap.java
 - 3: src/main/java/dev/sober/modules/AuctionSniper.java
 - 3: src/main/java/dev/sober/modules/ClickTp.java
 - 3: src/main/java/dev/sober/setting/ItemSetting.java
@@ -231,7 +228,6 @@ Erros: 461 em 111 arquivos
 - 1: src/main/java/dusk/mix/LocalProfile.java
 - 1: src/main/java/dusk/StreamHud.java
 - 1: src/main/java/dusk/PlayerTools.java
-- 1: src/main/java/dusk/air/Format.java
 - 1: src/main/java/dusk/cord/input/ClearFog.java
 - 1: src/main/java/dusk/cord/input/HudClock.java
 - 1: src/main/java/dusk/camhooks/KeyboardInputMixin.java
@@ -252,6 +248,7 @@ Erros: 461 em 111 arquivos
 - 1: src/main/java/dev/sober/modules/KillAura.java
 - 1: src/main/java/dev/sober/modules/AutoLog.java
 - 1: src/main/java/dev/sober/modules/FakePay.java
+- 1: src/main/java/dev/sober/combat/ItemUtils.java
 - 1: src/main/java/dev/sober/gui/GlassScreen.java
 - 1: src/main/java/dev/sober/gui/Avatars.java
 - 1: src/main/java/dev/sober/gui/WorldLabel.java

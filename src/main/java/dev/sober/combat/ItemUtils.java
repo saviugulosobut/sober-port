@@ -2,7 +2,6 @@ package dev.sober.combat;
 
 import it.unimi.dsi.fastutil.objects.Object2IntMap;
 import it.unimi.dsi.fastutil.objects.Object2IntMap.Entry;
-import net.minecraft.class_10192;
 import net.minecraft.component.DataComponentTypes;
 import net.minecraft.component.type.ItemEnchantmentsComponent;
 import net.minecraft.enchantment.Enchantment;
@@ -72,7 +71,7 @@ public final class ItemUtils {
    }
 
    public static boolean isChestArmor(Item item) {
-      class_10192 component = (class_10192)item.getDefaultStack().method_58694(DataComponentTypes.field_54196);
-      return component != null && component.comp_3174() == EquipmentSlot.CHEST && item != Items.ELYTRA;
+      net.minecraft.item.Equipment component = net.minecraft.item.Equipment.fromStack(item.getDefaultStack());
+      return component != null && component.getSlotType() == EquipmentSlot.CHEST && item != Items.ELYTRA;
    }
 }

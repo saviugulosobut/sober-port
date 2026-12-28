@@ -1,4 +1,3 @@
-3 erros
+2 erros
 dev/sober/util/ShaderOverlay.java:103 [variable class_10366] RenderSystem.setProjectionMatrix(projectionBuffer.method_71123(projection), class_10366.field_54953);
-dusk/air/Format.java:50 [method byId(int)] if (VertexFormatElement.byId(var3) == null) {
 dusk/lighthooks/M1671.java:46 [class class_11279] private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
