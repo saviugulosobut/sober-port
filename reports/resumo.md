@@ -1,20 +1,17 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 154 em 25 arquivos
+Erros: 141 em 22 arquivos
 
 ## Simbolos ausentes
 
 - 15: class class_11659
-- 12: class class_10017
+- 9: class class_10017
 - 6: class class_12075
 - 5: class class_9922
 - 4: class class_12247
 - 4: class class_11245
 - 4: class class_11228
 - 4: class class_11540
-- 4: class class_10055
-- 4: class class_12077
-- 4: class class_9976
 - 4: class class_11785
 - 4: variable class_12180
 - 3: class class_12180
@@ -26,6 +23,7 @@ Erros: 154 em 25 arquivos
 - 2: class class_11246
 - 2: class class_11279
 - 2: class class_10034
+- 2: class class_10055
 - 2: class RenderStateDataKey
 - 2: class class_11515
 - 2: class class_11791
@@ -52,7 +50,7 @@ Erros: 154 em 25 arquivos
 
 ## Mensagens
 
-- 130: cannot find symbol
+- 117: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: package net.minecraft.class_12180 does not exist
@@ -72,12 +70,9 @@ Erros: 154 em 25 arquivos
 - 8: src/main/java/dev/sober/util/glyph/GlyphCanvas.java
 - 7: src/main/java/dev/sober/util/FoglessLines.java
 - 6: src/main/java/dusk/wearhooks/M1790.java
-- 5: src/main/java/dusk/mix/PlateEntity.java
 - 5: src/main/java/dusk/light/q.java
 - 4: src/main/java/dusk/mix/GlintQueue.java
 - 4: src/main/java/dusk/mix/GlintDraw.java
-- 4: src/main/java/dusk/airhooks/M1786.java
-- 4: src/main/java/dusk/cord/input/ClearRain.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java

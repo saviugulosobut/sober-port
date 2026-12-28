@@ -51,51 +51,6 @@ import net.minecraft.class_11540;
                                 ^
   symbol:   class class_11540
   location: class GlintDraw
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
-import net.minecraft.class_10017;
-                    ^
-  symbol:   class class_10017
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
-   private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
-                                                                            ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
-import net.minecraft.class_12077;
-                    ^
-  symbol:   class class_12077
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
-import net.minecraft.class_9976;
-                    ^
-  symbol:   class class_9976
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
-   private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
-                                                                                     ^
-  symbol:   class class_12077
-  location: class M1786
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
-import net.minecraft.class_12077;
-                    ^
-  symbol:   class class_12077
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
-import net.minecraft.class_9976;
-                    ^
-  symbol:   class class_9976
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
-   private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
-                                                                 ^
-  symbol:   class class_12077
-  location: class ClearRain
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -557,29 +512,6 @@ import net.minecraft.class_11228;
 @Mixin({class_11228.class})
         ^
   symbol: class class_11228
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:16: error: cannot find symbol
-@Mixin({class_9976.class})
-        ^
-  symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
-@Mixin({class_9976.class})
-        ^
-  symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-         class_10017 var4 = (class_10017)var3.getReturnValue();
-         ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-         class_10017 var4 = (class_10017)var3.getReturnValue();
-                             ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
-         if (var4 instanceof class_10055 var5) {
-                             ^
-  symbol:   class class_10055
-  location: class PlateEntity
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
       s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
@@ -730,10 +662,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-150 errors
+136 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485409051.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485546269.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -769,14 +701,6 @@ Execution failed for task ':compileJava'.
   @Mixin({class_11228.class})
           ^
     symbol: class class_11228
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:16: error: cannot find symbol
-  @Mixin({class_9976.class})
-          ^
-    symbol: class class_9976
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
-  @Mixin({class_9976.class})
-          ^
-    symbol: class class_9976
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
@@ -875,51 +799,6 @@ Execution failed for task ':compileJava'.
                                   ^
     symbol:   class class_11540
     location: class GlintDraw
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
-  import net.minecraft.class_10017;
-                      ^
-    symbol:   class class_10017
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
-     private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
-                                                                              ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
-  import net.minecraft.class_12077;
-                      ^
-    symbol:   class class_12077
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
-  import net.minecraft.class_9976;
-                      ^
-    symbol:   class class_9976
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
-     private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
-                                                                                       ^
-    symbol:   class class_12077
-    location: class M1786
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
-  import net.minecraft.class_12077;
-                      ^
-    symbol:   class class_12077
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
-  import net.minecraft.class_9976;
-                      ^
-    symbol:   class class_9976
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
-     private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
-                                                                   ^
-    symbol:   class class_12077
-    location: class ClearRain
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -1320,21 +1199,6 @@ Execution failed for task ':compileJava'.
      ^
     symbol:   class class_11228
     location: interface GameRendererAccessor
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-           class_10017 var4 = (class_10017)var3.getReturnValue();
-           ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-           class_10017 var4 = (class_10017)var3.getReturnValue();
-                               ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
-           if (var4 instanceof class_10055 var5) {
-                               ^
-    symbol:   class class_10055
-    location: class PlateEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
         s.extract(var1, (class_10017)var3.getReturnValue());
                          ^
@@ -1465,11 +1329,11 @@ Execution failed for task ':compileJava'.
                                                                                                                            ^
     symbol:   variable field_60101
     location: class FogType
-  150 errors
+  136 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 14s
+BUILD FAILED in 20s
 1 actionable task: 1 executed
