@@ -44,16 +44,6 @@ import net.minecraft.class_12075;
                                                                                                                     ^
   symbol:   class class_12075
   location: class M1670
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
-import net.minecraft.class_12247;
-                    ^
-  symbol:   class class_12247
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
-   class_12247 soberGlow$setup();
-   ^
-  symbol:   class class_12247
-  location: interface M1677
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
 import net.minecraft.class_11279;
                     ^
@@ -94,9 +84,6 @@ import net.minecraft.class_11659;
                         ^
   symbol:   class RenderStateDataKey
   location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
-import net.minecraft.class_12247.class_12337;
-                                ^
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
    public static void extract(Entity var0, class_10017 var1) {
                                            ^
@@ -279,34 +266,14 @@ final class w implements class_11659 {
                                     ^
   symbol:   method method_76648(int)
   location: variable var6 of type BakedQuad
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
-            class_12337[] var12 = new class_12337[this.runs.size()];
-            ^
-  symbol:   class class_12337
-  location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
-            class_12337[] var12 = new class_12337[this.runs.size()];
-                                      ^
-  symbol:   class class_12337
-  location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:121: error: cannot find symbol
-               var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
-                               ^
-  symbol:   class class_12337
-  location: class q
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:136: error: cannot find symbol
-                  class_12337 var16 = var12[var27];
-                  ^
-  symbol:   class class_12337
-  location: class q
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-62 errors
+55 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798488656900.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798488836018.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -320,9 +287,6 @@ Execution failed for task ':compileJava'.
     symbol: class class_11659
   Note: Some input files use unchecked or unsafe operations.
   Note: Recompile with -Xlint:unchecked for details.
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
-  import net.minecraft.class_12247.class_12337;
-                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
   import net.minecraft.class_10017.class_10018;
                                   ^
@@ -391,16 +355,6 @@ Execution failed for task ':compileJava'.
                                                                                                                       ^
     symbol:   class class_12075
     location: class M1670
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
-  import net.minecraft.class_12247;
-                      ^
-    symbol:   class class_12247
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
-     class_12247 soberGlow$setup();
-     ^
-    symbol:   class class_12247
-    location: interface M1677
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
   import net.minecraft.class_11279;
                       ^
@@ -591,31 +545,11 @@ Execution failed for task ':compileJava'.
                                                          ^
     symbol:   variable RenderStateDataKey
     location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
-              class_12337[] var12 = new class_12337[this.runs.size()];
-              ^
-    symbol:   class class_12337
-    location: class q
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
-              class_12337[] var12 = new class_12337[this.runs.size()];
-                                        ^
-    symbol:   class class_12337
-    location: class q
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:121: error: cannot find symbol
-                 var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
-                                 ^
-    symbol:   class class_12337
-    location: class q
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:136: error: cannot find symbol
-                    class_12337 var16 = var12[var27];
-                    ^
-    symbol:   class class_12337
-    location: class q
-  62 errors
+  55 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 21s
+BUILD FAILED in 13s
 1 actionable task: 1 executed

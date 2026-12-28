@@ -272,30 +272,31 @@
 54 this.coarseB.close();
 55 this.field.close();
 == dusk/light/q.java
-40 private GpuBuffer vertexBuffer;
-79 BuiltBuffer var2 = var1.endNullable();
-81 int var3 = var2.getDrawParameters().vertexCount();
-85 var2.close();
-92 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
-97 GpuDevice var4 = Sistema.getDevice();
-98 CommandEncoder var5 = var4.createCommandEncoder();
-104 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
-109 GpuBuffer var25 = var24.getBuffer(var7 * 6);
-110 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
-111 GpuBufferSlice[] var11 = new GpuBufferSlice[128];
-124 RenderPass var26 = var5.createRenderPass(
-129 var26.setPipeline(Pipelines.RADIANCE_MASK);
-131 var26.setVertexBuffer(0, this.vertexBuffer);
-132 var26.setIndexBuffer(var25, var24.getIndexType());
-138 var26.setUniform("DynamicTransforms", var11[var15.slot]);
-139 var26.bindTexture("Sampler0", var16.comp_5226(), var16.comp_5227());
-140 var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);
-146 var26.close();
-163 Sistema.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
-181 private void ensureBuffer(GpuDevice var1, long var2) {
-182 if (this.vertexBuffer == null || this.vertexBuffer.size() < var2) {
-190 this.vertexBuffer.close();
-193 this.vertexBuffer = var1.createBuffer(() -> "Sober Item Glow mask vertices (" + this.name + ")", 40, var4);
+42 private GpuBuffer vertexBuffer;
+81 BuiltBuffer var2 = var1.endNullable();
+83 int var3 = var2.getDrawParameters().vertexCount();
+87 var2.close();
+94 void draw(GpuTextureView var1, GpuTextureView var2, boolean var3) {
+99 GpuDevice var4 = Sistema.getDevice();
+100 CommandEncoder var5 = var4.createCommandEncoder();
+106 var5.writeToBuffer(this.vertexBuffer.slice((long)var9.firstVertex * var6, (long)var9.vertexCount * var6), var9.mesh.getBuffer());
+111 GpuBuffer var25 = var24.getBuffer(var7 * 6);
+112 Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
+113 GpuBufferSlice[] var11 = new GpuBufferSlice[128];
+124 var12[var13] = RenderSystem.getShaderTexture(0);
+128 RenderPass var26 = var5.createRenderPass(
+133 var26.setPipeline(Pipelines.RADIANCE_MASK);
+135 var26.setVertexBuffer(0, this.vertexBuffer);
+136 var26.setIndexBuffer(var25, var24.getIndexType());
+142 var26.setUniform("DynamicTransforms", var11[var15.slot]);
+143 var26.bindTexture("Sampler0", new GpuTextureView(GpuTexture.externa(var16, 1, 1, TextureFormat.RGBA8)), Amostrador.de(FilterMode.NEAREST));
+144 var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);
+150 var26.close();
+167 Sistema.getDevice().createCommandEncoder().clearColorTexture(var1.texture(), 0);
+185 private void ensureBuffer(GpuDevice var1, long var2) {
+186 if (this.vertexBuffer == null || this.vertexBuffer.size() < var2) {
+194 this.vertexBuffer.close();
+197 this.vertexBuffer = var1.createBuffer(() -> "Sober Item Glow mask vertices (" + this.name + ")", 40, var4);
 == dusk/light/s.java
 120 private static GpuBuffer slotUniforms;
 121 private static GpuBuffer stepUniforms;

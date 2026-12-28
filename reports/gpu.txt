@@ -22,13 +22,13 @@
 9 GpuDevice.precompilePipeline
 8 GpuDevice.createCommandEncoder
 8 GpuTextureView.close
+8 FilterMode.NEAREST
 7 RenderPipeline.Snippet
 7 GpuTexture.close
 7 CommandEncoder.writeToBuffer
 7 CommandEncoder.createRenderPass
 7 Std140Builder.intoBuffer
-7 FilterMode.NEAREST
-6 TextureFormat.RGBA8
+7 TextureFormat.RGBA8
 6 encadeado.putMat4f
 5 RenderSystem.getModelViewMatrix
 5 RenderPass.draw
@@ -118,6 +118,8 @@
 1 GpuDevice/GpuTextureView.texture
 1 GpuDevice/GpuTextureView.createBuffer
 1 GpuTextureView.getDrawParameters
+1 RenderSystem.getShaderTexture
+1 GpuTexture.externa
 1 encadeado.getDevice().createCommandEncoder
 1 GpuTextureView/RenderPipeline.setData
 1 GpuTextureView/RenderPipeline.isOutline
@@ -171,9 +173,9 @@
 29 dusk/air/u.java
 25 dusk/air/t.java
 23 dusk/cord/Gfx.java
+21 dusk/light/q.java
 18 dusk/cord/Shaders.java
 18 dusk/light/j.java
-16 dusk/light/q.java
 15 dusk/Panorama.java
 13 dusk/StreamGlass.java
 13 dusk/cord/Liquid.java

@@ -1,6 +1,6 @@
 # Nomes que nao existem na 1.21.1
 
-## Mixins (12 arquivos)
+## Mixins (11 arquivos)
 
 - src/main/java/dusk/optics/hooks/BlastDebris.java: method_73228
 - src/main/java/dusk/mix/Strength.java: class_11284, method_71116
@@ -11,11 +11,10 @@
 - src/main/java/dusk/lighthooks/M1670.java: class_10017, class_11659, class_12075, method_72976, method_72977
 - src/main/java/dusk/lighthooks/M1671.java: class_11279, class_11659, method_71095
 - src/main/java/dusk/lighthooks/M1674.java: field_61740, method_73477
-- src/main/java/dusk/lighthooks/M1677.java: class_12247, field_64013
 - src/main/java/dusk/wavehooks/M1693.java: class_9922
 - src/main/java/dev/sober/mixin/feature/EntityControlBoatMixin.java: field_54428, field_54444, method_64482
 
-## Outros (34 arquivos)
+## Outros (33 arquivos)
 
 - src/main/java/dusk/StreamGlass.java: method_75294
 - src/main/java/dusk/wave/f.java: method_75294
@@ -30,7 +29,6 @@
 - src/main/java/dusk/feather/e.java: field_53325, field_53326, field_53327, field_53333, field_53410, field_53411, field_53412, field_53413, field_53418, field_53446, field_53448, field_53450, field_53451, field_53458, field_53460, field_53528, field_53542, method_62613
 - src/main/java/dusk/gifts/Custom.java: method_74245
 - src/main/java/dusk/gifts/Packs.java: method_74245
-- src/main/java/dusk/light/q.java: class_12247, class_12337, method_75926
 - src/main/java/dusk/light/s.java: class_10017, class_11659, field_53325, field_53326, field_53327, field_53329, field_53330, field_53332, field_53333, method_63512, method_75294, method_75298, method_76648
 - src/main/java/dusk/light/w.java: class_10017, class_10018, class_10444, class_10445, class_11515, class_11659, class_11660, class_11680, class_11683, class_11785, class_11791, class_11792, class_11947, class_12075, method_73478, method_73479, method_73480, method_73481, method_73482, method_73483, method_73484, method_73485, method_73486, method_73488, method_73490, method_73494, method_73529, method_74315
 - src/main/java/dev/sober/modules/AutoWalk.java: method_74245

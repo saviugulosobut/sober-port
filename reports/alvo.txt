@@ -1,4 +1,4 @@
-94 erros no alvo; 124 linhas de erro no log
+84 erros no alvo; 110 linhas de erro no log
 
 
 
@@ -25,12 +25,6 @@ src/main/java/dusk/light/s.java:75: error: cannot find symbol
                         ^
   symbol:   class RenderStateDataKey
   location: class s
-
-src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
-import net.minecraft.class_12247.class_12337;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
-   public static void extract(Entity var0, class_10017 var1) {
 
 src/main/java/dusk/light/s.java:217: error: cannot find symbol
    public static void extract(Entity var0, class_10017 var1) {
@@ -260,41 +254,11 @@ src/main/java/dusk/light/s.java:1015: error: cannot find symbol
   symbol:   method method_76648(int)
   location: variable var6 of type BakedQuad
 
-src/main/java/dusk/light/q.java:112: error: cannot find symbol
-            class_12337[] var12 = new class_12337[this.runs.size()];
-            ^
-  symbol:   class class_12337
-  location: class q
-
-src/main/java/dusk/light/q.java:112: error: cannot find symbol
-            class_12337[] var12 = new class_12337[this.runs.size()];
-                                      ^
-  symbol:   class class_12337
-  location: class q
-
-src/main/java/dusk/light/q.java:121: error: cannot find symbol
-               var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
-                               ^
-  symbol:   class class_12337
-  location: class q
-
-src/main/java/dusk/light/q.java:136: error: cannot find symbol
-                  class_12337 var16 = var12[var27];
-                  ^
-  symbol:   class class_12337
-  location: class q
-
 src/main/java/dusk/light/w.java:35: error: cannot find symbol
   final class w implements class_11659 {
                            ^
     symbol: class class_11659
   Note: Some input files use unchecked or unsafe operations.
-
-src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
-  import net.minecraft.class_12247.class_12337;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
-  import net.minecraft.class_10017.class_10018;
 
 src/main/java/dusk/light/w.java:12: error: package net.minecraft.class_10017 does not exist
   import net.minecraft.class_10017.class_10018;

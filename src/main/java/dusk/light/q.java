@@ -10,12 +10,14 @@ import com.mojang.blaze3d.systems.RenderSystem;
 import dev.sober.compat.gpu.IndicesSequenciais;
 import dev.sober.compat.gpu.GpuTextureView;
 import net.minecraft.client.render.VertexFormat.DrawMode;
-import dusk.lighthooks.M1677;
 import java.util.ArrayList;
 import java.util.List;
 import java.util.OptionalDouble;
 import java.util.OptionalInt;
-import net.minecraft.class_12247.class_12337;
+import dev.sober.compat.gpu.Amostrador;
+import dev.sober.compat.gpu.FilterMode;
+import dev.sober.compat.gpu.GpuTexture;
+import dev.sober.compat.gpu.TextureFormat;
 import net.minecraft.client.render.BufferBuilder;
 import net.minecraft.client.render.BuiltBuffer;
 import net.minecraft.client.render.RenderLayer;
@@ -109,7 +111,7 @@ final class q {
             GpuBuffer var25 = var24.getBuffer(var7 * 6);
             Matrix4f var10 = new Matrix4f(RenderSystem.getModelViewMatrix());
             GpuBufferSlice[] var11 = new GpuBufferSlice[128];
-            class_12337[] var12 = new class_12337[this.runs.size()];
+            int[] var12 = new int[this.runs.size()];
 
             for (int var13 = 0; var13 < this.runs.size(); var13++) {
                q.e var14 = this.runs.get(var13);
@@ -118,7 +120,9 @@ final class q {
                      .write(var10, new Vector4f(var14.slot / 255.0F, 0.0F, 0.0F, 1.0F), new Vector3f(), new Matrix4f());
                }
 
-               var12[var13] = (class_12337)((M1677)var14.outline).soberGlow$setup().method_75926().get("Sampler0");
+               var14.outline.startDrawing();
+               var12[var13] = RenderSystem.getShaderTexture(0);
+               var14.outline.endDrawing();
             }
 
             RenderPass var26 = var5.createRenderPass(
@@ -133,10 +137,10 @@ final class q {
 
                for (int var27 = 0; var27 < this.runs.size(); var27++) {
                   q.e var15 = this.runs.get(var27);
-                  class_12337 var16 = var12[var27];
-                  if (var16 != null) {
+                  int var16 = var12[var27];
+                  if (var16 > 0) {
                      var26.setUniform("DynamicTransforms", var11[var15.slot]);
-                     var26.bindTexture("Sampler0", var16.comp_5226(), var16.comp_5227());
+                     var26.bindTexture("Sampler0", new GpuTextureView(GpuTexture.externa(var16, 1, 1, TextureFormat.RGBA8)), Amostrador.de(FilterMode.NEAREST));
                      var26.drawIndexed(var15.firstVertex, 0, var15.vertexCount / 4 * 6, 1);
                   }
                }
