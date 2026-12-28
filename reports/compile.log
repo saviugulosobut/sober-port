@@ -6,101 +6,86 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
-import net.minecraft.class_12247;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
+import net.minecraft.class_10034;
                     ^
-  symbol:   class class_12247
+  symbol:   class class_10034
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
-import net.minecraft.class_10442;
-                    ^
-  symbol:   class class_10442
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/SkyHook.java:6: error: cannot find symbol
-import net.minecraft.class_9975;
-                    ^
-  symbol:   class class_9975
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
-import net.minecraft.class_12250;
-                    ^
-  symbol:   class class_12250
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
-import net.minecraft.class_11245;
-                    ^
-  symbol:   class class_11245
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:5: error: cannot find symbol
-import net.minecraft.class_11246;
-                    ^
-  symbol:   class class_11246
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:17: error: cannot find symbol
-   private void soberTagSword(class_11245 var1, CallbackInfo var2) {
-                              ^
-  symbol:   class class_11245
-  location: class GlintQueue
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
-import net.minecraft.class_11228;
-                    ^
-  symbol:   class class_11228
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
-import net.minecraft.class_11540;
-                    ^
-  symbol:   class class_11540
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
-   private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
-                                ^
-  symbol:   class class_11540
-  location: class GlintDraw
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
-import net.minecraft.class_10017;
-                    ^
-  symbol:   class class_10017
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:5: error: cannot find symbol
 import net.minecraft.class_10055;
                     ^
   symbol:   class class_10055
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
-   private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
-                                                                            ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
-import net.minecraft.class_12077;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:6: error: cannot find symbol
+import net.minecraft.class_11659;
                     ^
-  symbol:   class class_12077
+  symbol:   class class_11659
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
-import net.minecraft.class_9976;
-                    ^
-  symbol:   class class_9976
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
-   private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
+   private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
+                                                         ^
+  symbol:   class class_11659
+  location: class M1790
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
+   private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
                                                                                      ^
-  symbol:   class class_12077
-  location: class M1786
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
-import net.minecraft.class_12077;
+  symbol:   class class_10034
+  location: class M1790
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
+import net.minecraft.class_11279;
                     ^
-  symbol:   class class_12077
+  symbol:   class class_11279
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
-import net.minecraft.class_9976;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:8: error: cannot find symbol
+import net.minecraft.class_11659;
                     ^
-  symbol:   class class_9976
+  symbol:   class class_11659
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
-   private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
-                                                                 ^
-  symbol:   class class_12077
-  location: class ClearRain
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:33: error: cannot find symbol
+      HeldItemRenderer var1, float var2, MatrixStack var3, class_11659 var4, ClientPlayerEntity var5, int var6, Operation<Void> var7
+                                                           ^
+  symbol:   class class_11659
+  location: class M1671
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:46: error: cannot find symbol
+   private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
+                                                          ^
+  symbol:   class class_11279
+  location: class M1671
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
+import net.minecraft.class_12247;
+                    ^
+  symbol:   class class_12247
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
+   class_12247 soberGlow$setup();
+   ^
+  symbol:   class class_12247
+  location: interface M1677
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
+import net.minecraft.class_11659;
+                    ^
+  symbol:   class class_11659
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
+      class_11659 var6,
+      ^
+  symbol:   class class_11659
+  location: class M1672
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
+import net.minecraft.class_9922;
+                    ^
+  symbol:   class class_9922
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
+      class_9922 var1,
+      ^
+  symbol:   class class_9922
+  location: class M1673
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
+      class_9922 var1,
+      ^
+  symbol:   class class_9922
+  location: class M1673
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -139,169 +124,24 @@ import net.minecraft.class_12075;
                                                                                                                     ^
   symbol:   class class_12075
   location: class M1670
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
-import net.minecraft.class_12247;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
+import net.minecraft.class_12077;
                     ^
-  symbol:   class class_12247
+  symbol:   class class_12077
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
-   class_12247 soberGlow$setup();
-   ^
-  symbol:   class class_12247
-  location: interface M1677
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
-import net.minecraft.class_11279;
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
+import net.minecraft.class_9976;
                     ^
-  symbol:   class class_11279
+  symbol:   class class_9976
   location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:8: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:33: error: cannot find symbol
-      HeldItemRenderer var1, float var2, MatrixStack var3, class_11659 var4, ClientPlayerEntity var5, int var6, Operation<Void> var7
-                                                           ^
-  symbol:   class class_11659
-  location: class M1671
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:46: error: cannot find symbol
-   private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
-                                                          ^
-  symbol:   class class_11279
-  location: class M1671
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
-import net.minecraft.class_9922;
-                    ^
-  symbol:   class class_9922
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1673
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1673
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
-      class_11659 var6,
-      ^
-  symbol:   class class_11659
-  location: class M1672
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
-import net.minecraft.class_9922;
-                    ^
-  symbol:   class class_9922
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
-      class_9922 var1,
-      ^
-  symbol:   class class_9922
-  location: class M1695
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
-import net.minecraft.class_11245;
-                    ^
-  symbol:   class class_11245
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:5: error: cannot find symbol
-import net.minecraft.class_11540;
-                    ^
-  symbol:   class class_11540
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:24: error: cannot find symbol
-   public static void tag(class_11245 var0) {
-                          ^
-  symbol:   class class_11245
-  location: class LiveGlint
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:30: error: cannot find symbol
-   public static void start(class_11540 var0) {
-                            ^
-  symbol:   class class_11540
-  location: class LiveGlint
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
-import net.minecraft.class_10034;
-                    ^
-  symbol:   class class_10034
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:5: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:6: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
-   private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
-                                                         ^
-  symbol:   class class_11659
-  location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
-   private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
-                                                                                     ^
-  symbol:   class class_10034
-  location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
-import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
-                                                  ^
-  symbol:   class RenderStateDataKey
-  location: package net.fabricmc.fabric.api.client.rendering.v1
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:25: error: cannot find symbol
-import net.minecraft.class_10017;
-                    ^
-  symbol:   class class_10017
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:26: error: cannot find symbol
-import net.minecraft.class_11659;
-                    ^
-  symbol:   class class_11659
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
-   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                        ^
-  symbol:   class RenderStateDataKey
-  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
+   private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
+                                                                 ^
+  symbol:   class class_12077
+  location: class ClearRain
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:18: error: package net.minecraft.class_12247 does not exist
 import net.minecraft.class_12247.class_12337;
                                 ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
-   public static void extract(Entity var0, class_10017 var1) {
-                                           ^
-  symbol:   class class_10017
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                       ^
-  symbol:   class class_10017
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                                         ^
-  symbol:   class class_11659
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-   public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                 ^
-  symbol:   class class_11659
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
-   public static class_11659 handCollector(class_11659 var0) {
-                                           ^
-  symbol:   class class_11659
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
-   public static class_11659 handCollector(class_11659 var0) {
-                 ^
-  symbol:   class class_11659
-  location: class s
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:5: error: cannot find symbol
 import net.minecraft.class_10017;
                     ^
@@ -434,6 +274,161 @@ final class w implements class_11659 {
                             ^
   symbol:   class class_11947
   location: class w
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
+import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                  ^
+  symbol:   class RenderStateDataKey
+  location: package net.fabricmc.fabric.api.client.rendering.v1
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:25: error: cannot find symbol
+import net.minecraft.class_10017;
+                    ^
+  symbol:   class class_10017
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:26: error: cannot find symbol
+import net.minecraft.class_11659;
+                    ^
+  symbol:   class class_11659
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
+   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                        ^
+  symbol:   class RenderStateDataKey
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
+   public static void extract(Entity var0, class_10017 var1) {
+                                           ^
+  symbol:   class class_10017
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                       ^
+  symbol:   class class_10017
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                                         ^
+  symbol:   class class_11659
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+   public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                 ^
+  symbol:   class class_11659
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
+   public static class_11659 handCollector(class_11659 var0) {
+                                           ^
+  symbol:   class class_11659
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
+   public static class_11659 handCollector(class_11659 var0) {
+                 ^
+  symbol:   class class_11659
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
+import net.minecraft.class_9922;
+                    ^
+  symbol:   class class_9922
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
+      class_9922 var1,
+      ^
+  symbol:   class class_9922
+  location: class M1695
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
+import net.minecraft.class_12250;
+                    ^
+  symbol:   class class_12250
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
+import net.minecraft.class_10442;
+                    ^
+  symbol:   class class_10442
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
+import net.minecraft.class_10017;
+                    ^
+  symbol:   class class_10017
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
+import net.minecraft.class_10055;
+                    ^
+  symbol:   class class_10055
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
+   private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
+                                                                            ^
+  symbol:   class class_10017
+  location: class PlateEntity
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
+import net.minecraft.class_12247;
+                    ^
+  symbol:   class class_12247
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
+import net.minecraft.class_11245;
+                    ^
+  symbol:   class class_11245
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:5: error: cannot find symbol
+import net.minecraft.class_11246;
+                    ^
+  symbol:   class class_11246
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:17: error: cannot find symbol
+   private void soberTagSword(class_11245 var1, CallbackInfo var2) {
+                              ^
+  symbol:   class class_11245
+  location: class GlintQueue
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
+import net.minecraft.class_11228;
+                    ^
+  symbol:   class class_11228
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
+import net.minecraft.class_11540;
+                    ^
+  symbol:   class class_11540
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
+   private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
+                                ^
+  symbol:   class class_11540
+  location: class GlintDraw
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
+import net.minecraft.class_11245;
+                    ^
+  symbol:   class class_11245
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:5: error: cannot find symbol
+import net.minecraft.class_11540;
+                    ^
+  symbol:   class class_11540
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:24: error: cannot find symbol
+   public static void tag(class_11245 var0) {
+                          ^
+  symbol:   class class_11245
+  location: class LiveGlint
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:30: error: cannot find symbol
+   public static void start(class_11540 var0) {
+                            ^
+  symbol:   class class_11540
+  location: class LiveGlint
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
+import net.minecraft.class_12077;
+                    ^
+  symbol:   class class_12077
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
+import net.minecraft.class_9976;
+                    ^
+  symbol:   class class_9976
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
+   private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
+                                                                                     ^
+  symbol:   class class_12077
+  location: class M1786
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
 import net.minecraft.class_12175;
                     ^
@@ -463,6 +458,19 @@ public final class GlyphCanvas implements class_12175 {
                             ^
   symbol:   class class_12177
   location: class GlyphCanvas
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
+import net.minecraft.class_11228;
+                    ^
+  symbol:   class class_11228
+  location: package net.minecraft
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
+   class_11228 sober$getGuiRenderer();
+   ^
+  symbol:   class class_11228
+  location: interface GameRendererAccessor
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+import net.minecraft.class_12180.class_12181;
+                                ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:4: error: cannot find symbol
 import net.minecraft.class_12179;
                     ^
@@ -478,9 +486,6 @@ import net.minecraft.class_12180;
            ^
   symbol:   class class_12179
   location: class FoglessLines
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
-import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
-                                                                   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:10: error: cannot find symbol
 import net.minecraft.class_10366;
                     ^
@@ -532,38 +537,25 @@ import net.minecraft.class_12185.class_12186;
                  ^
   symbol:   class class_12181
   location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-import net.minecraft.class_12180.class_12181;
-                                ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
-import net.minecraft.class_11228;
-                    ^
-  symbol:   class class_11228
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
-   class_11228 sober$getGuiRenderer();
-   ^
-  symbol:   class class_11228
-  location: interface GameRendererAccessor
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/optics/hooks/TotemPop.java:19: error: annotation value not of an allowable type
       at = {@At(
            ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
-@Mixin({class_12247.class})
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
+@Mixin({class_9976.class})
         ^
-  symbol: class class_12247
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
-@Mixin({class_10442.class})
-        ^
-  symbol: class class_10442
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/SkyHook.java:13: error: cannot find symbol
-@Mixin({class_9975.class})
-        ^
-  symbol: class class_9975
+  symbol: class class_9976
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:10: error: cannot find symbol
 @Mixin({class_12250.class})
         ^
   symbol: class class_12250
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
+@Mixin({class_10442.class})
+        ^
+  symbol: class class_10442
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
+@Mixin({class_12247.class})
+        ^
+  symbol: class class_12247
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:11: error: cannot find symbol
 @Mixin({class_11246.class})
         ^
@@ -576,50 +568,16 @@ import net.minecraft.class_11228;
 @Mixin({class_9976.class})
         ^
   symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
-@Mixin({class_9976.class})
-        ^
-  symbol: class class_9976
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-         class_10017 var4 = (class_10017)var3.getReturnValue();
-         ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-         class_10017 var4 = (class_10017)var3.getReturnValue();
-                             ^
-  symbol:   class class_10017
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
-         if (var4 instanceof class_10055 var5) {
-                             ^
-  symbol:   class class_10055
-  location: class PlateEntity
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
-      s.extract(var1, (class_10017)var3.getReturnValue());
-                       ^
-  symbol:   class class_10017
-  location: class M1670
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:22: error: cannot find symbol
       if (var4 instanceof class_10055 var8 && e.hidesElytra(var8)) {
                           ^
   symbol:   class class_10055
   location: class M1790
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
-   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                                                       ^
-  symbol:   variable RenderStateDataKey
-  location: class s
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
-         s.measure(var1.method_63512(), var2, this.bounds());
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
+      s.extract(var1, (class_10017)var3.getReturnValue());
                        ^
-  symbol:   method method_63512()
-  location: variable var1 of type Model
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
-               Vector3fc var8 = var6.method_76648(var7);
-                                    ^
-  symbol:   method method_76648(int)
-  location: variable var6 of type BakedQuad
+  symbol:   class class_10017
+  location: class M1670
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
             class_12337[] var12 = new class_12337[this.runs.size()];
             ^
@@ -640,6 +598,42 @@ import net.minecraft.class_11228;
                   ^
   symbol:   class class_12337
   location: class q
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
+   private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                                                       ^
+  symbol:   variable RenderStateDataKey
+  location: class s
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1000: error: cannot find symbol
+         s.measure(var1.method_63512(), var2, this.bounds());
+                       ^
+  symbol:   method method_63512()
+  location: variable var1 of type Model
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:1015: error: cannot find symbol
+               Vector3fc var8 = var6.method_76648(var7);
+                                    ^
+  symbol:   method method_76648(int)
+  location: variable var6 of type BakedQuad
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
+         class_10017 var4 = (class_10017)var3.getReturnValue();
+         ^
+  symbol:   class class_10017
+  location: class PlateEntity
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
+         class_10017 var4 = (class_10017)var3.getReturnValue();
+                             ^
+  symbol:   class class_10017
+  location: class PlateEntity
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
+         if (var4 instanceof class_10055 var5) {
+                             ^
+  symbol:   class class_10055
+  location: class PlateEntity
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
+         var5.submitTextured(var0, PIPELINE, ATLAS, var4);
+             ^
+  required: DrawContext,Identifier,int
+  found:    DrawContext,RenderPipeline,Identifier,int
+  reason: actual and formal argument lists differ in length
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
          class_12178 properties = class_12180.method_75553(this);
          ^
@@ -650,6 +644,16 @@ import net.minecraft.class_11228;
                                   ^
   symbol:   variable class_12180
   location: class GlyphCanvas
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
+      class_12181 capture = ShaderOverlay.capture();
+      ^
+  symbol:   class class_12181
+  location: class WorldEventsMixin
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:82: error: cannot find symbol
+         : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
+                                                                                                                         ^
+  symbol:   variable field_60101
+  location: class FogType
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:64: error: cannot find symbol
                class_12180.method_75547(from.add(atFrom), to.add(atTo), to.subtract(atTo), from.subtract(atFrom), class_12179.method_75539(argb))
                ^
@@ -670,9 +674,6 @@ import net.minecraft.class_11228;
             ^
   symbol:   variable class_12180
   location: class FoglessLines
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
-         if (df instanceof Wrapping w) {
-                           ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:29: error: cannot find symbol
    private static final class_12185 COLLECTOR = new class_12185();
                                                     ^
@@ -728,30 +729,14 @@ import net.minecraft.class_11228;
                                                                                         ^
   symbol:   variable class_10366
   location: class ShaderOverlay
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in class GuiBatch cannot be applied to given types;
-         var5.submitTextured(var0, PIPELINE, ATLAS, var4);
-             ^
-  required: DrawContext,Identifier,int
-  found:    DrawContext,RenderPipeline,Identifier,int
-  reason: actual and formal argument lists differ in length
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
-      class_12181 capture = ShaderOverlay.capture();
-      ^
-  symbol:   class class_12181
-  location: class WorldEventsMixin
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:82: error: cannot find symbol
-         : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
-                                                                                                                         ^
-  symbol:   variable field_60101
-  location: class FogType
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-155 errors
+151 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485147002.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485352820.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -770,22 +755,22 @@ Execution failed for task ':compileJava'.
   public final class GlyphCanvas implements class_12175 {
                                             ^
     symbol: class class_12175
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
-  @Mixin({class_12247.class})
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
+  @Mixin({class_9976.class})
           ^
-    symbol: class class_12247
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
-  @Mixin({class_10442.class})
-          ^
-    symbol: class class_10442
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/SkyHook.java:13: error: cannot find symbol
-  @Mixin({class_9975.class})
-          ^
-    symbol: class class_9975
+    symbol: class class_9976
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:10: error: cannot find symbol
   @Mixin({class_12250.class})
           ^
     symbol: class class_12250
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:10: error: cannot find symbol
+  @Mixin({class_10442.class})
+          ^
+    symbol: class class_10442
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:11: error: cannot find symbol
+  @Mixin({class_12247.class})
+          ^
+    symbol: class class_12247
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:11: error: cannot find symbol
   @Mixin({class_11246.class})
           ^
@@ -795,10 +780,6 @@ Execution failed for task ':compileJava'.
           ^
     symbol: class class_11228
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:16: error: cannot find symbol
-  @Mixin({class_9976.class})
-          ^
-    symbol: class class_9976
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:13: error: cannot find symbol
   @Mixin({class_9976.class})
           ^
     symbol: class class_9976
@@ -825,14 +806,14 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:17: error: package net.minecraft.class_11683 does not exist
   import net.minecraft.class_11683.class_11792;
                                   ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
+  import net.minecraft.class_12180.class_12181;
+                                  ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:16: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
                                   ^
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft.class_12185 does not exist
   import net.minecraft.class_12185.class_12186;
-                                  ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
-  import net.minecraft.class_12180.class_12181;
                                   ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
@@ -855,101 +836,86 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:37: error: wrong number of type arguments; required 1
      private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
-  import net.minecraft.class_12247;
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
+  import net.minecraft.class_10034;
                       ^
-    symbol:   class class_12247
+    symbol:   class class_10034
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
-  import net.minecraft.class_10442;
-                      ^
-    symbol:   class class_10442
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/SkyHook.java:6: error: cannot find symbol
-  import net.minecraft.class_9975;
-                      ^
-    symbol:   class class_9975
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
-  import net.minecraft.class_12250;
-                      ^
-    symbol:   class class_12250
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
-  import net.minecraft.class_11245;
-                      ^
-    symbol:   class class_11245
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:5: error: cannot find symbol
-  import net.minecraft.class_11246;
-                      ^
-    symbol:   class class_11246
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:17: error: cannot find symbol
-     private void soberTagSword(class_11245 var1, CallbackInfo var2) {
-                                ^
-    symbol:   class class_11245
-    location: class GlintQueue
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
-  import net.minecraft.class_11228;
-                      ^
-    symbol:   class class_11228
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
-  import net.minecraft.class_11540;
-                      ^
-    symbol:   class class_11540
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
-     private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
-                                  ^
-    symbol:   class class_11540
-    location: class GlintDraw
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
-  import net.minecraft.class_10017;
-                      ^
-    symbol:   class class_10017
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:5: error: cannot find symbol
   import net.minecraft.class_10055;
                       ^
     symbol:   class class_10055
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
-     private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
-                                                                              ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
-  import net.minecraft.class_12077;
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:6: error: cannot find symbol
+  import net.minecraft.class_11659;
                       ^
-    symbol:   class class_12077
+    symbol:   class class_11659
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
-  import net.minecraft.class_9976;
-                      ^
-    symbol:   class class_9976
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
-     private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
+     private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
+                                                           ^
+    symbol:   class class_11659
+    location: class M1790
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
+     private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
                                                                                        ^
-    symbol:   class class_12077
-    location: class M1786
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
-  import net.minecraft.class_12077;
+    symbol:   class class_10034
+    location: class M1790
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
+  import net.minecraft.class_11279;
                       ^
-    symbol:   class class_12077
+    symbol:   class class_11279
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
-  import net.minecraft.class_9976;
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:8: error: cannot find symbol
+  import net.minecraft.class_11659;
                       ^
-    symbol:   class class_9976
+    symbol:   class class_11659
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
-     private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
-                                                                   ^
-    symbol:   class class_12077
-    location: class ClearRain
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:33: error: cannot find symbol
+        HeldItemRenderer var1, float var2, MatrixStack var3, class_11659 var4, ClientPlayerEntity var5, int var6, Operation<Void> var7
+                                                             ^
+    symbol:   class class_11659
+    location: class M1671
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:46: error: cannot find symbol
+     private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
+                                                            ^
+    symbol:   class class_11279
+    location: class M1671
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
+  import net.minecraft.class_12247;
+                      ^
+    symbol:   class class_12247
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
+     class_12247 soberGlow$setup();
+     ^
+    symbol:   class class_12247
+    location: interface M1677
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
+  import net.minecraft.class_11659;
+                      ^
+    symbol:   class class_11659
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
+        class_11659 var6,
+        ^
+    symbol:   class class_11659
+    location: class M1672
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
+  import net.minecraft.class_9922;
+                      ^
+    symbol:   class class_9922
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
+        class_9922 var1,
+        ^
+    symbol:   class class_9922
+    location: class M1673
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
+        class_9922 var1,
+        ^
+    symbol:   class class_9922
+    location: class M1673
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:6: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -985,166 +951,21 @@ Execution failed for task ':compileJava'.
                                                                                                                       ^
     symbol:   class class_12075
     location: class M1670
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:3: error: cannot find symbol
-  import net.minecraft.class_12247;
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:4: error: cannot find symbol
+  import net.minecraft.class_12077;
                       ^
-    symbol:   class class_12247
+    symbol:   class class_12077
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1677.java:11: error: cannot find symbol
-     class_12247 soberGlow$setup();
-     ^
-    symbol:   class class_12247
-    location: interface M1677
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:7: error: cannot find symbol
-  import net.minecraft.class_11279;
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:5: error: cannot find symbol
+  import net.minecraft.class_9976;
                       ^
-    symbol:   class class_11279
+    symbol:   class class_9976
     location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:8: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:33: error: cannot find symbol
-        HeldItemRenderer var1, float var2, MatrixStack var3, class_11659 var4, ClientPlayerEntity var5, int var6, Operation<Void> var7
-                                                             ^
-    symbol:   class class_11659
-    location: class M1671
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1671.java:46: error: cannot find symbol
-     private GpuBufferSlice soberGlow$radianceHudProjection(class_11279 var1, int var2, int var3, float var4, Operation<GpuBufferSlice> var5) {
-                                                            ^
-    symbol:   class class_11279
-    location: class M1671
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:5: error: cannot find symbol
-  import net.minecraft.class_9922;
-                      ^
-    symbol:   class class_9922
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:23: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1673
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1673.java:43: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1673
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:6: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1672.java:32: error: cannot find symbol
-        class_11659 var6,
-        ^
-    symbol:   class class_11659
-    location: class M1672
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
-  import net.minecraft.class_9922;
-                      ^
-    symbol:   class class_9922
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
-        class_9922 var1,
-        ^
-    symbol:   class class_9922
-    location: class M1695
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
-  import net.minecraft.class_11245;
-                      ^
-    symbol:   class class_11245
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:5: error: cannot find symbol
-  import net.minecraft.class_11540;
-                      ^
-    symbol:   class class_11540
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:24: error: cannot find symbol
-     public static void tag(class_11245 var0) {
-                            ^
-    symbol:   class class_11245
-    location: class LiveGlint
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:30: error: cannot find symbol
-     public static void start(class_11540 var0) {
-                              ^
-    symbol:   class class_11540
-    location: class LiveGlint
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
-  import net.minecraft.class_10034;
-                      ^
-    symbol:   class class_10034
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:5: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:6: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
-     private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
-                                                           ^
-    symbol:   class class_11659
-    location: class M1790
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:21: error: cannot find symbol
-     private void soberWear$wingsInstead(MatrixStack var1, class_11659 var2, int var3, class_10034 var4, float var5, float var6, CallbackInfo var7) {
-                                                                                       ^
-    symbol:   class class_10034
-    location: class M1790
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
-  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
-                                                    ^
-    symbol:   class RenderStateDataKey
-    location: package net.fabricmc.fabric.api.client.rendering.v1
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:25: error: cannot find symbol
-  import net.minecraft.class_10017;
-                      ^
-    symbol:   class class_10017
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:26: error: cannot find symbol
-  import net.minecraft.class_11659;
-                      ^
-    symbol:   class class_11659
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
-     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                          ^
-    symbol:   class RenderStateDataKey
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
-     public static void extract(Entity var0, class_10017 var1) {
-                                             ^
-    symbol:   class class_10017
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-     public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                         ^
-    symbol:   class class_10017
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-     public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                                                           ^
-    symbol:   class class_11659
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
-     public static class_11659 collector(class_10017 var0, class_11659 var1) {
-                   ^
-    symbol:   class class_11659
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
-     public static class_11659 handCollector(class_11659 var0) {
-                                             ^
-    symbol:   class class_11659
-    location: class s
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
-     public static class_11659 handCollector(class_11659 var0) {
-                   ^
-    symbol:   class class_11659
-    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/input/ClearRain.java:19: error: cannot find symbol
+     private void soberRain(VertexConsumerProvider out, Vec3d pos, class_12077 state, CallbackInfo ci) {
+                                                                   ^
+    symbol:   class class_12077
+    location: class ClearRain
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/w.java:5: error: cannot find symbol
   import net.minecraft.class_10017;
                       ^
@@ -1255,6 +1076,161 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_11947
     location: class w
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:24: error: cannot find symbol
+  import net.fabricmc.fabric.api.client.rendering.v1.RenderStateDataKey;
+                                                    ^
+    symbol:   class RenderStateDataKey
+    location: package net.fabricmc.fabric.api.client.rendering.v1
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:25: error: cannot find symbol
+  import net.minecraft.class_10017;
+                      ^
+    symbol:   class class_10017
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:26: error: cannot find symbol
+  import net.minecraft.class_11659;
+                      ^
+    symbol:   class class_11659
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
+     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                          ^
+    symbol:   class RenderStateDataKey
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:217: error: cannot find symbol
+     public static void extract(Entity var0, class_10017 var1) {
+                                             ^
+    symbol:   class class_10017
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                         ^
+    symbol:   class class_10017
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                                                           ^
+    symbol:   class class_11659
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:309: error: cannot find symbol
+     public static class_11659 collector(class_10017 var0, class_11659 var1) {
+                   ^
+    symbol:   class class_11659
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
+     public static class_11659 handCollector(class_11659 var0) {
+                                             ^
+    symbol:   class class_11659
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:390: error: cannot find symbol
+     public static class_11659 handCollector(class_11659 var0) {
+                   ^
+    symbol:   class class_11659
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:6: error: cannot find symbol
+  import net.minecraft.class_9922;
+                      ^
+    symbol:   class class_9922
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wavehooks/M1695.java:24: error: cannot find symbol
+        class_9922 var1,
+        ^
+    symbol:   class class_9922
+    location: class M1695
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Speed.java:5: error: cannot find symbol
+  import net.minecraft.class_12250;
+                      ^
+    symbol:   class class_12250
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/Items.java:4: error: cannot find symbol
+  import net.minecraft.class_10442;
+                      ^
+    symbol:   class class_10442
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:4: error: cannot find symbol
+  import net.minecraft.class_10017;
+                      ^
+    symbol:   class class_10017
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:5: error: cannot find symbol
+  import net.minecraft.class_10055;
+                      ^
+    symbol:   class class_10055
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:19: error: cannot find symbol
+     private void sober$names(Entity var1, float var2, CallbackInfoReturnable<class_10017> var3) {
+                                                                              ^
+    symbol:   class class_10017
+    location: class PlateEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
+  import net.minecraft.class_12247;
+                      ^
+    symbol:   class class_12247
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:4: error: cannot find symbol
+  import net.minecraft.class_11245;
+                      ^
+    symbol:   class class_11245
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:5: error: cannot find symbol
+  import net.minecraft.class_11246;
+                      ^
+    symbol:   class class_11246
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintQueue.java:17: error: cannot find symbol
+     private void soberTagSword(class_11245 var1, CallbackInfo var2) {
+                                ^
+    symbol:   class class_11245
+    location: class GlintQueue
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:4: error: cannot find symbol
+  import net.minecraft.class_11228;
+                      ^
+    symbol:   class class_11228
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:5: error: cannot find symbol
+  import net.minecraft.class_11540;
+                      ^
+    symbol:   class class_11540
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/GlintDraw.java:18: error: cannot find symbol
+     private void soberBeginSword(class_11540 var1, MatrixStack var2, int var3, int var4, int var5, CallbackInfo var6) {
+                                  ^
+    symbol:   class class_11540
+    location: class GlintDraw
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:4: error: cannot find symbol
+  import net.minecraft.class_11245;
+                      ^
+    symbol:   class class_11245
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:5: error: cannot find symbol
+  import net.minecraft.class_11540;
+                      ^
+    symbol:   class class_11540
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:24: error: cannot find symbol
+     public static void tag(class_11245 var0) {
+                            ^
+    symbol:   class class_11245
+    location: class LiveGlint
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/LiveGlint.java:30: error: cannot find symbol
+     public static void start(class_11540 var0) {
+                              ^
+    symbol:   class class_11540
+    location: class LiveGlint
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:4: error: cannot find symbol
+  import net.minecraft.class_12077;
+                      ^
+    symbol:   class class_12077
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:5: error: cannot find symbol
+  import net.minecraft.class_9976;
+                      ^
+    symbol:   class class_9976
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/airhooks/M1786.java:23: error: cannot find symbol
+     private void soberAir$precipitation(World var1, int var2, float var3, Vec3d var4, class_12077 var5, CallbackInfo var6) {
+                                                                                       ^
+    symbol:   class class_12077
+    location: class M1786
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:4: error: cannot find symbol
   import net.minecraft.class_12175;
                       ^
@@ -1280,6 +1256,16 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_12177
     location: class GlyphCanvas
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
+  import net.minecraft.class_11228;
+                      ^
+    symbol:   class class_11228
+    location: package net.minecraft
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
+     class_11228 sober$getGuiRenderer();
+     ^
+    symbol:   class class_11228
+    location: interface GameRendererAccessor
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:4: error: cannot find symbol
   import net.minecraft.class_12179;
                       ^
@@ -1340,46 +1326,16 @@ Execution failed for task ':compileJava'.
                    ^
     symbol:   class class_12181
     location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:3: error: cannot find symbol
-  import net.minecraft.class_11228;
-                      ^
-    symbol:   class class_11228
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/GameRendererAccessor.java:23: error: cannot find symbol
-     class_11228 sober$getGuiRenderer();
-     ^
-    symbol:   class class_11228
-    location: interface GameRendererAccessor
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-           class_10017 var4 = (class_10017)var3.getReturnValue();
-           ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
-           class_10017 var4 = (class_10017)var3.getReturnValue();
-                               ^
-    symbol:   class class_10017
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
-           if (var4 instanceof class_10055 var5) {
-                               ^
-    symbol:   class class_10055
-    location: class PlateEntity
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
-        s.extract(var1, (class_10017)var3.getReturnValue());
-                         ^
-    symbol:   class class_10017
-    location: class M1670
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:22: error: cannot find symbol
         if (var4 instanceof class_10055 var8 && e.hidesElytra(var8)) {
                             ^
     symbol:   class class_10055
     location: class M1790
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
-     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
-                                                         ^
-    symbol:   variable RenderStateDataKey
-    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
+        s.extract(var1, (class_10017)var3.getReturnValue());
+                         ^
+    symbol:   class class_10017
+    location: class M1670
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/q.java:112: error: cannot find symbol
               class_12337[] var12 = new class_12337[this.runs.size()];
               ^
@@ -1400,6 +1356,26 @@ Execution failed for task ':compileJava'.
                     ^
     symbol:   class class_12337
     location: class q
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/light/s.java:75: error: cannot find symbol
+     private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
+                                                         ^
+    symbol:   variable RenderStateDataKey
+    location: class s
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
+           class_10017 var4 = (class_10017)var3.getReturnValue();
+           ^
+    symbol:   class class_10017
+    location: class PlateEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:21: error: cannot find symbol
+           class_10017 var4 = (class_10017)var3.getReturnValue();
+                               ^
+    symbol:   class class_10017
+    location: class PlateEntity
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/PlateEntity.java:23: error: cannot find symbol
+           if (var4 instanceof class_10055 var5) {
+                               ^
+    symbol:   class class_10055
+    location: class PlateEntity
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/glyph/GlyphCanvas.java:63: error: cannot find symbol
            class_12178 properties = class_12180.method_75553(this);
            ^
@@ -1410,6 +1386,16 @@ Execution failed for task ':compileJava'.
                                     ^
     symbol:   variable class_12180
     location: class GlyphCanvas
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
+        class_12181 capture = ShaderOverlay.capture();
+        ^
+    symbol:   class class_12181
+    location: class WorldEventsMixin
+  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:82: error: cannot find symbol
+           : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
+                                                                                                                           ^
+    symbol:   variable field_60101
+    location: class FogType
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/FoglessLines.java:64: error: cannot find symbol
                  class_12180.method_75547(from.add(atFrom), to.add(atTo), to.subtract(atTo), from.subtract(atFrom), class_12179.method_75539(argb))
                  ^
@@ -1485,27 +1471,11 @@ Execution failed for task ':compileJava'.
                                                                                           ^
     symbol:   variable class_10366
     location: class ShaderOverlay
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:38: error: cannot find symbol
-        class_12181 capture = ShaderOverlay.capture();
-        ^
-    symbol:   class class_12181
-    location: class WorldEventsMixin
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/WorldEventsMixin.java:82: error: cannot find symbol
-           : ((GameRendererAccessor)MinecraftClient.getInstance().gameRenderer).sober$getFogRenderer().method_71109(FogType.field_60101);
-                                                                                                                           ^
-    symbol:   variable field_60101
-    location: class FogType
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:11: error: Wrapping has protected access in DensityFunctionTypes
-  import net.minecraft.world.gen.densityfunction.DensityFunctionTypes.Wrapping;
-                                                                     ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
-           if (df instanceof Wrapping w) {
-                             ^
-  155 errors
+  151 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 19s
+BUILD FAILED in 14s
 1 actionable task: 1 executed
