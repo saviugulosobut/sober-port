@@ -1,18 +1,18 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 166 em 30 arquivos
+Erros: 162 em 28 arquivos
 
 ## Simbolos ausentes
 
 - 15: class class_11659
 - 12: class class_10017
-- 8: class class_10055
 - 6: class class_12075
 - 5: class class_9922
 - 4: class class_12247
 - 4: class class_11245
 - 4: class class_11228
 - 4: class class_11540
+- 4: class class_10055
 - 4: class class_12077
 - 4: class class_9976
 - 4: class class_11785
@@ -53,7 +53,7 @@ Erros: 166 em 30 arquivos
 
 ## Mensagens
 
-- 136: cannot find symbol
+- 132: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
@@ -86,7 +86,6 @@ Erros: 166 em 30 arquivos
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
-- 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
 - 2: src/main/java/dusk/mix/SkyHook.java
@@ -94,7 +93,6 @@ Erros: 166 em 30 arquivos
 - 2: src/main/java/dusk/lighthooks/M1677.java
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
-- 2: src/main/java/dusk/wearhooks/Steps.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
 - 2: src/main/java/dev/sober/gui/SdfText.java

@@ -6,16 +6,6 @@ Fabric Loom: 1.9.2
 :remapping 50 mods from modImplementation (java-api)
 
 > Task :compileJava
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Dance.java:5: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/Dance.java:45: error: cannot find symbol
-   public static void pose(PlayerEntityModel var0, class_10055 var1) {
-                                                   ^
-  symbol:   class class_10055
-  location: class Dance
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
 import net.minecraft.class_12247;
                     ^
@@ -234,16 +224,6 @@ import net.minecraft.class_11540;
                             ^
   symbol:   class class_11540
   location: class LiveGlint
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:4: error: cannot find symbol
-import net.minecraft.class_10055;
-                    ^
-  symbol:   class class_10055
-  location: package net.minecraft
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:17: error: cannot find symbol
-   private void sober$step(class_10055 var1, CallbackInfo var2) {
-                           ^
-  symbol:   class class_10055
-  location: class Steps
 /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
 import net.minecraft.class_10034;
                     ^
@@ -768,10 +748,10 @@ Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
-159 errors
+155 errors
 
 > Task :compileJava FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485016525.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798485147002.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
 FAILURE: Build failed with an exception.
@@ -875,16 +855,6 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:37: error: wrong number of type arguments; required 1
      private void soberGlow$radiance(EntityRenderer<?, ?> var1, class_10017 var2, MatrixStack var3, class_11659 var4, class_12075 var5, Operation<Void> var6) {
                                                    ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Dance.java:5: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/Dance.java:45: error: cannot find symbol
-     public static void pose(PlayerEntityModel var0, class_10055 var1) {
-                                                     ^
-    symbol:   class class_10055
-    location: class Dance
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/mix/FinishTexture.java:5: error: cannot find symbol
   import net.minecraft.class_12247;
                       ^
@@ -1100,16 +1070,6 @@ Execution failed for task ':compileJava'.
                               ^
     symbol:   class class_11540
     location: class LiveGlint
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:4: error: cannot find symbol
-  import net.minecraft.class_10055;
-                      ^
-    symbol:   class class_10055
-    location: package net.minecraft
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/Steps.java:17: error: cannot find symbol
-     private void sober$step(class_10055 var1, CallbackInfo var2) {
-                             ^
-    symbol:   class class_10055
-    location: class Steps
   /home/runner/work/sober-port/sober-port/src/main/java/dusk/wearhooks/M1790.java:4: error: cannot find symbol
   import net.minecraft.class_10034;
                       ^
@@ -1541,11 +1501,11 @@ Execution failed for task ':compileJava'.
   /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/util/ExactDensity.java:19: error: Wrapping has protected access in DensityFunctionTypes
            if (df instanceof Wrapping w) {
                              ^
-  159 errors
+  155 errors
 
 * Try:
 > Check your code and dependencies to fix the compilation error(s)
 > Run with --scan to get full insights.
 
-BUILD FAILED in 16s
+BUILD FAILED in 19s
 1 actionable task: 1 executed
