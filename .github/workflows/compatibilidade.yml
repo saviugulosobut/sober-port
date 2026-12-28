@@ -58,6 +58,7 @@ jobs:
           python3 tools/portar_lote5.py
           python3 tools/portar_lote6.py
           python3 tools/portar_lote7.py
+          for n in 8 9 10; do if [ -f tools/portar_lote$n.py ]; then python3 tools/portar_lote$n.py; fi; done
           python3 tools/usos_gpu.py
       - name: Compilar (erros sao esperados)
         run: |
