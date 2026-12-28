@@ -3,7 +3,7 @@ package dusk.feather;
 import dev.sober.compat.gpu.Sistema;
 import dev.sober.compat.gpu.CommandEncoder;
 import dev.sober.compat.gpu.GpuDevice;
-import com.mojang.blaze3d.systems.RenderSystem;
+import dev.sober.compat.gpu.GpuTexture;
 import dev.sober.compat.gpu.AddressMode;
 import dev.sober.compat.gpu.FilterMode;
 import dev.sober.compat.gpu.GpuTextureView;
@@ -18,6 +18,7 @@ import dev.sober.compat.gpu.Amostrador;
 import net.minecraft.client.MinecraftClient;
 import net.minecraft.client.texture.AbstractTexture;
 import net.minecraft.client.texture.NativeImage;
+import net.minecraft.resource.ResourceManager;
 import net.minecraft.util.Identifier;
 import org.jspecify.annotations.Nullable;
 
@@ -25,15 +26,11 @@ public final class w {
    public static final Identifier ALBEDO = Wardrobe.id("wings/feathers");
    public static final Identifier GLOW = Wardrobe.id("wings/glow");
    private static final int LEVELS = 5;
-   @Nullable
    private static CompletableFuture<w.n> painting;
    private static long paintedFrom;
    private static volatile long paintMillis;
-   @Nullable
    private static w.a albedo;
-   @Nullable
    private static w.a glow;
-   @Nullable
    private static Amostrador sampler;
    private static boolean broken;
 
@@ -73,8 +70,8 @@ public final class w {
                }
 
                try {
-                  albedo = new w.a("Sober wing feathers", var0.albedo, sampler);
-                  glow = new w.a("Sober wing glow", var0.glow, sampler);
+                  albedo = new w.a("Sober wing feathers", var0.albedo);
+                  glow = new w.a("Sober wing glow", var0.glow);
                } finally {
                   var0.close();
                }
@@ -102,12 +99,12 @@ public final class w {
 
    @Nullable
    static GpuTextureView albedoView() {
-      return albedo == null ? null : albedo.method_71659();
+      return albedo == null ? null : albedo.vista;
    }
 
    @Nullable
    static GpuTextureView glowView() {
-      return glow == null ? null : glow.method_71659();
+      return glow == null ? null : glow.vista;
    }
 
    @Nullable
@@ -160,18 +157,35 @@ public final class w {
       return var3;
    }
 
+   /** Textura do jogo apoiada na textura da camada de GPU. */
    private static final class a extends AbstractTexture {
-      a(String var1, NativeImage[] var2, Amostrador var3) {
+      private final GpuTexture textura;
+      final GpuTextureView vista;
+
+      a(String var1, NativeImage[] var2) {
          GpuDevice var4 = Sistema.getDevice();
-         this.field_56974 = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
-         this.field_60597 = var4.createTextureView(this.field_56974);
-         this.field_63613 = var3;
+         this.textura = var4.createTexture(() -> var1, 5, TextureFormat.RGBA8, var2[0].getWidth(), var2[0].getHeight(), 1, var2.length);
+         this.vista = var4.createTextureView(this.textura);
          CommandEncoder var5 = var4.createCommandEncoder();
 
          for (int var6 = 0; var6 < var2.length; var6++) {
             NativeImage var7 = var2[var6];
-            var5.writeToTexture(this.field_56974, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
+            var5.writeToTexture(this.textura, var7, var6, 0, 0, 0, var7.getWidth(), var7.getHeight(), 0, 0);
          }
+      }
+
+      @Override
+      public int getGlId() {
+         return this.textura.id();
+      }
+
+      @Override
+      public void load(ResourceManager recursos) {
+      }
+
+      @Override
+      public void close() {
+         this.textura.close();
       }
    }
 
