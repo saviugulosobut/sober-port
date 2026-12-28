@@ -182,7 +182,7 @@ public final class Plates extends Module {
          float var27;
          while (true) {
             if (!var13.hasNext()) {
-               var10.sort(Comparator.comparingDouble(var0 -> -var0.dist));
+               var10.sort(Comparator.comparingDouble((Plates.Card var0) -> -var0.dist));
 
                for (Plates.Card var32 : (Iterable<Plates.Card>)(Iterable)var10) {
                   float var33 = this.num("size") * 0.01F * (1.0F - this.num("shrink") * 0.01F * (float)Math.min(1.0, var32.dist / 80.0));

@@ -1,6 +1,6 @@
 # Erros de compilacao na 1.21.1
 
-Erros: 188 em 38 arquivos
+Erros: 184 em 36 arquivos
 
 ## Simbolos ausentes
 
@@ -50,29 +50,24 @@ Erros: 188 em 38 arquivos
 - 1: method method_73361()
 - 1: method findProfileByName(String)
 - 1: method uploadImmediateVertexBuffer(ByteBuffer)
-- 1: variable l
-- 1: variable dist
 - 1: method method_74193()
 - 1: variable RenderStateDataKey
 - 1: method method_63512()
 - 1: method method_76648(int)
 - 1: variable class_11897
-- 1: method method_28510()
-- 1: method method_30976()
 - 1: class class_12186
 - 1: variable class_10366
 - 1: method method_30278()
-- 1: variable field_54891
-- 1: method method_73544(GameProfile,boolean)
 - 1: variable field_60101
 
 ## Mensagens
 
-- 152: cannot find symbol
+- 146: cannot find symbol
 - 4: package net.minecraft.class_10017 does not exist
 - 4: package net.minecraft.class_11659 does not exist
 - 4: Wrapping has protected access in DensityFunctionTypes
 - 4: package net.minecraft.class_12180 does not exist
+- 4: package lx does not exist
 - 2: wrong number of type arguments; required 1
 - 2: package net.minecraft.class_12247 does not exist
 - 2: package net.minecraft.class_10444 does not exist
@@ -81,7 +76,6 @@ Erros: 188 em 38 arquivos
 - 2: package net.minecraft.class_342 does not exist
 - 2: annotation value not of an allowable type
 - 2: incompatible types: inference variable U has incompatible bounds
-- 2: package l does not exist
 - 2: method submitTextured in class GuiBatch cannot be applied to given types;
 
 ## Arquivos
@@ -102,12 +96,11 @@ Erros: 188 em 38 arquivos
 - 4: src/main/java/dusk/cord/input/ClearRain.java
 - 4: src/main/java/dusk/lighthooks/M1671.java
 - 4: src/main/java/dusk/LiveGlint.java
-- 4: src/main/java/dev/sober/util/SeedCarvers.java
 - 4: src/main/java/dev/sober/util/ExactDensity.java
 - 4: src/main/java/dev/sober/mixin/WorldEventsMixin.java
+- 4: src/main/java/dusk/cord/FieldKit.java
 - 3: src/main/java/dusk/lighthooks/M1673.java
 - 3: src/main/java/dev/sober/gui/Theme.java
-- 3: src/main/java/dusk/cord/FieldKit.java
 - 2: src/main/java/dusk/Dance.java
 - 2: src/main/java/dusk/mix/FinishTexture.java
 - 2: src/main/java/dusk/mix/Items.java
@@ -117,10 +110,9 @@ Erros: 188 em 38 arquivos
 - 2: src/main/java/dusk/lighthooks/M1672.java
 - 2: src/main/java/dusk/wavehooks/M1695.java
 - 2: src/main/java/dusk/wearhooks/Steps.java
+- 2: src/main/java/dev/sober/util/SeedCarvers.java
 - 2: src/main/java/dev/sober/mixin/GameRendererAccessor.java
 - 2: src/main/java/dusk/optics/hooks/TotemPop.java
-- 2: src/main/java/dusk/Plates.java
 - 2: src/main/java/dev/sober/gui/SdfText.java
 - 1: src/main/java/dusk/cord/Gfx.java
-- 1: src/main/java/dev/sober/gui/UiSounds.java
-- 1: src/main/java/dev/sober/gui/DropdownScreen.java
+- 1: src/main/java/dusk/Plates.java

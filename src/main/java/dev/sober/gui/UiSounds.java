@@ -150,7 +150,7 @@ public final class UiSounds {
                silk("silk_hover", jitter(0.03F), 0.35F);
                break;
             case Bubble:
-               play(SoundEvents.field_54891, 1.45F + var0, 0.45F);
+               play(SoundEvents.BLOCK_BUBBLE_COLUMN_BUBBLE_POP, 1.45F + var0, 0.45F);
                break;
             case Crystal:
                play(SoundEvents.BLOCK_AMETHYST_BLOCK_HIT, 1.7F + var0, 0.3F);

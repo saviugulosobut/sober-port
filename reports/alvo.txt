@@ -1,4 +1,4 @@
-151 erros no alvo; 356 linhas de erro no log
+151 erros no alvo; 346 linhas de erro no log
 
 
 
@@ -320,17 +320,17 @@ src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
   symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
   location: class VertexFormat
 
-src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
-                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
-                                                       ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
-                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
+      if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
+                                    ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
+               radius = Math.max(radius, lx.range.get());
 
-src/main/java/dusk/cord/FieldKit.java:255: error: cannot find symbol
-                        .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
-                                                                                                         ^
-  symbol:   variable l
-  location: class FieldKit
+src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
+               radius = Math.max(radius, lx.range.get());
+                                           ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/lighthooks/M1670.java:27: error: cannot find symbol
+      s.extract(var1, (class_10017)var3.getReturnValue());
 
 src/main/java/dusk/light/s.java:75: error: cannot find symbol
    private static final RenderStateDataKey<s.k> MARK = RenderStateDataKey.create(() -> "sober:radiance");
@@ -521,12 +521,18 @@ src/main/java/dev/sober/util/ShaderOverlay.java:17: error: package net.minecraft
 src/main/java/dev/sober/mixin/WorldEventsMixin.java:9: error: package net.minecraft.class_12180 does not exist
   import net.minecraft.class_12180.class_12181;
                                   ^
-  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
-                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
+        if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
 
-src/main/java/dusk/cord/FieldKit.java:255: error: package l does not exist
-                          .removeIf(posx -> !near(posx, l.range.get()) || !mc.world.isChunkLoaded(posx) || l.match(mc.world.getBlockState(posx)) == null);
-                                                         ^
+src/main/java/dusk/cord/FieldKit.java:193: error: package lx does not exist
+        if (type != null && near(p, lx.range.get()) && l.boxes.size() < l.limit.get()) {
+                                      ^
+  /home/runner/work/sober-port/sober-port/src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
+                 radius = Math.max(radius, lx.range.get());
+
+src/main/java/dusk/cord/FieldKit.java:245: error: package lx does not exist
+                 radius = Math.max(radius, lx.range.get());
+                                             ^
   Note: Recompile with -Xlint:deprecation for details.
   Note: Some input files use or override a deprecated API.
 
@@ -535,9 +541,3 @@ src/main/java/dev/sober/gui/SdfText.java:173: error: method submitTextured in cl
                ^
     required: DrawContext,Identifier,int
     found:    DrawContext,RenderPipeline,Identifier,int
-
-src/main/java/dusk/cord/Gfx.java:75: error: cannot find symbol
-              GpuBuffer vertices = pipeline.getVertexFormat().uploadImmediateVertexBuffer(mesh.getBuffer());
-                                                             ^
-    symbol:   method uploadImmediateVertexBuffer(ByteBuffer)
-    location: class VertexFormat

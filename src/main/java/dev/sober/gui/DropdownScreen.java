@@ -1324,7 +1324,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
 
       try {
          if (this.skin == null) {
-            this.skin = this.client.getSkinProvider().method_73544(this.client.getGameProfile(), false);
+            this.skin = () -> this.client.getSkinProvider().getSkinTextures(this.client.getGameProfile());
          }
 
          SkinTextures var14 = this.skin.get();

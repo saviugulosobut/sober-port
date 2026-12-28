@@ -129,7 +129,7 @@ public final class SeedCarvers {
          }
       }
 
-      CarvingMask mask = chunk.method_28510();
+      CarvingMask mask = chunk.getOrCreateCarvingMask(net.minecraft.world.gen.GenerationStep.Carver.AIR);
       AquiferSampler aquifer = AquiferSampler.seaLevel((x, y, z) -> new FluidLevel(Integer.MIN_VALUE, Blocks.AIR.getDefaultState()));
       CarverContext context = new CarverContext(gen, registries, OVERWORLD, null, noise, null);
       ChunkRandom random = new ChunkRandom(new CheckedRandom(RandomSeed.getSeed()));
@@ -143,7 +143,7 @@ public final class SeedCarvers {
                .getBiome(BiomeCoords.fromBlock(from.getStartX()), 0, BiomeCoords.fromBlock(from.getStartZ()), noise.getMultiNoiseSampler());
             int index = 0;
 
-            for (RegistryEntry<ConfiguredCarver<?>> entry : biome.value().getGenerationSettings().method_30976()) {
+            for (RegistryEntry<ConfiguredCarver<?>> entry : biome.value().getGenerationSettings().getCarversForStep(net.minecraft.world.gen.GenerationStep.Carver.AIR)) {
                ConfiguredCarver<?> carver = entry.value();
                random.setCarverSeed(seed + index, from.x, from.z);
                if (carver.shouldCarve(random)) {
