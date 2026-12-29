@@ -53,6 +53,7 @@
     "LightStorageAccessor",
     "PortedBlockUpdateMixin",
     "PortedLightFeedMixin",
-    "NameProtectMixin"
+    "NameProtectMixin",
+    "SpearModelMixin"
   ]
 }

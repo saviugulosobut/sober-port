@@ -25,6 +25,7 @@ public class SoberClient implements ClientModInitializer {
 
    public void onInitializeClient() {
       Module.bindClient();
+      dev.sober.render.SpearModels.register();
       MENU = new MenuOptions();
       ClickGuiKey.register();
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)var0 -> {

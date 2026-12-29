@@ -19,9 +19,9 @@ Fabric Loom: 1.9.2
 > Task :remapSourcesJar SKIPPED
 > Task :assemble
 > Task :build
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798535032520.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798539370353.json
 
-BUILD SUCCESSFUL in 14s
+BUILD SUCCESSFUL in 15s
 5 actionable tasks: 4 executed, 1 up-to-date
-total 57224
--rw-r--r-- 1 runner runner 58595427 Dec 29 09:04 sober-client-1.21.1.jar
+total 57232
+-rw-r--r-- 1 runner runner 58604633 Dec 29 10:16 sober-client-1.21.1.jar
