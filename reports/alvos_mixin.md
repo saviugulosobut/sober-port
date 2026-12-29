@@ -1,6 +1,5 @@
 # Alvos de mixin com problema
 
-- src/main/java/dev/sober/mixin/InGameHudMixin.java @WrapOperation: alvo Lnet/minecraft/class_332;method_51439(Lnet/minecraft/class_327;Lnet/minecraft/class_2561;IIIZ)V nao e chamado em net.minecraft.client.gui.hud.InGameHud.method_1757(Lnet/minecraft/class_332;Lnet/minecraft/class_266;)V. Chamadas: DrawContext.method_51741=draw(Ljava/lang/Runnable;)V | InGameHud.method_1756=getTextRenderer()L~client/font/TextRenderer;
 - src/main/java/dev/sober/mixin/feature/TimerMixin.java @Inject: metodo method_60639(J)I nao existe em net.minecraft.client.render.RenderTickCounter.Dynamic. Mesma assinatura: beginRenderTick=beginRenderTick(J)I
 - src/main/java/dusk/lighthooks/M1674.java @Inject: metodo method_73477 nao existe em net.minecraft.client.render.OutlineVertexConsumerProvider. Mesma assinatura: 
 - src/main/java/dusk/optics/hooks/BlastDebris.java @Inject: metodo method_73228 nao existe em net.minecraft.client.world.ClientWorld. Mesma assinatura: 
