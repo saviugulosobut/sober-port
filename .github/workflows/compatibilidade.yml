@@ -68,6 +68,7 @@ jobs:
           python3 tools/trecho.py
           python3 tools/checar_mixins.py
           python3 tools/sombras.py
+          python3 tools/handlers.py
       - name: Gerar o jar
         run: |
           gradle build --no-daemon --console=plain > reports/build.log 2>&1 || true
