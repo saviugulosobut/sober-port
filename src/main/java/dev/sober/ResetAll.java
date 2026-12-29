@@ -4,7 +4,7 @@ import com.google.gson.JsonObject;
 import java.nio.file.Path;
 
 public final class ResetAll {
-   private static final String[] FILES;
+   private static String[] FILES;
    private static JsonObject defaults;
 
    private ResetAll() {
