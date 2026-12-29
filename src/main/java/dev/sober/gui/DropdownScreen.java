@@ -131,6 +131,9 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
    private int popupY;
    private boolean renaming;
    private String renameBuffer = "";
+   private int renameSlot;
+   private int deleteSlot = -1;
+   private long deleteAt;
    private static final int GLASS_VEIL = -2146825716;
 
    public static void resetLayout() {
@@ -1492,7 +1495,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
                   this.rect(var1, var11 + 4, var13 + 9, 3.0F, 16.0F, 1, ACCENT);
                }
 
-               if (this.renaming && 0 == var15) {
+               if (this.renaming && this.renameSlot == var15) {
                   int var28 = Math.max(60, var18);
                   this.rect(var1, var11 + 9, var13 + 4, var28, 14.0F, 5, VALUE);
                   this.text(var1, this.tail(this.renameBuffer, var28 - 14) + "|", var11 + 13, var13 + 7, TEXT);
@@ -1507,7 +1510,7 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
                   }
                }
 
-               this.text(var1, this.fit(ConfigSlots.enabledCount(var15) + " modules  -  " + null, var18), var11 + 13, var13 + 21, MUTED);
+               this.text(var1, this.fit(ConfigSlots.enabledCount(var15) + " modules", var18), var11 + 13, var13 + 21, MUTED);
                if (var8) {
                   this.hit(DropdownScreen.Kind.CONFIG_SLOT, var11, var13, var17 - var11 - 4, 34.0F, null, var15);
                }
@@ -1593,29 +1596,64 @@ public final class DropdownScreen extends Screen implements ModuleMenu {
       }
 
       if (var13) {
-         this.hover("caction" + var12, (String)((Object[])null)[var8]);
+         this.hover("caction" + var12, "");
       }
    }
 
    private void startRename(int var1) {
       configs();
       this.renaming = true;
+      this.renameSlot = var1;
       this.renameBuffer = ConfigSlots.name(var1);
       this.searching = false;
    }
 
    private void commitRename() {
       this.renaming = false;
-      configs();
+      ConfigSlots.rename(this.renameSlot, this.renameBuffer);
    }
 
-   private void configAction(int var1, Object var2) {
-      if (var2 instanceof Integer var3 && var3 >= 0) {
-         configs();
+   private void configAction(int action, Object target) {
+      int slot = target instanceof Integer i ? i : -1;
+      if (action == 6) {
+         int free = ConfigSlots.firstEmpty();
+         if (free < 0) {
+            say("Os 5 slots estao cheios.");
+         } else {
+            ConfigSlots.save(free);
+         }
+      } else if (action == 5) {
+         int free = ConfigSlots.firstEmpty();
+         if (free < 0 || !ConfigSlots.importJson(free, this.client.keyboard.getClipboard())) {
+            say("Nao importei: copie um codigo SC- e deixe um slot livre.");
+         } else {
+            say("Importado. Aperte LOAD para usar.");
+         }
+      } else if (slot >= 0 && action == 0) {
+         ConfigSlots.save(slot);
+         say("Salvo.");
+      } else if (slot >= 0 && action == 1) {
+         ConfigSlots.activate(slot);
+         say("Carregado.");
+      } else if (slot >= 0 && action == 2) {
+         this.client.keyboard.setClipboard(ConfigSlots.export(slot));
+         say("Codigo copiado.");
+      } else if (slot >= 0 && action == 4) {
+         if (this.deleteSlot == slot && System.currentTimeMillis() - this.deleteAt < 3000L) {
+            ConfigSlots.delete(slot);
+            this.deleteSlot = -1;
+         } else {
+            this.deleteSlot = slot;
+            this.deleteAt = System.currentTimeMillis();
+            say("Aperte DELETE de novo para apagar.");
+         }
       }
+   }
 
-      configs();
-      SoberClient.CONFIG.save();
+   private void say(String text) {
+      if (this.client.player != null) {
+         this.client.player.sendMessage(net.minecraft.text.Text.literal("[Sober] " + text), false);
+      }
    }
 
    private void hover(Object var1, String var2) {

@@ -821,7 +821,7 @@ final class SettingsPane {
             );
          }
 
-         this.text(var1, MenuKit.fit(null, var4 - 110, 0.58F, false), var22, var15 + 15.5F, 0.58F, this.pal.muted(), false);
+         this.text(var1, MenuKit.fit("", var4 - 110, 0.58F, false), var22, var15 + 15.5F, 0.58F, this.pal.muted(), false);
          float var44 = var2 + var4 - 12;
          if (var14 == var8) {
             int var24 = this.c(var9);
@@ -928,7 +928,7 @@ final class SettingsPane {
       this.text(var1, var15, var17, var4 + (var6 - 7.0F) / 2.0F, 0.68F, MenuKit.lerp(var8, -1, 0.25F * var13), var9);
       this.hit(SettingsPane.Kind.CONFIG_ACTION, var3, var4, var5, var6, null, var7);
       if (var12) {
-         this.hover("caction" + var7, (String)((Object[])null)[var7]);
+         this.hover("caction" + var7, "");
       }
    }
 
@@ -956,7 +956,7 @@ final class SettingsPane {
       );
       this.hit(SettingsPane.Kind.CONFIG_ACTION, var3, var4, var5, var6, null, var7);
       if (var10) {
-         this.hover("caction" + var7, (String)((Object[])null)[var7]);
+         this.hover("caction" + var7, "");
       }
    }
 
