@@ -16,9 +16,6 @@ Erros: 0 em 0 arquivos
 ```
    @ModifyExpressionValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:39: warning: Unable to determine descriptor for @ModifyExpressionValue target method
-   @ModifyExpressionValue(
-   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:39: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1657;method_5721()Z'
    @ModifyExpressionValue(
    ^
@@ -64,14 +61,17 @@ Erros: 0 em 0 arquivos
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerMoveEventsMixin.java:13: warning: Unable to determine descriptor for @WrapMethod target method
    @WrapMethod(
    ^
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/MouseMixin.java:19: warning: Unable to determine descriptor for @WrapOperation target method
+   @WrapOperation(
+   ^
 Note: Some input files use or override a deprecated API.
 Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 100 warnings
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798548542005.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798551108256.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 25s
+BUILD SUCCESSFUL in 24s
 1 actionable task: 1 executed
 ```

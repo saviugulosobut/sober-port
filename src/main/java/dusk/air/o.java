@@ -163,7 +163,7 @@ public final class o {
    }
 
    private static boolean allowed(MinecraftClient var0) {
-      return false;
+      return var0.world != null && var0.player != null && Atmosphere.WEATHER.enabled() && Atmosphere.WEATHER.sound.enabled();
    }
 
    private static float exposure(MinecraftClient var0) {

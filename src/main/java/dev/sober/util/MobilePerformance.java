@@ -1,17 +1,18 @@
 package dev.sober.util;
 
 public final class MobilePerformance {
-   private static final boolean ANDROID = false;
+   private static final boolean ANDROID = System.getenv("ANDROID_ROOT") != null
+      || System.getenv("POJAV_NATIVEDIR") != null;
 
    private MobilePerformance() {
    }
 
    public static boolean isAndroid() {
-      return false;
+      return ANDROID;
    }
 
    public static boolean active() {
-      return false;
+      return ANDROID;
    }
 
    public static int segments(int original, int minimum) {
