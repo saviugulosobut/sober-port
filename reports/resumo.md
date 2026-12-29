@@ -16,23 +16,20 @@ Erros: 0 em 0 arquivos
 ```
    @ModifyExpressionValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:39: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1657;method_5721()Z'
-   @ModifyExpressionValue(
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:30: warning: Unable to determine descriptor for @ModifyExpressionValue target method
-   @ModifyExpressionValue(
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:30: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1297;method_5869()Z'
-   @ModifyExpressionValue(
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:25: warning: Unable to determine descriptor for @ModifyExpressionValue target method
-   @ModifyExpressionValue(
-   ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:25: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1656;method_7252()F'
    @ModifyExpressionValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusPowderSnowMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
-   @ModifyReturnValue(
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:27: warning: Unable to determine descriptor for @ModifyExpressionValue target method
+   @ModifyExpressionValue(
+   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:27: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1657;method_5721()Z'
+   @ModifyExpressionValue(
+   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:39: warning: Unable to determine descriptor for @ModifyExpressionValue target method
+   @ModifyExpressionValue(
+   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/TridentBoostMixin.java:39: warning: Unable to locate method mapping for @At(INVOKE.<target>) 'Lnet/minecraft/class_1657;method_5721()Z'
+   @ModifyExpressionValue(
    ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:14: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
@@ -40,19 +37,22 @@ Erros: 0 em 0 arquivos
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyEntityMixin.java:22: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/FlyPlayerMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/ElytraFlyMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
-   @ModifyReturnValue(
-   ^
-/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:27: warning: Unable to determine descriptor for @ModifyReturnValue target method
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusPowderSnowMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/BoatNoclipMixin.java:12: warning: Unable to determine descriptor for @ModifyReturnValue target method
+   @ModifyReturnValue(
+   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/JesusFluidMixin.java:13: warning: Unable to determine descriptor for @ModifyReturnValue target method
+   @ModifyReturnValue(
+   ^
+/home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerAttackMixin.java:27: warning: Unable to determine descriptor for @ModifyReturnValue target method
    @ModifyReturnValue(
    ^
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/EntityControlPlayerMixin.java:11: warning: Unable to determine descriptor for @ModifyReturnValue target method
@@ -61,7 +61,7 @@ Erros: 0 em 0 arquivos
 /home/runner/work/sober-port/sober-port/src/main/java/dev/sober/mixin/feature/PlayerMoveEventsMixin.java:13: warning: Unable to determine descriptor for @WrapMethod target method
    @WrapMethod(
    ^
-/home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/MouseMixin.java:19: warning: Unable to determine descriptor for @WrapOperation target method
+/home/runner/work/sober-port/sober-port/src/main/java/dusk/camhooks/GameRendererMixin.java:15: warning: Unable to determine descriptor for @WrapOperation target method
    @WrapOperation(
    ^
 Note: Some input files use or override a deprecated API.
@@ -69,9 +69,9 @@ Note: Recompile with -Xlint:deprecation for details.
 Note: Some input files use unchecked or unsafe operations.
 Note: Recompile with -Xlint:unchecked for details.
 100 warnings
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798533892361.json
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_2-1798534162990.json
 [Incubating] Problems report is available at: file:///home/runner/work/sober-port/sober-port/build/reports/problems/problems-report.html
 
-BUILD SUCCESSFUL in 23s
+BUILD SUCCESSFUL in 19s
 1 actionable task: 1 executed
 ```
