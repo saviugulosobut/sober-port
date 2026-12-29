@@ -84,6 +84,11 @@ public final class ModuleManager {
       Set<Integer> down = new HashSet<>();
 
       for (Module m : this.modules) {
+         // A tecla do menu ja e tratada pelo ClickGuiKey
+         if (m instanceof MenuOptions) {
+            continue;
+         }
+
          int key = m.getKey();
          if (key >= 32 && key <= 348 && InputUtil.isKeyPressed(mc.getWindow().getHandle(), key)) {
             down.add(key);

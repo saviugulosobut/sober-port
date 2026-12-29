@@ -38,6 +38,20 @@ public class SoberClient implements ClientModInitializer {
       });
       // Depois de todos os entrypoints terem registrado os modulos
       net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
+         // O Click GUI precisa estar na lista para aparecer no menu e ter as opcoes salvas
+         if (!MODULES.all().contains(MENU)) {
+            MODULES.add(MENU);
+         }
+
+         // Visual original do menu; o que estiver salvo no config vence
+         try {
+            MENU.migrate();
+            MENU.format.set(MenuOptions.Format.LiquidGlass);
+            MENU.blur.set(true);
+         } catch (RuntimeException e) {
+            LOG.error("Sober: falha ao aplicar o visual do menu", e);
+         }
+
          ResetAll.capture();
          CONFIG.load();
       });
