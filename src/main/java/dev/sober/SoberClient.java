@@ -34,6 +34,7 @@ public class SoberClient implements ClientModInitializer {
          ClickGuiKey.tick(var0);
          o.tick(var0);
          CONFIG.tick(var0);
+         MODULES.pollKeybinds(var0);
       });
       // Depois de todos os entrypoints terem registrado os modulos
       net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
