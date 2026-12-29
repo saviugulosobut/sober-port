@@ -1,9 +1,8 @@
 # Nomes que nao existem na 1.21.1
 
-## Mixins (3 arquivos)
+## Mixins (2 arquivos)
 
 - src/main/java/dusk/optics/hooks/BlastDebris.java: method_73228
-- src/main/java/dusk/cord/input/ChatEditor.java: method_74245
 - src/main/java/dusk/lighthooks/M1674.java: field_61740, method_73477
 
 ## Outros (32 arquivos)
