@@ -20,9 +20,17 @@ public final class Notifications {
    }
 
    public static void push(String var0, String var1, Notifications.Type var2) {
+      MinecraftClient mc = MinecraftClient.getInstance();
+      if (mc.player != null) {
+         boolean chat = var2 == Notifications.Type.WARNING || var2 == Notifications.Type.ERROR;
+         mc.player.sendMessage(net.minecraft.text.Text.literal("[" + var0 + "] " + var1), !chat);
+      }
    }
 
    public static void toggled(Module var0) {
+      if (!(var0 instanceof dev.sober.module.BusModule bus) || bus.notificationsOn()) {
+         push(var0.name, var0.isActive() ? "ligado" : "desligado", Notifications.Type.INFO);
+      }
    }
 
    private static void add(Notifications.Entry var0) {
