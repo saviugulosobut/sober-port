@@ -5,6 +5,7 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 ## LEIA ANTES: decisões do dono
 - **O servidor dele TEM LANÇAS.** Não dizer que "não existem na 1.21.1": o cliente é 1.21.1, mas o servidor manda a lança (ViaBackwards) como espada chamada "1.21.x ... Spear". Todo recurso de lança deve funcionar com esse item.
 - **Modo leve.** O celular dele trava: menu `Standard`, sem `Background Blur` e sem `Shimmer`. Não voltar o visual pesado como padrão.
+- **NanoVG funciona no celular dele** (testado por ele na 1.21.11). Não tratar como impedimento.
 - Ele testa no jogo depois; seguir completando o que falta.
 
 ## Lanças (feito, falta testar)
@@ -14,12 +15,12 @@ Objetivo: portar TUDO do Sober, sem remover nada sem autorização. Partes difí
 ## ATENÇÃO: o .jar original tem métodos vazios
 Vários métodos do .jar do Release `v1` são só `return` (o `decompiled/` tem os mesmos).
 - Já reescritos: `Config`, `ConfigSlots`, `ResetAll`, teclas do `ModuleManager`.
-- Eventos: os `ModuleManager.on*` continuam vazios DE PROPÓSITO. Cada grupo tem o seu: `Addons.tick`, `BaseFindingPort` (render, chunk, bloco), `dusk/bridge/Eventos.java` (render, chunk, bloco dos outros módulos do Addons), EventBus (módulos Anubis) e eventos Fabric próprios (`dusk.*`). Não chamar em dobro.
+- Eventos: os `ModuleManager.on*` continuam vazios DE PROPÓSITO. Cada grupo tem o seu: `Addons.tick`, `BaseFindingPort`, `dusk/bridge/Eventos.java`, EventBus (módulos Anubis) e eventos Fabric próprios (`dusk.*`). Não chamar em dobro.
 - Sem chamada conhecida: `onEntitySpawn` (ver se algum módulo sobrescreve antes de criar o mixin).
 
 ## Como funciona
 - `src/main/java` e `src/main/resources`: código (nomes Yarn 1.21.1) e recursos originais do .jar.
-- Push em `src/`, `tools/` ou no workflow compila no GitHub Actions (artefato `sober-port-jar`).
+- Push em `build.gradle`, `src/`, `tools/` ou no workflow compila no GitHub Actions (artefato `sober-port-jar`).
 - Relatórios em `reports/`: `compile.log`, `build_fim.txt`, `alvos_mixin.md`.
 - Os scripts `tools/portar_*.py` rodam de novo a cada build.
 - Antes de editar o workflow, ler a versão atual do `main`.
@@ -33,13 +34,13 @@ Vários métodos do .jar do Release `v1` são só `return` (o `decompiled/` tem 
 12. `M1674` saiu do `sober-light.mixins.json`. `BlastDebris` com `require = 0`.
 13. Teclas dos módulos; `MenuOptions` na lista; config salva ao fechar tela; modo leve.
 14. `Eventos.java`.
+15. NanoVG (`BeatsCard`, `NvgCanvas`) com `include` no `build.gradle`; natives vêm do launcher.
 
 Avisos do compilador em mixins não provam erro; conferir em `alvos_mixin.md`.
 
 ## Falta
 1. Testar no jogo (com Fabric API) e mandar o log se fechar. O conferidor não valida parâmetros dos handlers nem `ordinal`.
-2. Testar Spear Swap e o modelo da lança no servidor.
-3. NanoVG (`BeatsCard`, `NvgCanvas`): não vem no .jar; no Android precisa de natives.
+2. Testar Spear Swap, o modelo da lança e o cartão do NanoVG.
 
 ## A conferir no jogo
 - Fullbright, neblina em água/lava, brilho do encantamento, placar (FakeStats), barco, onda de choque e clima.
