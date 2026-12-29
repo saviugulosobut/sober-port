@@ -33,6 +33,7 @@ public class SoberClient implements ClientModInitializer {
       dev.sober.render.SpearModels.register();
       MENU = new MenuOptions();
       ClickGuiKey.register();
+      dusk.bridge.Eventos.register();
       ClientTickEvents.END_CLIENT_TICK.register((EndTick)var0 -> {
          Cameras.tick(var0);
          PlayerTools.tick(var0);

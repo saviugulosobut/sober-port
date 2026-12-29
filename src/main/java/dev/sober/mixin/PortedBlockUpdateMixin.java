@@ -1,6 +1,7 @@
 package dev.sober.mixin;
 
 import dusk.bridge.BaseFindingPort;
+import dusk.bridge.Eventos;
 import net.minecraft.block.BlockState;
 import net.minecraft.client.world.ClientWorld;
 import net.minecraft.util.math.BlockPos;
@@ -19,6 +20,7 @@ public abstract class PortedBlockUpdateMixin {
       BlockState var5 = ((ClientWorld)(Object)this).getBlockState(pos);
       if (var5 != state) {
          BaseFindingPort.onBlockUpdate(pos.toImmutable(), var5, state);
+         Eventos.blockUpdate(pos.toImmutable(), var5, state);
       }
    }
 }
