@@ -67,6 +67,18 @@ jobs:
           python3 tools/alvo.py
           python3 tools/trecho.py
           python3 tools/checar_mixins.py
+          python3 tools/alvos_mixin.py
+      - name: Gerar o jar
+        run: |
+          gradle build --no-daemon --console=plain > reports/build.log 2>&1 || true
+          tail -n 40 reports/build.log > reports/build_fim.txt
+          rm reports/build.log
+          ls -l build/libs >> reports/build_fim.txt 2>&1 || true
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sober-port-jar
+          path: build/libs/*.jar
+          if-no-files-found: ignore
       - name: Salvar
         run: |
           git config user.name github-actions
