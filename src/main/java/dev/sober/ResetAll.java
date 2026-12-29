@@ -1,22 +1,22 @@
 package dev.sober;
 
 import com.google.gson.JsonObject;
-import java.nio.file.Path;
 
+/** Volta todos os modulos ao padrao (os 5 slots salvos ficam). */
 public final class ResetAll {
-   private static String[] FILES;
    private static JsonObject defaults;
 
    private ResetAll() {
    }
 
    static void capture() {
+      defaults = SoberClient.CONFIG.toJson();
    }
 
    public static void run() {
-   }
-
-   private static Path moveFiles() {
-      return null;
+      if (defaults != null) {
+         SoberClient.CONFIG.resetTo(defaults);
+         SoberClient.CONFIG.save();
+      }
    }
 }

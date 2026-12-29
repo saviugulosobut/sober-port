@@ -32,7 +32,14 @@ public class SoberClient implements ClientModInitializer {
          PlayerTools.tick(var0);
          ClickGuiKey.tick(var0);
          o.tick(var0);
+         CONFIG.tick(var0);
       });
+      // Depois de todos os entrypoints terem registrado os modulos
+      net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STARTED.register(client -> {
+         ResetAll.capture();
+         CONFIG.load();
+      });
+      net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents.CLIENT_STOPPING.register(client -> CONFIG.save());
       Dusk.register(MODULES);
    }
 }
