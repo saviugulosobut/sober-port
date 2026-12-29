@@ -7,6 +7,7 @@ Conferido no bytecode do .jar do Release `v1`: vários métodos são só `return
 - `Config`: `load`, `save`, `apply`, `resetTo`, `backup` (não carrega nem salva configurações).
 - `ModuleManager`: `onTick`, `onRender`, `pollKeybinds` e outros eventos.
 - `ConfigSlots`: `save`, `delete`, `rename` e outros.
+- `ResetAll`: `capture`, `run` (e `moveFiles` devolve `null`).
 - Compilar não faz essas partes funcionarem. É preciso um .jar completo ou reescrever (decidir com o dono).
 
 ## Como funciona
@@ -24,18 +25,20 @@ Conferido no bytecode do .jar do Release `v1`: vários métodos são só `return
 4. Accessors (`portar_lote11.py`): 24 alvos `field_XXXX`/`method_XXXX` trocados por nomes Yarn; `getFov` agora devolve `double`. Sobrou 1 erro (confirmado).
 5. `GlassAccess` (`portar_lote12.py`): o vidro de `StreamGlass` e `Liquid` é desenhado por `compat/Vidro` (confirmado).
 6. `Smooth.brandTexture` (`portar_lote13.py`): "missing return" deixado pelo descompilador (confirmado).
-7. `Config` (`portar_lote14.py`): campos sem inicialização ficam `null`, como no .jar (conferir o relatório).
+7. `Config` (`portar_lote14.py`): campos sem inicialização ficam `null`, como no .jar (confirmado).
+8. `EventBus.register` (`portar_lote15.py`): relança `var9` no lugar de `Throwable failure` (confirmado).
+9. `ResetAll.FILES` (`portar_lote16.py`): sem `final`, fica `null`. **`compileJava` com 0 erros** (confirmado).
 
-## Feito (compila por partes; nada foi testado no jogo)
+## Feito (compila; nada foi testado no jogo)
 - Matriz 2D, teclado, mouse, `Render3D`, eventos de desenho e HUD
 - `GuiBatch`, `GuiQuads`, `Smooth`, `Backdrop`, shaders `sdf_shape` e `liquid_glass`, camada de GPU
 - Clima (`dusk/air` g, t, u), `ToyRenderer`, movimento do jogador, chapéu e asas
 - `portar_lote.py` a `portar_lote7.py`: atalhos, cores, `Equipment`, barcos, fontes, skins, registros, casts, glint
 
 ## Próximo passo
-1. Ler `reports/resumo.md` (o javac revela erros novos quando os anteriores somem).
-2. Alvos de mixin que o compilador só avisa (`warning:` no `compile.log`) e que quebram ao abrir o jogo: `reports/mixins.md`, `method = {"method_XXXX"}` e `M1674` (mira a 1.21.11 e ficou sem uso).
-3. `fabric.mod.json` (ainda pede 1.21.11?), access widener e gerar o .jar (`gradle build`).
+1. Alvos de mixin que o compilador só avisa (`warning:` no `compile.log`) e que quebram ao abrir o jogo: os `Cannot find target method` / `Unable to locate` primeiro, depois `reports/mixins.md`, `method = {"method_XXXX"}` e `M1674` (mira a 1.21.11 e ficou sem uso).
+2. `fabric.mod.json` (ainda pede 1.21.11?), access widener e gerar o .jar (`gradle build`).
+3. NanoVG (`BeatsCard`, `NvgCanvas`): não vem no jogo; no Android precisa de natives.
 
 ## Depois
 - Testes no jogo.
