@@ -9,7 +9,7 @@ import net.minecraft.client.render.Camera;
 import net.minecraft.entity.Entity;
 import net.minecraft.util.math.MathHelper;
 import net.minecraft.util.math.Vec3d;
-import net.minecraft.world.World;
+import net.minecraft.world.BlockView;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.Shadow;
 import org.spongepowered.asm.mixin.injection.At;
@@ -41,7 +41,7 @@ public abstract class CameraMixin {
       method = {"method_19321"},
       at = {@At("TAIL")}
    )
-   private void sober$moveCamera(World var1, Entity var2, boolean var3, boolean var4, float var5, CallbackInfo var6) {
+   private void sober$moveCamera(BlockView var1, Entity var2, boolean var3, boolean var4, float var5, CallbackInfo var6) {
       if (var2 == MinecraftClient.getInstance().player) {
          Freecam var7 = (Freecam)Cameras.lookup(SoberClient.MODULES, Freecam.class);
          if (var7.isActive()) {
