@@ -7,8 +7,8 @@ Erros: 2 em 1 arquivos
 
 ## Mensagens
 
-- 2: unreported exception Throwable; must be caught or declared to be thrown
+- 2: variable FILES might not have been initialized
 
 ## Arquivos
 
-- 2: src/main/java/dev/sober/event/EventBus.java
+- 2: src/main/java/dev/sober/ResetAll.java

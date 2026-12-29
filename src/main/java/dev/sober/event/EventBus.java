@@ -116,7 +116,7 @@ public final class EventBus {
                }
             }
 
-            throw failure;
+            throw var9;
          }
 
          this.subscriptions.put(subscriber, entries);
