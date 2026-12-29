@@ -24,8 +24,8 @@ public abstract class ChatEditor {
       at = {@At("HEAD")},
       cancellable = true
    )
-   private void sober$grab(dev.sober.compat.CliqueInput event, boolean twice, CallbackInfoReturnable<Boolean> ci) {
-      if (event.method_74245() == 0 && ScHudInput.grab((int)event.comp_4798(), (int)event.comp_4799())) {
+   private void sober$grab(double x, double y, int button, CallbackInfoReturnable<Boolean> ci) {
+      if (button == 0 && ScHudInput.grab((int)x, (int)y)) {
          ci.setReturnValue(true);
       }
    }

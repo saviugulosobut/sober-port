@@ -13,7 +13,8 @@ public abstract class KeyboardHook {
       method = {"method_1466"},
       at = {@At("HEAD")}
    )
-   private void sober$widgets(long window, int action, dev.sober.compat.TeclaInput event, CallbackInfo ci) {
+   private void sober$widgets(long window, int key, int scancode, int action, int modifiers, CallbackInfo ci) {
+      dev.sober.compat.TeclaInput event = new dev.sober.compat.TeclaInput(key, scancode, modifiers);
       ClientWidgets.keyboard(window, action, event);
    }
 }

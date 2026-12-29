@@ -15,8 +15,8 @@ public abstract class MouseEventsMixin {
       cancellable = true,
       require = 0
    )
-   private void sober$mouseButtonEvent(long window, dev.sober.compat.BotaoInput input, int action, CallbackInfo ci) {
-      if (MouseInputEvent.dispatch(window, input.comp_4801(), action, input.comp_4797())) {
+   private void sober$mouseButtonEvent(long window, int button, int action, int modifiers, CallbackInfo ci) {
+      if (MouseInputEvent.dispatch(window, button, action, modifiers)) {
          ci.cancel();
       }
    }

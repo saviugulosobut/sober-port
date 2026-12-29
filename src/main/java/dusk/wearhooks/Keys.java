@@ -13,8 +13,7 @@ abstract class Keys {
       method = {"method_1466"},
       at = {@At("HEAD")}
    )
-   private void sober$press(long var1, int var3, dev.sober.compat.TeclaInput var4, CallbackInfo var5) {
-      var4.comp_4795();
-      Wardrobe.key(var1, var3, var4.comp_4795());
+   private void sober$press(long window, int key, int scancode, int action, int modifiers, CallbackInfo ci) {
+      Wardrobe.key(window, action, key);
    }
 }

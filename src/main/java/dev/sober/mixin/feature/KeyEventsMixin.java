@@ -14,8 +14,8 @@ public abstract class KeyEventsMixin {
       at = {@At("HEAD")},
       cancellable = true
    )
-   private void sober$onKeyPress(long window, int action, dev.sober.compat.TeclaInput event, CallbackInfo ci) {
-      if (KeyInputEvent.dispatch(event.comp_4795(), event.comp_4796(), action, event.comp_4797())) {
+   private void sober$onKeyPress(long window, int key, int scancode, int action, int modifiers, CallbackInfo ci) {
+      if (KeyInputEvent.dispatch(key, scancode, action, modifiers)) {
          ci.cancel();
       }
    }

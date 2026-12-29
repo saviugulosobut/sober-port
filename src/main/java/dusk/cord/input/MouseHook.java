@@ -13,7 +13,8 @@ public abstract class MouseHook {
       method = {"method_1601"},
       at = {@At("HEAD")}
    )
-   private void sober$widgets(long window, dev.sober.compat.BotaoInput event, int action, CallbackInfo ci) {
+   private void sober$widgets(long window, int button, int action, int modifiers, CallbackInfo ci) {
+      dev.sober.compat.BotaoInput event = new dev.sober.compat.BotaoInput(button, modifiers);
       ClientWidgets.mouse(window, action, event);
    }
 }

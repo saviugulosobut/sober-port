@@ -10,7 +10,6 @@
     "ClientPlayerEntityMixin",
     "ClientPlayerStateAccessor",
     "ClientWorldAccessor",
-    "DialogScreenAccessor",
     "EntityMixin",
     "GameRendererAccessor",
     "HudEventsMixin",
