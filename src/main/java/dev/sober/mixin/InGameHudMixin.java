@@ -32,27 +32,28 @@ public abstract class InGameHudMixin {
       FakeStats.beginSidebar();
    }
 
+   /* Na 1.21.1 o placar e desenhado dentro da lambda method_55440. */
    @WrapOperation(
-      method = {"method_1757(Lnet/minecraft/class_332;Lnet/minecraft/class_266;)V"},
+      method = {"method_55440"},
       at = {@At(
          value = "INVOKE",
-         target = "Lnet/minecraft/class_332;method_51439(Lnet/minecraft/class_327;Lnet/minecraft/class_2561;IIIZ)V"
+         target = "Lnet/minecraft/class_332;method_51439(Lnet/minecraft/class_327;Lnet/minecraft/class_2561;IIIZ)I"
       )}
    )
-   private void sober$sidebarRole(DrawContext context, TextRenderer renderer, Text text, int x, int y, int color, boolean shadow, Operation<Void> original) {
+   private int sober$sidebarRole(DrawContext context, TextRenderer renderer, Text text, int x, int y, int color, boolean shadow, Operation<Integer> original) {
       int index = this.sober$drawIndex++;
       if (index == 0) {
-         original.call(new Object[]{context, renderer, text, x, y, color, shadow});
-      } else {
-         int line = (index - 1) / 2 + 1;
-         if ((index - 1) % 2 == 1) {
-            Text score = FakeStats.applyScore(line, text);
-            int shift = score == text ? 0 : renderer.getWidth(text) - renderer.getWidth(score);
-            original.call(new Object[]{context, renderer, score, x + shift, y, color, shadow});
-         } else {
-            original.call(new Object[]{context, renderer, FakeStats.applyLine(line, text), x, y, color, shadow});
-         }
+         return original.call(new Object[]{context, renderer, text, x, y, color, shadow});
       }
+
+      int line = (index - 1) / 2 + 1;
+      if ((index - 1) % 2 == 1) {
+         Text score = FakeStats.applyScore(line, text);
+         int shift = score == text ? 0 : renderer.getWidth(text) - renderer.getWidth(score);
+         return original.call(new Object[]{context, renderer, score, x + shift, y, color, shadow});
+      }
+
+      return original.call(new Object[]{context, renderer, FakeStats.applyLine(line, text), x, y, color, shadow});
    }
 
    @WrapOperation(
