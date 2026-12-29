@@ -14,7 +14,7 @@ public abstract class TimerMixin {
    private float field_51958;
 
    @Inject(
-      method = {"method_60639(J)I"},
+      method = {"beginRenderTick(J)I"},
       at = {@At(
          value = "FIELD",
          target = "Lnet/minecraft/class_9779$class_9781;field_51962:J",
