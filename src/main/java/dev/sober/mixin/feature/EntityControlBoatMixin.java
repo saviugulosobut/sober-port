@@ -9,10 +9,10 @@ import org.spongepowered.asm.mixin.injection.At;
 @Mixin({BoatEntity.class})
 public abstract class EntityControlBoatMixin {
    @ModifyExpressionValue(
-      method = {"method_64482"},
+      method = {"updatePaddles"},
       at = {@At(
          value = "FIELD",
-         target = "Lnet/minecraft/BoatEntity;field_54444:Z",
+         target = "Lnet/minecraft/entity/vehicle/BoatEntity;pressingLeft:Z",
          opcode = 180
       )}
    )
@@ -21,10 +21,10 @@ public abstract class EntityControlBoatMixin {
    }
 
    @ModifyExpressionValue(
-      method = {"method_64482"},
+      method = {"updatePaddles"},
       at = {@At(
          value = "FIELD",
-         target = "Lnet/minecraft/BoatEntity;field_54428:Z",
+         target = "Lnet/minecraft/entity/vehicle/BoatEntity;pressingRight:Z",
          opcode = 180
       )}
    )

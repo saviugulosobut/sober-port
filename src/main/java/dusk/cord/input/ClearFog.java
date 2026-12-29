@@ -1,25 +1,23 @@
 package dusk.cord.input;
 
+import com.llamalad7.mixinextras.injector.ModifyExpressionValue;
 import dusk.cord.ClearView;
 import net.minecraft.block.enums.CameraSubmersionType;
 import net.minecraft.client.render.BackgroundRenderer;
 import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.injection.At;
-import org.spongepowered.asm.mixin.injection.Inject;
-import org.spongepowered.asm.mixin.injection.callback.CallbackInfoReturnable;
 
 @Mixin({BackgroundRenderer.class})
 abstract class ClearFog {
-   @Inject(
-      method = {"method_71652"},
-      at = {@At("RETURN")},
-      cancellable = true,
-      remap = false
+   @ModifyExpressionValue(
+      method = {"method_3210", "method_3211"},
+      at = {@At(
+         value = "INVOKE",
+         target = "Lnet/minecraft/class_4184;method_19334()Lnet/minecraft/class_5636;"
+      )}
    )
-   private void soberClear(CallbackInfoReturnable<CameraSubmersionType> var1) {
-      CameraSubmersionType var2 = (CameraSubmersionType)var1.getReturnValue();
-      if (var2 == CameraSubmersionType.WATER && ClearView.on() || var2 == CameraSubmersionType.LAVA && ClearView.lava()) {
-         var1.setReturnValue(CameraSubmersionType.NONE);
-      }
+   private static CameraSubmersionType soberClear(CameraSubmersionType type) {
+      boolean clear = type == CameraSubmersionType.WATER && ClearView.on() || type == CameraSubmersionType.LAVA && ClearView.lava();
+      return clear ? CameraSubmersionType.NONE : type;
    }
 }
