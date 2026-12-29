@@ -375,6 +375,8 @@
 859 timingGpu = timingGpu + var1.getAsLong() / 1000000.0;
 == dusk/mix/FinishTexture.java
 11 @Mixin({RenderSystem.class})
+== dusk/mix/Strength.java
+9 @Mixin(value = {RenderSystem.class}, remap = false)
 == dusk/wave/f.java
 39 private static final RenderPipeline PIPELINE = pipeline("shockwave", false);
 40 private static final RenderPipeline PIPELINE_MASKED = pipeline("shockwave_masked", true);
