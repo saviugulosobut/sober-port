@@ -15,22 +15,13 @@ Fabric Loom: 1.9.2
 > Task :test NO-SOURCE
 > Task :validateAccessWidener NO-SOURCE
 > Task :check UP-TO-DATE
-> Task :remapJar FAILED
-gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798503723664.json
+> Task :remapJar
+> Task :remapSourcesJar SKIPPED
+> Task :assemble
+> Task :build
+gradle/actions: Writing build results to /home/runner/work/_temp/.gradle-actions/build-results/__run_3-1798504020024.json
 
-FAILURE: Build failed with an exception.
-
-* What went wrong:
-Execution failed for task ':remapJar'.
-> A failure occurred while executing net.fabricmc.loom.task.RemapJarTask$RemapAction
-   > Failed to remap, java.lang.IllegalArgumentException: Cannot remap access widener from namespace 'intermediary'. Expected: 'named'
-
-* Try:
-> Run with --stacktrace option to get the stack trace.
-> Run with --info or --debug option to get more log output.
-> Run with --scan to get full insights.
-> Get more help at https://help.gradle.org.
-
-BUILD FAILED in 15s
+BUILD SUCCESSFUL in 14s
 5 actionable tasks: 4 executed, 1 up-to-date
-total 0
+total 57216
+-rw-r--r-- 1 runner runner 58586868 Dec 29 00:27 sober-client-1.21.1.jar
